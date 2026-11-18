@@ -39,7 +39,7 @@ window.render = t => {
   post.vig.uniforms.fade.value = 1; post.bloom.strength = .55; post.bloom.radius = .75; post.bloom.threshold = .85;
   V.warm.value = .1; V.sat.value = 1.05; V.amt.value = .62; V.contrast.value = .2;
   const r = S.update(t, shot, camera, post, renderer);
-  if (TILT) { post.dof.tiltAmt = 17; { const [bc, bw] = r.fixedBand != null ? [r.fixedBand, .075] : bandOf(r.hero); post.dof.tiltC = bc; post.dof.tiltW = bw; } post.dof.tiltF = .3; post.dof.maxCoc = Math.max(post.dof.maxCoc, 24); V.sat.value *= 1.16; V.contrast.value = .28; }
+  if (TILT) { post.dof.tiltAmt = 17; { const [bc, bw] = r.fixedBand != null ? [r.fixedBand, .075] : bandOf(r.hero); post.dof.tiltC = bc; post.dof.tiltW = Math.max(bw, r.bandMin || .075); } post.dof.tiltF = .3; post.dof.maxCoc = Math.max(post.dof.maxCoc, 24); V.sat.value *= 1.16; V.contrast.value = .28; }
   if (Q.has('nodof')) post.dof.maxCoc = 0;
   post.composer.render();
   drawOverlay(t, shot);

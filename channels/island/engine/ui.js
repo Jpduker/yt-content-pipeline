@@ -82,10 +82,10 @@ function captions(t) {   // a caption never crosses a cut (2026-11-18 review: 'R
   g.save(); g.textAlign = 'left'; g.textBaseline = 'alphabetic'; const fs = portrait ? 64 : 54; g.font = `italic 600 ${fs}px "Cormorant Garamond"`;
   const sp = g.measureText(' ').width, widths = ws.map(w => g.measureText(w[0]).width), tw = widths.reduce((x, y) => x + y, 0) + sp * (ws.length - 1);
   const cx = portrait ? (SAFE.x0 + SAFE.x1) / 2 : W / 2, y = portrait ? 1250 : H - 96; let x = cx - tw / 2;
-  const sh = g.createLinearGradient(0, y - fs - 24, 0, y + 30); sh.addColorStop(0, 'rgba(0,0,0,0)'); sh.addColorStop(.5, 'rgba(0,0,0,.5)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
-  g.globalAlpha = a; g.fillStyle = sh; g.fillRect(cx - tw / 2 - 70, y - fs - 24, tw + 140, fs + 54); box('caption', cx - tw / 2 - 20, y - fs, tw + 40, fs + 18);
+  g.globalAlpha = a; box('caption', cx - tw / 2 - 20, y - fs, tw + 40, fs + 18);   // no shade behind captions (Vivek 2026-11-19: 'feels off'); a dark outline keeps them readable
   g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 10; g.shadowOffsetY = 3;
-  ws.forEach((w, j) => { const said = t >= w[2], now = t >= w[1] - .03 && t < w[2]; g.fillStyle = now ? '#ffd36e' : said ? '#f6f0e2' : 'rgba(246,240,226,.5)'; g.fillText(w[0], x, y); x += widths[j] + sp; });
+  g.lineJoin = 'round'; g.lineWidth = Math.max(4, fs * .14); g.strokeStyle = 'rgba(4,5,10,.88)';
+  ws.forEach((w, j) => { const said = t >= w[2], now = t >= w[1] - .03 && t < w[2]; g.strokeText(w[0], x, y); g.fillStyle = now ? '#ffd36e' : said ? '#f6f0e2' : 'rgba(246,240,226,.62)'; g.fillText(w[0], x, y); x += widths[j] + sp; });
   g.restore();
 }
 function dialogue(t, v) {
@@ -157,6 +157,18 @@ function insertShot(t, s) {
     for (const [x, y] of [[-1, -6], [0, -7], [1, -6], [0, -6]]) F(x, y, '#8a6040');   // a curl of hair
     const sh = ss(seg(lt, .4, 1.6)); g.globalCompositeOperation = 'lighter'; g.globalAlpha = a * .35 * Math.sin(sh * Math.PI); g.fillStyle = '#ffffff';   // a glint sweeping the rim
     g.beginPath(); g.ellipse(ox + R * k * (.4 + 1.2 * sh), oy + R * k * .6, k * 1.4, R * k * 1.1, -.5, 0, Math.PI * 2); g.fill();
+  }
+  if (s.insert === 'plate') {   // the wrecked boat's brass registry plate on Dunn's desk (S21 test, 2026-11-19): pixel brass, stamped letters, four rivets
+    for (let y = 0; y < H; y += k) for (let x = 0; x < W; x += k) { const n = (Math.sin(x * .013 + Math.floor(y / (k * 3)) * 2.1) + Math.sin(x * .051 + y * .002)) * .5; g.fillStyle = n > .35 ? '#4a2f1e' : n > -.2 ? '#3d2618' : '#341f14'; g.fillRect(x, y, k, k); }   // desk planks
+    const PW = 30, PH = 12, ox = cx - PW * k / 2, oy = cy - PH * k / 2, px = (x, y, c) => { g.fillStyle = c; g.fillRect(ox + x * k, oy + y * k, k, k); };
+    for (let y = 0; y < PH; y++) for (let x = 0; x < PW; x++) { const edge = x === 0 || y === 0 || x === PW - 1 || y === PH - 1, hi = (x + y) % 9 === 0;
+      px(x, y, edge ? '#6e4e1e' : y < 2 ? '#e6c27a' : hi ? '#d9b468' : (x * 7 + y * 13) % 23 === 0 ? '#8c6a2c' : '#c49a4c'); }   // brass, worn
+    for (const [x, y] of [[2, 2], [PW - 3, 2], [2, PH - 3], [PW - 3, PH - 3]]) { px(x, y, '#5a3e14'); px(x, y - 1, '#f2d9a0'); }   // rivets
+    g.save(); g.globalAlpha = a; g.font = `700 ${Math.round(k * 2.6)}px "Cinzel", serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillStyle = 'rgba(70,44,12,.95)'; g.fillText('THE KEEPER’S', cx + 2, cy - k * 1.7 + 2); g.fillText('DAUGHTER', cx + 2, cy + k * 1.9 + 2);   // stamped: dark letters, light lip
+    g.fillStyle = '#5a3a10'; g.fillText('THE KEEPER’S', cx, cy - k * 1.7); g.fillText('DAUGHTER', cx, cy + k * 1.9); g.restore();
+    const sh = ss(seg(lt, .5, 1.8)); g.globalCompositeOperation = 'lighter'; g.globalAlpha = a * .28 * Math.sin(sh * Math.PI); g.fillStyle = '#fff4d8';
+    g.beginPath(); g.ellipse(ox + PW * k * (.1 + sh), cy, k * 1.6, PH * k * .7, -.4, 0, Math.PI * 2); g.fill();
   }
   g.restore();
   const vg = g.createRadialGradient(cx, cy, W * .25, cx, cy, W * .8); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, `rgba(0,0,0,${.6 * a})`); g.fillStyle = vg; g.fillRect(0, 0, W, H);

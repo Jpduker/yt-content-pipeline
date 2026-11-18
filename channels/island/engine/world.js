@@ -349,6 +349,7 @@ export function buildWorld(aspect) {
       pos = new THREE.Vector3(heroP.x + lead, B[hero].y + h, heroP.z + s * d); look = new THREE.Vector3(heroP.x + lead * .35, heroP.y + (portrait ? -.2 : .1), heroP.z); fov = (C.fov || 28) * (portrait ? 1.4 : 1);
     } else {   // 'stage' | 'dive' | 'top' | 'orbit': polar around the target
       const tgt = C.at ? V(C.at) : heroP.clone();
+      if (C.at2) tgt.lerp(V(C.at2), C.ease === 'lin' || C.type === 'orbit' ? lin : u);   // truck / crane-over: the target itself travels (camera library, 2026-11-19)
       const az0 = (C.az ? C.az[0] : 35) * Math.PI / 180, az1 = (C.az ? (C.az[1] ?? C.az[0]) : (C.az0 ?? 35)) * Math.PI / 180;
       const defaults = { stage: [10, 5.2], dive: [7.5, 3.0], top: [.01, 30], orbit: [12, 7] }[C.type] || [10, 5.2];
       const d0 = (C.d ? C.d[0] : defaults[0]), d1 = (C.d ? (C.d[1] ?? C.d[0]) : defaults[0]), h0 = (C.h ? C.h[0] : defaults[1]), h1 = (C.h ? (C.h[1] ?? C.h[0]) : defaults[1]);
@@ -357,11 +358,13 @@ export function buildWorld(aspect) {
       const az = lerp(az0, az1, C.type === 'orbit' ? lin : ue), d = lerp(d0, d1, ue) * pk[0] * zk, h = lerp(h0, h1, ue) * pk[1] * (C.punch ? (.6 + .4 * zk) : 1);
       pos = new THREE.Vector3(tgt.x + Math.sin(az) * d, tgt.y + h, tgt.z + Math.cos(az) * d);
       look = tgt.clone().add(V(C.lookOff || [0, portrait ? -.3 : 0, 0]));
+      if (C.lift) look.add(pos.clone().sub(tgt).setY(0).normalize().multiplyScalar(C.lift));   // lift: aim nearer the camera so the subject sits higher, clear of captions and the dialogue box
       if (C.type === 'top') look = tgt.clone().add(new THREE.Vector3(0, -1, .001));
       fov = (C.fov || 30) * (portrait ? 1.45 : 1);
     }
     if (C.drift) { pos.x += Math.sin(t * .3) * C.drift; pos.z += Math.cos(t * .23) * C.drift * .5; }
     for (const sh of [...(C.shake || []), ...(C.punch && C.punch.shake ? [{ t: C.punch.t + .2, amp: C.punch.shake }] : [])]) { const d = lt - sh.t; if (d > 0 && d < .6) { const e = (sh.amp || .08) * Math.exp(-d * 9); pos.x += Math.sin(d * 97) * e; pos.y += Math.cos(d * 83) * e; look.x += Math.sin(d * 71) * e * .5; } }
+    if (C.hand) { const a = C.hand; pos.x += a * (Math.sin(t * 1.9) * .6 + Math.sin(t * 4.3 + 1) * .25); pos.y += a * (Math.sin(t * 2.6 + 2) * .4 + Math.sin(t * 5.1) * .15); look.x += a * Math.sin(t * 1.3 + .5) * .3; }   // controlled handheld: slow, small, never a shake
     cam.position.copy(pos); cam.fov = fov; cam.aspect = aspect; cam.updateProjectionMatrix(); cam.lookAt(look);
     for (const k in B) cast[k].face(cam, B[k].flip);   // after the camera, so the first frame of a cut is right
     tufts.forEach((b, i) => { b.rotation.y = Math.atan2(cam.position.x - b.position.x, cam.position.z - b.position.z); b.rotation.z = Math.sin(t * 1.7 + i) * .06; });
@@ -404,9 +407,13 @@ export function buildWorld(aspect) {
     for (; fi < 2; fi++) fills[fi].intensity = 0;
 
     // —— Focus ——
-    post.dof.focus = cam.position.distanceTo(C.type === 'map' ? V(C.focus || [LH.x, LH.y + 6, LH.z]) : heroP);
+    // rack focus (camera library): cam.rack = {t, to: 'gus', len: .6} moves the focus (and the sharp band) from the hero to another character
+    let fk = hero, fP = heroP;
+    if (C.rack && B[C.rack.to]) { const rk = clamp((lt - C.rack.t) / (C.rack.len || .6)); if (rk > .5) fk = C.rack.to;
+      const P2 = new THREE.Vector3(B[C.rack.to].x, B[C.rack.to].y + aimY(C.rack.to), B[C.rack.to].z); fP = heroP.clone().lerp(P2, ss(rk)); }
+    post.dof.focus = cam.position.distanceTo(C.type === 'map' ? V(C.focus || [LH.x, LH.y + 6, LH.z]) : fP);
     post.dof.aper = C.aper || { map: 520, track: 380, stage: 260, dive: 140, top: 300, orbit: 260 }[C.type] || 260; post.dof.maxCoc = 22;
-    return { hero: hero ? cast[hero].root : null, fixedBand: C.type === 'map' ? (C.band ?? .42) : null, dbg: sun.intensity.toFixed(2) + '/' + hemi.intensity.toFixed(2) + '/' + renderer.toneMappingExposure.toFixed(2) + '/' + scene.fog.color.getHexString() };
+    return { hero: fk ? cast[fk].root : null, bandMin: C.bandMin ?? ({ stage: .2, track: .2, orbit: .2, dive: .1 }[C.type] || .075), fixedBand: C.type === 'map' ? (C.band ?? .42) : null, dbg: sun.intensity.toFixed(2) + '/' + hemi.intensity.toFixed(2) + '/' + renderer.toneMappingExposure.toFixed(2) + '/' + scene.fog.color.getHexString() };
   }
   return { scene, update, cast };
 }
