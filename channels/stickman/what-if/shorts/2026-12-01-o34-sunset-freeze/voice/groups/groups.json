@@ -1,0 +1,57 @@
+[
+ {
+  "id": "G001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every evening at 6:47, the whole world freezes for five seconds. And tonight, you find out who's doing it.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "ids": [
+   "L001",
+   "L002"
+  ]
+ },
+ {
+  "id": "G002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It started a year ago. Same time. Same five seconds. Birds stuck in the sky. Cars stopped mid-turn. You're the only one who can move. Or so you think. So tonight, you wait at the bus stop. 6:46. 6:47. Everything stops. And on the bench beside you, an old woman sighs. And smiles. At the sky.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "ids": [
+   "L003",
+   "L004",
+   "L005",
+   "L006",
+   "L007"
+  ]
+ },
+ {
+  "id": "G003",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "You did this?",
+  "voice": "am_michael",
+  "speed": 1.09,
+  "ids": [
+   "L008"
+  ]
+ },
+ {
+  "id": "G004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She nods. She doesn't look away from the sunset. Her husband used to sit here every evening. He said the sunset was the best part of the day. But it was always too short.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "ids": [
+   "L009",
+   "L010",
+   "L011"
+  ]
+ }
+]
