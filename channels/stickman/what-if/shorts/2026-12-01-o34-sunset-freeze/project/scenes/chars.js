@@ -7,11 +7,6 @@ import { drawFigure, headPos, POSES } from '/engine/rig2d.js';
 import { CAST } from './cast.js';
 
 const FEAT = '#f4ecdf';
-// ---------- A6 "Amber Noir" test look (2026-11-23, lookalike of kaomei/stickman-video-director A6, MIT): crisp amber rim toward ONE light,
-// plum cel shadow + long soft plum floor shadow away from it, round cream eyes with dark pupils (no feature glow), thick black limbs, mitten hands.
-export const AMB = '#ffb347', PLUM = '#3a1638', PUPIL = '#140a10';
-export const A6 = { light: -1 };            // -1 = key light from screen-left, +1 = from screen-right
-export function setLight(d) { A6.light = d < 0 ? -1 : 1; }
 // ---------- face v3: parametric, so expressions BLEND and read on a phone (JP 2026-11-11: "emotions were not conveyed") ----------
 // bl brow lift · bt brow tilt (+ inner end up = sad/worried, − = angry) · ab one brow up · eh/ew eye size · lt top lid · lb bottom lid (cheeks)
 // mc mouth curve (+ smile, − frown) · mw width · mo open · am crooked mouth · wob wobble · press pressed lips · tw tears welling · sw sweat · dr droop (head + shoulders)
@@ -30,17 +25,18 @@ export const EX = {
 };
 export const exP = e => typeof e === 'string' ? { ...Z, ...(EX[e] || {}) } : { ...Z, ...(e || {}) };
 export function mixEx(a, b, k) { const A = exP(a), B = exP(b), o = {}; for (const key in Z) o[key] = A[key] + (B[key] - A[key]) * k; return o; }
-const clamp1 = v => Math.max(-1, Math.min(1, v));
 export function face(g, x, y, r, o = {}) {
   const f = o.facing ?? 1, front = !!o.front, P = exP(o.ex || o.expr), name = typeof o.expr === 'string' ? o.expr : '';
   const lk = o.look || (name === 'thinking' ? [.6, -.7] : name === 'guilty' ? [0, .7] : [0, 0]), talk = o.talk || 0, ink = S().ink;
   const cx = x + (front ? 0 : f * r * .30) + lk[0] * r * .05, cy = y - r * .02 + lk[1] * r * .04 + P.dr * r * .03;
-  const ey = cy - r * .1, sep = front ? r * .3 : r * .25;
-  const eyes = front ? [[cx - sep, 1, -1], [cx + sep, 1, 1]] : [[cx - f * r * .22, .78, -f], [cx + f * r * .28, 1, f]];   // [x, scale, outer side]
+  const ey = cy - r * .12, sep = front ? r * .30 : r * .25;
+  const eyes = front ? [[cx - sep, 1, -1], [cx + sep, 1, 1]] : [[cx - f * r * .2, .78, -f], [cx + f * r * .26, 1, f]];   // [x, scale, outer side]
   const lw = r * .085, col = FEAT;
-  g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; g.shadowBlur = 0;   // A6: crisp cream features, no glow
+  if (o.mask) { const mx = front ? cx : cx + f * r * .03; g.fillStyle = o.mask; g.beginPath(); g.ellipse(mx, ey, front ? r * .66 : r * .52, r * .26, 0, 0, 7); g.fill();   // v3.3: half mask (GREY)
+    g.fillStyle = alpha('#ffffff', .12); g.beginPath(); g.ellipse(mx, ey - r * .1, front ? r * .5 : r * .4, r * .07, 0, 0, 7); g.fill(); }
+  g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; g.shadowColor = 'rgba(255,252,245,.75)'; g.shadowBlur = r * .16;   // v3.2: features glow softly
   eyes.forEach(([ex0, sx, out], i) => {
-    const w = r * .2 * sx * P.ew, h = r * .2 * sx * P.eh, px = ex0 + lk[0] * r * .035, py = ey + lk[1] * r * .03;
+    const w = r * .088 * sx * P.ew, h = r * .17 * P.eh, px = ex0 + lk[0] * r * .035, py = ey + lk[1] * r * .03;
     const lt = o.blink ? 1 : P.lt;
     // v3.2 eyes (Gemini sheets): only glowing white shapes on the black head — never ink lids or cheek circles.
     if (lt >= .95) { g.strokeStyle = col; g.lineWidth = lw * .9; g.beginPath(); g.moveTo(px - w * 1.25, py + h * .25); g.quadraticCurveTo(px, py + h * (.25 + .3 * (P.mc < 0 ? 1 : -.6)), px + w * 1.25, py + h * .25); g.stroke(); }
@@ -48,19 +44,17 @@ export function face(g, x, y, r, o = {}) {
     else {
       const top = py - h + 2 * h * lt, bot = py + h - 2 * h * P.lb * .78, tl = P.bt * h * .5 * out;
       g.save(); g.shadowBlur = 0; g.beginPath(); g.moveTo(px - w * 2, top - tl); g.lineTo(px + w * 2, top + tl); g.lineTo(px + w * 2, bot); g.lineTo(px - w * 2, bot); g.closePath(); g.clip();
-      g.fillStyle = col; g.beginPath(); g.ellipse(px, py, w, h, 0, 0, Math.PI * 2); g.fill();
-      { const pr = Math.min(w, h) * .55, dx = clamp1(lk[0] * .55 + (front ? 0 : f * .28)) * (w - pr) * .85, dy = clamp1(lk[1] * .6 + .08) * (h - pr) * .8; g.fillStyle = PUPIL; g.beginPath(); g.arc(px + dx, py + dy, pr, 0, Math.PI * 2); g.fill(); }   // A6 pupils follow look + facing
-      g.restore();
+      g.fillStyle = col; g.beginPath(); g.ellipse(px, py, w, h, 0, 0, Math.PI * 2); g.fill(); g.restore();
       if (P.tw > .05) { g.fillStyle = `rgba(150,205,255,${.9 * P.tw})`; g.beginPath(); g.ellipse(px, py + h * .55, w * .75, h * .3, 0, 0, Math.PI * 2); g.fill(); }
     }
     if (o.lashes && lt < .95 && P.lb < .6) seg(g, [[px + out * w * .95, py - h * .5], [px + out * w * 1.6, py - h * .72]], lw * .5, col);
-    if (o.glasses) { g.strokeStyle = alpha(col, .9); g.lineWidth = lw * .45; g.beginPath(); g.arc(ex0, ey, r * .27 * sx, 0, Math.PI * 2); g.stroke(); }
+    if (o.glasses) { g.strokeStyle = alpha(col, .9); g.lineWidth = lw * .45; g.beginPath(); g.arc(ex0, ey, r * .2 * sx, 0, Math.PI * 2); g.stroke(); }
     // brow
-    if (name !== 'sleepy' && (Math.abs(P.bt) > .25 || P.bl > .09 || P.ab > .3)) { const bw = r * .14 * sx, by = ey - r * (.3 + .05 * (P.eh - 1) * 4) - P.bl * r + (i === 1 ? -P.ab * r * .13 : P.ab * r * .035);
+    if (name !== 'sleepy') { const bw = r * .14 * sx, by = ey - r * (.3 + .05 * (P.eh - 1) * 4) - P.bl * r + (i === 1 ? -P.ab * r * .13 : P.ab * r * .035);
       const inner = -out, yi = by - P.bt * r * .085, yo = by + P.bt * r * .045;
-      seg(g, [[ex0 + inner * bw, yi], [ex0 + out * bw, yo]], lw * .6, alpha(col, .8)); }
+      seg(g, [[ex0 + inner * bw, yi], [ex0 + out * bw, yo]], lw * .85, col); }
   });
-  if (o.glasses) seg(g, [[eyes[0][0] + r * .27 * eyes[0][1] * (front ? 1 : f), ey], [eyes[1][0] - r * .27 * (front ? 1 : f), ey]], lw * .4, alpha(col, .9));
+  if (o.glasses) seg(g, [[eyes[0][0] + r * .2 * eyes[0][1] * (front ? 1 : f), ey], [eyes[1][0] - r * .2 * (front ? 1 : f), ey]], lw * .4, alpha(col, .9));
   // mouth
   const my = cy + r * .33, mx = cx + (front ? 0 : f * r * .05); let mw = r * .235 * P.mw, mo = P.mo, mc = P.mc;
   if (talk > .05) { mo = Math.max(mo * .5, .12 + .62 * talk); mw *= .78 + .1 * (1 - talk); mc *= .6; }
@@ -142,7 +136,9 @@ export const HAIR = {
 };
 // per character head spec: hair/hat + colour, lashes
 export const HEAD = {
-  YOU: {}, MIRA: { hair: 'ponytail', tie: '#f2c21a', lashes: true }, MIRA_EVE: { hair: 'ponytail', tie: '#f2c21a', lashes: true },
+  YOU: {}, BRIGHT: {}, BRIGHT_17: {}, GREY: { mask: '#a8a8b4' }, VOLT: {}, OFFICER: { hair: 'peaked', color: '#1e2a44' }, REPORTER: { hair: 'curly', lashes: true }, MIRA_40: { hair: 'ponytail', tie: '#9a9490', lashes: true },
+  TWIN: {}, YOU_FIT: { hair: 'headband', color: '#ffffff' }, YOU_40: { glasses: true }, YOU_CHEF: { hair: 'chefhat' }, YOU_STAR: { glasses: true }, YOU_TOKYO: {}, YOU_CARD: {},
+  MIRA: { hair: 'ponytail', tie: '#f2c21a', lashes: true }, MIRA_EVE: { hair: 'ponytail', tie: '#f2c21a', lashes: true },
   BARISTA: { hair: 'capBack', color: '#e8743b' }, BOSS: {}, COLL: { hair: 'headband', color: '#8a5ad6', lashes: true },
   TRAIN: { hair: 'beanie', color: '#f29ac0', lashes: true },
   MIRA_HOME: { hair: 'ponytail', tie: '#f2c21a', lashes: true }, MUM: { hair: 'bunTop', lashes: true, glasses: true }, NEIGH: { hair: 'flatcap', color: '#2aa6a0' },
@@ -167,8 +163,8 @@ export const PHEAD = 37, PHEADY = -2;
 const SKIN = {};
 function tube(g, pts, w, col) { seg(g, pts, w + OL * 2, INK); seg(g, pts, w, col); }
 function blob(g, path, col, ol = OL) { g.fillStyle = col; path(); g.fill(); g.strokeStyle = INK; g.lineWidth = ol * 2; g.lineJoin = 'round'; path(); g.stroke(); }
-const STICK = 16;   // A6: thick black limbs
-let SILP = false, SILC = null; function stickLimb(g, pts, c) { if (SILC) seg(g, pts, STICK, SILC); else if (!SILP) seg(g, pts, STICK, c); }   // no glow on the thin limbs (as in the sheets)
+const STICK = 4.2;
+let SILP = false; function stickLimb(g, pts, c) { if (!SILP) seg(g, pts, STICK, c); }   // no glow on the thin limbs (as in the sheets)
 function wear(id, of) {
   const top = !of.top || of.top === 'none' ? 'sweater' : of.top;
   const col = !of.top || of.top === 'none' ? (of.headColor ? shade(of.headColor, -.25) : '#4a4452') : (of.color || '#4a4452');
@@ -183,28 +179,28 @@ function torso(g, p, top) {   // outline path of the upper garment
 }
 function sleeveEnd(a, b, k) { return [lerp(a[0], b[0], k), lerp(a[1], b[1], k)]; }
 function puppetParts(g, id, o, p0, sil, mode = 'fill') {
-  SILP = !!sil || mode === 'fill'; SILC = sil || null; const OUT = !sil && mode === 'out';
+  SILP = !!sil || mode === 'fill'; const OUT = !sil && mode === 'out';
   // front-on body (as in the sheets): spread the side-view rig's arms to the two shoulders and the legs to the two hips
   const sh = (pt, dx) => [pt[0] + dx, pt[1]], AX = 33, LX = 10;
   const hang = (h) => Math.abs(h[0] - p0.sh[0]) < 16 && h[1] > p0.sh[1] + 30, aB = hang(p0.hB) ? AX : AX * .4, aF = hang(p0.hF) ? AX : AX * .4;
   const p = { ...p0, eB: sh(p0.eB, -aB), hB: sh(p0.hB, -aB), eF: sh(p0.eF, aF), hF: sh(p0.hF, aF), kB: sh(p0.kB, -LX), fB: sh(p0.fB, -LX - 2), kF: sh(p0.kF, LX), fF: sh(p0.fF, LX + 2), shB: sh(p0.sh, -Math.min(aB, AX - 8)), shF: sh(p0.sh, Math.min(aF, AX - 8)), hipB: sh(p0.hip, -LX), hipF: sh(p0.hip, LX) };
   const of = CAST[id] || {}, { top, col, pants, shorts } = wear(id, of), C = c => sil || c, K = sil || INK, dk = shade(col, -.28);
-  const longSl = !['tshirt'].includes(top), slW = top === 'puffer' ? 22 : 19;   // A6 chunkier sleeves
+  const longSl = !['tshirt'].includes(top), slW = top === 'puffer' ? 21 : 16;
   const T = (pts, w, c) => sil ? seg(g, pts, w + OL * 2, sil) : OUT ? seg(g, pts, w + OL * 2, INK) : seg(g, pts, w, c);
   const B = (path, c) => { const cc = sil || (OUT ? INK : c); g.fillStyle = cc; path(); g.fill(); if (sil || OUT) { g.strokeStyle = cc; g.lineWidth = OL * 2; g.lineJoin = 'round'; path(); g.stroke(); } };
   // ---- legs (far, then near)
   const leg = (h, k, ft, far) => {
-    if (pants && !shorts) { T([h, k, ft], 17, C(far ? shade(pants, -.2) : pants)); B(() => { g.beginPath(); g.ellipse(ft[0] + 6, ft[1] - 5, 15, 8, 0, 0, 7); }, sil || INK); return; }
+    if (pants && !shorts) { T([h, k, ft], 15, C(far ? shade(pants, -.2) : pants)); B(() => { g.beginPath(); g.ellipse(ft[0] + 5, ft[1] - 3, 10, 5, 0, 0, 7); }, INK); return; }
     if (shorts) { const kn = sleeveEnd(h, k, .75); T([h, kn], 17, C(far ? shade(pants, -.2) : pants)); stickLimb(g, [kn, k, ft], K); }
-    else if (OUT || sil) seg(g, [h, k, ft], STICK, sil || INK);
-    if (OUT || sil) { g.fillStyle = K; g.beginPath(); g.ellipse(ft[0] + 6, ft[1] - 5, 15, 8, 0, 0, 7); g.fill(); }   // A6 rounded shoe
+    else if (OUT) seg(g, [h, k, ft], STICK, INK);
+    if (OUT) seg(g, [[ft[0] - 2, ft[1] - 1.5], [ft[0] + 10, ft[1] - 1.5]], 5.5, K);
   };
   leg(p.hipB, p.kB, p.fB, true);
   // ---- far arm
   const arm = (e, h, far) => { const sc = far ? dk : col, wr = sleeveEnd(e, h, .8), S0 = far ? p.shB : p.shF;
     if (!longSl && OUT) seg(g, [sleeveEnd(S0, e, .5), e, h], STICK, INK);
     if (longSl) T([S0, e, wr], slW, C(sc)); else T([S0, sleeveEnd(S0, e, .55)], 17, C(sc));
-    g.fillStyle = sil || INK; g.beginPath(); g.ellipse(h[0], h[1] + 2, 10.5 + (sil || OUT ? OL : 0), 12.5 + (sil || OUT ? OL : 0), 0, 0, 7); g.fill(); };   // A6 mitten
+    circle(g, h[0], h[1], 7.5 + (sil || OUT ? OL : 0), sil || INK); };
   arm(p.eB, p.hB, true);
   leg(p.hipF, p.kF, p.fF, false);
   // ---- hood roll behind the neck
@@ -214,8 +210,7 @@ function puppetParts(g, id, o, p0, sil, mode = 'fill') {
   const path = torso(g, p, top); B(path, C(col));
   if (!sil && !OUT) {
     g.save(); path(); g.clip();
-    { const ls = A6.light * (o.facing ?? 1); g.fillStyle = mix(dk, PLUM, .45); g.globalAlpha = .7; g.fillRect(ls < 0 ? p.sh[0] + 12 : p.sh[0] - 70, p.sh[1] - 30, 58, 230);   // A6 plum shadow side
-      g.fillStyle = AMB; g.globalAlpha = .28; g.fillRect(ls < 0 ? p.sh[0] - 80 : p.sh[0] + 21, p.sh[1] - 30, 59, 230); g.globalAlpha = 1; }   // faint amber strip on the lit edge
+    g.fillStyle = dk; g.globalAlpha = .55; g.fillRect(p.sh[0] - 60, p.sh[1] - 30, 44, 220); g.globalAlpha = 1;      // one flat shadow tone on the back side
     const [sx, sy] = p.sh, [hx, hy] = p.hip;
     if (top === 'hoodie') {
       seg(g, [[sx + 1, sy - 2], [sx + 1, sy + 26]], 1.6, '#f4efe8'); seg(g, [[sx + 9, sy - 2], [sx + 9, sy + 24]], 1.6, '#f4efe8');
@@ -246,13 +241,18 @@ export function puppetHead(o) { const p = o.pose || POSES.stand, s = o.s ?? 1, f
 export function drawPuppet(g, id, o) {
   const p = o.pose || POSES.stand, s = o.s ?? 1, f = o.facing ?? 1;
   const tf = (dx, dy) => { g.translate(o.x + dx, o.y + dy); g.scale(f * s, s); if (o.rot) { g.translate(p.hip[0], p.hip[1]); g.rotate(o.rot); g.translate(-p.hip[0], -p.hip[1]); } };
+  const OF = CAST[id] || {};
   g.save();
-  const Lx = o.light ?? A6.light;
-  if (o.shadow !== false && !o.rot) {   // A6: long soft plum shadow on the floor, skewed away from the light
-    filterGroup(g, `blur(${3.5 * s}px) opacity(.7)`, L => { L.save(); L.translate(o.x, o.y); L.transform(1, 0, Lx * .95, -.2, 0, 0); L.scale(f * s, s); puppetParts(L, id, o, p, PLUM); L.restore();
-      L.fillStyle = '#1a0a1c'; L.beginPath(); L.ellipse(o.x, o.y + 2, 40 * s, 7 * s, 0, 0, 7); L.fill(); }); }
-  g.save(); tf(Lx * 2.3 * s, -1.6 * s); puppetParts(g, id, o, p, AMB); g.restore();                                            // A6: crisp amber rim on the lit side
-  g.save(); tf(0, 0); puppetParts(g, id, o, p, null, 'out'); puppetParts(g, id, o, p, null, 'fill'); g.restore();
+  if (OF.cape) { g.save(); tf(0, 0); const sw = Math.sin((o.t ?? 0) * 2.2 + (o.x || 0) * .01) * 6, [sx, sy] = p.sh, [hx, hy] = p.hip;   // v3.3: cape (BRIGHT, VOLT)
+    poly(g, [[sx - 14, sy - 10], [sx + 8, sy - 12], [hx - 26 + sw, hy + 62], [hx - 70 + sw * 1.6, hy + 54]], shade(OF.cape, -.12)); poly(g, [[sx - 14, sy - 10], [sx + 2, sy - 11], [hx - 46 + sw, hy + 60], [hx - 70 + sw * 1.6, hy + 54]], OF.cape); g.restore(); }
+  if (o.shadow !== false && !o.rot) { g.fillStyle = 'rgba(10,4,12,.22)'; g.beginPath(); g.ellipse(o.x, o.y + 2, 38 * s, 6 * s, 0, 0, 7); g.fill(); }
+  filterGroup(g, `blur(${3.2 * s}px)`, L => { L.save(); const g0 = g; g = L; tf(3.6 * s, -3 * s); puppetParts(L, id, o, p, alpha(GLOW, .7)); g = g0; L.restore(); });     // soft peach glow behind the silhouette (top-right)
+  g.save(); tf(1.7 * s, -1.5 * s); puppetParts(g, id, o, p, EDGE); g.restore();                                                 // thin warm edge line (as in the sheets)
+  g.save(); tf(0, 0); puppetParts(g, id, o, p, null, 'out'); puppetParts(g, id, o, p, null, 'fill');
+  if (OF.emblem) { const ex = p.sh[0] + 6, ey = p.sh[1] + 34; circle(g, ex, ey, 15, INK); circle(g, ex, ey, 12.5, OF.emblemColor || '#fff1b8');   // v3.3: chest emblem
+    if (OF.emblem === 'bolt') poly(g, [[ex + 2, ey - 10], [ex - 6, ey + 2], [ex, ey + 2], [ex - 3, ey + 10], [ex + 6, ey - 3], [ex, ey - 3]], INK);
+    else poly(g, Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, rr = k % 2 ? 4.2 : 9.5; return [ex + Math.cos(a) * rr, ey + Math.sin(a) * rr]; }), INK); }
+  g.restore();
   g.restore();
 }
 // v3.2.1 speed: a canvas filter set on g re-runs for EVERY draw call (8x slower frames). filterGroup draws fn
@@ -298,7 +298,7 @@ export function drawChar(g, id, fig, t = 0) {
   const droop = exP(fig.ex || fig.expr).dr, hrot = droop * .16 * f;
   g.save(); if (fig.rot) { g.translate(hx, hy); g.rotate(fig.rot); g.translate(-hx, -hy); }   // v3.1: body rotation turns the face about the head centre (it used to swing off the head)
   if (hrot) { g.translate(hx, hy + hr); g.rotate(hrot); g.translate(-hx, -hy - hr); }
-  face(g, hx, hy, hr, { facing: fig.headF ?? f, expr: fig.expr, ex: fig.ex, talk: fig.talk, blink: fig.blink, look: fig.look, lashes: H.lashes, glasses: H.glasses, tear: fig.tear, t });
+  face(g, hx, hy, hr, { facing: fig.headF ?? f, expr: fig.expr, ex: fig.ex, talk: fig.talk, blink: fig.blink, look: fig.look, lashes: H.lashes, glasses: H.glasses, mask: H.mask, tear: fig.tear, t });
   if (hair?.front) hair.front(g, hx, hy, hr, -f, { ...H, t });
   g.restore(); g.restore();
   return [hx, hy, hr];
@@ -317,11 +317,11 @@ export function bust(g, cx, cy, r, id, o = {}) {
   const hair = H.hair && HAIR[H.hair];
   if (hair?.behind) hair.behind(g, 0, 0, r, hairSide, { t: o.t, rim: [side * r * .05, -r * .02], rimCol: rc, ...H });
   // rim behind body + head
-  g.save(); g.translate(side * r * .06, -r * .045); torso(AMB); circle(g, 0, 0, r * 1.02, AMB); g.restore();   // A6 crisp amber rim
+  { const g0 = g; filterGroup(g0, `blur(${r * .03}px)`, L => { g = L; L.save(); L.translate(side * r * .05, -r * .04); torso(alpha(GLOW, .85)); circle(L, 0, 0, r * 1.02, alpha(GLOW, .85)); L.restore(); }); g = g0; }
   g.fillStyle = ink; g.fillRect(-r * .22, r * .6, r * .44, sy - r * .45);
   torso(INK, r * .05);   // v3.2 ink outline
   if (top === 'hoodie') {
-    torso(col); g.save(); g.beginPath(); g.rect(side > 0 ? -r * 3 : r * .55, -r, r * 2.45, r * 5); g.clip(); torso(alpha(mix(shade(col, -.3), PLUM, .45), .65)); g.restore();
+    torso(col); g.save(); g.beginPath(); g.rect(side > 0 ? -r * 3 : r * .55, -r, r * 2.45, r * 5); g.clip(); torso(alpha(shade(col, -.3), .5)); g.restore();
     g.fillStyle = shade(col, -.32); g.beginPath(); g.ellipse(0, sy + r * .05, r * .95, r * .34, 0, 0, Math.PI * 2); g.fill();       // hood bunched round the neck
     g.fillStyle = col; g.beginPath(); g.ellipse(0, sy + r * .18, r * .78, r * .26, 0, 0, Math.PI * 2); g.fill();
     g.strokeStyle = shade(col, -.45); g.lineWidth = r * .045; g.lineCap = 'round';
@@ -339,7 +339,7 @@ export function bust(g, cx, cy, r, id, o = {}) {
     if (top === 'track') seg(g, [[0, sy + r * .15], [0, r * 3]], r * .04, '#e8e6ee'); if (top === 'puffer') for (let k = 1; k < 4; k++) seg(g, [[-shW, sy + k * r * .45], [shW, sy + k * r * .45]], r * .03, alpha(INK, .6)); }
   else torso(ink);
   circle(g, 0, 0, r * 1.03, INK); circle(g, 0, 0, r, HEADC);
-  face(g, 0, 0, r, { front: true, expr: o.expr, ex: o.ex, talk: o.talk, blink: o.blink, look: o.look, lashes: H.lashes, glasses: H.glasses, tear: o.tear, t: o.t });
+  face(g, 0, 0, r, { front: true, expr: o.expr, ex: o.ex, talk: o.talk, blink: o.blink, look: o.look, lashes: H.lashes, glasses: H.glasses, mask: H.mask, tear: o.tear, t: o.t });
   if (hair?.front) hair.front(g, 0, 0, r, hairSide, { ...H, front: true, t: o.t });
   g.restore();
 }

@@ -122,6 +122,11 @@ export function office(g, t, cam, o = {}) {
     rr(g, CX + 120, GY - 560, 420, 260, 8); g.fillStyle = '#e8eaf2'; g.fill();                              // whiteboard + invented chart
     for (let k = 0; k < 5; k++) { const h = [60, 110, 80, 150, 120][k]; g.fillStyle = k === 3 ? '#e05a4a' : '#5a7ac0'; g.fillRect(CX + 170 + k * 70, GY - 330 - h, 40, h); }
     text(g, 'Q3 PLAN', CX + 330, GY - 525, { size: 28, font: 'Nunito', weight: 900, color: '#2a2a3a' });
+    if (o.control) { const bl = Math.floor(t * 2) % 2 === 0; rr(g, CX - 760, GY - 700, 1520, 440, 14); g.fillStyle = '#1a1620'; g.fill();   // v3.3 power-plant control room
+      for (let i = 0; i < 5; i++) { const sx = CX - 720 + i * 296; rr(g, sx, GY - 610, 260, 190, 8); g.fillStyle = o.alarm === false ? '#1e4a3a' : (bl && i % 2 ? '#a8242a' : '#d8323a'); g.fill();
+        g.strokeStyle = 'rgba(255,255,255,.5)'; g.lineWidth = 4; g.beginPath(); for (let k = 0; k <= 10; k++) { const yy = GY - 470 - (o.alarm === false ? 20 + 10 * Math.sin(k + i) : k * 12 + 15 * Math.sin(k * 1.7 + i)); k ? g.lineTo(sx + 15 + k * 23, yy) : g.moveTo(sx + 15, yy); } g.stroke(); }
+      text(g, o.label || 'REACTOR CORE 3', CX - 560, GY - 670, { size: 30, font: 'Nunito', weight: 900, color: o.alarm === false ? '#8ae0b0' : '#ffb0a8' });
+      if (o.alarm !== false) { circle(g, CX + 600, GY - 670, 22, bl ? '#ff3a2a' : '#7a1a1a'); if (bl) glow(g, CX + 600, GY - 670, 140, '#ff3a2a', .5); } }
   });
   layer(g, cam, .85, g => {
     planks(g, GY, MC);

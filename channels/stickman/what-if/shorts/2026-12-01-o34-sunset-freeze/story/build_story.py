@@ -1,6 +1,6 @@
 """O34 shot list (A6 Amber Noir style TEST, 9:16). Street at dusk, low sun on the left (key light from screen-left), a long bench.
 The freeze stops everyone except YOU and NANA; frozen people go grey. Payoff: her husband's memory on the bench, then both watch the sun."""
-import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../library/styles/growkaz-ifverse/v3.2/tools'))
+import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../../../library/styles/growkaz-ifverse/v3.3/tools'))
 from story_lib import *
 SO = dict(variant='dusk', sunset=True, park=True, openSky=True, sun=-120, sunY=400, bench=1080, benchS=2.0, stop=780)
 SD = dict(set='street', so=SO, lightX=-1)

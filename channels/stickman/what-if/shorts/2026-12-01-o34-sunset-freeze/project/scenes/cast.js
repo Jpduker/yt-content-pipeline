@@ -1,6 +1,21 @@
 // WI02 cast (DIRECTION.md cast bible). One signature colour item each; extras plain ink.
 export const GREEN = '#3e9c4c', YELLOW = '#f2c21a', ORANGE = '#e8743b', BLUE = '#3a6ea5', PURPLE = '#8a5ad6', PINK = '#f29ac0';
 export const CAST = {
+  // ---- v3.3 week 29 Nov-5 Dec: Ridgeway heroes + future/variant versions of the hero (head ALWAYS the hero's: bald, no hair) ----
+  BRIGHT:   { top: 'track', color: '#e0a826', head: 'none', pants: '#3a2a1c', cape: '#c8323a', emblem: 'star' },     // Captain Bright: gold suit, red cape, star
+  BRIGHT_17: { top: 'track', color: '#e0a826', head: 'none', pants: '#3a2a1c', cape: '#c8323a', emblem: 'star' },    // the same hero at 17 (draw with s .92)
+  GREY:     { top: 'trench', color: '#6a6a74', head: 'none' },                                                   // Mister Grey: grey trench, pale half mask
+  VOLT:     { top: 'tshirt', color: '#f2c21a', head: 'none', pants: '#2a3a5a', cape: '#3a6ea5', emblem: 'bolt', emblemColor: '#ffffff' },   // Little Volt (kid, s .8)
+  OFFICER:  { top: 'suit', color: '#1e2a44', color2: '#1e2a44', head: 'none' },                                 // police: navy, peaked cap
+  REPORTER: { top: 'suit', color: '#5a2a3a', color2: '#e8d8c0', head: 'none' },                                 // TV reporter (W/S/T voices on screen)
+  MIRA_40:  { top: 'trench', color: '#b8962a', head: 'ponytail' },                                              // Mira at 40: muted yellow, grey ponytail
+  YOU_40:   { top: 'hoodie', color: '#2f6e3a', head: 'none' },                                                  // the hero at 40: darker green hoodie, glasses
+  YOU_CHEF: { top: 'chef', color: '#f2eef2', head: 'none' },                                                    // WI26 other yous
+  YOU_STAR: { top: 'suit', color: '#2a2a32', color2: '#c8323a', head: 'none' },
+  YOU_TOKYO: { top: 'suit', color: '#3a4a5e', color2: '#e8e6ee', head: 'none' },
+  YOU_CARD: { top: 'sweater', color: '#8a6a4a', head: 'none' },
+  TWIN:     { top: 'suit', color: '#3a4a5e', color2: '#e8e6ee', head: 'none' },                                  // O41 tails-you (city suit)
+  YOU_FIT:  { top: 'track', color: '#5ab0a0', head: 'none' },                                                   // O42 Healthy You
   YOU:      { top: 'hoodie', color: GREEN, head: 'none' },              // = channel image: bald round head, green hoodie (STRICT)
   MIRA:     { top: 'trench', color: YELLOW, head: 'ponytail' },         // yellow jacket
   MIRA_EVE: { top: 'tshirt', color: '#3a3040', head: 'ponytail' },      // evening: no jacket

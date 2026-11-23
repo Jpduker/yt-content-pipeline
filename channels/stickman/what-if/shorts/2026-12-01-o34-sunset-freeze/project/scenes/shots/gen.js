@@ -8,7 +8,7 @@ import * as UI from '/engine/ui2d.js';
 import { SETS, SC, GYf, F, lerpCam, table, longTable, chair, cup, steam, cafeCounter, cardboard, drawHorse as drawHorseI, dog as drawDog } from '../sets/world.js';
 import { CAST, THREAD, GREEN, YELLOW } from '../cast.js';
 import { cap } from './_cap.js';
-import { drawChar, bust, mixEx, exP, alphaGroup, filterGroup, setLight, A6 } from '../chars.js';
+import { drawChar, bust, mixEx, exP, alphaGroup, filterGroup } from '../chars.js';
 
 const base = new URL('../../timeline/', import.meta.url);
 const LINES = await (await fetch(new URL('lines.json', base))).json();
@@ -16,7 +16,7 @@ const WALL = await (await fetch(new URL('words_all.json', base))).json();
 // GrowKaz kit v1.1.0 bug: brows 'worried' render as angry and 'angry' as worried. Swap them here (kit stays untouched).
 const BROW = { sad: 'angry', worried: 'angry', nervous: 'angry', scared: 'angry', cry: 'angry', angry: 'worried', determined: 'worried' };
 const fixFace = ex => BROW[ex] ? { brows: BROW[ex] } : undefined;
-const TAGOF = id => ({ YOU_TEE: 'YOU', MIRA_EVE: 'MIRA', MIRA_HOME: 'MIRA', ROSA: 'LADY' }[id] || id);
+const TAGOF = id => ({ YOU_TEE: 'YOU', MIRA_EVE: 'MIRA', MIRA_HOME: 'MIRA', ROSA: 'LADY', YOU_CHEF: 'CHEF', YOU_STAR: 'FAMOUS', YOU_TOKYO: 'TOKYO', YOU_40: 'YOU', MIRA_40: 'MIRA', BRIGHT_17: 'BRIGHT', VOLT: 'VOLT' }[id] || id);
 let VERT = null; const GQ = [];
 // v3.1: the kit's blurLayer draws at identity (ignores the 9:16 wrapper's transform), so vertical frames got the blurred set squashed into the top half.
 let _vb = null;
@@ -83,8 +83,8 @@ function measureT(g, str, sz) { g.save(); g.font = `800 ${sz}px Nunito`; const w
 function wrapPx(g, str, sz, maxW) { const out = []; let cur = ''; for (const w of str.split(' ')) { const nx = (cur + ' ' + w).trim(); if (measureT(g, nx, sz) > maxW && cur) { out.push(cur); cur = w; } else cur = nx; } out.push(cur); return out; }
 function toScreen(g, x, y) { const m = g.getTransform(), p = m.transformPoint(new DOMPoint(x, y)), PX = E.PX || 1; return [p.x / PX, p.y / PX]; }
 // ---------- grade: vignette + soft key bloom, on every shot (depth and a finished look) ----------
-function grade(g, p) {   // A6 Amber Noir: plum multiply vignette + amber (light side) / plum (far side) split tone. Blacks stay black.
-  const W = E.W, H = E.H, Lx = A6.light; g.save();
+function grade(g, p) {   // v3.3 (world grade from the A6 test): plum multiply vignette + amber (light side) / plum (far side) split tone. Blacks stay black.
+  const W = E.W, H = E.H, Lx = (p.lightX ?? -1) < 0 ? -1 : 1; g.save();
   g.globalCompositeOperation = 'multiply'; g.fillStyle = radGrad(g, W / 2, H * .46, H * .3, W * .82, ['rgb(255,252,252)', 'rgb(128,78,128)']); g.fillRect(0, 0, W, H);
   g.globalCompositeOperation = 'soft-light'; const lg = g.createLinearGradient(Lx < 0 ? 0 : W, 0, Lx < 0 ? W : 0, H * .3);
   lg.addColorStop(0, 'rgba(255,168,72,.6)'); lg.addColorStop(.5, 'rgba(255,168,72,.14)'); lg.addColorStop(1, 'rgba(92,32,112,.4)'); g.fillStyle = lg; g.fillRect(0, 0, W, H);
@@ -169,7 +169,7 @@ export function thread(g, a, b, line, gt, o = {}) {
 // ---------- overlays ----------
 function clockBadge(g, str, t) { const a = ease.out(prog(t, .1, .5)); rr(g, V(60, 60), V(56, 90), 150, 52, 26); g.fillStyle = `rgba(18,12,22,${.55 * a})`; g.fill(); text(g, str, V(135, 135), V(83, 117), { size: 30, font: FONTS.ui, weight: 900, color: S().ui.gold, alpha: a }); }
 function rulesBadge(g, n, t, hot) { UI.badge(g, { str: `RULES ${n}`, color: hot ? S().ui.accent : S().ui.gold, a: ease.out(prog(t, 0, .3)) }); }
-function freezeTint(g) { g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(110,130,230,.22)'; g.fillRect(0, 0, E.W, E.H); g.restore(); }
+function freezeTint(g) { g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(80,120,255,.45)'; g.fillRect(0, 0, E.W, E.H); g.restore(); }
 function fgBlur(g, kind, t, side = -1, col) {
   vblur(g, 12, g => {
     if (kind === 'shoulder') { const x = side < 0 ? -40 : E.W + 40, y = E.H + 60; g.fillStyle = col || '#0d0a10'; g.beginPath(); g.ellipse(x, y, 520, 330, 0, 0, 7); g.fill(); circle(g, x + side * -60, E.H - 330, 210, S().ink); }
@@ -234,8 +234,37 @@ function chestRing(g, x, y, r, c, t, k, lab = true) {
     g.save(); rr(g, lx, ly - fs * .7, w, fs * 1.4, fs * .5); g.fillStyle = 'rgba(14,8,16,.75)'; g.fill(); g.strokeStyle = alpha(col, .9); g.lineWidth = 2; g.stroke();
     text(g, L, lx + fs * .5, ly, { size: fs, font: FONTS.ui, weight: 900, color: col, align: 'left' }); g.restore(); } }
 // ---------- builder: SCENE (wide / two-shot / OTS / medium) ----------
+
+// ---------- v3.3 FX (week 29 Nov-5 Dec): robot, fire, car, aura, blackout, LIVE chip ----------
+function robotFX(g, r, t, GY) { const x = r.x ?? 960, s = r.s ?? 1, st = r.at != null ? ease.out(clamp((t - r.at) / 1.2)) : 1, y = GY + (1 - st) * 300;
+  g.save(); g.translate(x, y); g.scale(s, s); const c = r.c || '#241c2c'; g.save(); g.globalCompositeOperation = 'lighter'; glow(g, 0, -420, 520, '#ff5a3a', .22); g.restore();   // red haze separates it from the skyline
+  poly(g, [[-150, 0], [-120, -420], [120, -420], [150, 0]], c); rr(g, -110, -600, 220, 170, 26); g.fillStyle = c; g.fill(); poly(g, [[-230, -400], [-160, -420], [-150, -150], [-210, -140]], c); poly(g, [[230, -400], [160, -420], [150, -150], [210, -140]], c);
+  seg(g, [[0, -600], [0, -660]], 10, c); g.strokeStyle = 'rgba(255,140,110,.75)'; g.lineWidth = 5; rr(g, -110, -600, 220, 170, 26); g.stroke(); g.beginPath(); g.moveTo(-150, 0); g.lineTo(-120, -420); g.lineTo(120, -420); g.lineTo(150, 0); g.stroke(); circle(g, 0, -668, 14, '#e84a3a'); const on = .6 + .4 * Math.sin(t * 6);
+  for (const ex of [-48, 48]) { glow(g, ex, -520, 46, '#ff5a3a', .55 * on); circle(g, ex, -520, 16, '#ffb08a'); } g.restore(); }
+function fireFX(g, f, t) { const { x, y, w = 160, h = 200 } = f; g.save(); g.globalCompositeOperation = 'lighter'; glow(g, x, y - h * .4, w * 1.4, '#ff7a2a', .45); g.restore();
+  for (let i = 0; i < 6; i++) { const ox = x + (i - 2.5) * w / 6, fl = 1 + .18 * Math.sin(t * 9 + i * 1.7), hh = h * (.55 + .45 * Math.abs(Math.sin(i * 2.1))) * fl;
+    for (const [col, k] of [['#e8452a', 1], ['#ff9a2a', .7], ['#ffe08a', .4]]) { const bw = w / 7 * k, tx = ox + Math.sin(t * 5 + i) * 10 * k; g.fillStyle = col; g.beginPath(); g.moveTo(ox - bw, y); g.quadraticCurveTo(ox - bw * 1.1, y - hh * k * .55, tx, y - hh * k); g.quadraticCurveTo(ox + bw * 1.1, y - hh * k * .55, ox + bw, y); g.closePath(); g.fill(); } }
+  for (let i = 0; i < 5; i++) { const q = ((t * .35 + i / 5) % 1), sx = x + Math.sin(i * 3 + t) * w * .3; circle(g, sx, y - h - q * 260, 26 + q * 40, `rgba(60,50,60,${.35 * (1 - q)})`); } }
+function carFX(g, c, GY) { const { x, f = 1 } = c, col = c.c || '#c8463a', cs = c.s ?? 1.55; g.save(); g.translate(x, GY); g.scale(f * cs, cs);
+  rr(g, -170, -110, 340, 80, 26); g.fillStyle = col; g.fill(); poly(g, [[-100, -110], [-60, -170], [70, -170], [110, -110]], shade(col, -.15)); poly(g, [[-82, -112], [-52, -160], [0, -160], [0, -112]], '#bfe0f0'); poly(g, [[10, -112], [10, -160], [62, -160], [92, -112]], '#bfe0f0');
+  for (const wx of [-100, 100]) { circle(g, wx, -30, 34, '#1a1418'); circle(g, wx, -30, 14, '#8a8a94'); } circle(g, 160, -80, 10, '#ffe8a0'); g.restore(); }
+function auraFX(g, a, col, t) { const pulse = .75 + .25 * Math.sin(t * 5 + a.x * .01), cy = a.hy + a.hr * 2.4;
+  g.save(); g.globalCompositeOperation = 'lighter'; glow(g, a.x, cy, a.hr * 4.6 * pulse, col, .32); glow(g, a.hx, a.hy, a.hr * 2.2, col, .3);
+  for (let i = 0; i < 9; i++) { const q = ((t * .8 + i * .137) % 1), ang = i * 2.39, rad = a.hr * (1.6 + q * 2.4); circle(g, a.x + Math.cos(ang) * rad, cy + Math.sin(ang) * rad * 1.5, 4 * (1 - q) + 1.5, alpha(col, 1 - q)); }
+  g.restore(); }
+function darkFX(g, d, figs, t, dur, cam) { const amt = seqVal(d.amt ?? 1, t / dur) ?? 1; if (amt <= 0) return; const L = d.light ? figs[d.light] : null;
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = amt;   // device pixels: works in 16:9 and in the 9:16 crop
+  if (L && L.hd) { const r = (d.r || 260) * L.hd[2], gr = g.createRadialGradient(L.hd[0], L.hd[1], r * .15, L.hd[0], L.hd[1], r); gr.addColorStop(0, 'rgba(6,4,12,0)'); gr.addColorStop(.55, 'rgba(6,4,12,.55)'); gr.addColorStop(1, 'rgba(6,4,12,.94)'); g.fillStyle = gr; }
+  else g.fillStyle = 'rgba(6,4,12,.94)';
+  g.fillRect(0, 0, g.canvas.width, g.canvas.height); g.restore(); }
+function liveChip(g, p, t) { const L = p.live; if (!L) return; const x = VERT ? VERT.left + 40 : 60, y = VERT ? 150 : 60, on = Math.floor(t * 1.6) % 2 === 0;
+  g.save(); rr(g, x, y, 150, 58, 12); g.fillStyle = '#d8323a'; g.fill(); if (on) circle(g, x + 28, y + 29, 9, '#ffffff');
+  text(g, 'LIVE', x + 92, y + 31, { size: 34, font: 'Nunito', weight: 900, color: '#ffffff' });
+  if (typeof L === 'string') { rr(g, x + 160, y, Math.max(220, L.length * 19), 58, 12); g.fillStyle = 'rgba(14,10,20,.82)'; g.fill(); text(g, L, x + 160 + Math.max(220, L.length * 19) / 2, y + 31, { size: 28, font: 'Nunito', weight: 800, color: '#ffffff' }); }
+  g.restore(); }
+
 function scene(g, t, info) {
-  const p = info, dur = info.dur, k = ease.inOut(clamp(t / dur)), gt = info.globalT, frozen = !!p.freeze; setLight(p.lightX ?? -1);
+  const p = info, dur = info.dur, k = ease.inOut(clamp(t / dur)), gt = info.globalT, frozen = !!p.freeze;
   const c0 = p.cam?.[0] || [960, 560, .75], c1 = p.cam?.[1] || [c0[0] - 20, c0[1], c0[2] * 1.08];
   const cam = p.cam?.[2] ? (k < .5 ? lerpCam(F(...c0), F(...c1), ease.inOut(k * 2)) : lerpCam(F(...c1), F(...p.cam[2]), ease.inOut(k * 2 - 1))) : lerpCam(F(...c0), F(...c1), k); if (p.roll) cam.r = p.roll;
   if (!frozen) { cam.x += Math.sin(t * .7 + (p.seed || 0)) * 3 / cam.z; cam.y += Math.sin(t * .9 + 1) * 2 / cam.z; }
@@ -248,6 +277,7 @@ function scene(g, t, info) {
     if (p.hub) { chair(g, CX + 210, GY, -1); chair(g, CX - 210, GY, 1); }
     if (p.floaters) for (const f of p.floaters.filter(f => f.back)) floater(g, f, frozen ? (p.ft ?? 0) : t, GY, p);
     if (p.chairs) for (const [x, f] of p.chairs) chair(g, x, GY, f);
+    if (p.robot) robotFX(g, p.robot, t, GY); for (const fr of p.fire || []) fireFX(g, fr, frozen ? (p.ft ?? 0) : t); for (const c of p.car || []) carFX(g, c, GY);   // v3.3
     for (const w of p.who || []) {
       const awake = w.id === p.hero || (p.awake || []).includes(w.id), wt = frozen && !awake ? (p.ft ?? 0) : t;
       let x = w.x ?? 0, ps;
@@ -255,7 +285,7 @@ function scene(g, t, info) {
       else ps = poseSeq(w.pose, wt, dur, w.seed || 1);
       const y = (w.y ?? GY) + (seqVal(w.dy, t / dur) || 0), s = (w.s ?? SC), facing = seqVal(w.f, t / dur) ?? 1;
       const fig = { x, y, s, facing, outfit: CAST[w.id], pose: ps, rot: seqVal(w.rot, t / dur), expr: seqVal(w.expr, t / dur) || 'neutral', ex: exAt(w.expr, t, dur), tear: w.tear != null ? prog(t, w.tear * dur, w.tear * dur + 1.4) : undefined, look: seqVal(w.look, t / dur) || [facing * .3, 0],
-        talk: frozen && !awake ? 0 : talkFor(w.id, gt), headF: seqVal(w.hf, t / dur), blink: frozen && !awake ? false : (t + (w.seed || 1) * .7) % (2.9 + (w.seed || 1) * .27) > 2.75, rim, prop: w.prop, dim: w.dim, alpha: w.fade != null ? 1 - (seqVal(w.fade, t / dur) || 0) : undefined, shadow: true };   // A6: everyone casts the long floor shadow
+        talk: frozen && !awake ? 0 : talkFor(w.id, gt), headF: seqVal(w.hf, t / dur), blink: frozen && !awake ? false : (t + (w.seed || 1) * .7) % (2.9 + (w.seed || 1) * .27) > 2.75, rim, prop: w.prop, dim: w.dim, alpha: w.fade != null ? 1 - (seqVal(w.fade, t / dur) || 0) : undefined, shadow: !/sit/.test(JSON.stringify(w.pose || '')) };
       { const gv = seqVal(w.grey, t / dur) || 0; if (gv > 0) { g.save(); g.filter = `grayscale(${gv}) brightness(${1 - .3 * gv}) contrast(${1 - .2 * gv})`; drawChar(g, w.id, fig, t); g.restore(); } else drawChar(g, w.id, fig, t); }
       if (fig.talk > .05) FX.rings(g, x + facing * 60 * s / SC, y - 190 * s, t, { count: 2, r0: 14, r1: 60, color: '#fff1e6', a: .3 });
       if (w.box) cardboard(g, x + facing * 62 * s, y - 104 * s, 1.25 * s / 1.6, { label: w.box === true ? '' : w.box });
@@ -276,8 +306,10 @@ function scene(g, t, info) {
       g.restore(); }
     for (const w of p.who || []) if (w.chest) { const a = figs[w.id]; chestRing(g, a.x + a.facing * 4, a.hy + a.hr * 2.6, a.hr * .95, w.chest, t, t / dur); }
     for (const b of p.tags || []) badge(g, b.x, b.y, b.r || 38, b, t, t / dur);
+    for (const w of p.who || []) { const a = figs[w.id]; if (!a) continue; { const m = g.getTransform(), q = m.transformPoint(new DOMPoint(a.hx, a.hy)); a.hd = [q.x, q.y, Math.hypot(m.a, m.b)]; } const ac = seqVal(w.aura, t / dur); if (ac) auraFX(g, a, ac, t); }   // v3.3 aura + head screen pos
     const gl = p.ghost === false ? null : ghostLine(gt); if (gl) { const a = figs[gl.tag]; p._ghost = a ? [...toScreen(g, a.hx + a.facing * a.hr * 1.2, a.hy - a.hr * 1.3), gl] : [E.W / 2, E.H * .36, gl, true]; } else p._ghost = null;
   });
+  if (p.dark) darkFX(g, p.dark, figs, t, dur, cam);   // v3.3 blackout: the lit face is the only light
   if (p.twoGhost) for (const id of ['YOU', 'MIRA']) { const a = figs[id]; if (!a) continue; const fl = .6 + .25 * Math.sin(gt * 21 + a.x), q = ease.out(prog(t, id === 'YOU' ? 1.0 : .3, id === 'YOU' ? 1.5 : .8)); if (q <= 0) continue;
     g.save(); g.globalAlpha *= fl * q; const bw = 150 * cam.z, bh = 62 * cam.z, bx = (a.sx ?? 0), [sx, sy] = [a.scr[0], a.scr[1]]; rr(g, sx - bw / 2, sy - bh, bw, bh, bh * .4); g.fillStyle = 'rgba(126,132,150,.5)'; g.fill(); g.setLineDash([9, 7]); g.strokeStyle = 'rgba(225,230,245,.8)'; g.lineWidth = 3; g.stroke(); g.setLineDash([]); text(g, '· · ·', sx, sy - bh / 2, { size: 30 * cam.z, color: '#eef1f8', weight: 900 }); g.restore(); }
   if (p._ghost) ghostBubble(g, p._ghost[0], p._ghost[1], p._ghost[2], gt, { noTail: p._ghost[3], up: p._ghost[3] ? 0 : 40, scr: !p._ghost[3] });
@@ -298,7 +330,7 @@ function recall(g, t, p) {
     text(g, '“' + l.text + '”', E.W / 2, y0 + i * V(78, 96), { size: V(44, 50), font: FONTS.ui, weight: 800, italic: true, color: i === 0 && p.hiFirst ? '#fff6e6' : IVORY, alpha: a, stroke: 6, strokeColor: 'rgba(16,8,18,.7)' }); });
 }
 function overlays(g, t, p) {
-  if (!p.day) grade(g, p);   // v3.2: daylight shots skip the night vignette (no lift: the black heads must stay black) if (p.label) { const a = Math.min(ease.out(prog(t, .15, .5)), 1 - prog(t, p.dur - .4, p.dur)); text(g, p.label, V(96, 80), E.H - V(150, 260), { size: V(34, 40), font: FONTS.ui, weight: 900, color: '#f4ecdf', align: 'left', alpha: a, stroke: 6, strokeColor: 'rgba(10,6,12,.6)', spacing: 3 }); }
+  if (!p.day) grade(g, p); liveChip(g, p, t);   // v3.2: daylight shots skip the night vignette (no lift: the black heads must stay black) if (p.label) { const a = Math.min(ease.out(prog(t, .15, .5)), 1 - prog(t, p.dur - .4, p.dur)); text(g, p.label, V(96, 80), E.H - V(150, 260), { size: V(34, 40), font: FONTS.ui, weight: 900, color: '#f4ecdf', align: 'left', alpha: a, stroke: 6, strokeColor: 'rgba(10,6,12,.6)', spacing: 3 }); }
   if (!VERT) { cap(g, p.globalT); vOverlay(g, t, p); }
   if (p.clock && !VERT) clockBadge(g, p.clock, t);
   if (p.rules) { const [a, b] = Array.isArray(p.rules) ? p.rules : [p.rules, p.rules]; const n = Math.round(lerp(a, b, ease.inOut(prog(t, .2, p.dur * .8)))); rulesBadge(g, n, t, n >= 20); }
@@ -324,7 +356,7 @@ function napkinOnTable(g, x, top, n) { g.save(); g.translate(x, top - 3); g.fill
 
 // ---------- builder: FACE (giant close-up) ----------
 function face(g, t, info) {
-  const p = info, dur = info.dur, gt = info.globalT, k = t / dur, frozen = !!p.freeze; setLight(p.lightX ?? -1);
+  const p = info, dur = info.dur, gt = info.globalT, k = t / dur, frozen = !!p.freeze;
   const bc = p.bgCam || [960, 520, 1.5];
   vblur(g, 14, g => SETS[p.set](g, frozen ? 0 : t, F(bc[0] - 40 * k * (p.side ?? 1), bc[1], bc[2]), { ...(p.so || {}), frozen }));
   veil(g, '#120a10', .38);
@@ -336,7 +368,7 @@ function face(g, t, info) {
   if (p.reflect) { g.save(); g.globalAlpha = .62; g.translate(E.W, 0); g.scale(-1, 1); }
   const fdF = seqVal(p.fade, k) || 0;   // v3.1: fade composited as one layer (alphaGroup), not per part
   const gvF = seqVal(p.grey, k) || 0; if (gvF > 0) { g.save(); g.filter = `grayscale(${gvF}) brightness(${1 - .18 * gvF})`; }
-  alphaGroup(g, 1 - fdF, g => bust(g, p.reflect ? E.W - cx : cx, cy + bob, r, p.who, { expr: ex, ex: exB, talk, blink: (t % 3.3) > 3.15, look: lk, rimColor: M.rim, rimSide: A6.light, tilt, t, tear: p.tear != null ? prog(t, p.tear * dur, p.tear * dur + 1.6) : undefined }));
+  alphaGroup(g, 1 - fdF, g => bust(g, p.reflect ? E.W - cx : cx, cy + bob, r, p.who, { expr: ex, ex: exB, talk, blink: (t % 3.3) > 3.15, look: lk, rimColor: M.rim, rimSide: side, tilt, t, tear: p.tear != null ? prog(t, p.tear * dur, p.tear * dur + 1.6) : undefined }));
   if (gvF > 0) g.restore();
   if (p.reflect) { g.restore(); veil(g, '#2a4a6a', .28); g.save(); g.globalAlpha = .5; for (const x of [E.W * .18, E.W * .82]) seg(g, [[x, 0], [x, E.H]], 26, '#1a1418'); text(g, 'KETTLE & CRUMB', E.W / 2, E.H * .2, { size: 70, weight: 700, color: 'rgba(242,230,208,.5)', spacing: 8 }); g.restore(); }
   if (p.badge) badge(g, cx, cy + bob - r * .5, r * .5, p.badge, t, k);
@@ -487,6 +519,13 @@ function insert(g, t, info) {
     case 'boxes': { tableTop(E.H * .8); const n = Math.round(lerp(p.n0 ?? 1, p.n ?? 6, ease.inOut(prog(t, dur * .25, dur * .8)))); for (let k = 0; k < n; k++) { const col = k % 3, row = Math.floor(k / 3); g.save(); g.translate(cx - 420 + col * 420, E.H * .8 - row * 300); g.scale(3.6, 3.6); rr(g, -44, -80, 88, 80, 4); g.fillStyle = '#b88a5a'; g.fill(); g.fillStyle = '#9a7048'; g.fillRect(-44, -80, 88, 12); g.fillStyle = '#e8d8b8'; g.fillRect(-8, -80, 16, 80); text(g, ['BOOKS', 'KITCHEN', 'MISC', 'SHOES', 'DESK', 'MUGS'][k], 0, -34, { size: 12, font: 'Nunito', weight: 900, color: '#5a3a20' }); g.restore(); } break; }
     case 'mug': { tableTop(E.H * .7); g.save(); g.translate(cx, E.H * .7); for (const [dx, c, r0] of [[-150, '#3fb950', 150], [130, '#8a8490', 160], [0, '#5a7ac0', 175]]) { g.fillStyle = c; g.beginPath(); g.ellipse(dx, -90, r0, 110, 0, 0, 7); g.fill(); g.fillStyle = shade(c, -.2); g.beginPath(); g.ellipse(dx, -60, r0 * .9, 70, 0, 0, 7); g.fill(); }
       rr(g, -70, -250 - Math.sin(Math.min(1, t) * Math.PI) * 30, 140, 150, 16); g.fillStyle = '#f2ece4'; g.fill(); g.strokeStyle = '#f2ece4'; g.lineWidth = 22; g.beginPath(); g.arc(86, -175, 40, -1.2, 1.2); g.stroke(); circle(g, 0, -170, 26, '#3fb950'); g.restore(); HAND(g, cx - 330, E.H * .52, -.2, 200, 48); HAND(g, cx + 360, E.H * .5, Math.PI + .2, 200, 48, '#141018'); break; }
+    case 'kiddraw': { tableTop(E.H * .74); const q = ease.out(prog(t, .05, .6)); g.save(); g.translate(cx, cy + (1 - q) * 120); g.rotate(-.04 + (p.slide ? (1 - q) * .2 : 0)); g.scale(1.45, 1.45);   // v3.3: crayon drawing (WI20 sparks, kids' pictures)
+      rr(g, -300, -220, 600, 440, 6); g.fillStyle = '#fbf6ea'; g.fill(); const cr = (pts, c, w = 6) => { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); };
+      const fig = (x, s, col, glowC) => { if (glowC) { g.save(); g.globalAlpha = .35; circle(g, x, -40 * s, 95 * s, glowC); g.restore(); } circle(g, x, -110 * s, 34 * s, '#222'); cr([[x, -76 * s], [x, 40 * s]], '#222', 7); cr([[x, 40 * s], [x - 30 * s, 120 * s]], '#222', 7); cr([[x, 40 * s], [x + 30 * s, 120 * s]], '#222', 7); cr([[x - 50 * s, -20 * s], [x + 50 * s, -20 * s]], col, 9); };
+      fig(-110, 1, '#3e9c4c', p.glow === false ? null : '#ffe06a'); fig(110, .82, '#2a3a5a'); cr([[-60, -20], [70, -16]], '#d8504a', 8);
+      const sp = ease.out(prog(t, .5, 1.2)); for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2, r0 = 150, r1 = 150 + 50 * sp; const ox = i < 5 ? -110 : 100; cr([[ox + Math.cos(a) * r0 * .6, -40 + Math.sin(a) * r0 * .7], [ox + Math.cos(a) * r1 * .6, -40 + Math.sin(a) * r1 * .7]], '#4a8fe8', 5); }
+      if (p.caption) text(g, p.caption, 0, 180, { size: 34, font: 'Permanent Marker', color: '#d8504a', alpha: ease.out(prog(t, .9, 1.4)) });
+      g.restore(); break; }
     case 'card': { tableTop(E.H * .68); const q = ease.out(prog(t, .1, .7)); g.save(); g.translate(cx, cy - 20 + (1 - q) * 80); g.rotate(-.05); g.scale(1.5, 1.5); rr(g, -330, -210, 660, 420, 14); g.fillStyle = '#f7f1e4'; g.fill(); rr(g, -330, -210, 660, 420, 14); g.strokeStyle = '#3fb950'; g.lineWidth = 8; g.stroke();
       (p.lines || []).forEach((ln, i) => text(g, ln, 0, -90 + i * 86, { size: p.size || 46, font: FONTS.ui, weight: 800, italic: true, color: '#2a3a7a', alpha: ease.out(prog(t, .4 + i * (p.gap ?? .9), .9 + i * (p.gap ?? .9))) })); g.restore(); if (p.hands) { HAND(g, cx - 430, cy + 250, -.9, 180, 46, '#141018'); HAND(g, cx + 430, cy + 250, Math.PI + .9, 180, 46, '#141018'); } break; }
     case 'wallet': { tableTop(E.H * .62); rr(g, cx - 330, E.H * .2, 660, 110, 12); g.fillStyle = '#2a2430'; g.fill(); text(g, 'LOST & FOUND', cx, E.H * .2 + 58, { size: 50, font: FONTS.ui, weight: 900, color: '#ffd47e' }); const q = ease.inOut(prog(t, .2, 1.1)); g.save(); g.translate(cx - 420 + q * 420, E.H * .62 - 26); rr(g, -110, -50, 220, 76, 12); g.fillStyle = '#7a4a2a'; g.fill(); g.fillStyle = '#5a3418'; g.fillRect(-110, -18, 220, 8); circle(g, 80, -12, 10, '#d8b060'); g.restore(); HAND(g, cx - 640 + q * 420, E.H * .56, -.1, 200, 46); FX.snow && FX.snow(g, t, { count: 30 }); break; }
