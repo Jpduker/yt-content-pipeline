@@ -2,6 +2,7 @@
 // Authored in a logical space (portrait 1080×1920 / landscape 1920×1080) and scaled onto the real canvas.
 const cv = document.getElementById('ov'), g = cv.getContext('2d');
 let TL = null, W = 1080, H = 1920, portrait = true;
+let CX = 495;   // the ONE horizontal centre for centred overlays (safe-area centre in 9:16). Box and text must share it (Vivek 2026-11-24: plate text was off-centre)
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const seg = (t, a, b) => clamp((t - a) / (b - a));
 const ss = x => { x = clamp(x); return x * x * (3 - 2 * x); };
@@ -20,19 +21,62 @@ function buildTags() {
     let j = 0; for (const k in (s.cast || {})) { if (!ROLES[k] || seen.has(k) || s.cast[k].tag === false) continue; seen.add(k); const tt = t0 + j * 1.1, end = s.cam && s.cam.punch ? Math.min(s.b, s.a + s.cam.punch.t - .05) : s.b, dd = Math.min(3.2 + Math.max(0, 2.2 - j * 1.1), end - tt - .5); if (dd > 1.0) { TAGS.push({ t: tt, d: dd, name: ROLES[k][0], role: ROLES[k][1], slot: j, who: k }); j++; } else seen.delete(k); }   // a name card never outlives its shot (else it sits over the next one) }
   });
 }
+// Name card (2026-11-24, Vivek: "the names appear in the same place every time… move them near the respective character, near the head").
+// The card sits just above the character's head with a small pointer down to it, and follows them as the camera moves. If there is
+// no room above (frame top, a plate, another card, another character) it tries above-left/right, then beside the head. Cards for
+// places or custom tags (no character) keep the old top-left slot.
+let SCR = {};
+const hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 function nameTag(t, v) {
   const a = ss(seg(t, v.t, v.t + .45)) * (1 - ss(seg(t, v.t + v.d, v.t + v.d + .5))); if (a <= 0) return;
-  const k = v.big ? 1.45 : 1, slot = v.slot || 0; window.__tagWho = v.who;
-  const x = (portrait ? 84 : 84) - (1 - a) * 20, y = (portrait ? 600 : 110) + slot * 118 * k;
-  g.save(); g.globalAlpha = a; g.textBaseline = 'alphabetic'; g.textAlign = 'left';
-  g.font = `600 ${Math.round(40 * k)}px Cinzel`; const nw = g.measureText(v.name).width; g.font = `italic 500 ${Math.round(34 * k)}px "Cormorant Garamond"`; const rw = g.measureText(v.role).width;
-  const bw = Math.max(nw, rw) + 60 * k, bh = 100 * k, _r = (box('tag', x, y, Math.max(nw, rw) + 60 * k, 100 * k), UIR[UIR.length - 1].n = v.name), gr = g.createLinearGradient(x, 0, x + bw, 0); gr.addColorStop(0, 'rgba(6,8,18,.94)'); gr.addColorStop(.7, 'rgba(6,8,18,.78)'); gr.addColorStop(1, 'rgba(6,8,18,0)');
-  g.fillStyle = gr; g.fillRect(x, y, bw + 60, bh); g.fillStyle = '#e2c989'; g.fillRect(x, y + 8, 4, bh - 16);
-  g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 8; g.font = `600 ${Math.round(40 * k)}px Cinzel`; g.fillStyle = '#e8cf8f'; g.fillText(v.name, x + 24 * k, y + 46 * k);
-  g.font = `italic 500 ${Math.round(34 * k)}px "Cormorant Garamond"`; g.fillStyle = '#f3ead6'; g.fillText(v.role, x + 24 * k, y + 84 * k); g.restore();
+  const k = v.big ? 1.3 : 1, c = v.who && SCR[v.who];
+  g.save(); g.textBaseline = 'alphabetic';
+  g.font = `600 ${Math.round(36 * k)}px Cinzel`; const nw = g.measureText(v.name).width; g.font = `italic 500 ${Math.round(30 * k)}px "Cormorant Garamond"`; const rw = g.measureText(v.role).width;
+  const bw = Math.max(nw, rw) + 52 * k, bh = 88 * k, gap = 22;
+  if (!c) {   // a place / custom card: old fixed slot, top-left
+    const x = 84 - (1 - a) * 20, y = (portrait ? 600 : 110) + (v.slot || 0) * 118 * k; tagCard(x, y, bw, bh, k, v, a, null); g.restore(); return; }
+  const hx = (c.x0 + c.x1) / 2 * W, top = c.y0 * H, mid = (c.y0 * .7 + c.y1 * .3) * H, L = c.x0 * W, R = c.x1 * W;
+  const S0 = portrait ? SAFE : { x0: 40, x1: W - 40, y0: 40, y1: H - 40 };
+  // the side is chosen ONCE per card, from the scene when the card is fully in (deterministic, so every render worker agrees), then the
+  // card follows the head on that side; per frame it only slides to stay inside the safe area
+  if (!v.side) {
+    const S1 = (window.__screenAt && window.__screenAt(v.t + .5)) || SCR, c1 = S1[v.who] || c, hx1 = (c1.x0 + c1.x1) / 2 * W, top1 = c1.y0 * H, mid1 = (c1.y0 * .7 + c1.y1 * .3) * H;
+    const plates = []; if (TL.hook && v.t + .5 < TL.hookEnd) plates.push({ x: 100, y: 280, w: 790, h: 280 }); if (TL.ask && v.t + v.d > TL.askAt) plates.push({ x: 100, y: 280, w: 790, h: 280 });
+    plates.push({ x: 0, y: (portrait ? 1150 : H - 320), w: W, h: 320 });   // captions / dialogue band
+    const bod = Object.entries(S1).filter(([kk]) => kk !== v.who).map(([, o]) => ({ x: o.x0 * W, y: o.y0 * H, w: (o.x1 - o.x0) * W, h: (o.y1 - o.y0) * H }));
+    const own = { x: c1.x0 * W, y: top1, w: (c1.x1 - c1.x0) * W, h: (c1.y1 - c1.y0) * H };
+    const c1s = [[hx1 - bw / 2, top1 - gap - bh, 'down'], [c1.x1 * W + gap, mid1 - bh / 2, 'left'], [c1.x0 * W - gap - bw, mid1 - bh / 2, 'right']];
+    let b1 = null;
+    for (const [x0, y0, dir] of c1s) { const x = Math.min(Math.max(x0, S0.x0 + 6), S0.x1 - 6 - bw), y = Math.min(Math.max(y0, S0.y0 + 6), S0.y1 - 6 - bh), r = { x, y, w: bw, h: bh };
+      const bad = plates.some(u => hit(r, u)) * 3 + bod.some(b => hit(r, b)) * 2 + hit(r, own) * 2 + (Math.abs(x - x0) > bw * .5 || Math.abs(y - y0) > 40);
+      if (!b1 || bad < b1.bad) b1 = { dir, bad }; if (!bad) break; }
+    v.side = b1.dir;
+  }
+  const pick = { down: [hx - bw / 2, top - gap - bh], left: [R + gap, mid - bh / 2], right: [L - gap - bw, mid - bh / 2] }[v.side];
+  const best = { x: Math.min(Math.max(pick[0], S0.x0 + 6), S0.x1 - 6 - bw), y: Math.min(Math.max(pick[1], S0.y0 + 6), S0.y1 - 6 - bh), dir: v.side };
+  tagCard(best.x, best.y + (1 - a) * 10, bw, bh, k, v, a, { dir: best.dir, hx: Math.min(Math.max(hx, best.x + 24), best.x + bw - 24), hy: top, mid });
+  g.restore();
+}
+function tagCard(x, y, bw, bh, k, v, a, ptr) {
+  box('tag', x, y, bw, bh); UIR[UIR.length - 1].n = v.name; UIR[UIR.length - 1].who = v.who || null;
+  g.globalAlpha = a; g.fillStyle = 'rgba(8,10,20,.9)'; g.strokeStyle = 'rgba(214,190,130,.95)'; g.lineWidth = 2;
+  g.beginPath(); g.roundRect(x, y, bw, bh, 10 * k);
+  g.fill(); g.stroke();
+  if (ptr) {   // small pointer from the card to the head
+    g.beginPath();
+    if (ptr.dir === 'down') { const px = ptr.hx; g.moveTo(px - 11, y + bh - 1); g.lineTo(px, y + bh + 14); g.lineTo(px + 11, y + bh - 1); }
+    else if (ptr.dir === 'left') { const py = Math.min(Math.max(ptr.mid, y + 20), y + bh - 20); g.moveTo(x + 1, py - 11); g.lineTo(x - 14, py); g.lineTo(x + 1, py + 11); }
+    else { const py = Math.min(Math.max(ptr.mid, y + 20), y + bh - 20); g.moveTo(x + bw - 1, py - 11); g.lineTo(x + bw + 14, py); g.lineTo(x + bw - 1, py + 11); }
+    g.closePath(); g.fillStyle = 'rgba(8,10,20,.9)'; g.fill(); g.stroke();
+    g.fillStyle = 'rgba(8,10,20,1)'; if (ptr.dir === 'down') g.fillRect(ptr.hx - 10, y + bh - 3, 20, 4);   // hide the border line under the pointer's mouth
+  }
+  g.textAlign = 'center'; g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 6; const cx = x + bw / 2;
+  g.font = `600 ${Math.round(36 * k)}px Cinzel`; g.fillStyle = '#e8cf8f'; g.fillText(v.name, cx, y + 40 * k); txt('tag', v.name, cx, y + 28 * k, 36 * k);
+  g.font = `italic 500 ${Math.round(30 * k)}px "Cormorant Garamond"`; g.fillStyle = '#f3ead6'; g.fillText(v.role, cx, y + 74 * k); txt('tag', v.role, cx, y + 64 * k, 30 * k);
 }
 export async function overlayReady(timeline, aspect) {
   TL = timeline; portrait = aspect < 1; W = portrait ? 1080 : 1920; H = portrait ? 1920 : 1080; buildTags();
+  CX = portrait ? (SAFE.x0 + SAFE.x1) / 2 : W / 2;
   await Promise.all(['500 40px Cinzel', '700 40px Cinzel', 'italic 500 40px "Cormorant Garamond"', '600 40px "Cormorant Garamond"', '500 40px "Cormorant Garamond"'].map(f => document.fonts.load(f)));
 }
 function wrap(text, maxW) {
@@ -51,14 +95,14 @@ function plate(text, y, a, o = {}) {
   g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.textBaseline = 'middle';
   const fs = o.size || (portrait ? 60 : 54); g.font = `italic 500 ${fs}px "Cormorant Garamond"`;
   const maxW = (portrait ? 840 : 1100), lines = wrap(text, maxW - 80), lh = fs * 1.12, bh = lines.length * lh + 64 + (o.label ? 36 : 0), bw = Math.min(maxW, Math.max(...lines.map(l => g.measureText(l).width)) + 110);
-  const x = (portrait ? (SAFE.x0 + SAFE.x1) / 2 : W / 2) - bw / 2, yy = y - bh / 2 + (1 - a) * 12; if (a > .05) box(o.k || 'plate', x, yy, bw, bh);
+  const x = CX - bw / 2, yy = y - bh / 2 + (1 - a) * 12; if (a > .05) box(o.k || 'plate', x, yy, bw, bh);
   const gr = g.createLinearGradient(0, yy, 0, yy + bh); gr.addColorStop(0, 'rgba(14,18,34,.88)'); gr.addColorStop(1, 'rgba(6,8,18,.92)');
   g.fillStyle = gr; g.fillRect(x, yy, bw, bh); g.strokeStyle = 'rgba(214,190,130,.9)'; g.lineWidth = 2; g.strokeRect(x + 1, yy + 1, bw - 2, bh - 2); g.strokeStyle = 'rgba(214,190,130,.35)'; g.lineWidth = 1; g.strokeRect(x + 7, yy + 7, bw - 14, bh - 14);
   g.fillStyle = '#e2c989'; for (const [px, py] of [[x, yy], [x + bw, yy], [x, yy + bh], [x + bw, yy + bh]]) { g.beginPath(); g.moveTo(px, py - 6); g.lineTo(px + 6, py); g.lineTo(px, py + 6); g.lineTo(px - 6, py); g.closePath(); g.fill(); }
   let ty = yy + 32 + (o.label ? 36 : 0) + lh / 2;
-  if (o.label) { g.font = '500 26px Cinzel'; g.fillStyle = '#d8c28e'; g.fillText(o.label.split('').join(String.fromCharCode(8202)), W / 2, yy + 40); g.font = `italic 500 ${fs}px "Cormorant Garamond"`; }
+  if (o.label) { g.font = '500 26px Cinzel'; g.fillStyle = '#d8c28e'; g.fillText(o.label.split('').join(String.fromCharCode(8202)), CX, yy + 40); g.font = `italic 500 ${fs}px "Cormorant Garamond"`; }
   g.fillStyle = '#f6f0e2'; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 8;
-  for (const l of lines) { g.fillText(l, W / 2, ty); ty += lh; }
+  for (const l of lines) { g.fillText(l, CX, ty); txt(o.k || 'plate', l, CX, ty, fs); ty += lh; }
   g.restore();
 }
 // —— CAPTIONS v2 (2026-11-18): built from forced-alignment word times (tools/words.py). A caption is a phrase of ≤ 4 words / ≤ 24 chars that
@@ -68,6 +112,8 @@ function plate(text, y, a, o = {}) {
 export const SAFE = { x0: 60, x1: 930, y0: 230, y1: 1440 };   // portrait 1080×1920, approximate Shorts UI-free zone (checked by tools/audit)
 const UIR = []; window.__ui = UIR;   // every drawn UI element registers its box here each frame (for the audit)
 const box = (k, x, y, w, h) => UIR.push({ k, x: Math.round(x), y: Math.round(y), w: Math.round(w), h: Math.round(h) });
+// text lines register too, so the audit can prove they are centred inside their box and do not spill out of it
+const txt = (k, line, cx, cy, fs) => { const w = g.measureText(line).width; UIR.push({ k: 'text', of: k, x: Math.round(cx - w / 2), y: Math.round(cy - fs / 2), w: Math.round(w), h: Math.round(fs) }); };
 function phrases(v) {
   if (v._ph) return v._ph; const W_ = v.w && v.w.length ? v.w : [[v.sub, v.t, v.t + (v.d || 2)]], out = []; let cur = [];
   for (const w of W_) { cur.push(w); const txt = cur.map(x => x[0]).join(' '), end = /[.!?…]["”’]?$/.test(w[0]), soft = /[,;:—]$/.test(w[0]);
@@ -81,7 +127,7 @@ function captions(t) {   // a caption never crosses a cut (2026-11-18 review: 'R
   if (i < 0) return; const ws = P[i], a = ss(seg(t, ws[0][1] - .06, ws[0][1] + .06));
   g.save(); g.textAlign = 'left'; g.textBaseline = 'alphabetic'; const fs = portrait ? 64 : 54; g.font = `italic 600 ${fs}px "Cormorant Garamond"`;
   const sp = g.measureText(' ').width, widths = ws.map(w => g.measureText(w[0]).width), tw = widths.reduce((x, y) => x + y, 0) + sp * (ws.length - 1);
-  const cx = portrait ? (SAFE.x0 + SAFE.x1) / 2 : W / 2, y = portrait ? 1250 : H - 96; let x = cx - tw / 2;
+  const cx = CX, y = portrait ? 1250 : H - 96; let x = cx - tw / 2;
   g.globalAlpha = a; box('caption', cx - tw / 2 - 20, y - fs, tw + 40, fs + 18);   // no shade behind captions (Vivek 2026-11-19: 'feels off'); a dark outline keeps them readable
   g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 10; g.shadowOffsetY = 3;
   g.lineJoin = 'round'; g.lineWidth = Math.max(4, fs * .14); g.strokeStyle = 'rgba(4,5,10,.88)';
@@ -125,7 +171,7 @@ function solveShot(t, s) {
   const a = ss(seg(lt, 0, .5)) * (1 - ss(seg(t, s.b - .5, s.b - .1)));
   plate(k.q, portrait ? 330 : 170, a, { label: 'SOLVE IT · PAUSE NOW', size: portrait ? 54 : 50 });
   const n = Math.max(0, Math.ceil(k.secs - lt + .4)); if (n <= 0 || n > k.secs) return;
-  g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.textBaseline = 'middle'; const cx = W / 2, cy = portrait ? 560 : 360, r = 52, f = (k.secs - lt + .4) % 1;
+  g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.textBaseline = 'middle'; const cx = CX, cy = portrait ? 560 : 360, r = 52, f = (k.secs - lt + .4) % 1;
   g.fillStyle = 'rgba(6,8,18,.85)'; g.beginPath(); g.arc(cx, cy, r, 0, 7); g.fill(); g.strokeStyle = '#e2c989'; g.lineWidth = 4; g.beginPath(); g.arc(cx, cy, r - 6, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * f); g.stroke();
   g.fillStyle = '#f6f0e2'; g.font = '700 52px Cinzel'; g.fillText(String(n), cx, cy + 2); g.restore();
 }
@@ -196,7 +242,7 @@ function pill(x, y, w, h, col, text, tcol, a = 1, sc = 1) {
 const pop = (t, at) => { const u = clamp((t - at) / .35); return u <= 0 ? 0 : 1 + .22 * Math.sin(u * Math.PI) * (1 - u * .4); };
 function buttons(t, o, cy, hits, pressed) {   // thumb · SUBSCRIBE · bell, each lights at its hit time
   const k = portrait ? 9 : 8, bw = portrait ? 400 : 380, bh = portrait ? 104 : 92, gap = portrait ? 46 : 44, iw = 10 * k;
-  const total = iw + gap + bw + gap + iw, x0 = W / 2 - total / 2;
+  const total = iw + gap + bw + gap + iw, x0 = CX - total / 2;
   const on = i => clamp((t - (o + hits[i])) / .25), col = i => on(i) > 0 ? '#ffe7a6' : 'rgba(243,234,214,.55)';
   const p0 = pop(t, o + hits[0]) || 1, p2 = pop(t, o + hits[2]) || 1;
   g.save(); g.translate(x0 + iw / 2, cy); g.scale(p0, p0); pix(ICON.thumb, -iw / 2, -iw / 2, k, col(0)); g.restore();
@@ -208,9 +254,9 @@ function buttons(t, o, cy, hits, pressed) {   // thumb · SUBSCRIBE · bell, eac
 function nextLine(t, o, cy, a) {
   const n = TL.next; if (!n) return;
   g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.shadowColor = 'rgba(0,0,0,.85)'; g.shadowBlur = 12;
-  g.font = `600 ${portrait ? 36 : 30}px Cinzel`; g.fillStyle = '#e8cf8f'; g.fillText(`NEXT · PART ${n.part} · ${n.when}`, W / 2, cy);
+  g.font = `600 ${portrait ? 36 : 30}px Cinzel`; g.fillStyle = '#e8cf8f'; g.fillText(`NEXT · PART ${n.part} · ${n.when}`, CX, cy);
   let fs = portrait ? 54 : 46; g.font = `italic 500 ${fs}px "Cormorant Garamond"`; while (g.measureText(n.title).width > W * .86 && fs > 30) { fs -= 2; g.font = `italic 500 ${fs}px "Cormorant Garamond"`; }
-  g.fillStyle = '#fff8ec'; g.fillText(n.title, W / 2, cy + (portrait ? 64 : 54)); g.restore();
+  g.fillStyle = '#fff8ec'; g.fillText(n.title, CX, cy + (portrait ? 64 : 54)); g.restore();
 }
 let MAB = null;
 function mabelSprite() { if (MAB) return MAB; try { MAB = window.__makeMabel ? window.__makeMabel().atlas : null; } catch (e) { MAB = null; } return MAB; }
@@ -228,13 +274,13 @@ function outro(t) {
     nextLine(t, o, cy - (portrait ? 290 : 230), ss(seg(u, .3, .8)) * fade);   // higher: Mabel sits on the button
     g.save(); g.globalAlpha = fade * ss(seg(u, .2, .6)); buttons(t, o, cy, [99, 2.5, 2.95], u > 2.5 ? true : null); g.restore();
     const A = mabelSprite(); if (A) {   // Mabel walks in from the right, sits by the button, paws it at 2.5 s
-      const k = portrait ? 9 : 8, FW = 20, FH = 14, sx = W / 2 + (portrait ? 20 : 10), walkIn = ss(clamp((u - .3) / 1.6)), x = W + 40 - (W + 40 - sx) * walkIn;
+      const k = portrait ? 9 : 8, FW = 20, FH = 14, sx = CX + (portrait ? 20 : 10), walkIn = ss(clamp((u - .3) / 1.6)), x = W + 40 - (W + 40 - sx) * walkIn;
       const tap = u > 2.2 && u < 2.7 ? Math.sin((u - 2.2) / .5 * Math.PI) : 0;
       const fr = walkIn < 1 ? ['w0', 'w1', 'w2', 'w3'][Math.floor(u * 11) % 4] : (u > 3.6 && u < 3.75 ? 'sitBlink' : 'sit0'), i = A.names.indexOf(fr);
       g.save(); g.globalAlpha = fade; g.imageSmoothingEnabled = false; g.translate(x - tap * 30, cy - (portrait ? 52 : 46) - FH * k + 10 + tap * 14); g.scale(-1, 1);
       g.drawImage(A.canvas, i * FW, 0, FW, FH, -FW * k, 0, FW * k, FH * k); g.restore(); }
   } else if (st === 'log') {   // the keeper's logbook page slides up; the next entry writes itself; a red ink SUBSCRIBE stamp lands
-    const up = ss(seg(u, .1, .7)), pw = portrait ? 860 : 900, ph = portrait ? 520 : 400, px = W / 2 - pw / 2, py = cy - ph / 2 - (portrait ? 110 : 70) + (1 - up) * 120;
+    const up = ss(seg(u, .1, .7)), pw = portrait ? 860 : 900, ph = portrait ? 520 : 400, px = CX - pw / 2, py = cy - ph / 2 - (portrait ? 110 : 70) + (1 - up) * 120;
     g.save(); g.globalAlpha = fade * up; g.translate(px + pw / 2, py + ph / 2); g.rotate(-.02); g.translate(-pw / 2, -ph / 2);
     g.fillStyle = '#e9dcbc'; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 30; g.fillRect(0, 0, pw, ph); g.shadowBlur = 0;
     g.strokeStyle = 'rgba(120,90,50,.25)'; g.lineWidth = 2; for (let y = 120; y < ph - 30; y += 58) { g.beginPath(); g.moveTo(40, y); g.lineTo(pw - 40, y); g.stroke(); }
@@ -244,24 +290,25 @@ function outro(t) {
     g.fillText(line1.slice(0, Math.round(line1.length * clamp(w * 1.6))), 44, 150); g.fillText(line2.slice(0, Math.round(line2.length * clamp(w * 1.6 - .6))), 44, 210);
     g.restore();
     const sa = clamp((u - 2.25) / .18), sc = sa > 0 ? 1.7 - .7 * ss(sa) : 0;
-    if (sa > 0) { g.save(); g.globalAlpha = fade * .92; g.translate(W / 2 + (portrait ? 120 : 220), py + ph - (portrait ? 110 : 90)); g.rotate(-.14); g.scale(sc, sc);
+    if (sa > 0) { g.save(); g.globalAlpha = fade * .92; g.translate(CX + (portrait ? 120 : 220), py + ph - (portrait ? 110 : 90)); g.rotate(-.14); g.scale(sc, sc);
       g.strokeStyle = '#c0281e'; g.lineWidth = 8; g.strokeRect(-220, -52, 440, 104); g.font = '700 58px Cinzel'; g.fillStyle = '#c0281e'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('SUBSCRIBE', 0, 4); g.restore(); }
     const k = portrait ? 8 : 7, ba = clamp((u - 2.75) / .2);
-    if (ba > 0) { const wob = Math.sin((u - 2.75) * 22) * Math.exp(-(u - 2.75) * 3) * .35; g.save(); g.globalAlpha = fade; g.translate(W / 2 - (portrait ? 300 : 360), py + ph - (portrait ? 140 : 120)); g.rotate(wob); pix(ICON.bell, -40, 0, k, '#7a2e22'); g.restore(); }
+    if (ba > 0) { const wob = Math.sin((u - 2.75) * 22) * Math.exp(-(u - 2.75) * 3) * .35; g.save(); g.globalAlpha = fade; g.translate(CX - (portrait ? 300 : 360), py + ph - (portrait ? 140 : 120)); g.rotate(wob); pix(ICON.bell, -40, 0, k, '#7a2e22'); g.restore(); }
   }
 }
-export function drawOverlay(t, shot) {
+export function drawOverlay(t, shot, scr) {
+  SCR = scr || {};
   g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height); g.setTransform(cv.width / W, 0, 0, cv.height / H, 0, 0); UIR.length = 0;
   const cur = TL.shots.find(s => t >= s.a && t < s.b) || TL.shots[TL.shots.length - 1];
   if (cur.insert) { insertShot(t, cur); box('insert', 0, 0, W, H); }
   for (const s of TL.shots) for (const v of s.vo) if (v.dlg) dialogue(t, v);
   captions(t);
-  for (const v of TAGS) nameTag(t, v);
   if (cur.solve) solveShot(t, cur);
   if (cur.title) titleShot(t, cur);
   if (cur.card) { cardShot(t, cur); return; }
   if (TL.hook) plate(TL.hook, portrait ? 420 : 150, ss(seg(t, .25, .75)) * (1 - ss(seg(t, TL.hookEnd - .5, TL.hookEnd))), { label: TL.label });
   if (TL.ask) plate(TL.ask, portrait ? 420 : 150, ss(seg(t, TL.askAt, TL.askAt + .6)) * (1 - ss(seg(t, TL.DUR - .6, TL.DUR - .1))), { size: portrait ? 56 : 50 });
+  for (const v of TAGS) nameTag(t, v);
   outro(t);
   blackout(t);
 }

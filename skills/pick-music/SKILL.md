@@ -9,3 +9,5 @@ description: Choose music for an episode by emotion and context from our library
 4. If nothing fits, tell Jp the exact YouTube Audio Library filters to use (Mood, Genre, Duration, "attribution not required") and
    the folder to save into (`library/music/yt-audio-library/<mood>/`). Alternatively write an original score with the lemo sampler.
 5. Record the choice and any attribution line in the episode's CREDITS and PUBLISH.md.
+
+6. Listen by structure (we cannot hear): `python pipeline/listen_parts.py <file|folder> --json out.json --md out.md` gives BPM, key, sections, an ASCII energy curve, novelty boundaries, the voice-band share (low = sits under narration), whistle/beep events, calm bed spans and swell times. Edit the cue to picture by lining a measured swell or downbeat up with the story's turn (`music.hit = [video_t, track_t]` in an Island short.json). Never use synthesized tones as ambience or UI sounds (Vivek: "the whistle beep").

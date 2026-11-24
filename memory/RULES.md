@@ -30,3 +30,6 @@ Short, proven rules. A rule gets here from Jp's explicit instruction or a learni
 - A character must look identical in wide shots and close-ups: draw heads/hair/hats/faces with one shared module (WI02 scenes/chars.js), and check a cast sheet before the contact sheet.
 - Captions must clear the letterbox bars of the current and neighbouring shots.
 - Island narration: Kokoro speed 1.0, gaps .45 s, a longer pause only before a reveal; third-person limited on Gus; never explain what the picture already shows.
+- UI centring: every centred overlay uses ONE centre constant (Island ui.js `CX`); a box and its text never compute their centre separately. The audit's `text-off-centre` check must pass before any render (Vivek 2026-11-24: "do not do such minor mistakes").
+- Name cards sit next to the character they name (by the head, with a pointer), never in a fixed corner.
+- No synthesized tones in ambience or UI (sine gulls, crickets, chimes, pings read as whistles/beeps): real recordings or nothing. Music = licensed real tracks (YouTube Audio Library) edited to picture by their measured structure (tools/listen_parts.py).

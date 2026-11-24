@@ -46,19 +46,19 @@ cave = gate('cave')
 drips = np.zeros(N)
 for t0 in np.arange(.3, DUR, .9):
     tt0 = t0 + rng.uniform(0, .7); s = int(tt0 * SR); d = int(.12 * SR)
-    if s + d < N: x = np.arange(d) / SR; drips[s:s + d] += np.sin(2 * np.pi * rng.uniform(900, 1600) * x * (1 + 2 * x)) * np.exp(-x / .025) * rng.uniform(.15, .4)
+    if s + d < N: x = np.arange(d) / SR; drips[s:s + d] += bp(rng.standard_normal(d), rng.uniform(700, 1400), rng.uniform(1600, 2600)) * np.exp(-x / .018) * rng.uniform(.1, .25)   # a wet tick of filtered noise, not a sine ping
 # distance to the sea: map shots hear the sea big, the headland hears it below, the village hears boats
 waves = lp(brown(DUR), 650) * (.45 + .55 * np.sin(2 * np.pi * .1 * tt + 1) ** 4) + hp(lp(noise(DUR), 3500), 600) * .1 * (.3 + .7 * np.sin(2 * np.pi * .1 * tt + .6) ** 6)
 waves *= .4
 windN = bp(noise(DUR), 180, 1100) * (.55 + .45 * np.sin(2 * np.pi * .27 * tt) ** 2) * .4
 crick = np.zeros(N)
-for f, rate, ph in [(4300, 17, 0), (5100, 21, 1.3)]: crick += np.sin(2 * np.pi * f * tt) * (np.sin(2 * np.pi * rate * tt + ph) > .55) * (np.sin(2 * np.pi * .7 * tt + ph * 2) > -.2) * .05
+# (synthesized sine 'crickets' at 4.3/5.1 kHz removed 2026-11-24: they were beeps, not insects)
 gullB = np.zeros((N, 2))
 def gull(v=1.0):
     d = .55; x = t_(d); f = 1500 + 900 * np.sin(np.pi * x / d) ** 2 * (1 - x / d); s = np.sin(2 * np.pi * np.cumsum(f) / SR) * (1 + .5 * np.sin(2 * np.pi * 38 * x))
     return norm(bp(s, 900, 4000) * np.exp(-x / .3) * np.minimum(1, x / .04)) * v
-for t0 in np.arange(1.5, DUR, 4.3): place(gullB, gull(.5), t0 + rng.uniform(-.8, .8), pan=rng.uniform(-.7, .7))
-for t0 in np.arange(2.8, DUR, 5.1): place(gullB, gull(.35), t0 + rng.uniform(-.5, .5), pan=rng.uniform(-.7, .7))
+# 2026-11-24 (Vivek: "deal with the whistle beep"): the synthesized gulls were sine chirps at 1.5-2.4 kHz = the whistle. Removed; real
+# recorded ambience (YouTube Audio Library, library/sfx/yt-audio-library) now carries the harbour and the rocks. gullB stays silent.
 rainB = (hp(lp(noise(DUR), 8000), 400) * .3 + bp(brown(DUR), 150, 900) * .35)
 hum = (np.sin(2 * np.pi * 48 * tt) * .5 + np.sin(2 * np.pi * 96 * tt) * .2) * .35
 # the lamp's clockwork hum lives in shots whose camera is near the tower at night and the lamp is on
@@ -69,6 +69,22 @@ amb = stereo(waves * (night * .8 + day * .6 + dusk * .7 + storm * .9 + dawn * .7
     + gullB * (day * 1.0 + dawn * .6 + dusk * .3)[:, None] + stereo(crick * (dusk + night * .4), .3) \
     + stereo(lp(waves, 300) * 1.4 * cave, -.1) + stereo(drips * cave, .4) + stereo(np.roll(drips, 7001) * cave, -.4) + stereo(rainB * .8 * storm, -.35) + stereo(np.roll(rainB, 4801) * .8 * storm, .35) + stereo(hum * humG, -.1)
 
+# —— Real recorded ambience (2026-11-24). A shot's `amb` (or its place) picks a recording; it replaces the synthetic sea/wind for that shot.
+SFXLIB = os.environ.get('ISLAND_SFX', '/mnt/user-data/uploads/YouTube/library/sfx/yt-audio-library')
+AMB_FILES = { 'harbour': 'Water Lapping Wind.mp3', 'rocks': 'Waves Crashing on Rock Beach.mp3', 'creaks': 'Wind Quiet Creaks.mp3' }
+def amb_of(sh):
+    if sh.get('amb'): return sh['amb']
+    if sh.get('time') in ('day', 'dawn', 'dusk') and 'wreck' in (sh.get('props') or []): return 'rocks'
+    return None
+realA = np.zeros((N, 2)); realG = np.zeros(N); _cache = {}
+for k, sh in enumerate(shots):
+    nm = amb_of(sh)
+    if not nm or nm not in AMB_FILES or not os.path.exists(os.path.join(SFXLIB, AMB_FILES[nm])): continue
+    if nm not in _cache: y_, _ = librosa.load(os.path.join(SFXLIB, AMB_FILES[nm]), sr=SR, mono=False); _cache[nm] = (y_.T if y_.ndim > 1 else np.stack([y_, y_], 1))
+    src = _cache[nm]; a0, b0 = max(0, sh['a'] - .4), min(DUR, sh['b'] + .4); n = int((b0 - a0) * SR); off = int((7.3 * k % max(1, len(src) / SR - (b0 - a0) - 1)) * SR)
+    seg = src[off:off + n]; seg = seg / (np.sqrt(np.mean(seg ** 2)) + 1e-9); env = np.minimum(1, np.minimum(np.arange(len(seg)) / (.4 * SR), (len(seg) - np.arange(len(seg))) / (.4 * SR)))
+    s0 = int(a0 * SR); realA[s0:s0 + len(seg)] += seg * env[:, None]; realG[s0:s0 + len(seg)] = np.maximum(realG[s0:s0 + len(seg)], env)
+amb = amb * (1 - .85 * realG)[:, None] + realA * .55
 # —— Foley and events ——
 fx = np.zeros((N, 2))
 def fwoomp(v=1.0, d=1.4):
@@ -121,7 +137,7 @@ for sh in shots:
 # a soft chime when a dialogue box opens
 for sh in shots:
     for v in sh['vo']:
-        if v.get('dlg'): place(fx, chime(.16), v['t'] - .25)
+        pass   # (the sine 'chime' when a dialogue box opened was removed 2026-11-24: a beep)
 
 # —— Voices ——
 VO = [v for sh in shots for v in sh['vo']]
@@ -157,7 +173,7 @@ while t < (TL.get('outroAt') or DUR) - .5:
         for k in range(8): ev.append((t + k * .5, 'cellos_pizz', ch[0] if k % 2 == 0 else ch[1], .4, .3, -.1))
         if bar % 2 == 1: ev.append((t + 2.0, 'timpani', 'A1', 1.5, .3, 0))
     t += 4.0; bar += 1
-if not os.environ.get('NODING'): ev.append((.25, 'glockenspiel', 'A5', 1.6, .35, 0)); ev.append((.25, 'harp', 'A4', 1.6, .4, -.2))   # the hook ding
+if not os.environ.get('NODING') and not (TL.get('music') or {}).get('track'): ev.append((.25, 'glockenspiel', 'A5', 1.6, .35, 0)); ev.append((.25, 'harp', 'A4', 1.6, .4, -.2))   # the hook ding
 OA = TL.get('outroAt') or DUR   # the question's held chord ends where the outro starts
 if TL.get('askAt'): ev.append((TL['askAt'], 'timpani', 'A1', 2.0, .45, 0)); ev.append((TL['askAt'], 'violins_trem', 'E4', OA - TL['askAt'] + .3, .3, .2)); ev.append((TL['askAt'] + .02, 'cellos', 'A2', OA - TL['askAt'] + .3, .4, -.1))
 OUTRO_HITS = { 'lamp': [(1.0, 'E6'), (1.35, 'A5'), (1.7, 'C#6')], 'mabel': [(2.5, 'A5'), (2.95, 'E6')], 'log': [(2.25, 'stamp'), (2.75, 'E6')] }
@@ -168,7 +184,19 @@ if TL.get('outroAt'):   # the resolution: A minor question -> A major answer (ha
     for dt, p in OUTRO_HITS.get(TL.get('outro'), []):
         if p == 'stamp': ev.append((o + dt, 'timpani', 'E1', 1.4, .6, 0))
         else: ev.append((o + dt, 'glockenspiel', p, 1.4, .34, .15))
-mus = S.render(ev, dur=DUR + .5)[:N]
+TRACK = (TL.get('music') or {}).get('track')
+if TRACK:   # 2026-11-24: a real cue from the YouTube Audio Library, edited to the picture (Vivek: "music is life")
+    M = TL['music']; MUSLIB = os.environ.get('ISLAND_MUSIC', '/mnt/user-data/uploads/YouTube/library/music')
+    y_, _ = librosa.load(os.path.join(MUSLIB, TRACK), sr=SR, mono=False); y_ = y_.T if y_.ndim > 1 else np.stack([y_, y_], 1)
+    # `hit`: [video_t, track_t] lines a moment of the track (a swell, a downbeat) up with a moment of the picture; else `from` = track start
+    st = (M['hit'][1] - M['hit'][0]) if M.get('hit') else M.get('from', 0.0); s0 = int(max(0, st) * SR); lead = int(max(0, -st) * SR)
+    mus = np.zeros((N, 2)); seg = y_[s0:s0 + N - lead]; mus[lead:lead + len(seg)] = seg
+    fi = M.get('fadeIn', .6); mus *= np.minimum(1, tt / max(fi, 1e-3))[:, None]
+    for a_, b_, g_ in M.get('dips', []):   # optional hand dips [t0, t1, dB]
+        w = (tt >= a_) & (tt < b_); mus[w] *= 10 ** (g_ / 20)
+    ev = []
+else:
+    mus = S.render(ev, dur=DUR + .5)[:N]
 mus = S.room(mus, size=.45, mix=.16)[:N]
 # the music stops dead when the lamp dies, and creeps back after 2.4 s on the cello alone
 for t0 in lamp_out:
@@ -187,7 +215,7 @@ vdb = frms(voS); bdb = frms(musS + ambS); spk = vdb > -45
 vdb_s = np.maximum.reduce([np.roll(vdb, -k) for k in range(0, 5)]); vdb_s = np.where(spk | np.roll(spk, -4), np.maximum(vdb_s, -30), -120)
 need = np.minimum(0, vdb_s - 16 - bdb); gF = np.ones(nF); cur = 1.0
 for i in range(nF):
-    tgt = 10 ** (need[i] / 20) if need[i] > -119 else 1.0; tgt = max(.06, tgt)
+    tgt = 10 ** (need[i] / 20) if vdb_s[i] > -119 else 1.0; tgt = max(.06, tgt)   # 2026-11-24 fix: silent frames used to test `need` (~-100 dB), so the bed was ducked to 6 % exactly when nobody spoke
     cur = tgt if tgt < cur else cur + (tgt - cur) * (1 - np.exp(-.02 / .35)); gF[i] = cur
 bedG = np.interp(tt, np.arange(nF) * .02, gF)
 musS *= bedG[:, None]; ambS *= (.25 + .75 * bedG)[:, None]

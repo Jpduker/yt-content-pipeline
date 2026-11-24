@@ -34,15 +34,30 @@ function bandOf(hero) {
 }
 const shotAt = t => TL.shots.find(s => t >= s.a && t < s.b) || TL.shots[TL.shots.length - 1];
 window.DUR = TL.DUR; window.__dbg = { S, post, renderer, camera, THREE };
+// Screen boxes of every visible character (overlay pixels), so the UI can anchor name cards to heads (Vivek 2026-11-24).
+function castScreen() {
+  camera.updateMatrixWorld(); S.scene.updateMatrixWorld(); const out = {};
+  for (const k in S.cast) {
+    const c = S.cast[k]; if (!visibleChain(c.root) || !c.mesh) continue; const m = c.mesh; m.geometry.computeBoundingBox(); const bb = m.geometry.boundingBox;
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, behind = false;
+    for (const X of [bb.min.x, bb.max.x]) for (const Y of [bb.min.y, bb.max.y]) { _p.set(X, Y, 0).applyMatrix4(m.matrixWorld); if (_p.clone().applyMatrix4(camera.matrixWorldInverse).z > -camera.near) behind = true; _p.project(camera);
+      const sx = (_p.x * .5 + .5) * W, sy = (1 - (_p.y * .5 + .5)) * H; x0 = Math.min(x0, sx); x1 = Math.max(x1, sx); y0 = Math.min(y0, sy); y1 = Math.max(y1, sy); }
+    if (!behind) out[k] = { x0: x0 / W, y0: y0 / H, x1: x1 / W, y1: y1 / H };   // normalised 0..1: the overlay scales them to its own 1080×1920
+  }
+  return out;
+}
+// the cast's screen boxes at another time (used once per name card to choose its side, so the card never jumps sides mid-way)
+let LAST = null;
+window.__screenAt = t2 => { S.update(t2, shotAt(t2), camera, post, renderer); const r = castScreen(); if (LAST) S.update(LAST.t, LAST.shot, camera, post, renderer); camera.updateMatrixWorld(); return r; };
 window.render = t => {
-  const shot = shotAt(t);
+  const shot = shotAt(t); LAST = { t, shot };
   post.vig.uniforms.fade.value = 1; post.bloom.strength = .55; post.bloom.radius = .75; post.bloom.threshold = .85;
   V.warm.value = .1; V.sat.value = 1.05; V.amt.value = .62; V.contrast.value = .2;
   const r = S.update(t, shot, camera, post, renderer);
   if (TILT) { post.dof.tiltAmt = 17; { const [bc, bw] = r.fixedBand != null ? [r.fixedBand, .075] : bandOf(r.hero); post.dof.tiltC = bc; post.dof.tiltW = Math.max(bw, r.bandMin || .075); } post.dof.tiltF = .3; post.dof.maxCoc = Math.max(post.dof.maxCoc, 24); V.sat.value *= 1.16; V.contrast.value = .28; }
   if (Q.has('nodof')) post.dof.maxCoc = 0;
   post.composer.render();
-  drawOverlay(t, shot);
+  drawOverlay(t, shot, castScreen());
   if (Q.has('debug')) { const g = ov.getContext('2d'); g.setTransform(1,0,0,1,0,0); g.fillStyle = '#0f0'; g.font = '28px monospace'; g.fillText(`${shot.id} ${shot.time} sun=${r.dbg}`, 20, 40); }
 };
 // —— AUDIT hook (tools/audit.mjs): the scene state at time t, without rendering pixels.
@@ -58,7 +73,7 @@ function blockers() {
 }
 function visibleChain(o) { while (o) { if (!o.visible) return false; o = o.parent; } return true; }
 window.__audit = t => {
-  const shot = shotAt(t); S.update(t, shot, camera, post, renderer); camera.updateMatrixWorld(); S.scene.updateMatrixWorld(); drawOverlay(t, shot);
+  const shot = shotAt(t); LAST = { t, shot }; S.update(t, shot, camera, post, renderer); camera.updateMatrixWorld(); S.scene.updateMatrixWorld(); drawOverlay(t, shot, castScreen());
   const chars = [], B = blockers().filter(visibleChain);
   for (const k in S.cast) {
     const c = S.cast[k]; if (!visibleChain(c.root) || !c.mesh) continue; const m = c.mesh; m.geometry.computeBoundingBox(); const bb = m.geometry.boundingBox;

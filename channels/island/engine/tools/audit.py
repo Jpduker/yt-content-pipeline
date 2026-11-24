@@ -28,8 +28,17 @@ for smp in A:
     if sh.get('insert'): continue
     # UI inside the safe area, no overlaps
     for u in smp['ui']:
-        if u['k'] in ('insert',): continue
+        if u['k'] in ('insert', 'text'): continue
         if u['x'] < SAFE[0] - 4 or u['y'] < SAFE[1] - 4 or u['x'] + u['w'] > SAFE[2] + 4 or u['y'] + u['h'] > SAFE[3] + 4: add('FAIL', 'ui-safe', t, sid, f"{u['k']} box {u['x']},{u['y']} {u['w']}x{u['h']} leaves the Shorts safe area")
+    texts = [u for u in smp['ui'] if u['k'] == 'text']; ui = [u for u in ui if u['k'] != 'text']
+    # text is centred in its own box and stays inside it (2026-11-24: the question plate's text sat 45 px right of its box's centre)
+    for tx in texts:
+        cx_ = tx['x'] + tx['w'] / 2; cands = [u for u in smp['ui'] if u['k'] == tx.get('of')]
+        bx = min(cands, key=lambda u: abs(u['x'] + u['w'] / 2 - cx_) + abs(u['y'] + u['h'] / 2 - tx['y'] - tx['h'] / 2), default=None)
+        if not bx: continue
+        off = (tx['x'] + tx['w'] / 2) - (bx['x'] + bx['w'] / 2)
+        if abs(off) > 4: add('FAIL', 'text-off-centre', t, sid, f"{tx['of']} text is {off:+.0f} px off its box centre")
+        if tx['x'] < bx['x'] + 20 or tx['x'] + tx['w'] > bx['x'] + bx['w'] - 20: add('FAIL', 'text-spill', t, sid, f"{tx['of']} text runs into its border")
     for i, a in enumerate(ui):
         for b in ui[i + 1:]:
             if inter(a, b) > 0 and {a['k'], b['k']} != {'tag'}: add('FAIL', 'ui-overlap', t, sid, f"{a['k']} overlaps {b['k']}")
@@ -38,6 +47,10 @@ for smp in A:
         if u['k'] == 'tag' and u.get('n') in WHO:
             c = next((c for c in smp['chars'] if c['k'] == WHO[u['n']] and not c.get('behind')), None)
             if not c or c['inFrame'] < .5 or c['h'] > H * 1.2: add('FAIL', 'tag-offscreen', t, sid, f"name card {u['n']} is up but {WHO[u['n']]} is not on screen")
+            elif u.get('who'):   # the card must sit by that character's head (2026-11-24)
+                hx, hy = c['x'] + c['w'] / 2, c['y']; dx = max(u['x'] - hx, 0, hx - (u['x'] + u['w'])); dy = max(u['y'] - hy, 0, hy - (u['y'] + u['h']))
+                if (dx * dx + dy * dy) ** .5 > 200: add('WARN', 'tag-far', t, sid, f"name card {u['n']} is {int((dx*dx+dy*dy)**.5)} px from {u['who']}'s head")
+                if inter(u, c) > .15 * area(u): add('FAIL', 'tag-on-body', t, sid, f"name card {u['n']} covers {u['who']}")
     caps = [u for u in smp['ui'] if u['k'] == 'caption']
     if len(caps) > 1: add('FAIL', 'caption-double', t, sid, 'two captions at once')
     if speaking(t) and not caps: add('FAIL', 'caption-missing', t, sid, 'narration is being spoken but no caption is shown')
