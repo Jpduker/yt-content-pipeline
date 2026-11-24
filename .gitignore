@@ -62,3 +62,10 @@ Between-the-Ifs-Progress-*.zip
 
 # YouTube API OAuth client + token (pipeline/yt_publish.py)
 secrets/
+
+# thumbnails: designed PNGs and upload copies stay local
+channels/stickman/what-if/bti-thumbs-*/
+channels/stickman/what-if/render/thumbs-*/upload/
+channels/stickman/what-if/render/thumbs-*/frames/
+channels/stickman/what-if/render/thumbs-*/sheets/
+*/_upload/

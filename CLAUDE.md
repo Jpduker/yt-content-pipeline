@@ -33,6 +33,7 @@ Jp's faceless YouTube studio. Videos are code-rendered animation (lemo-opuscar, 
 | Study a reference clip | workflows/study-reference.md | /study-reference |
 | Alternate Avengers Short from a script | workflows/alternate-avengers-short.md | /aa-short |
 | Island: next week's Shorts + chapter kit | channels/island/ISLAND-WORKFLOW.md (canon: channels/island/WORLD.md) | /island-week |
+| Publish a rendered week to YouTube (Zernio, thumbnails, guard tasks) | workflows/publish-zernio.md | /publish-week |
 | After EVERY video or Jp feedback (mandatory) | workflows/retro.md | /retro |
 
 The studio improves itself only through /retro. Never finish a video, or a session with feedback, without it.
