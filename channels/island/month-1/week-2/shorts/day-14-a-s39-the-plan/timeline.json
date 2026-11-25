@@ -1,0 +1,874 @@
+{
+ "code": "S39",
+ "title": "The plan",
+ "label": "THE KEEPER'S ISLAND \u00b7 39",
+ "DUR": 46.743,
+ "shots": [
+  {
+   "id": "board",
+   "time": "day",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.0,
+    "d": 12.5,
+    "lead": 0.6
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      0,
+      -11
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1,
+     "lit": 0
+    },
+    "marlo": {
+     "at": [
+      1.3,
+      -10.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "wren": {
+     "at": [
+      -1.3,
+      -10.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "dunn": {
+     "at": [
+      2.6,
+      -11.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      0.6,
+      -11.7
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "rollo": {
+     "at": [
+      -0.5,
+      -11.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      -2.2,
+      -11.4
+     ],
+     "pose": "fly",
+     "y": 2.6,
+     "fly": 1
+    }
+   },
+   "props": [
+    "wreck",
+    "barge"
+   ],
+   "lead": 1.0,
+   "parent": "board",
+   "a": 0.0,
+   "b": 17.62,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 7.795,
+     "sub": "They met at noon on the cliff path: a keeper, a ferry pilot, a postmistress, a harbour master, a gull, a cat and a mouse.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "They",
+       2.6,
+       2.69
+      ],
+      [
+       "met",
+       2.69,
+       2.88
+      ],
+      [
+       "at",
+       2.88,
+       2.96
+      ],
+      [
+       "noon",
+       2.96,
+       3.37
+      ],
+      [
+       "on",
+       3.37,
+       3.49
+      ],
+      [
+       "the",
+       3.49,
+       3.55
+      ],
+      [
+       "cliff",
+       3.55,
+       3.82
+      ],
+      [
+       "path:",
+       3.82,
+       4.34
+      ],
+      [
+       "a",
+       4.76,
+       4.82
+      ],
+      [
+       "keeper,",
+       4.82,
+       5.47
+      ],
+      [
+       "a",
+       5.47,
+       5.54
+      ],
+      [
+       "ferry",
+       5.54,
+       5.95
+      ],
+      [
+       "pilot,",
+       5.95,
+       6.41
+      ],
+      [
+       "a",
+       6.41,
+       6.46
+      ],
+      [
+       "postmistress,",
+       6.46,
+       7.43
+      ],
+      [
+       "a",
+       7.43,
+       7.49
+      ],
+      [
+       "harbour",
+       7.49,
+       7.88
+      ],
+      [
+       "master,",
+       7.88,
+       8.46
+      ],
+      [
+       "a",
+       8.46,
+       8.52
+      ],
+      [
+       "gull,",
+       8.52,
+       9.13
+      ],
+      [
+       "a",
+       9.13,
+       9.18
+      ],
+      [
+       "cat",
+       9.18,
+       9.63
+      ],
+      [
+       "and",
+       9.63,
+       9.74
+      ],
+      [
+       "a",
+       9.74,
+       9.77
+      ],
+      [
+       "mouse.",
+       9.77,
+       10.39
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 10.845,
+     "d": 6.055,
+     "sub": "Crane would light the low lamp to pull the ferry onto the rocks. So they would give the ferry a third light.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Crane",
+       10.845,
+       11.315
+      ],
+      [
+       "would",
+       11.315,
+       11.465
+      ],
+      [
+       "light",
+       11.465,
+       11.765
+      ],
+      [
+       "the",
+       11.765,
+       11.865
+      ],
+      [
+       "low",
+       11.865,
+       12.155
+      ],
+      [
+       "lamp",
+       12.155,
+       12.595
+      ],
+      [
+       "to",
+       12.595,
+       12.705
+      ],
+      [
+       "pull",
+       12.705,
+       12.975
+      ],
+      [
+       "the",
+       12.975,
+       13.055
+      ],
+      [
+       "ferry",
+       13.055,
+       13.515
+      ],
+      [
+       "onto",
+       13.515,
+       13.705
+      ],
+      [
+       "the",
+       13.705,
+       13.785
+      ],
+      [
+       "rocks.",
+       13.785,
+       14.415
+      ],
+      [
+       "So",
+       14.815,
+       14.955
+      ],
+      [
+       "they",
+       14.955,
+       15.075
+      ],
+      [
+       "would",
+       15.075,
+       15.265
+      ],
+      [
+       "give",
+       15.265,
+       15.485
+      ],
+      [
+       "the",
+       15.485,
+       15.575
+      ],
+      [
+       "ferry",
+       15.575,
+       16.065
+      ],
+      [
+       "a",
+       16.065,
+       16.115
+      ],
+      [
+       "third",
+       16.115,
+       16.565
+      ],
+      [
+       "light.",
+       16.565,
+       16.895
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "path1",
+   "parent": "path",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.4,
+    "d": 13.5,
+    "lead": 2.0,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      6,
+      -11.4
+     ],
+     "walk": [
+      0.4,
+      9.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -3,
+      -10.6
+     ],
+     "to": [
+      4.5,
+      -11
+     ],
+     "walk": [
+      0.5,
+      9.0
+     ],
+     "pose": "walk",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -4.2,
+      -10.6
+     ],
+     "to": [
+      3.2,
+      -11
+     ],
+     "walk": [
+      0.6,
+      9.1
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 17.62,
+   "b": 24.578,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 18.24,
+     "d": 6.178,
+     "sub": "Gus\u2019s own lantern, held at the cliff edge at exactly the right height, lined up with the tower.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus\u2019s",
+       18.24,
+       18.69
+      ],
+      [
+       "own",
+       18.69,
+       19.07
+      ],
+      [
+       "lantern,",
+       19.07,
+       19.72
+      ],
+      [
+       "held",
+       20.05,
+       20.27
+      ],
+      [
+       "at",
+       20.27,
+       20.35
+      ],
+      [
+       "the",
+       20.35,
+       20.42
+      ],
+      [
+       "cliff",
+       20.42,
+       20.74
+      ],
+      [
+       "edge",
+       20.74,
+       21.15
+      ],
+      [
+       "at",
+       21.15,
+       21.22
+      ],
+      [
+       "exactly",
+       21.22,
+       21.83
+      ],
+      [
+       "the",
+       21.83,
+       21.91
+      ],
+      [
+       "right",
+       21.91,
+       22.22
+      ],
+      [
+       "height,",
+       22.22,
+       22.69
+      ],
+      [
+       "lined",
+       23.05,
+       23.49
+      ],
+      [
+       "up",
+       23.49,
+       23.66
+      ],
+      [
+       "with",
+       23.66,
+       23.76
+      ],
+      [
+       "the",
+       23.76,
+       23.85
+      ],
+      [
+       "tower.",
+       23.85,
+       24.42
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "path2",
+   "parent": "path",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -28
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      6,
+      -11.4
+     ],
+     "walk": [
+      -6.673,
+      1.927
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0
+    },
+    "marlo": {
+     "at": [
+      -3,
+      -10.6
+     ],
+     "to": [
+      4.5,
+      -11
+     ],
+     "walk": [
+      -6.573,
+      1.927
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -4.2,
+      -10.6
+     ],
+     "to": [
+      3.2,
+      -11
+     ],
+     "walk": [
+      -6.473,
+      2.027
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 24.578,
+   "b": 31.356,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 25.153,
+     "d": 5.483,
+     "sub": "A new safe line, away from the rocks. Marlo would steer by it, and by nothing else.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       25.153,
+       25.223
+      ],
+      [
+       "new",
+       25.223,
+       25.413
+      ],
+      [
+       "safe",
+       25.413,
+       25.763
+      ],
+      [
+       "line,",
+       25.763,
+       26.363
+      ],
+      [
+       "away",
+       26.363,
+       26.663
+      ],
+      [
+       "from",
+       26.663,
+       26.863
+      ],
+      [
+       "the",
+       26.863,
+       26.933
+      ],
+      [
+       "rocks.",
+       26.933,
+       27.533
+      ],
+      [
+       "Marlo",
+       27.953,
+       28.393
+      ],
+      [
+       "would",
+       28.393,
+       28.603
+      ],
+      [
+       "steer",
+       28.603,
+       28.993
+      ],
+      [
+       "by",
+       28.993,
+       29.283
+      ],
+      [
+       "it,",
+       29.283,
+       29.453
+      ],
+      [
+       "and",
+       29.453,
+       29.583
+      ],
+      [
+       "by",
+       29.583,
+       29.723
+      ],
+      [
+       "nothing",
+       29.723,
+       30.163
+      ],
+      [
+       "else.",
+       30.163,
+       30.633
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "time": "dusk",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -34
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lead": 0.6,
+   "tail": 1.0,
+   "parent": "sky",
+   "a": 31.356,
+   "b": 46.743,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 31.976,
+     "d": 3.474,
+     "sub": "At four, the sky over the north turned the colour of a bruise.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       31.976,
+       32.106
+      ],
+      [
+       "four,",
+       32.106,
+       32.646
+      ],
+      [
+       "the",
+       32.646,
+       32.726
+      ],
+      [
+       "sky",
+       32.726,
+       33.216
+      ],
+      [
+       "over",
+       33.216,
+       33.406
+      ],
+      [
+       "the",
+       33.406,
+       33.496
+      ],
+      [
+       "north",
+       33.496,
+       33.886
+      ],
+      [
+       "turned",
+       33.886,
+       34.216
+      ],
+      [
+       "the",
+       34.216,
+       34.286
+      ],
+      [
+       "colour",
+       34.286,
+       34.636
+      ],
+      [
+       "of",
+       34.636,
+       34.726
+      ],
+      [
+       "a",
+       34.726,
+       34.776
+      ],
+      [
+       "bruise.",
+       34.776,
+       35.446
+      ]
+     ]
+    },
+    {
+     "id": "n6",
+     "t": 36.4,
+     "d": 1.643,
+     "sub": "The storm was coming early.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       36.4,
+       36.49
+      ],
+      [
+       "storm",
+       36.49,
+       36.98
+      ],
+      [
+       "was",
+       36.98,
+       37.13
+      ],
+      [
+       "coming",
+       37.13,
+       37.49
+      ],
+      [
+       "early.",
+       37.49,
+       38.04
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.987
+  }
+ ],
+ "hook": "Two lights wreck a ship. Two lights can also bring one home.",
+ "hookEnd": 2.3,
+ "ask": "Would you trust a lamp you didn\u2019t light yourself?",
+ "askAt": 38.343,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 41.943,
+ "outro": "lamp",
+ "next": {
+  "part": 40,
+  "title": "Twelve seconds and no lamp",
+  "when": "TONIGHT"
+ }
+}

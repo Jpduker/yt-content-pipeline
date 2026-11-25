@@ -1,0 +1,479 @@
+{
+ "code": "S02",
+ "day": "2026-11-16",
+ "slot": 2,
+ "title": "The boat on the north rocks",
+ "label": "THE KEEPER'S ISLAND · 2",
+ "hook": "By morning, there was a boat on the north rocks.",
+ "ask": "Three days to prove it wasn’t him. Where would you start?",
+ "music": {
+  "mood": "day",
+  "track": "yt-audio-library/mystery/Tiptoe - Nat Keefe.mp3",
+  "hit": [
+   25.37,
+   63.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Tiptoe · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "rocks1",
+   "parent": "rocks",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      14.5,
+      -47
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "By morning the fog had lifted, and there was a boat on the north rocks."
+    }
+   ],
+   "lead": 1.4,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "rocks2",
+   "parent": "rocks",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -170,
+     -168
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      14.5,
+      -47
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Nobody hurt. Nobody on board, either.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -13.5,
+     -10.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "The harbour master, Dunn, had already decided whose fault it was.",
+     "pause": 0.3
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     2,
+     2
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Your lamp went out, Gus. I have three witnesses and a hole in a hull.",
+     "dlg": "DUNN"
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "amb": "harbour"
+  },
+  {
+   "id": "quay3",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     58,
+     58
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "Three days. Prove it wasn’t you, or the council takes the key.",
+     "dlg": "DUNN",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     24,
+     24
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Gus said nothing. He was not thinking about the council.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -33
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "He was thinking about the lamp. It had not failed. It had been switched off.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  }
+ ],
+ "next": {
+  "part": 3,
+  "title": "The lamp-room clock is twelve seconds slow",
+  "when": "TOMORROW"
+ },
+ "outro": "log",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

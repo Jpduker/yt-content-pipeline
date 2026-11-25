@@ -1,0 +1,687 @@
+{
+ "code": "S22",
+ "title": "Marlo saw two lights",
+ "label": "THE KEEPER'S ISLAND \u00b7 22",
+ "DUR": 38.818,
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.6
+     ],
+     "to": [
+      -3.2,
+      36.2
+     ],
+     "walk": [
+      0.3,
+      2.4
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 0.0,
+   "b": 12.689,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 9.369,
+     "sub": "Marlo runs the ferry. She is twenty-two, she has crossed this water four thousand times, and nobody on the council has ever asked her a thing.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       2.6,
+       3.09
+      ],
+      [
+       "runs",
+       3.09,
+       3.5
+      ],
+      [
+       "the",
+       3.5,
+       3.57
+      ],
+      [
+       "ferry.",
+       3.57,
+       4.13
+      ],
+      [
+       "She",
+       4.6,
+       4.78
+      ],
+      [
+       "is",
+       4.78,
+       4.91
+      ],
+      [
+       "twenty-two,",
+       4.91,
+       5.7
+      ],
+      [
+       "she",
+       5.95,
+       6.11
+      ],
+      [
+       "has",
+       6.11,
+       6.26
+      ],
+      [
+       "crossed",
+       6.26,
+       6.69
+      ],
+      [
+       "this",
+       6.69,
+       6.88
+      ],
+      [
+       "water",
+       6.88,
+       7.25
+      ],
+      [
+       "four",
+       7.25,
+       7.62
+      ],
+      [
+       "thousand",
+       7.62,
+       8.19
+      ],
+      [
+       "times,",
+       8.19,
+       8.78
+      ],
+      [
+       "and",
+       9.06,
+       9.23
+      ],
+      [
+       "nobody",
+       9.23,
+       9.75
+      ],
+      [
+       "on",
+       9.75,
+       9.91
+      ],
+      [
+       "the",
+       9.91,
+       9.98
+      ],
+      [
+       "council",
+       9.98,
+       10.53
+      ],
+      [
+       "has",
+       10.53,
+       10.75
+      ],
+      [
+       "ever",
+       10.75,
+       11.02
+      ],
+      [
+       "asked",
+       11.02,
+       11.37
+      ],
+      [
+       "her",
+       11.37,
+       11.48
+      ],
+      [
+       "a",
+       11.48,
+       11.51
+      ],
+      [
+       "thing.",
+       11.51,
+       11.97
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk1",
+   "parent": "talk",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -156,
+     -156
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "wave",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 12.689,
+   "b": 18.195,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 13.109,
+     "d": 4.926,
+     "sub": "That night I was out late. I saw the lamp go dark. Twelve seconds. Then I saw the other one.",
+     "dlg": "MARLO",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       13.109,
+       13.269
+      ],
+      [
+       "night",
+       13.269,
+       13.529
+      ],
+      [
+       "I",
+       13.529,
+       13.619
+      ],
+      [
+       "was",
+       13.619,
+       13.779
+      ],
+      [
+       "out",
+       13.779,
+       13.969
+      ],
+      [
+       "late.",
+       13.969,
+       14.399
+      ],
+      [
+       "I",
+       14.399,
+       14.489
+      ],
+      [
+       "saw",
+       14.489,
+       14.679
+      ],
+      [
+       "the",
+       14.679,
+       14.769
+      ],
+      [
+       "lamp",
+       14.769,
+       15.089
+      ],
+      [
+       "go",
+       15.089,
+       15.279
+      ],
+      [
+       "dark.",
+       15.279,
+       15.719
+      ],
+      [
+       "Twelve",
+       15.719,
+       16.069
+      ],
+      [
+       "seconds.",
+       16.069,
+       16.679
+      ],
+      [
+       "Then",
+       16.819,
+       17.009
+      ],
+      [
+       "I",
+       17.009,
+       17.119
+      ],
+      [
+       "saw",
+       17.119,
+       17.359
+      ],
+      [
+       "the",
+       17.359,
+       17.519
+      ],
+      [
+       "other",
+       17.519,
+       17.719
+      ],
+      [
+       "one.",
+       17.719,
+       18.039
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk2",
+   "parent": "talk",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -100,
+     -100
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "wave",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 18.195,
+   "b": 23.808,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 18.77,
+     "d": 4.318,
+     "sub": "Low, by the water. Steady. And that boat turned toward it like it had been told to.",
+     "dlg": "MARLO",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Low,",
+       18.77,
+       19.11
+      ],
+      [
+       "by",
+       19.11,
+       19.29
+      ],
+      [
+       "the",
+       19.29,
+       19.39
+      ],
+      [
+       "water.",
+       19.39,
+       19.74
+      ],
+      [
+       "Steady.",
+       19.74,
+       20.55
+      ],
+      [
+       "And",
+       20.55,
+       20.69
+      ],
+      [
+       "that",
+       20.69,
+       20.86
+      ],
+      [
+       "boat",
+       20.86,
+       21.11
+      ],
+      [
+       "turned",
+       21.11,
+       21.41
+      ],
+      [
+       "toward",
+       21.41,
+       21.73
+      ],
+      [
+       "it",
+       21.73,
+       21.83
+      ],
+      [
+       "like",
+       21.83,
+       22.04
+      ],
+      [
+       "it",
+       22.04,
+       22.1
+      ],
+      [
+       "had",
+       22.1,
+       22.21
+      ],
+      [
+       "been",
+       22.21,
+       22.38
+      ],
+      [
+       "told",
+       22.38,
+       22.69
+      ],
+      [
+       "to.",
+       22.69,
+       23.09
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -30,
+     28,
+     40
+    ],
+    "look": [
+     14,
+     6,
+     -24
+    ],
+    "look2": [
+     16,
+     8,
+     -30
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lead": 0.6,
+   "tail": 1.0,
+   "parent": "map",
+   "a": 23.808,
+   "b": 38.818,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 24.728,
+     "d": 5.79,
+     "sub": "Two lights. One high, one low. Gus closed his eyes and saw the whole thing at once.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Two",
+       24.728,
+       24.928
+      ],
+      [
+       "lights.",
+       24.928,
+       25.448
+      ],
+      [
+       "One",
+       25.798,
+       25.968
+      ],
+      [
+       "high,",
+       25.968,
+       26.408
+      ],
+      [
+       "one",
+       26.408,
+       26.708
+      ],
+      [
+       "low.",
+       26.708,
+       27.138
+      ],
+      [
+       "Gus",
+       27.628,
+       27.918
+      ],
+      [
+       "closed",
+       27.918,
+       28.358
+      ],
+      [
+       "his",
+       28.358,
+       28.558
+      ],
+      [
+       "eyes",
+       28.558,
+       28.968
+      ],
+      [
+       "and",
+       28.968,
+       29.078
+      ],
+      [
+       "saw",
+       29.078,
+       29.238
+      ],
+      [
+       "the",
+       29.238,
+       29.328
+      ],
+      [
+       "whole",
+       29.328,
+       29.588
+      ],
+      [
+       "thing",
+       29.588,
+       29.878
+      ],
+      [
+       "at",
+       29.878,
+       29.958
+      ],
+      [
+       "once.",
+       29.958,
+       30.518
+      ]
+     ]
+    }
+   ],
+   "camEnd": 7.01
+  }
+ ],
+ "hook": "The ferry pilot saw the wreck happen. Nobody asked her.",
+ "hookEnd": 2.3,
+ "ask": "Which light was lying? The high one, or the low one?",
+ "askAt": 30.818,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 34.018,
+ "outro": "mabel",
+ "next": {
+  "part": 23,
+  "title": "Leading lights",
+  "when": "TOMORROW"
+ }
+}

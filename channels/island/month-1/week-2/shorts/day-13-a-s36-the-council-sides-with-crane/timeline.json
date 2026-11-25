@@ -1,0 +1,801 @@
+{
+ "code": "S36",
+ "title": "The council sides with Crane",
+ "label": "THE KEEPER'S ISLAND \u00b7 36",
+ "DUR": 40.709,
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "crane",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -16.5,
+     -13.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "crane": {
+     "at": [
+      11.2,
+      13.8
+     ],
+     "pose": "offer",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.2,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "wren": {
+     "at": [
+      7.2,
+      13.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      5.6,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 0.0,
+   "b": 8.317,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.557,
+     "sub": "At dusk Crane addressed the council on the quay, with documents, stamps and a very good pen.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.73
+      ],
+      [
+       "dusk",
+       2.73,
+       3.12
+      ],
+      [
+       "Crane",
+       3.12,
+       3.46
+      ],
+      [
+       "addressed",
+       3.46,
+       3.82
+      ],
+      [
+       "the",
+       3.82,
+       3.9
+      ],
+      [
+       "council",
+       3.9,
+       4.38
+      ],
+      [
+       "on",
+       4.38,
+       4.51
+      ],
+      [
+       "the",
+       4.51,
+       4.58
+      ],
+      [
+       "quay,",
+       4.58,
+       5.06
+      ],
+      [
+       "with",
+       5.46,
+       5.59
+      ],
+      [
+       "documents,",
+       5.59,
+       6.38
+      ],
+      [
+       "stamps",
+       6.5,
+       7.03
+      ],
+      [
+       "and",
+       7.03,
+       7.15
+      ],
+      [
+       "a",
+       7.15,
+       7.19
+      ],
+      [
+       "very",
+       7.19,
+       7.51
+      ],
+      [
+       "good",
+       7.51,
+       7.76
+      ],
+      [
+       "pen.",
+       7.76,
+       8.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "crane",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -15,
+     -15
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "crane": {
+     "at": [
+      11.2,
+      13.8
+     ],
+     "pose": "offer",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.2,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "wren": {
+     "at": [
+      7.2,
+      13.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      5.6,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 8.317,
+   "b": 15.233,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.792,
+     "d": 5.721,
+     "sub": "Salvage rights, he said. A small fee. And the keeper should rest, after such a hard month.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Salvage",
+       8.792,
+       9.272
+      ],
+      [
+       "rights,",
+       9.272,
+       9.702
+      ],
+      [
+       "he",
+       9.702,
+       9.852
+      ],
+      [
+       "said.",
+       9.852,
+       10.282
+      ],
+      [
+       "A",
+       10.642,
+       10.702
+      ],
+      [
+       "small",
+       10.702,
+       11.072
+      ],
+      [
+       "fee.",
+       11.072,
+       11.622
+      ],
+      [
+       "And",
+       11.952,
+       12.072
+      ],
+      [
+       "the",
+       12.072,
+       12.132
+      ],
+      [
+       "keeper",
+       12.132,
+       12.492
+      ],
+      [
+       "should",
+       12.492,
+       12.672
+      ],
+      [
+       "rest,",
+       12.672,
+       13.142
+      ],
+      [
+       "after",
+       13.142,
+       13.412
+      ],
+      [
+       "such",
+       13.412,
+       13.652
+      ],
+      [
+       "a",
+       13.652,
+       13.702
+      ],
+      [
+       "hard",
+       13.702,
+       14.042
+      ],
+      [
+       "month.",
+       14.042,
+       14.512
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vote1",
+   "parent": "vote",
+   "hero0": "crane",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     28,
+     28
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "crane": {
+     "at": [
+      11.2,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.2,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "props": [
+    "barge"
+   ],
+   "a": 15.233,
+   "b": 20.754,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 16.053,
+     "d": 3.981,
+     "sub": "All in favour. Thank you. Keeper, the council thanks you for your service.",
+     "dlg": "CRANE",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "All",
+       16.053,
+       16.243
+      ],
+      [
+       "in",
+       16.243,
+       16.343
+      ],
+      [
+       "favour.",
+       16.343,
+       16.953
+      ],
+      [
+       "Thank",
+       16.953,
+       17.243
+      ],
+      [
+       "you.",
+       17.243,
+       17.463
+      ],
+      [
+       "Keeper,",
+       17.743,
+       18.153
+      ],
+      [
+       "the",
+       18.153,
+       18.243
+      ],
+      [
+       "council",
+       18.243,
+       18.653
+      ],
+      [
+       "thanks",
+       18.653,
+       19.013
+      ],
+      [
+       "you",
+       19.013,
+       19.113
+      ],
+      [
+       "for",
+       19.113,
+       19.223
+      ],
+      [
+       "your",
+       19.223,
+       19.343
+      ],
+      [
+       "service.",
+       19.343,
+       20.033
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cottage1",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 20.754,
+   "b": 28.692,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 21.424,
+     "d": 7.108,
+     "sub": "Gus walked home without a word. He set down two bowls by the door, as he had every night for eleven years.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       21.424,
+       21.734
+      ],
+      [
+       "walked",
+       21.734,
+       22.054
+      ],
+      [
+       "home",
+       22.054,
+       22.444
+      ],
+      [
+       "without",
+       22.444,
+       22.724
+      ],
+      [
+       "a",
+       22.724,
+       22.754
+      ],
+      [
+       "word.",
+       22.754,
+       23.324
+      ],
+      [
+       "He",
+       23.764,
+       23.854
+      ],
+      [
+       "set",
+       23.854,
+       24.144
+      ],
+      [
+       "down",
+       24.144,
+       24.464
+      ],
+      [
+       "two",
+       24.464,
+       24.744
+      ],
+      [
+       "bowls",
+       24.744,
+       25.224
+      ],
+      [
+       "by",
+       25.224,
+       25.444
+      ],
+      [
+       "the",
+       25.444,
+       25.554
+      ],
+      [
+       "door,",
+       25.554,
+       26.094
+      ],
+      [
+       "as",
+       26.304,
+       26.464
+      ],
+      [
+       "he",
+       26.464,
+       26.574
+      ],
+      [
+       "had",
+       26.574,
+       26.794
+      ],
+      [
+       "every",
+       26.794,
+       27.054
+      ],
+      [
+       "night",
+       27.054,
+       27.344
+      ],
+      [
+       "for",
+       27.344,
+       27.524
+      ],
+      [
+       "eleven",
+       27.524,
+       27.924
+      ],
+      [
+       "years.",
+       27.924,
+       28.534
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cottage2",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     2,
+     -1
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 28.692,
+   "b": 40.709,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 29.367,
+     "d": 3.042,
+     "sub": "Only one was eaten. Mabel had not come home.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Only",
+       29.367,
+       29.667
+      ],
+      [
+       "one",
+       29.667,
+       29.917
+      ],
+      [
+       "was",
+       29.917,
+       30.107
+      ],
+      [
+       "eaten.",
+       30.107,
+       30.517
+      ],
+      [
+       "Mabel",
+       30.897,
+       31.307
+      ],
+      [
+       "had",
+       31.307,
+       31.477
+      ],
+      [
+       "not",
+       31.477,
+       31.697
+      ],
+      [
+       "come",
+       31.697,
+       31.977
+      ],
+      [
+       "home.",
+       31.977,
+       32.407
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.017
+  }
+ ],
+ "hook": "Crane brought a paper to the council. The council loves paper.",
+ "hookEnd": 2.3,
+ "ask": "Mabel never wanders off. So where is she?",
+ "askAt": 32.709,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 35.909,
+ "outro": "lamp",
+ "next": {
+  "part": 37,
+  "title": "Mabel on the barge",
+  "when": "TOMORROW"
+ }
+}

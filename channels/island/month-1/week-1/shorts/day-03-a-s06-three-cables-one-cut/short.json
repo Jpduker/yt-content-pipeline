@@ -1,0 +1,335 @@
+{
+ "code": "S06",
+ "day": "2026-11-18",
+ "slot": 2,
+ "title": "Three cables, one cut",
+ "label": "THE KEEPER'S ISLAND · 6",
+ "hook": "Three cables. One cut. The cut one was dry.",
+ "ask": "Which way did the cutter leave? Stairs, or window?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   26.59,
+   119.8
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "tower1",
+   "parent": "tower",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "At dawn Gus went up with his lantern. Behind the lamp run three cables."
+    }
+   ],
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "cables"
+   ],
+   "lamp": "off"
+  },
+  {
+   "id": "tower2",
+   "parent": "tower",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     12
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Two were whole, and wet with sea-mist. The third was cut clean through. And it was dry.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "cables"
+   ],
+   "lamp": "off"
+  },
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     45,
+     45
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Dry means cut from inside, after the mist. And whoever did it left in a hurry.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -7,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "The window was open. The stairs were… painted. Dunn had painted them that very morning.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "prints1",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     102,
+     99
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Yellow paint. On the stairs, going down. Across the grass. Toward a door in the rock that Gus had never seen.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    21.8,
+    9.3,
+    -19.2
+   ]
+  }
+ ],
+ "next": {
+  "part": 7,
+  "title": "The door in the rock",
+  "when": "TOMORROW"
+ },
+ "outro": "lamp",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

@@ -1,0 +1,901 @@
+{
+ "code": "S10",
+ "title": "One of the footprints has no shadow",
+ "label": "THE KEEPER'S ISLAND \u00b7 10",
+ "DUR": 41.156,
+ "shots": [
+  {
+   "id": "tunnel1",
+   "parent": "tunnel",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     68.5,
+     71.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -102.8,
+      -97.6
+     ],
+     "to": [
+      -101.2,
+      -96.8
+     ],
+     "walk": [
+      0.4,
+      3.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -103.4,
+      -98.2
+     ],
+     "to": [
+      -102.0,
+      -97.4
+     ],
+     "walk": [
+      0.8,
+      3.2
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "a": 0.0,
+   "b": 8.04,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.28,
+     "sub": "Inside, the tunnel ran down toward the sound of the sea. The floor was wet sand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Inside,",
+       2.6,
+       3.2
+      ],
+      [
+       "the",
+       3.2,
+       3.29
+      ],
+      [
+       "tunnel",
+       3.29,
+       3.65
+      ],
+      [
+       "ran",
+       3.65,
+       3.97
+      ],
+      [
+       "down",
+       3.97,
+       4.34
+      ],
+      [
+       "toward",
+       4.34,
+       4.62
+      ],
+      [
+       "the",
+       4.62,
+       4.7
+      ],
+      [
+       "sound",
+       4.7,
+       5.04
+      ],
+      [
+       "of",
+       5.04,
+       5.12
+      ],
+      [
+       "the",
+       5.12,
+       5.2
+      ],
+      [
+       "sea.",
+       5.2,
+       5.68
+      ],
+      [
+       "The",
+       6.14,
+       6.22
+      ],
+      [
+       "floor",
+       6.22,
+       6.73
+      ],
+      [
+       "was",
+       6.73,
+       6.96
+      ],
+      [
+       "wet",
+       6.96,
+       7.24
+      ],
+      [
+       "sand.",
+       7.24,
+       7.88
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tunnel2",
+   "parent": "tunnel",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     18,
+     18
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -102.8,
+      -97.6
+     ],
+     "to": [
+      -101.2,
+      -96.8
+     ],
+     "walk": [
+      -7.755,
+      -5.155
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -103.4,
+      -98.2
+     ],
+     "to": [
+      -102.0,
+      -97.4
+     ],
+     "walk": [
+      -7.355,
+      -4.955
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "a": 8.04,
+   "b": 12.744,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.665,
+     "d": 3.599,
+     "sub": "And in the sand, two sets of footprints. Fins. And boots.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       8.665,
+       8.795
+      ],
+      [
+       "in",
+       8.795,
+       8.885
+      ],
+      [
+       "the",
+       8.885,
+       8.965
+      ],
+      [
+       "sand,",
+       8.965,
+       9.475
+      ],
+      [
+       "two",
+       9.475,
+       9.685
+      ],
+      [
+       "sets",
+       9.685,
+       9.955
+      ],
+      [
+       "of",
+       9.955,
+       10.035
+      ],
+      [
+       "footprints.",
+       10.035,
+       10.655
+      ],
+      [
+       "Fins.",
+       10.945,
+       11.545
+      ],
+      [
+       "And",
+       11.545,
+       11.695
+      ],
+      [
+       "boots.",
+       11.695,
+       12.265
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shadow1",
+   "parent": "shadow",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     50,
+     50
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "a": 12.744,
+   "b": 19.324,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 13.414,
+     "d": 5.75,
+     "sub": "Gus held the lantern low. The fin-prints threw little shadows on the wall, the way prints do.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       13.414,
+       13.724
+      ],
+      [
+       "held",
+       13.724,
+       13.974
+      ],
+      [
+       "the",
+       13.974,
+       14.034
+      ],
+      [
+       "lantern",
+       14.034,
+       14.524
+      ],
+      [
+       "low.",
+       14.524,
+       15.004
+      ],
+      [
+       "The",
+       15.464,
+       15.534
+      ],
+      [
+       "fin-prints",
+       15.534,
+       16.194
+      ],
+      [
+       "threw",
+       16.194,
+       16.444
+      ],
+      [
+       "little",
+       16.444,
+       16.644
+      ],
+      [
+       "shadows",
+       16.644,
+       17.274
+      ],
+      [
+       "on",
+       17.274,
+       17.374
+      ],
+      [
+       "the",
+       17.374,
+       17.434
+      ],
+      [
+       "wall,",
+       17.434,
+       18.114
+      ],
+      [
+       "the",
+       18.114,
+       18.194
+      ],
+      [
+       "way",
+       18.194,
+       18.404
+      ],
+      [
+       "prints",
+       18.404,
+       18.844
+      ],
+      [
+       "do.",
+       18.844,
+       19.164
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shadow2",
+   "parent": "shadow",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "a": 19.324,
+   "b": 22.324,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.199,
+     "d": 1.421,
+     "sub": "The boot-prints threw none.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       20.199,
+       20.289
+      ],
+      [
+       "boot-prints",
+       20.289,
+       20.899
+      ],
+      [
+       "threw",
+       20.899,
+       21.179
+      ],
+      [
+       "none.",
+       21.179,
+       21.619
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "out1",
+   "parent": "out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     110,
+     145
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw",
+    "orig": {
+     "az": [
+      110,
+      145
+     ],
+     "d": [
+      7.92,
+      7.52
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "up",
+     "face": "r",
+     "poses": [
+      [
+       3.2,
+       "look"
+      ]
+     ],
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102.2,
+      -97.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "off",
+   "events": [
+    {
+     "t": 3.2,
+     "kind": "whoosh"
+    }
+   ],
+   "a": 22.324,
+   "b": 25.578,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 23.044,
+     "d": 2.374,
+     "sub": "Mabel\u2019s fur stood up along her whole back.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel\u2019s",
+       23.044,
+       23.504
+      ],
+      [
+       "fur",
+       23.504,
+       23.834
+      ],
+      [
+       "stood",
+       23.834,
+       24.074
+      ],
+      [
+       "up",
+       24.074,
+       24.244
+      ],
+      [
+       "along",
+       24.244,
+       24.524
+      ],
+      [
+       "her",
+       24.524,
+       24.644
+      ],
+      [
+       "whole",
+       24.644,
+       24.934
+      ],
+      [
+       "back.",
+       24.934,
+       25.414
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "out2",
+   "parent": "out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     76,
+     73
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "up",
+     "face": "r",
+     "poses": [
+      [
+       -0.169,
+       "look"
+      ]
+     ],
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102.2,
+      -97.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "off",
+   "a": 25.578,
+   "b": 41.156,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 26.253,
+     "d": 6.203,
+     "sub": "And then Gus\u2019s lantern went out. Not the lamp. His lantern. In his hand. Without a breath of wind.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       26.253,
+       26.373
+      ],
+      [
+       "then",
+       26.373,
+       26.543
+      ],
+      [
+       "Gus\u2019s",
+       26.543,
+       26.993
+      ],
+      [
+       "lantern",
+       26.993,
+       27.443
+      ],
+      [
+       "went",
+       27.443,
+       27.643
+      ],
+      [
+       "out.",
+       27.643,
+       28.283
+      ],
+      [
+       "Not",
+       28.283,
+       28.533
+      ],
+      [
+       "the",
+       28.533,
+       28.623
+      ],
+      [
+       "lamp.",
+       28.623,
+       29.153
+      ],
+      [
+       "His",
+       29.473,
+       29.643
+      ],
+      [
+       "lantern.",
+       29.643,
+       30.243
+      ],
+      [
+       "In",
+       30.243,
+       30.343
+      ],
+      [
+       "his",
+       30.343,
+       30.483
+      ],
+      [
+       "hand.",
+       30.483,
+       31.053
+      ],
+      [
+       "Without",
+       31.053,
+       31.393
+      ],
+      [
+       "a",
+       31.393,
+       31.433
+      ],
+      [
+       "breath",
+       31.433,
+       31.783
+      ],
+      [
+       "of",
+       31.783,
+       31.923
+      ],
+      [
+       "wind.",
+       31.923,
+       32.453
+      ]
+     ]
+    }
+   ],
+   "camEnd": 7.178
+  }
+ ],
+ "hook": "Two sets of footprints in the wet sand. Only one of them cast a shadow.",
+ "hookEnd": 2.3,
+ "ask": "Not the lamp. His lantern. What puts out a flame without wind?",
+ "askAt": 32.756,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 36.356,
+ "outro": "mabel",
+ "next": {
+  "part": 11,
+  "title": "The lamp went dark at noon",
+  "when": "TOMORROW"
+ }
+}

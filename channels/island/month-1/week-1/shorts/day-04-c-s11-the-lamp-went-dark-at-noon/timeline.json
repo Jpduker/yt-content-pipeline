@@ -1,0 +1,784 @@
+{
+ "code": "S11",
+ "title": "The lamp went dark at noon",
+ "label": "THE KEEPER'S ISLAND \u00b7 11",
+ "DUR": 40.598,
+ "shots": [
+  {
+   "id": "village1",
+   "parent": "village",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -50.5,
+     -47.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      -15.5,
+      -12.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      11
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      -0.2,
+      11.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "wren": {
+     "at": [
+      -5.2,
+      10.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -4.1,
+      11.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on",
+   "a": 0.0,
+   "b": 7.67,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.91,
+     "sub": "Day three. The council met on the quay at noon, because Dunn liked an audience.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Day",
+       2.6,
+       2.76
+      ],
+      [
+       "three.",
+       2.76,
+       3.26
+      ],
+      [
+       "The",
+       3.66,
+       3.74
+      ],
+      [
+       "council",
+       3.74,
+       4.21
+      ],
+      [
+       "met",
+       4.21,
+       4.46
+      ],
+      [
+       "on",
+       4.46,
+       4.64
+      ],
+      [
+       "the",
+       4.64,
+       4.71
+      ],
+      [
+       "quay",
+       4.71,
+       5.01
+      ],
+      [
+       "at",
+       5.01,
+       5.11
+      ],
+      [
+       "noon,",
+       5.11,
+       5.62
+      ],
+      [
+       "because",
+       5.62,
+       6.0
+      ],
+      [
+       "Dunn",
+       6.0,
+       6.39
+      ],
+      [
+       "liked",
+       6.39,
+       6.69
+      ],
+      [
+       "an",
+       6.69,
+       6.76
+      ],
+      [
+       "audience.",
+       6.76,
+       7.51
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "village2",
+   "parent": "village",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -34,
+     -32
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      11
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      -0.2,
+      11.4
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "wren": {
+     "at": [
+      -5.2,
+      10.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -4.1,
+      11.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on",
+   "a": 7.67,
+   "b": 13.694,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.295,
+     "d": 5.079,
+     "sub": "Gus had no proof. He had a story about a door, and a cat who would not go near it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       8.295,
+       8.625
+      ],
+      [
+       "had",
+       8.625,
+       8.845
+      ],
+      [
+       "no",
+       8.845,
+       9.045
+      ],
+      [
+       "proof.",
+       9.045,
+       9.645
+      ],
+      [
+       "He",
+       10.025,
+       10.135
+      ],
+      [
+       "had",
+       10.135,
+       10.265
+      ],
+      [
+       "a",
+       10.265,
+       10.295
+      ],
+      [
+       "story",
+       10.295,
+       10.815
+      ],
+      [
+       "about",
+       10.815,
+       11.085
+      ],
+      [
+       "a",
+       11.085,
+       11.135
+      ],
+      [
+       "door,",
+       11.135,
+       11.735
+      ],
+      [
+       "and",
+       11.735,
+       11.865
+      ],
+      [
+       "a",
+       11.865,
+       11.905
+      ],
+      [
+       "cat",
+       11.905,
+       12.275
+      ],
+      [
+       "who",
+       12.275,
+       12.385
+      ],
+      [
+       "would",
+       12.385,
+       12.525
+      ],
+      [
+       "not",
+       12.525,
+       12.745
+      ],
+      [
+       "go",
+       12.745,
+       12.975
+      ],
+      [
+       "near",
+       12.975,
+       13.235
+      ],
+      [
+       "it.",
+       13.235,
+       13.375
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noon",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     30,
+     40
+    ],
+    "to": [
+     -30,
+     26,
+     26
+    ],
+    "look": [
+     14,
+     10,
+     -18
+    ],
+    "look2": [
+     18,
+     12,
+     -22
+    ],
+    "fov": 34,
+    "band": 0.5
+   },
+   "cast": {},
+   "lamp": {
+    "flicker": 3.0,
+    "len": 0.8
+   },
+   "lead": 0.8,
+   "tail": 1.2,
+   "parent": "noon",
+   "a": 13.694,
+   "b": 20.06,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.054,
+     "d": 4.046,
+     "sub": "Then, at twelve o\u2019clock exactly, in full sun\u2026 the lamp went out.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then,",
+       15.054,
+       15.294
+      ],
+      [
+       "at",
+       15.294,
+       15.384
+      ],
+      [
+       "twelve",
+       15.384,
+       15.704
+      ],
+      [
+       "o\u2019clock",
+       15.704,
+       16.064
+      ],
+      [
+       "exactly,",
+       16.064,
+       16.724
+      ],
+      [
+       "in",
+       16.944,
+       17.064
+      ],
+      [
+       "full",
+       17.064,
+       17.404
+      ],
+      [
+       "sun\u2026",
+       17.404,
+       17.864
+      ],
+      [
+       "the",
+       18.014,
+       18.094
+      ],
+      [
+       "lamp",
+       18.094,
+       18.494
+      ],
+      [
+       "went",
+       18.494,
+       18.664
+      ],
+      [
+       "out.",
+       18.664,
+       19.104
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rocks1",
+   "parent": "rocks",
+   "hero0": "stranger",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -31.5,
+     -28.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "lamp": "off",
+   "a": 20.06,
+   "b": 24.463,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.73,
+     "d": 3.573,
+     "sub": "Every head on the quay turned to the tower. Every head but one.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Every",
+       20.73,
+       20.99
+      ],
+      [
+       "head",
+       20.99,
+       21.22
+      ],
+      [
+       "on",
+       21.22,
+       21.36
+      ],
+      [
+       "the",
+       21.36,
+       21.43
+      ],
+      [
+       "quay",
+       21.43,
+       21.77
+      ],
+      [
+       "turned",
+       21.77,
+       22.12
+      ],
+      [
+       "to",
+       22.12,
+       22.2
+      ],
+      [
+       "the",
+       22.2,
+       22.28
+      ],
+      [
+       "tower.",
+       22.28,
+       22.82
+      ],
+      [
+       "Every",
+       23.19,
+       23.44
+      ],
+      [
+       "head",
+       23.44,
+       23.74
+      ],
+      [
+       "but",
+       23.74,
+       23.86
+      ],
+      [
+       "one.",
+       23.86,
+       24.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rocks2",
+   "parent": "rocks",
+   "hero0": "stranger",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -38,
+     -41
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "lamp": "off",
+   "a": 24.463,
+   "b": 40.598,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 25.138,
+     "d": 6.76,
+     "sub": "On the north rocks stood the yellow coat. Facing away from the lighthouse. Facing the quay. Facing Gus.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       25.138,
+       25.298
+      ],
+      [
+       "the",
+       25.298,
+       25.368
+      ],
+      [
+       "north",
+       25.368,
+       25.668
+      ],
+      [
+       "rocks",
+       25.668,
+       26.018
+      ],
+      [
+       "stood",
+       26.018,
+       26.248
+      ],
+      [
+       "the",
+       26.248,
+       26.318
+      ],
+      [
+       "yellow",
+       26.318,
+       26.728
+      ],
+      [
+       "coat.",
+       26.728,
+       27.488
+      ],
+      [
+       "Facing",
+       27.488,
+       27.918
+      ],
+      [
+       "away",
+       27.918,
+       28.198
+      ],
+      [
+       "from",
+       28.198,
+       28.398
+      ],
+      [
+       "the",
+       28.398,
+       28.458
+      ],
+      [
+       "lighthouse.",
+       28.458,
+       29.188
+      ],
+      [
+       "Facing",
+       29.438,
+       29.958
+      ],
+      [
+       "the",
+       29.958,
+       30.038
+      ],
+      [
+       "quay.",
+       30.038,
+       30.548
+      ],
+      [
+       "Facing",
+       30.848,
+       31.348
+      ],
+      [
+       "Gus.",
+       31.348,
+       31.898
+      ]
+     ]
+    }
+   ],
+   "camEnd": 7.735
+  }
+ ],
+ "hook": "The lamp went dark at noon. In broad daylight. With the whole village watching.",
+ "hookEnd": 2.3,
+ "ask": "He wasn\u2019t looking at the lighthouse. He was looking at Gus. Why?",
+ "askAt": 32.198,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 35.798,
+ "outro": "log",
+ "next": {
+  "part": 12,
+  "title": "Dunn\u2019s logbook",
+  "when": "TONIGHT"
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "code": "S35",
+ "day": "2026-12-03",
+ "slot": 1,
+ "title": "Dunn’s confession",
+ "hook": "Dunn hid the boat’s name for a reason. Today he told it.",
+ "ask": "Which ship is the fourth? Look at who is sailing this weekend.",
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Missing Persons - Jeremy Blake.mp3",
+  "hit": [
+   31.18,
+   63.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Missing Persons · Jeremy Blake · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "office1",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -11.5,
+     -8.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Gus put the contract on Dunn’s desk, next to the locket. Dunn looked at the signature and sat down."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "amb": "harbour"
+  },
+  {
+   "id": "confess1",
+   "parent": "confess",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     9,
+     9
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Crane came to me thirty years ago. Money, to look away when a wreck washed up. I was young. I took it.",
+     "dlg": "DUNN"
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "confess2",
+   "parent": "confess",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     65,
+     65
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "He wrote to me last week. Saturday, he said. Don’t stand in the way of Saturday.",
+     "dlg": "DUNN",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  },
+  {
+   "id": "board1",
+   "parent": "board",
+   "hero0": "marlo",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Saturday, one boat leaves the island. The winter ferry, full, carrying everyone’s Christmas home from the mainland.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "board2",
+   "parent": "board",
+   "hero0": "marlo",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -158,
+     -161
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Marlo’s ferry. Her name is the Lantern.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard"
+  }
+ ],
+ "thumb": "a harbour master in a red muffler with his head in his hands at a desk, a locket and an old contract in front of him",
+ "thumbText": "HE TOOK THE MONEY",
+ "label": "THE KEEPER'S ISLAND · 35",
+ "next": {
+  "part": 36,
+  "title": "The council sides with Crane",
+  "when": "TONIGHT"
+ },
+ "outro": "log",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

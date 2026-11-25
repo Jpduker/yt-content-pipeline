@@ -1,0 +1,387 @@
+{
+ "code": "S38",
+ "day": "2026-12-04",
+ "slot": 2,
+ "title": "The stolen key",
+ "hook": "Marlo would not cancel the ferry. And the key was gone.",
+ "ask": "Crane has both keys now. How do you stop a light you cannot reach?",
+ "askLen": 3.8,
+ "music": {
+  "mood": "dread",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   21.7,
+   92.0
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -156,
+     -156
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Forty families are waiting on that boat, Gus. If I don’t sail, Crane just waits for the next one.",
+     "dlg": "MARLO"
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -100,
+     -100
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "So we don’t stop the ferry. We stop him.",
+     "dlg": "MARLO",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  },
+  {
+   "id": "cottage1",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.6,
+      -14.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.2,
+      -14.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Gus came home to a broken window and a drawer pulled out onto the floor."
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "cottage2",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     47,
+     47
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.6,
+      -14.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.2,
+      -14.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "The coat was still on its hook. The locket was still in his pocket.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  },
+  {
+   "id": "drawer1",
+   "parent": "drawer",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -5,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.6,
+      -14.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Only one thing was missing.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "drawer2",
+   "parent": "drawer",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -25,
+     -28
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.6,
+      -14.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "The brass key to the lamp below.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "a broken cottage window at night, a drawer pulled out, an empty velvet slot where a brass key lay",
+ "thumbText": "THE KEY IS GONE",
+ "label": "THE KEEPER'S ISLAND · 38",
+ "next": {
+  "part": 39,
+  "title": "The plan",
+  "when": "TOMORROW"
+ },
+ "outro": "log",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

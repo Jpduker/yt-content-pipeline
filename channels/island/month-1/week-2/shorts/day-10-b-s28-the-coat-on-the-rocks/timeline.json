@@ -1,0 +1,814 @@
+{
+ "code": "S28",
+ "title": "The coat on the rocks",
+ "label": "THE KEEPER'S ISLAND \u00b7 28",
+ "DUR": 45.168,
+ "shots": [
+  {
+   "id": "ferry1",
+   "parent": "ferry",
+   "hero0": "marlo",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "wave",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      -3.2,
+      34.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.117,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.357,
+     "sub": "Thirty-one passengers walked off the ferry at dawn and never knew how close they had come.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Thirty-one",
+       2.6,
+       3.23
+      ],
+      [
+       "passengers",
+       3.23,
+       3.99
+      ],
+      [
+       "walked",
+       3.99,
+       4.37
+      ],
+      [
+       "off",
+       4.37,
+       4.56
+      ],
+      [
+       "the",
+       4.56,
+       4.66
+      ],
+      [
+       "ferry",
+       4.66,
+       5.07
+      ],
+      [
+       "at",
+       5.07,
+       5.19
+      ],
+      [
+       "dawn",
+       5.19,
+       5.7
+      ],
+      [
+       "and",
+       6.05,
+       6.19
+      ],
+      [
+       "never",
+       6.19,
+       6.43
+      ],
+      [
+       "knew",
+       6.43,
+       6.67
+      ],
+      [
+       "how",
+       6.67,
+       6.87
+      ],
+      [
+       "close",
+       6.87,
+       7.29
+      ],
+      [
+       "they",
+       7.29,
+       7.41
+      ],
+      [
+       "had",
+       7.41,
+       7.54
+      ],
+      [
+       "come.",
+       7.54,
+       7.96
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ferry2",
+   "parent": "ferry",
+   "hero0": "marlo",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -162,
+     -162
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "wave",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      -3.2,
+      34.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.117,
+   "b": 13.213,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.592,
+     "d": 3.901,
+     "sub": "Marlo knew. She waved at the lighthouse until her arm hurt.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       8.592,
+       9.072
+      ],
+      [
+       "knew.",
+       9.072,
+       9.502
+      ],
+      [
+       "She",
+       9.832,
+       10.022
+      ],
+      [
+       "waved",
+       10.022,
+       10.392
+      ],
+      [
+       "at",
+       10.392,
+       10.482
+      ],
+      [
+       "the",
+       10.482,
+       10.552
+      ],
+      [
+       "lighthouse",
+       10.552,
+       11.222
+      ],
+      [
+       "until",
+       11.222,
+       11.522
+      ],
+      [
+       "her",
+       11.522,
+       11.702
+      ],
+      [
+       "arm",
+       11.702,
+       12.022
+      ],
+      [
+       "hurt.",
+       12.022,
+       12.492
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coat1",
+   "parent": "coat",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -41.5,
+     -38.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -45.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      13.6,
+      -45.2
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck",
+    "coat"
+   ],
+   "a": 13.213,
+   "b": 21.061,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 13.833,
+     "d": 7.068,
+     "sub": "On the north rocks, Gus found the yellow coat, folded neatly, a stone on top so the wind would not take it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       13.833,
+       13.983
+      ],
+      [
+       "the",
+       13.983,
+       14.053
+      ],
+      [
+       "north",
+       14.053,
+       14.363
+      ],
+      [
+       "rocks,",
+       14.363,
+       14.893
+      ],
+      [
+       "Gus",
+       14.893,
+       15.303
+      ],
+      [
+       "found",
+       15.303,
+       15.643
+      ],
+      [
+       "the",
+       15.643,
+       15.733
+      ],
+      [
+       "yellow",
+       15.733,
+       16.103
+      ],
+      [
+       "coat,",
+       16.103,
+       16.563
+      ],
+      [
+       "folded",
+       16.833,
+       17.333
+      ],
+      [
+       "neatly,",
+       17.333,
+       17.883
+      ],
+      [
+       "a",
+       18.253,
+       18.313
+      ],
+      [
+       "stone",
+       18.313,
+       18.773
+      ],
+      [
+       "on",
+       18.773,
+       18.963
+      ],
+      [
+       "top",
+       18.963,
+       19.383
+      ],
+      [
+       "so",
+       19.383,
+       19.533
+      ],
+      [
+       "the",
+       19.533,
+       19.603
+      ],
+      [
+       "wind",
+       19.603,
+       20.003
+      ],
+      [
+       "would",
+       20.003,
+       20.123
+      ],
+      [
+       "not",
+       20.123,
+       20.383
+      ],
+      [
+       "take",
+       20.383,
+       20.733
+      ],
+      [
+       "it.",
+       20.733,
+       20.903
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coat2",
+   "parent": "coat",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -14,
+     21
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -45.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      13.6,
+      -45.2
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck",
+    "coat"
+   ],
+   "a": 21.061,
+   "b": 27.338,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 21.636,
+     "d": 4.982,
+     "sub": "Under the stone, the brass key. And a fourth mark, freshly burned into the rock.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Under",
+       21.636,
+       21.866
+      ],
+      [
+       "the",
+       21.866,
+       21.966
+      ],
+      [
+       "stone,",
+       21.966,
+       22.516
+      ],
+      [
+       "the",
+       22.516,
+       22.586
+      ],
+      [
+       "brass",
+       22.586,
+       22.976
+      ],
+      [
+       "key.",
+       22.976,
+       23.416
+      ],
+      [
+       "And",
+       23.846,
+       23.946
+      ],
+      [
+       "a",
+       23.946,
+       23.976
+      ],
+      [
+       "fourth",
+       23.976,
+       24.426
+      ],
+      [
+       "mark,",
+       24.426,
+       24.846
+      ],
+      [
+       "freshly",
+       24.846,
+       25.366
+      ],
+      [
+       "burned",
+       25.366,
+       25.796
+      ],
+      [
+       "into",
+       25.796,
+       25.966
+      ],
+      [
+       "the",
+       25.966,
+       26.066
+      ],
+      [
+       "rock.",
+       26.066,
+       26.616
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "time": "dawn",
+   "cam": {
+    "type": "map",
+    "from": [
+     -50,
+     44,
+     70
+    ],
+    "to": [
+     -60,
+     56,
+     84
+    ],
+    "look": [
+     10,
+     5,
+     -12
+    ],
+    "look2": [
+     8,
+     4,
+     -10
+    ],
+    "fov": 38,
+    "band": 0.45
+   },
+   "cast": {},
+   "lead": 0.8,
+   "tail": 1.2,
+   "parent": "end",
+   "a": 27.338,
+   "b": 45.168,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 28.198,
+     "d": 3.314,
+     "sub": "Four marks. Three ships. The sea was still owed one.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Four",
+       28.198,
+       28.468
+      ],
+      [
+       "marks.",
+       28.468,
+       28.938
+      ],
+      [
+       "Three",
+       28.938,
+       29.208
+      ],
+      [
+       "ships.",
+       29.208,
+       29.708
+      ],
+      [
+       "The",
+       29.708,
+       30.098
+      ],
+      [
+       "sea",
+       30.098,
+       30.338
+      ],
+      [
+       "was",
+       30.338,
+       30.478
+      ],
+      [
+       "still",
+       30.478,
+       30.828
+      ],
+      [
+       "owed",
+       30.828,
+       31.128
+      ],
+      [
+       "one.",
+       31.128,
+       31.508
+      ]
+     ]
+    },
+    {
+     "id": "n6",
+     "t": 32.462,
+     "d": 4.006,
+     "sub": "And Gus had just taken away the only person who knew how to pay it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       32.462,
+       32.612
+      ],
+      [
+       "Gus",
+       32.612,
+       33.002
+      ],
+      [
+       "had",
+       33.002,
+       33.162
+      ],
+      [
+       "just",
+       33.162,
+       33.442
+      ],
+      [
+       "taken",
+       33.442,
+       33.792
+      ],
+      [
+       "away",
+       33.792,
+       34.182
+      ],
+      [
+       "the",
+       34.182,
+       34.322
+      ],
+      [
+       "only",
+       34.322,
+       34.712
+      ],
+      [
+       "person",
+       34.712,
+       35.222
+      ],
+      [
+       "who",
+       35.472,
+       35.572
+      ],
+      [
+       "knew",
+       35.572,
+       35.792
+      ],
+      [
+       "how",
+       35.792,
+       36.002
+      ],
+      [
+       "to",
+       36.002,
+       36.062
+      ],
+      [
+       "pay",
+       36.062,
+       36.132
+      ],
+      [
+       "it.",
+       36.132,
+       36.472
+      ]
+     ]
+    }
+   ],
+   "camEnd": 9.43
+  }
+ ],
+ "hook": "The ferry made it home. By morning, the stranger was gone.",
+ "hookEnd": 2.3,
+ "ask": "Four marks, four ships. One is still owed. Who pays it?",
+ "askAt": 36.768,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 40.368,
+ "outro": "mabel",
+ "next": {
+  "part": 29,
+  "title": "A grey ship in the harbour",
+  "when": "TOMORROW"
+ }
+}

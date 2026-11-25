@@ -1,0 +1,875 @@
+{
+ "code": "S19",
+ "title": "Waiting in the dark harbour",
+ "label": "THE KEEPER'S ISLAND \u00b7 19",
+ "DUR": 43.963,
+ "shots": [
+  {
+   "id": "hide1",
+   "parent": "hide",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -21.5,
+     -18.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -99.6,
+      -100.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.25
+    },
+    "mabel": {
+     "at": [
+      -100.4,
+      -99.6
+     ],
+     "pose": "sit",
+     "face": "r",
+     "hero": 1
+    },
+    "rollo": {
+     "at": [
+      -98.6,
+      -100.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.153,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.393,
+     "sub": "Three o\u2019clock. Gus, Mabel, and Rollo, who had insisted, crouched behind the crates.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       2.6,
+       2.88
+      ],
+      [
+       "o\u2019clock.",
+       2.88,
+       3.51
+      ],
+      [
+       "Gus,",
+       3.86,
+       4.33
+      ],
+      [
+       "Mabel,",
+       4.33,
+       4.87
+      ],
+      [
+       "and",
+       4.87,
+       4.98
+      ],
+      [
+       "Rollo,",
+       4.98,
+       5.52
+      ],
+      [
+       "who",
+       5.52,
+       5.65
+      ],
+      [
+       "had",
+       5.65,
+       5.75
+      ],
+      [
+       "insisted,",
+       5.75,
+       6.53
+      ],
+      [
+       "crouched",
+       6.53,
+       6.96
+      ],
+      [
+       "behind",
+       6.96,
+       7.3
+      ],
+      [
+       "the",
+       7.3,
+       7.36
+      ],
+      [
+       "crates.",
+       7.36,
+       7.99
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hide2",
+   "parent": "hide",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     0,
+     35
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw",
+    "orig": {
+     "az": [
+      -70,
+      -35
+     ],
+     "d": [
+      7.92,
+      7.52
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -99.6,
+      -100.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.25
+    },
+    "mabel": {
+     "at": [
+      -100.4,
+      -99.6
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "rollo": {
+     "at": [
+      -98.6,
+      -100.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.153,
+   "b": 15.507,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.728,
+     "d": 6.059,
+     "sub": "The lantern was turned down to a bead. Nobody breathed loudly. Rollo had brought snacks.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       8.728,
+       8.798
+      ],
+      [
+       "lantern",
+       8.798,
+       9.378
+      ],
+      [
+       "was",
+       9.378,
+       9.528
+      ],
+      [
+       "turned",
+       9.528,
+       9.848
+      ],
+      [
+       "down",
+       9.848,
+       10.108
+      ],
+      [
+       "to",
+       10.108,
+       10.298
+      ],
+      [
+       "a",
+       10.298,
+       10.328
+      ],
+      [
+       "bead.",
+       10.328,
+       10.878
+      ],
+      [
+       "Nobody",
+       11.248,
+       11.678
+      ],
+      [
+       "breathed",
+       11.678,
+       12.128
+      ],
+      [
+       "loudly.",
+       12.128,
+       12.758
+      ],
+      [
+       "Rollo",
+       13.158,
+       13.578
+      ],
+      [
+       "had",
+       13.578,
+       13.738
+      ],
+      [
+       "brought",
+       13.738,
+       14.038
+      ],
+      [
+       "snacks.",
+       14.038,
+       14.788
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water1",
+   "parent": "water",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -94.0,
+      -85.8
+     ],
+     "to": [
+      -93.8,
+      -90.0
+     ],
+     "walk": [
+      2.0,
+      6.0
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 2.0,
+     "kind": "splash"
+    }
+   ],
+   "a": 15.507,
+   "b": 18.606,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 16.427,
+     "d": 2.019,
+     "sub": "Three eleven. The water moved.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       16.427,
+       16.757
+      ],
+      [
+       "eleven.",
+       16.757,
+       17.317
+      ],
+      [
+       "The",
+       17.317,
+       17.477
+      ],
+      [
+       "water",
+       17.477,
+       17.837
+      ],
+      [
+       "moved.",
+       17.837,
+       18.447
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water2",
+   "parent": "water",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     99,
+     99
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw",
+    "orig": {
+     "az": [
+      64,
+      64
+     ],
+     "d": [
+      7.92,
+      7.92
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -94.0,
+      -85.8
+     ],
+     "to": [
+      -93.8,
+      -90.0
+     ],
+     "walk": [
+      -1.014,
+      2.986
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 18.606,
+   "b": 27.947,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 18.981,
+     "d": 8.246,
+     "sub": "Something rose out of it. A hood. Shoulders. A yellow coat, streaming wet, walking up the shelf as if the sea were a staircase.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Something",
+       18.981,
+       19.431
+      ],
+      [
+       "rose",
+       19.431,
+       19.791
+      ],
+      [
+       "out",
+       19.791,
+       20.001
+      ],
+      [
+       "of",
+       20.001,
+       20.121
+      ],
+      [
+       "it.",
+       20.121,
+       20.271
+      ],
+      [
+       "A",
+       20.581,
+       20.651
+      ],
+      [
+       "hood.",
+       20.651,
+       21.331
+      ],
+      [
+       "Shoulders.",
+       21.331,
+       22.071
+      ],
+      [
+       "A",
+       22.471,
+       22.551
+      ],
+      [
+       "yellow",
+       22.551,
+       22.941
+      ],
+      [
+       "coat,",
+       22.941,
+       23.451
+      ],
+      [
+       "streaming",
+       23.451,
+       24.041
+      ],
+      [
+       "wet,",
+       24.041,
+       24.351
+      ],
+      [
+       "walking",
+       24.351,
+       24.841
+      ],
+      [
+       "up",
+       24.841,
+       24.961
+      ],
+      [
+       "the",
+       24.961,
+       25.051
+      ],
+      [
+       "shelf",
+       25.051,
+       25.501
+      ],
+      [
+       "as",
+       25.501,
+       25.651
+      ],
+      [
+       "if",
+       25.651,
+       25.761
+      ],
+      [
+       "the",
+       25.761,
+       25.881
+      ],
+      [
+       "sea",
+       25.881,
+       26.191
+      ],
+      [
+       "were",
+       26.191,
+       26.351
+      ],
+      [
+       "a",
+       26.351,
+       26.381
+      ],
+      [
+       "staircase.",
+       26.381,
+       27.231
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light1",
+   "parent": "light",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -31.5,
+     -28.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.8,
+      -95.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -99.6,
+      -100.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.25
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": 6.200000000000001,
+   "a": 27.947,
+   "b": 32.216,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 28.667,
+     "d": 3.389,
+     "sub": "Three twelve. Far above, the real lamp went dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       28.667,
+       28.947
+      ],
+      [
+       "twelve.",
+       28.947,
+       29.557
+      ],
+      [
+       "Far",
+       29.817,
+       30.147
+      ],
+      [
+       "above,",
+       30.147,
+       30.527
+      ],
+      [
+       "the",
+       30.527,
+       30.607
+      ],
+      [
+       "real",
+       30.607,
+       30.977
+      ],
+      [
+       "lamp",
+       30.977,
+       31.357
+      ],
+      [
+       "went",
+       31.357,
+       31.567
+      ],
+      [
+       "dark.",
+       31.567,
+       32.057
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light2",
+   "parent": "light",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -70,
+     -73
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.8,
+      -95.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -99.6,
+      -100.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.25
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "under": 1.815999999999999,
+   "events": [
+    {
+     "t": 1.816,
+     "kind": "match"
+    }
+   ],
+   "a": 32.216,
+   "b": 43.963,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 32.891,
+     "d": 2.772,
+     "sub": "And down here, the stranger lit the other one.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       32.891,
+       33.041
+      ],
+      [
+       "down",
+       33.041,
+       33.361
+      ],
+      [
+       "here,",
+       33.361,
+       33.721
+      ],
+      [
+       "the",
+       33.941,
+       34.031
+      ],
+      [
+       "stranger",
+       34.031,
+       34.661
+      ],
+      [
+       "lit",
+       34.661,
+       34.951
+      ],
+      [
+       "the",
+       34.951,
+       35.131
+      ],
+      [
+       "other",
+       35.131,
+       35.331
+      ],
+      [
+       "one.",
+       35.331,
+       35.661
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.747
+  }
+ ],
+ "hook": "This time, they would be waiting when the lamp went out.",
+ "hookEnd": 2.3,
+ "ask": "Someone just walked out of the sea. Would you stay hidden?",
+ "askAt": 35.963,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 39.163,
+ "outro": "mabel",
+ "next": {
+  "part": 20,
+  "title": "Rollo sneezes",
+  "when": "TONIGHT"
+ }
+}

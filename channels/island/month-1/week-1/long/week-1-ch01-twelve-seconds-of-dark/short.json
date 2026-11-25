@@ -1,0 +1,6412 @@
+{
+ "code": "CH01",
+ "title": "The Keeper’s Island · Chapter 1: Twelve Seconds of Dark",
+ "label": null,
+ "hook": null,
+ "ask": null,
+ "music": {
+  "mood": "mystery"
+ },
+ "shots": [
+  {
+   "id": "cold",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -30,
+     28,
+     40
+    ],
+    "look": [
+     16,
+     8,
+     -18
+    ],
+    "look2": [
+     19,
+     11,
+     -22
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "c1",
+     "text": "Twelve minutes past three.",
+     "pause": 0.6
+    }
+   ],
+   "lamp": {
+    "flicker": 3.2,
+    "len": 0.9
+   },
+   "events": [
+    {
+     "t": 6.0,
+     "kind": "horn"
+    }
+   ],
+   "lead": 1.6,
+   "tail": 3.0,
+   "mood": "dread",
+   "parent": "cold"
+  },
+  {
+   "id": "card",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -60,
+     56,
+     84
+    ],
+    "to": [
+     -58,
+     55,
+     82
+    ],
+    "look": [
+     8,
+     4,
+     -10
+    ]
+   },
+   "cast": {},
+   "lines": [],
+   "card": {
+    "label": "CHAPTER  I",
+    "title": "Twelve Seconds of Dark"
+   },
+   "lamp": "off",
+   "min": 4.6,
+   "lead": 0,
+   "tail": 0,
+   "mood": "mystery",
+   "parent": "card"
+  },
+  {
+   "id": "S01-map",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -58,
+     54,
+     82
+    ],
+    "to": [
+     -50,
+     48,
+     70
+    ],
+    "look": [
+     8,
+     4,
+     -10
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ]
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "s01_n1",
+     "text": "On the Keeper's Island, the lamp has turned every night for a hundred years.",
+     "asr": "On the Keeper's Island, the lamp has turned every night for a hundred years."
+    },
+    {
+     "id": "s01_n2",
+     "text": "Gus has kept it for thirty of them. He has never once missed a turn.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 1.0,
+   "tail": 1.0,
+   "mood": "mystery",
+   "lamp": "on",
+   "parent": "S01-map"
+  },
+  {
+   "id": "S01-door1",
+   "parent": "S01-door",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     36.5,
+     39.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s01_n3",
+     "text": "Tonight, at twelve minutes past three…",
+     "pause": 0.2
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "lamp": {
+    "flicker": 3.6000000000000028,
+    "len": 0.8,
+    "back": 16.400000000000002
+   }
+  },
+  {
+   "id": "S01-door2",
+   "parent": "S01-door",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     18,
+     18
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s01_n4",
+     "text": "it stopped.",
+     "pause": 1.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 4.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "lamp": {
+    "flicker": 0.476,
+    "len": 0.8,
+    "back": 13.275999999999998
+   },
+   "events": [
+    {
+     "t": 4.876,
+     "kind": "horn"
+    }
+   ]
+  },
+  {
+   "id": "S01-dark1",
+   "parent": "S01-dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     5
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s01_n5",
+     "text": "Twelve seconds of dark. Then the lamp came back by itself.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "lamp": {
+    "on_at": 1.0000000000000004
+   }
+  },
+  {
+   "id": "S01-dark2",
+   "parent": "S01-dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -32,
+     -32
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s01_n6",
+     "text": "Out at sea, a horn answered. Something had been sailing toward the light.",
+     "pause": 1.2
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "lamp": {
+    "on_at": -4.045
+   }
+  },
+  {
+   "id": "ritual1",
+   "parent": "ritual",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.4,
+    "d": 13.5,
+    "lead": 2.0,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      8.5,
+      -11.6
+     ],
+     "walk": [
+      0.4,
+      12.5
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3,
+      -10.7
+     ],
+     "to": [
+      7,
+      -11.2
+     ],
+     "walk": [
+      0.6,
+      12.7
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "a1",
+     "text": "Every morning for thirty years, Gus has walked the same path to the same tower."
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "day"
+  },
+  {
+   "id": "ritual2",
+   "parent": "ritual",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     22
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      8.5,
+      -11.6
+     ],
+     "walk": [
+      -5.256,
+      6.844
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3,
+      -10.7
+     ],
+     "to": [
+      7,
+      -11.2
+     ],
+     "walk": [
+      -5.056,
+      7.044
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "a2",
+     "text": "He winds the clock. He trims the wick. He writes one line in the log: lamp kept."
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "day"
+  },
+  {
+   "id": "ritual3",
+   "parent": "ritual",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -28
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      8.5,
+      -11.6
+     ],
+     "walk": [
+      -10.762,
+      1.338
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3,
+      -10.7
+     ],
+     "to": [
+      7,
+      -11.2
+     ],
+     "walk": [
+      -10.562,
+      1.538
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "a3",
+     "text": "The island has exactly one rule, older than anyone living on it.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "day"
+  },
+  {
+   "id": "ritual4",
+   "parent": "ritual",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -44,
+     -44
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      8.5,
+      -11.6
+     ],
+     "walk": [
+      -15.557,
+      -3.457
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3,
+      -10.7
+     ],
+     "to": [
+      7,
+      -11.2
+     ],
+     "walk": [
+      -15.357,
+      -3.257
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "a4",
+     "text": "The lamp never goes out. Not for weather. Not for war. Not for anyone.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "day"
+  },
+  {
+   "id": "S02-rocks1",
+   "parent": "S02-rocks",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      14.5,
+      -47
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s02_n1",
+     "text": "By morning the fog had lifted, and there was a boat on the north rocks."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "mood": "day"
+  },
+  {
+   "id": "S02-rocks2",
+   "parent": "S02-rocks",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -170,
+     -168
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      14.5,
+      -47
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s02_n2",
+     "text": "Nobody hurt. Nobody on board, either.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "mood": "day"
+  },
+  {
+   "id": "S02-quay1",
+   "parent": "S02-quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -13.5,
+     -10.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s02_n3",
+     "text": "The harbour master, Dunn, had already decided whose fault it was.",
+     "pause": 0.3
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "day"
+  },
+  {
+   "id": "S02-quay2",
+   "parent": "S02-quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     2,
+     2
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s02_d1",
+     "text": "Your lamp went out, Gus. I have three witnesses and a hole in a hull.",
+     "dlg": "DUNN"
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "day"
+  },
+  {
+   "id": "S02-quay3",
+   "parent": "S02-quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     58,
+     58
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s02_d2",
+     "text": "Three days. Prove it wasn’t you, or the council takes the key.",
+     "dlg": "DUNN",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "day"
+  },
+  {
+   "id": "S02-gus1",
+   "parent": "S02-gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     4,
+     39
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s02_n4",
+     "text": "Gus said nothing. He was not thinking about the council.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "day"
+  },
+  {
+   "id": "S02-gus2",
+   "parent": "S02-gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -40
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s02_n5",
+     "text": "He was thinking about the lamp. It had not failed. It had been switched off.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "day"
+  },
+  {
+   "id": "S03-tower1",
+   "parent": "S03-tower",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s03_n1",
+     "text": "Gus climbed to the lamp room at noon. The first thing he checked was the clock."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery"
+  },
+  {
+   "id": "S03-tower2",
+   "parent": "S03-tower",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     20,
+     22
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s03_n2",
+     "text": "Twelve seconds slow. Exactly twelve.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery"
+  },
+  {
+   "id": "S03-door1",
+   "parent": "S03-door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     60,
+     60
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      20.2,
+      -19.6
+     ],
+     "to": [
+      21.6,
+      -20.6
+     ],
+     "walk": [
+      0.5,
+      2.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s03_n3",
+     "text": "A clock does not lose twelve seconds on its own. Somebody had stopped the pendulum, and started it again.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery"
+  },
+  {
+   "id": "S03-door2",
+   "parent": "S03-door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     8,
+     10
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      20.2,
+      -19.6
+     ],
+     "to": [
+      21.6,
+      -20.6
+     ],
+     "walk": [
+      -7.051,
+      -5.351
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s03_n4",
+     "text": "On the stairs, still damp, were footprints. Webbed ones.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery"
+  },
+  {
+   "id": "S03-prints1",
+   "parent": "S03-prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     77,
+     112
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s03_n5",
+     "text": "Mabel, as usual, said nothing. Then she put her paw beside one.",
+     "pause": 0.7
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery"
+  },
+  {
+   "id": "S03-prints2",
+   "parent": "S03-prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     149,
+     149
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s03_n6",
+     "text": "Too big for a gull. Far too big. Those were a diver’s fins.",
+     "pause": 0.3
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery"
+  },
+  {
+   "id": "S03-prints3",
+   "parent": "S03-prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     65,
+     67
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s03_n7",
+     "text": "Someone had come up from the sea.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery"
+  },
+  {
+   "id": "S04-fly",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "az": [
+     -35,
+     -25
+    ],
+    "d": [
+     9,
+     8
+    ],
+    "h": [
+     2.4,
+     2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      -4,
+      -4
+     ],
+     "to": [
+      10,
+      -30
+     ],
+     "pose": "fly",
+     "y": 9,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s04_n1",
+     "text": "Pip the gull flies over the island every morning, mostly to be seen flying."
+    },
+    {
+     "id": "s04_n2",
+     "text": "He saw the wreck. He saw Gus on the stairs. And on the north rocks, he saw a coat.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.6,
+   "mood": "day",
+   "parent": "S04-fly"
+  },
+  {
+   "id": "S04-rocks",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "at": [
+     12,
+     1.1,
+     -46
+    ],
+    "az": [
+     15,
+     0
+    ],
+    "d": [
+     14,
+     12
+    ],
+    "h": [
+     6.5,
+     5.5
+    ],
+    "orig": {
+     "az": [
+      -20,
+      -35
+     ],
+     "d": [
+      14,
+      12
+     ],
+     "h": [
+      6.5,
+      5.5
+     ]
+    }
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      6,
+      -38
+     ],
+     "to": [
+      12,
+      -41
+     ],
+     "pose": "fly",
+     "y": 5,
+     "fly": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s04_n3",
+     "text": "A yellow coat, hood up, facing the lighthouse. Standing where no boat could land.",
+     "pause": 1.0
+    }
+   ],
+   "props": [
+    "wreck"
+   ],
+   "lead": 0.9,
+   "tail": 0.9,
+   "mood": "day",
+   "parent": "S04-rocks"
+  },
+  {
+   "id": "S04-empty1",
+   "parent": "S04-empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -36.5,
+     -33.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s04_n4",
+     "text": "Pip screamed it to the whole harbour. Gulls are not taken seriously.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.7,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "mood": "day"
+  },
+  {
+   "id": "S04-empty2",
+   "parent": "S04-empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -55,
+     -53
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s04_n5",
+     "text": "By the time Gus looked up… the rocks were empty.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "mood": "day"
+  },
+  {
+   "id": "S04-empty3",
+   "parent": "S04-empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     1,
+     3
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s04_n6",
+     "text": "But the coat had left something behind.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "mood": "day"
+  },
+  {
+   "id": "solve1",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -34
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Stop here for a second. You have seen three things."
+    },
+    {
+     "id": "q2",
+     "text": "A clock stopped by hand. Fins on the stairs. A coat on rocks where no boat can land."
+    },
+    {
+     "id": "q3",
+     "text": "Somebody came out of the sea, climbed the tower, and left by a way nobody watches.",
+     "pause": 0.4
+    }
+   ],
+   "props": [
+    "wreck"
+   ],
+   "solve": {
+    "q": "Which way does a diver leave an island unseen?",
+    "secs": 5
+   },
+   "lead": 0.6,
+   "tail": 6.2,
+   "mood": "mystery",
+   "parent": "solve1"
+  },
+  {
+   "id": "S05-cottage1",
+   "parent": "S05-cottage",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      23.5,
+      26.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s05_n1",
+     "text": "That evening Gus set a watch on the lamp. Mabel came because the cottage was cold."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk"
+  },
+  {
+   "id": "S05-cottage2",
+   "parent": "S05-cottage",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     13,
+     13
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw",
+    "orig": {
+     "az": [
+      13,
+      13
+     ],
+     "d": [
+      7.92,
+      7.92
+     ],
+     "h": [
+      2.38,
+      2.38
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s05_n2",
+     "text": "Rollo the mouse came for the sandwiches, and said so.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk"
+  },
+  {
+   "id": "S05-night1",
+   "parent": "S05-night",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     13.5,
+     16.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      13.5,
+      16.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s05_n3",
+     "text": "Midnight. One. Two. Mabel slept. Rollo finished the sandwiches.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk"
+  },
+  {
+   "id": "S05-night2",
+   "parent": "S05-night",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -5,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s05_n4",
+     "text": "Three eleven. Gus raised his lantern so the lamp would know he was there.",
+     "pause": 1.2
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk"
+  },
+  {
+   "id": "S05-out1",
+   "parent": "S05-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.2,
+    "d": 13,
+    "lead": 1.5,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s05_n5",
+     "text": "Three twelve. Dark.",
+     "pause": 1.3
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "mood": "dusk",
+   "lamp": {
+    "out": 0.9999999999999785
+   }
+  },
+  {
+   "id": "S05-out2",
+   "parent": "S05-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     26,
+     61
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s05_n6",
+     "text": "And far along the cliff path, something was moving. A small light. Swinging, like a lantern.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "mood": "dusk",
+   "lamp": {
+    "out": -1.4190000000000227
+   }
+  },
+  {
+   "id": "S05-out3",
+   "parent": "S05-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -20
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s05_n7",
+     "text": "Gus looked down at his own. Still lit. Still in his hand.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "mood": "dusk",
+   "lamp": {
+    "out": -7.688000000000017
+   }
+  },
+  {
+   "id": "S06-tower1",
+   "parent": "S06-tower",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s06_n1",
+     "text": "At dawn Gus went up with his lantern. Behind the lamp run three cables."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "cables"
+   ],
+   "mood": "tense",
+   "lamp": "off"
+  },
+  {
+   "id": "S06-tower2",
+   "parent": "S06-tower",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     12
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s06_n2",
+     "text": "Two were whole, and wet with sea-mist. The third was cut clean through. And it was dry.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "cables"
+   ],
+   "mood": "tense",
+   "lamp": "off"
+  },
+  {
+   "id": "S06-door1",
+   "parent": "S06-door",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     45,
+     45
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s06_n3",
+     "text": "Dry means cut from inside, after the mist. And whoever did it left in a hurry.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "tense"
+  },
+  {
+   "id": "S06-door2",
+   "parent": "S06-door",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -7,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s06_n4",
+     "text": "The window was open. The stairs were… painted. Dunn had painted them that very morning.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "tense"
+  },
+  {
+   "id": "S06-prints1",
+   "parent": "S06-prints",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     114,
+     116
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s06_n5",
+     "text": "Yellow paint. On the stairs, going down. Across the grass. Toward a door in the rock that Gus had never seen.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    21.8,
+    9.3,
+    -19.2
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "paint1",
+   "parent": "paint",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -21.5,
+     -18.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      13.4,
+      -11.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      12.2,
+      -11.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "b1",
+     "text": "Paint does not lie. Whoever cut the cable walked through it, and kept walking."
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "paint2",
+   "parent": "paint",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -38,
+     -3
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      13.4,
+      -11.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      12.2,
+      -11.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "b2",
+     "text": "Not toward the harbour. Not toward the village. Toward the rock itself.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "S07-walk1",
+   "parent": "S07-walk",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.6,
+    "d": 14,
+    "lead": 2.4,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      0.4,
+      7.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.5,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      0.6,
+      7.7
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s07_n1",
+     "text": "The paint led along the cliff path, under the headland, to a door set into the rock."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery"
+  },
+  {
+   "id": "S07-walk2",
+   "parent": "S07-walk",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -18
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      -5.713,
+      1.387
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.5,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      -5.513,
+      1.587
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s07_n2",
+     "text": "Thirty years. Gus had walked past it every single day.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery"
+  },
+  {
+   "id": "S07-hatch1",
+   "parent": "S07-hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -29.5,
+     -26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s07_n3",
+     "text": "No handle. No keyhole. Four brass marks, worn smooth, in a square.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "events": [
+    {
+     "t": 1.2,
+     "kind": "lock"
+    }
+   ]
+  },
+  {
+   "id": "S07-hatch2",
+   "parent": "S07-hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -6,
+     -6
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s07_n4",
+     "text": "Mabel sniffed the gap under it. Then she sat down very fast, which she only does for two things.",
+     "pause": 0.3
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "mystery"
+  },
+  {
+   "id": "S07-hatch3",
+   "parent": "S07-hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -48,
+     -46
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s07_n5",
+     "text": "Fish. And fear.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery"
+  },
+  {
+   "id": "S07-close1",
+   "parent": "S07-close",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -10,
+     -8
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s07_n6",
+     "text": "Gus had seen those four marks once before. In a story. One his grandmother used to tell to make children behave.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.5,
+   "tail": 1.0,
+   "min": 3.0,
+   "mood": "mystery"
+  },
+  {
+   "id": "S08-post1",
+   "parent": "S08-post",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.41,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.06,
+     13.78
+    ],
+    "h": [
+     6.47,
+     6.34
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s08_n1",
+     "text": "Old Wren keeps the post office, the island’s letters, and every story nobody wants told."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk"
+  },
+  {
+   "id": "S08-post2",
+   "parent": "S08-post",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     0,
+     2
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s08_n2",
+     "text": "Gus drew the four marks in the dust. She did not look at them for long.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk"
+  },
+  {
+   "id": "S08-tale1",
+   "parent": "S08-tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     32,
+     32
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s08_d1",
+     "text": "The man who sold his shadow. He paid with four marks, one for each year the sea let him live.",
+     "dlg": "WREN"
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk"
+  },
+  {
+   "id": "S08-tale2",
+   "parent": "S08-tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     88,
+     88
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s08_d2",
+     "text": "Three he carved on his door. The fourth was never drawn, Gus. It was burned.",
+     "dlg": "WREN",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk"
+  },
+  {
+   "id": "S08-dark1",
+   "parent": "S08-dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -71.5,
+     -68.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s08_n3",
+     "text": "Then she closed the shutters, which she never does before the lamp comes on.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "lamp": "off"
+  },
+  {
+   "id": "S08-dark2",
+   "parent": "S08-dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -90,
+     -90
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s08_n4",
+     "text": "That night, for the first time in a hundred years, the lamp did not come on at all.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "lamp": "off"
+  },
+  {
+   "id": "count1",
+   "parent": "count",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "k1",
+     "text": "That night the island had no light at all, and Gus could not sleep. So he counted."
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dread",
+   "lamp": "off"
+  },
+  {
+   "id": "count2",
+   "parent": "count",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -2,
+     -2
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "k2",
+     "text": "One. A clock, stopped by hand. Two. A cable, cut from inside. Three. A door, older than the tower."
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "dread",
+   "lamp": "off"
+  },
+  {
+   "id": "count3",
+   "parent": "count",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     36,
+     71
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "k3",
+     "text": "Four. A stranger who never casts a shadow.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "dread",
+   "lamp": "off"
+  },
+  {
+   "id": "count4",
+   "parent": "count",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "k4",
+     "text": "And five. Every clue led to the same place. Under his own feet.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dread",
+   "lamp": "off"
+  },
+  {
+   "id": "S09-hatch1",
+   "parent": "S09-hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -27.5,
+     -24.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s09_n1",
+     "text": "Door, door, door, burned. Gus pressed the marks in the order of the tale."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "tense",
+   "events": [
+    {
+     "t": 3.2,
+     "kind": "lock"
+    }
+   ]
+  },
+  {
+   "id": "S09-hatch2",
+   "parent": "S09-hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -46,
+     -46
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s09_n2",
+     "text": "Nothing. He pressed them backwards. Nothing.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "tense",
+   "events": [
+    {
+     "t": 0.413,
+     "kind": "lock"
+    }
+   ]
+  },
+  {
+   "id": "S09-third1",
+   "parent": "S09-third",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -8,
+     -8
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s09_n3",
+     "text": "Then Mabel pressed the fourth one. The burned one. Alone.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 2.2,
+   "min": 3.0,
+   "mood": "tense",
+   "events": [
+    {
+     "t": 3.4,
+     "kind": "lock"
+    },
+    {
+     "t": 3.9,
+     "kind": "thump"
+    },
+    {
+     "t": 4.4,
+     "kind": "creak"
+    }
+   ]
+  },
+  {
+   "id": "S09-open1",
+   "parent": "S09-open",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -48,
+     -13
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "up",
+     "face": "l",
+     "lit": 0.7,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s09_n4",
+     "text": "The door swung in. Cold air came out, smelling of salt and old rope.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "tense"
+  },
+  {
+   "id": "S09-open2",
+   "parent": "S09-open",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -50,
+     -50
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "up",
+     "face": "l",
+     "lit": 0.7,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s09_n5",
+     "text": "Gus lifted his lantern. The flame leaned toward the dark, as if something in there were breathing it in.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "tense"
+  },
+  {
+   "id": "S10-tunnel1",
+   "parent": "S10-tunnel",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     68.5,
+     71.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -102.8,
+      -97.6
+     ],
+     "to": [
+      -101.2,
+      -96.8
+     ],
+     "walk": [
+      0.4,
+      3.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -103.4,
+      -98.2
+     ],
+     "to": [
+      -102.0,
+      -97.4
+     ],
+     "walk": [
+      0.8,
+      3.2
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s10_n1",
+     "text": "Inside, the tunnel ran down toward the sound of the sea. The floor was wet sand."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "mood": "dread"
+  },
+  {
+   "id": "S10-tunnel2",
+   "parent": "S10-tunnel",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     18,
+     18
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -102.8,
+      -97.6
+     ],
+     "to": [
+      -101.2,
+      -96.8
+     ],
+     "walk": [
+      -5.855,
+      -3.255
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -103.4,
+      -98.2
+     ],
+     "to": [
+      -102.0,
+      -97.4
+     ],
+     "walk": [
+      -5.455,
+      -3.055
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s10_n2",
+     "text": "And in the sand, two sets of footprints. Fins. And boots.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "mood": "dread"
+  },
+  {
+   "id": "S10-shadow1",
+   "parent": "S10-shadow",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     84,
+     84
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s10_n3",
+     "text": "Gus held the lantern low. The fin-prints threw little shadows on the wall, the way prints do.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "mood": "dread"
+  },
+  {
+   "id": "S10-shadow2",
+   "parent": "S10-shadow",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     42,
+     42
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s10_n4",
+     "text": "The boot-prints threw none.",
+     "pause": 1.4
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "mood": "dread"
+  },
+  {
+   "id": "S10-out1",
+   "parent": "S10-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     22,
+     24
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "push",
+    "size": "mw",
+    "orig": {
+     "az": [
+      22,
+      24
+     ],
+     "d": [
+      7.92,
+      6.49
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "up",
+     "face": "r",
+     "poses": [
+      [
+       3.2,
+       "look"
+      ]
+     ],
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102.2,
+      -97.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s10_n5",
+     "text": "Mabel’s fur stood up along her whole back.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dread",
+   "lamp": "off",
+   "events": [
+    {
+     "t": 3.2,
+     "kind": "whoosh"
+    }
+   ]
+  },
+  {
+   "id": "S10-out2",
+   "parent": "S10-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     64,
+     64
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "up",
+     "face": "r",
+     "poses": [
+      [
+       -0.169,
+       "look"
+      ]
+     ],
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102.2,
+      -97.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s10_n6",
+     "text": "And then Gus’s lantern went out. Not the lamp. His lantern. In his hand. Without a breath of wind.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dread",
+   "lamp": "off"
+  },
+  {
+   "id": "solve21",
+   "parent": "solve2",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     40,
+     40
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.6,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "r1",
+     "text": "Before you go on. A flame needs three things. Fuel. Heat. Air."
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "solve": {
+    "q": "What in a sea-cave can steal the air from a flame?",
+    "secs": 5
+   },
+   "mood": "dread",
+   "lamp": "off"
+  },
+  {
+   "id": "solve22",
+   "parent": "solve2",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     110,
+     145
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.6,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "r2",
+     "text": "Gus’s lantern had oil, and it was hot. So in that tunnel, something took the third.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 6.2,
+   "min": 3.0,
+   "cut": "hard",
+   "solve": {
+    "q": "What in a sea-cave can steal the air from a flame?",
+    "secs": 5
+   },
+   "mood": "dread",
+   "lamp": "off"
+  },
+  {
+   "id": "S11-village1",
+   "parent": "S11-village",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -15.5,
+     -12.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      11
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      -0.2,
+      11.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "wren": {
+     "at": [
+      -5.2,
+      10.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -4.1,
+      11.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s11_n1",
+     "text": "Day three. The council met on the quay at noon, because Dunn liked an audience."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "tense",
+   "lamp": "on"
+  },
+  {
+   "id": "S11-village2",
+   "parent": "S11-village",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -34,
+     -32
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      11
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      -0.2,
+      11.4
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "wren": {
+     "at": [
+      -5.2,
+      10.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -4.1,
+      11.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s11_n2",
+     "text": "Gus had no proof. He had a story about a door, and a cat who would not go near it.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "tense",
+   "lamp": "on"
+  },
+  {
+   "id": "S11-noon",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     30,
+     40
+    ],
+    "to": [
+     -30,
+     26,
+     26
+    ],
+    "look": [
+     14,
+     10,
+     -18
+    ],
+    "look2": [
+     18,
+     12,
+     -22
+    ],
+    "fov": 34,
+    "band": 0.5
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "s11_n3",
+     "text": "Then, at twelve o’clock exactly, in full sun… the lamp went out.",
+     "pause": 1.6
+    }
+   ],
+   "lamp": {
+    "flicker": 3.0,
+    "len": 0.8
+   },
+   "lead": 0.8,
+   "tail": 1.2,
+   "mood": "tense",
+   "parent": "S11-noon"
+  },
+  {
+   "id": "S11-rocks1",
+   "parent": "S11-rocks",
+   "hero0": "stranger",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -31.5,
+     -28.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s11_n4",
+     "text": "Every head on the quay turned to the tower. Every head but one.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "mood": "tense",
+   "lamp": "off"
+  },
+  {
+   "id": "S11-rocks2",
+   "parent": "S11-rocks",
+   "hero0": "stranger",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -50,
+     -48
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s11_n5",
+     "text": "On the north rocks stood the yellow coat. Facing away from the lighthouse. Facing the quay. Facing Gus.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "mood": "tense",
+   "lamp": "off"
+  },
+  {
+   "id": "S12-office1",
+   "parent": "S12-office",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s12_n1",
+     "text": "A lamp that fails in daylight is nobody’s carelessness. Even Dunn could see that."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery"
+  },
+  {
+   "id": "S12-office2",
+   "parent": "S12-office",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s12_n2",
+     "text": "So he did something he had never done. He opened the old logbook for Gus.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery"
+  },
+  {
+   "id": "S12-log1",
+   "parent": "S12-log",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     58,
+     58
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s12_d1",
+     "text": "Sixty years of nights, Gus. The lamp failed once before. One night. Twelve seconds.",
+     "dlg": "DUNN"
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery"
+  },
+  {
+   "id": "S12-log2",
+   "parent": "S12-log",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     26,
+     26
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s12_d2",
+     "text": "Look at the date.",
+     "dlg": "DUNN",
+     "pause": 1.2
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery"
+  },
+  {
+   "id": "S12-gus1",
+   "parent": "S12-gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -31.5,
+     -28.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s12_n3",
+     "text": "Gus knew the date before he read it. Everyone on the island knew it.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery"
+  },
+  {
+   "id": "S12-gus2",
+   "parent": "S12-gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -50,
+     -50
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s12_n4",
+     "text": "It was the night he was born.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery"
+  },
+  {
+   "id": "S13-map",
+   "time": "storm",
+   "cam": {
+    "type": "map",
+    "from": [
+     -56,
+     52,
+     80
+    ],
+    "to": [
+     -48,
+     46,
+     66
+    ],
+    "look": [
+     8,
+     4,
+     -10
+    ],
+    "look2": [
+     10,
+     5,
+     -12
+    ]
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "s13_n1",
+     "text": "That night a storm came in from the north, and with it, the horn."
+    },
+    {
+     "id": "s13_n2",
+     "text": "Long. Low. Close. The whole village went to the windows to see the ship.",
+     "pause": 0.6
+    }
+   ],
+   "events": [
+    {
+     "t": 1.0,
+     "kind": "horn"
+    },
+    {
+     "t": 4.2,
+     "kind": "flash"
+    },
+    {
+     "t": 9.0,
+     "kind": "horn"
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.6,
+   "mood": "dread",
+   "parent": "S13-map"
+  },
+  {
+   "id": "S13-jetty1",
+   "parent": "S13-jetty",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     198.5,
+     201.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      36
+     ],
+     "to": [
+      -3,
+      40.5
+     ],
+     "walk": [
+      0.3,
+      3.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      35
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "s13_n3",
+     "text": "There was no ship. The sea was empty to the horizon, and the horn kept coming.",
+     "pause": 0.7
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.6,
+   "min": 3.0,
+   "weather": "rain",
+   "mood": "dread",
+   "events": [
+    {
+     "t": 2.0,
+     "kind": "flash"
+    },
+    {
+     "t": 5.5,
+     "kind": "horn"
+    }
+   ]
+  },
+  {
+   "id": "S13-down1",
+   "parent": "S13-down",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     150,
+     150
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      40.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s13_n4",
+     "text": "Gus knelt on the jetty and put his ear to the planks.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "weather": "rain",
+   "mood": "dread",
+   "events": [
+    {
+     "t": 2.6,
+     "kind": "horn"
+    }
+   ]
+  },
+  {
+   "id": "S13-down2",
+   "parent": "S13-down",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     206,
+     206
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      40.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s13_n5",
+     "text": "It was not coming from the sea. It was coming from under the island.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "weather": "rain",
+   "mood": "dread",
+   "events": [
+    {
+     "t": 1.699,
+     "kind": "flash"
+    }
+   ]
+  },
+  {
+   "id": "S14-quay1",
+   "parent": "S14-quay",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -13.5,
+     -10.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      11,
+      11.5
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s14_n1",
+     "text": "At dawn on the fourth day, Gus walked down to the quay and put the lamp key in Dunn’s hand."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk"
+  },
+  {
+   "id": "S14-quay2",
+   "parent": "S14-quay",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     5
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      11,
+      11.5
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "s14_n2",
+     "text": "Dunn did not take it. He had read the logbook too.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk"
+  },
+  {
+   "id": "S14-talk1",
+   "parent": "S14-talk",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     40,
+     40
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "s14_d1",
+     "text": "Keep it. Whatever is under this island wants the keeper, not the key.",
+     "dlg": "DUNN",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.6,
+   "min": 3.0,
+   "mood": "dusk"
+  },
+  {
+   "id": "S14-end",
+   "time": "dawn",
+   "cam": {
+    "type": "map",
+    "from": [
+     -50,
+     44,
+     70
+    ],
+    "to": [
+     -60,
+     56,
+     84
+    ],
+    "look": [
+     10,
+     5,
+     -12
+    ],
+    "look2": [
+     8,
+     4,
+     -10
+    ],
+    "fov": 38,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "s14_n3",
+     "text": "So Gus went home, fed the cat, trimmed his lantern, and waited for dark.",
+     "pause": 0.6
+    },
+    {
+     "id": "s14_n4",
+     "text": "Because tonight he was going down the tunnel. All the way.",
+     "pause": 1.0
+    }
+   ],
+   "lamp": "off",
+   "lead": 0.8,
+   "tail": 1.2,
+   "mood": "dusk",
+   "parent": "S14-end"
+  },
+  {
+   "id": "tease1",
+   "parent": "tease",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -27.5,
+     -24.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "to": [
+      13.4,
+      -13.6
+     ],
+     "walk": [
+      1.0,
+      3.6
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "to": [
+      12.3,
+      -13.0
+     ],
+     "walk": [
+      1.4,
+      3.8
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "t1",
+     "text": "At twelve minutes past three, the keeper of the lamp walked into the dark on purpose."
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "lamp": "off"
+  },
+  {
+   "id": "tease2",
+   "parent": "tease",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -34,
+     -37
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "to": [
+      13.4,
+      -13.6
+     ],
+     "walk": [
+      -4.634,
+      -2.034
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "to": [
+      12.3,
+      -13.0
+     ],
+     "walk": [
+      -4.234,
+      -1.834
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "t2",
+     "text": "Behind him, for the first time in a hundred years, nobody kept the light.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "lamp": "off"
+  },
+  {
+   "id": "title",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -50,
+     44,
+     70
+    ],
+    "to": [
+     -60,
+     56,
+     84
+    ],
+    "look": [
+     10,
+     5,
+     -12
+    ],
+    "look2": [
+     8,
+     4,
+     -10
+    ],
+    "fov": 38
+   },
+   "cast": {},
+   "lines": [],
+   "title": {
+    "title": "THE KEEPER’S ISLAND",
+    "tag": "Chapter II · The Tunnel — next week",
+    "credit": "Original story, characters and music · Voices: Kokoro TTS"
+   },
+   "lamp": "off",
+   "min": 8.0,
+   "lead": 0,
+   "tail": 0,
+   "mood": "dusk",
+   "parent": "title"
+  }
+ ],
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

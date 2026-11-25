@@ -1,0 +1,683 @@
+{
+ "code": "S13",
+ "title": "The horn comes from under the island",
+ "label": "THE KEEPER'S ISLAND \u00b7 13",
+ "DUR": 35.018,
+ "shots": [
+  {
+   "id": "map",
+   "time": "storm",
+   "cam": {
+    "type": "map",
+    "from": [
+     -56,
+     52,
+     80
+    ],
+    "to": [
+     -48,
+     46,
+     66
+    ],
+    "look": [
+     8,
+     4,
+     -10
+    ],
+    "look2": [
+     10,
+     5,
+     -12
+    ]
+   },
+   "cast": {},
+   "events": [
+    {
+     "t": 1.0,
+     "kind": "horn"
+    },
+    {
+     "t": 4.2,
+     "kind": "flash"
+    },
+    {
+     "t": 9.0,
+     "kind": "horn"
+    }
+   ],
+   "lead": 1.2,
+   "tail": 0.6,
+   "parent": "map",
+   "a": 0.0,
+   "b": 11.752,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 3.673,
+     "sub": "That night a storm came in from the north, and with it, the horn.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       2.6,
+       2.77
+      ],
+      [
+       "night",
+       2.77,
+       3.03
+      ],
+      [
+       "a",
+       3.03,
+       3.09
+      ],
+      [
+       "storm",
+       3.09,
+       3.61
+      ],
+      [
+       "came",
+       3.61,
+       3.88
+      ],
+      [
+       "in",
+       3.88,
+       3.99
+      ],
+      [
+       "from",
+       3.99,
+       4.18
+      ],
+      [
+       "the",
+       4.18,
+       4.26
+      ],
+      [
+       "north,",
+       4.26,
+       4.81
+      ],
+      [
+       "and",
+       5.14,
+       5.31
+      ],
+      [
+       "with",
+       5.31,
+       5.48
+      ],
+      [
+       "it,",
+       5.48,
+       5.64
+      ],
+      [
+       "the",
+       5.64,
+       5.74
+      ],
+      [
+       "horn.",
+       5.74,
+       6.27
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 6.723,
+     "d": 4.549,
+     "sub": "Long. Low. Close. The whole village went to the windows to see the ship.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Long.",
+       6.723,
+       7.263
+      ],
+      [
+       "Low.",
+       7.263,
+       7.823
+      ],
+      [
+       "Close.",
+       7.823,
+       8.343
+      ],
+      [
+       "The",
+       8.713,
+       8.853
+      ],
+      [
+       "whole",
+       8.853,
+       9.153
+      ],
+      [
+       "village",
+       9.153,
+       9.563
+      ],
+      [
+       "went",
+       9.563,
+       9.753
+      ],
+      [
+       "to",
+       9.753,
+       9.813
+      ],
+      [
+       "the",
+       9.813,
+       9.893
+      ],
+      [
+       "windows",
+       9.893,
+       10.393
+      ],
+      [
+       "to",
+       10.393,
+       10.503
+      ],
+      [
+       "see",
+       10.503,
+       10.713
+      ],
+      [
+       "the",
+       10.713,
+       10.793
+      ],
+      [
+       "ship.",
+       10.793,
+       11.273
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     318.5,
+     321.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      198.5,
+      201.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      36
+     ],
+     "to": [
+      -3,
+      40.5
+     ],
+     "walk": [
+      0.3,
+      3.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      35
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.6,
+   "min": 3.0,
+   "weather": "rain",
+   "events": [
+    {
+     "t": 2.0,
+     "kind": "flash"
+    },
+    {
+     "t": 5.5,
+     "kind": "horn"
+    }
+   ],
+   "a": 11.752,
+   "b": 17.887,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 12.662,
+     "d": 4.745,
+     "sub": "There was no ship. The sea was empty to the horizon, and the horn kept coming.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "There",
+       12.662,
+       12.772
+      ],
+      [
+       "was",
+       12.772,
+       12.942
+      ],
+      [
+       "no",
+       12.942,
+       13.152
+      ],
+      [
+       "ship.",
+       13.152,
+       13.642
+      ],
+      [
+       "The",
+       14.052,
+       14.132
+      ],
+      [
+       "sea",
+       14.132,
+       14.442
+      ],
+      [
+       "was",
+       14.442,
+       14.712
+      ],
+      [
+       "empty",
+       14.712,
+       15.092
+      ],
+      [
+       "to",
+       15.092,
+       15.182
+      ],
+      [
+       "the",
+       15.182,
+       15.272
+      ],
+      [
+       "horizon,",
+       15.272,
+       15.992
+      ],
+      [
+       "and",
+       15.992,
+       16.142
+      ],
+      [
+       "the",
+       16.142,
+       16.202
+      ],
+      [
+       "horn",
+       16.202,
+       16.642
+      ],
+      [
+       "kept",
+       16.642,
+       16.952
+      ],
+      [
+       "coming.",
+       16.952,
+       17.402
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "down1",
+   "parent": "down",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     150,
+     150
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      40.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "weather": "rain",
+   "events": [
+    {
+     "t": 2.6,
+     "kind": "horn"
+    }
+   ],
+   "a": 17.887,
+   "b": 22.073,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 18.757,
+     "d": 3.156,
+     "sub": "Gus knelt on the jetty and put his ear to the planks.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       18.757,
+       19.067
+      ],
+      [
+       "knelt",
+       19.067,
+       19.417
+      ],
+      [
+       "on",
+       19.417,
+       19.537
+      ],
+      [
+       "the",
+       19.537,
+       19.607
+      ],
+      [
+       "jetty",
+       19.607,
+       20.117
+      ],
+      [
+       "and",
+       20.347,
+       20.487
+      ],
+      [
+       "put",
+       20.487,
+       20.627
+      ],
+      [
+       "his",
+       20.627,
+       20.777
+      ],
+      [
+       "ear",
+       20.777,
+       21.047
+      ],
+      [
+       "to",
+       21.047,
+       21.147
+      ],
+      [
+       "the",
+       21.147,
+       21.227
+      ],
+      [
+       "planks.",
+       21.227,
+       21.917
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "down2",
+   "parent": "down",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     130,
+     127
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      40.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "weather": "rain",
+   "events": [
+    {
+     "t": 1.699,
+     "kind": "flash"
+    }
+   ],
+   "a": 22.073,
+   "b": 35.018,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 22.748,
+     "d": 3.97,
+     "sub": "It was not coming from the sea. It was coming from under the island.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       22.748,
+       22.828
+      ],
+      [
+       "was",
+       22.828,
+       23.008
+      ],
+      [
+       "not",
+       23.008,
+       23.268
+      ],
+      [
+       "coming",
+       23.268,
+       23.688
+      ],
+      [
+       "from",
+       23.688,
+       23.878
+      ],
+      [
+       "the",
+       23.878,
+       23.958
+      ],
+      [
+       "sea.",
+       23.958,
+       24.448
+      ],
+      [
+       "It",
+       24.828,
+       24.908
+      ],
+      [
+       "was",
+       24.908,
+       25.078
+      ],
+      [
+       "coming",
+       25.078,
+       25.438
+      ],
+      [
+       "from",
+       25.438,
+       25.708
+      ],
+      [
+       "under",
+       25.708,
+       25.898
+      ],
+      [
+       "the",
+       25.898,
+       26.078
+      ],
+      [
+       "island.",
+       26.078,
+       26.718
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.945
+  }
+ ],
+ "hook": "The horn sounded again that night. There was no ship.",
+ "hookEnd": 2.3,
+ "ask": "A ship\u2019s horn, from under the island. What is down there?",
+ "askAt": 27.018,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 30.218,
+ "outro": "mabel",
+ "next": {
+  "part": 14,
+  "title": "Three days are up",
+  "when": "TONIGHT"
+ }
+}

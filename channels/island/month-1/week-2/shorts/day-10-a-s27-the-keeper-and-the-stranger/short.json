@@ -1,0 +1,422 @@
+{
+ "code": "S27",
+ "day": "2026-11-29",
+ "slot": 1,
+ "title": "The keeper and the stranger",
+ "hook": "Mother and son, a hand apart, and a lamp between them.",
+ "ask": "She called him \"little one\". After sixty years. Would you forgive her?",
+ "askLen": 3.8,
+ "music": {
+  "mood": "dread",
+  "track": "yt-audio-library/dramatic/Body of Water - TrackTribe.mp3",
+  "hit": [
+   23.22,
+   104.0
+  ],
+  "fadeIn": 0.8,
+  "credit": "Body of Water · TrackTribe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "face1",
+   "parent": "face",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -26.5,
+     -23.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -95.6,
+      -96.2
+     ],
+     "to": [
+      -94.2,
+      -96.6
+     ],
+     "walk": [
+      0.4,
+      2.4
+     ],
+     "pose": "up",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "She was there, by the low lamp, hand on the shutter, watching the ship come on through the crack."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": "on"
+  },
+  {
+   "id": "face2",
+   "parent": "face",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -55,
+     -53
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -95.6,
+      -96.2
+     ],
+     "to": [
+      -94.2,
+      -96.6
+     ],
+     "walk": [
+      -7.602,
+      -5.602
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Gus did not shout. He set his lantern down on the sand.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "under": "on"
+  },
+  {
+   "id": "speak1",
+   "parent": "speak",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -136,
+     -136
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -94.2,
+      -96.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "You kept it lit, little one. Sixty years. I watched you every night.",
+     "dlg": "THE STRANGER"
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": "on"
+  },
+  {
+   "id": "speak2",
+   "parent": "speak",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -80,
+     -80
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -94.2,
+      -96.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "The sea has my debt. A ship for every year it gave me. Four ships. Then I am free.",
+     "dlg": "THE STRANGER",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "under": "on"
+  },
+  {
+   "id": "douse1",
+   "parent": "douse",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -28,
+     -28
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -93.4,
+      -97.2
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Gus put his hand on the hot shutter, next to hers.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": "on"
+  },
+  {
+   "id": "douse2",
+   "parent": "douse",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -80,
+     -83
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -93.4,
+      -97.2
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Then the man who has never let a light go out, closed one.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.2,
+   "min": 3.0,
+   "cut": "hard",
+   "under": "on",
+   "events": [
+    {
+     "t": 3.035,
+     "kind": "thump"
+    }
+   ]
+  }
+ ],
+ "label": "THE KEEPER'S ISLAND · 27",
+ "next": {
+  "part": 28,
+  "title": "The coat on the rocks",
+  "when": "TONIGHT"
+ },
+ "outro": "lamp",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

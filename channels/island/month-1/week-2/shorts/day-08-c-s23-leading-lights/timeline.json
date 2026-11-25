@@ -1,0 +1,706 @@
+{
+ "code": "S23",
+ "title": "Leading lights",
+ "label": "THE KEEPER'S ISLAND \u00b7 23",
+ "DUR": 45.407,
+ "shots": [
+  {
+   "id": "board",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -34
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "props": [
+    "wreck"
+   ],
+   "lead": 1.0,
+   "parent": "board",
+   "a": 0.0,
+   "b": 15.366,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.598,
+     "sub": "Here is the trick. A ship coming home lines up two lights, one behind and above the other.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Here",
+       2.6,
+       2.91
+      ],
+      [
+       "is",
+       2.91,
+       3.04
+      ],
+      [
+       "the",
+       3.04,
+       3.13
+      ],
+      [
+       "trick.",
+       3.13,
+       3.64
+      ],
+      [
+       "A",
+       4.04,
+       4.1
+      ],
+      [
+       "ship",
+       4.1,
+       4.43
+      ],
+      [
+       "coming",
+       4.43,
+       4.7
+      ],
+      [
+       "home",
+       4.7,
+       5.07
+      ],
+      [
+       "lines",
+       5.07,
+       5.49
+      ],
+      [
+       "up",
+       5.49,
+       5.63
+      ],
+      [
+       "two",
+       5.63,
+       5.86
+      ],
+      [
+       "lights,",
+       5.86,
+       6.37
+      ],
+      [
+       "one",
+       6.65,
+       6.84
+      ],
+      [
+       "behind",
+       6.84,
+       7.34
+      ],
+      [
+       "and",
+       7.34,
+       7.45
+      ],
+      [
+       "above",
+       7.45,
+       7.71
+      ],
+      [
+       "the",
+       7.71,
+       7.85
+      ],
+      [
+       "other.",
+       7.85,
+       8.19
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 8.648,
+     "d": 5.998,
+     "sub": "When the high light sits right on top of the low one, you are in the safe channel. Every sailor knows it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "When",
+       8.648,
+       8.758
+      ],
+      [
+       "the",
+       8.758,
+       8.828
+      ],
+      [
+       "high",
+       8.828,
+       9.178
+      ],
+      [
+       "light",
+       9.178,
+       9.478
+      ],
+      [
+       "sits",
+       9.478,
+       9.768
+      ],
+      [
+       "right",
+       9.768,
+       10.068
+      ],
+      [
+       "on",
+       10.068,
+       10.168
+      ],
+      [
+       "top",
+       10.168,
+       10.458
+      ],
+      [
+       "of",
+       10.458,
+       10.558
+      ],
+      [
+       "the",
+       10.558,
+       10.618
+      ],
+      [
+       "low",
+       10.618,
+       10.908
+      ],
+      [
+       "one,",
+       10.908,
+       11.278
+      ],
+      [
+       "you",
+       11.548,
+       11.758
+      ],
+      [
+       "are",
+       11.758,
+       11.908
+      ],
+      [
+       "in",
+       11.908,
+       12.008
+      ],
+      [
+       "the",
+       12.008,
+       12.078
+      ],
+      [
+       "safe",
+       12.078,
+       12.418
+      ],
+      [
+       "channel.",
+       12.418,
+       12.948
+      ],
+      [
+       "Every",
+       13.368,
+       13.638
+      ],
+      [
+       "sailor",
+       13.638,
+       14.108
+      ],
+      [
+       "knows",
+       14.108,
+       14.418
+      ],
+      [
+       "it.",
+       14.418,
+       14.648
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     40,
+     26,
+     -70
+    ],
+    "to": [
+     34,
+     22,
+     -62
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     18,
+     8,
+     -28
+    ],
+    "fov": 34,
+    "band": 0.5
+   },
+   "cast": {},
+   "props": [
+    "wreck"
+   ],
+   "lead": 0.6,
+   "parent": "trap",
+   "a": 15.366,
+   "b": 31.275,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.986,
+     "d": 7.696,
+     "sub": "But move the low light, and the safe line moves with it. Put it in the cliff, and the line runs straight onto the north rocks.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "But",
+       15.986,
+       16.096
+      ],
+      [
+       "move",
+       16.096,
+       16.386
+      ],
+      [
+       "the",
+       16.386,
+       16.476
+      ],
+      [
+       "low",
+       16.476,
+       16.816
+      ],
+      [
+       "light,",
+       16.816,
+       17.456
+      ],
+      [
+       "and",
+       17.456,
+       17.586
+      ],
+      [
+       "the",
+       17.586,
+       17.656
+      ],
+      [
+       "safe",
+       17.656,
+       18.006
+      ],
+      [
+       "line",
+       18.006,
+       18.386
+      ],
+      [
+       "moves",
+       18.386,
+       18.786
+      ],
+      [
+       "with",
+       18.786,
+       18.976
+      ],
+      [
+       "it.",
+       18.976,
+       19.136
+      ],
+      [
+       "Put",
+       19.676,
+       19.836
+      ],
+      [
+       "it",
+       19.836,
+       19.906
+      ],
+      [
+       "in",
+       19.906,
+       20.006
+      ],
+      [
+       "the",
+       20.006,
+       20.076
+      ],
+      [
+       "cliff,",
+       20.076,
+       20.626
+      ],
+      [
+       "and",
+       20.886,
+       21.036
+      ],
+      [
+       "the",
+       21.036,
+       21.096
+      ],
+      [
+       "line",
+       21.096,
+       21.636
+      ],
+      [
+       "runs",
+       21.636,
+       21.956
+      ],
+      [
+       "straight",
+       21.956,
+       22.436
+      ],
+      [
+       "onto",
+       22.436,
+       22.686
+      ],
+      [
+       "the",
+       22.686,
+       22.776
+      ],
+      [
+       "north",
+       22.776,
+       23.086
+      ],
+      [
+       "rocks.",
+       23.086,
+       23.686
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "t": 24.532,
+     "d": 6.023,
+     "sub": "And if the high lamp goes dark for twelve seconds, a sailor has only one light left to trust.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       24.532,
+       24.652
+      ],
+      [
+       "if",
+       24.652,
+       24.752
+      ],
+      [
+       "the",
+       24.752,
+       24.852
+      ],
+      [
+       "high",
+       24.852,
+       25.242
+      ],
+      [
+       "lamp",
+       25.242,
+       25.612
+      ],
+      [
+       "goes",
+       25.612,
+       25.862
+      ],
+      [
+       "dark",
+       25.862,
+       26.262
+      ],
+      [
+       "for",
+       26.262,
+       26.402
+      ],
+      [
+       "twelve",
+       26.402,
+       26.742
+      ],
+      [
+       "seconds,",
+       26.742,
+       27.372
+      ],
+      [
+       "a",
+       27.812,
+       27.862
+      ],
+      [
+       "sailor",
+       27.862,
+       28.432
+      ],
+      [
+       "has",
+       28.432,
+       28.632
+      ],
+      [
+       "only",
+       28.632,
+       28.962
+      ],
+      [
+       "one",
+       28.962,
+       29.292
+      ],
+      [
+       "light",
+       29.292,
+       29.542
+      ],
+      [
+       "left",
+       29.542,
+       29.852
+      ],
+      [
+       "to",
+       29.852,
+       29.972
+      ],
+      [
+       "trust.",
+       29.972,
+       30.552
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "a": 31.275,
+   "b": 45.407,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 32.195,
+     "d": 4.312,
+     "sub": "Whoever did this was no wrecker. Only a keeper knows the lamp that well.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Whoever",
+       32.195,
+       32.545
+      ],
+      [
+       "did",
+       32.545,
+       32.725
+      ],
+      [
+       "this",
+       32.725,
+       32.905
+      ],
+      [
+       "was",
+       32.905,
+       33.135
+      ],
+      [
+       "no",
+       33.135,
+       33.365
+      ],
+      [
+       "wrecker.",
+       33.365,
+       33.875
+      ],
+      [
+       "Only",
+       34.275,
+       34.595
+      ],
+      [
+       "a",
+       34.595,
+       34.635
+      ],
+      [
+       "keeper",
+       34.635,
+       35.065
+      ],
+      [
+       "knows",
+       35.065,
+       35.415
+      ],
+      [
+       "the",
+       35.415,
+       35.495
+      ],
+      [
+       "lamp",
+       35.495,
+       35.875
+      ],
+      [
+       "that",
+       35.875,
+       36.065
+      ],
+      [
+       "well.",
+       36.065,
+       36.505
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.532
+  }
+ ],
+ "hook": "Sailors have trusted this trick for three hundred years. Someone turned it into a trap.",
+ "hookEnd": 2.3,
+ "ask": "Now you know how. But who would wreck a ship named for her own family?",
+ "askAt": 36.807,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 40.607,
+ "outro": "log",
+ "next": {
+  "part": 24,
+  "title": "The second key",
+  "when": "TONIGHT"
+ }
+}

@@ -1,0 +1,945 @@
+{
+ "code": "S02",
+ "title": "The boat on the north rocks",
+ "label": "THE KEEPER'S ISLAND \u00b7 2",
+ "DUR": 42.742,
+ "shots": [
+  {
+   "id": "rocks1",
+   "parent": "rocks",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      14.5,
+      -47
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 1.4,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "a": 0.0,
+   "b": 6.806,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.046,
+     "sub": "By morning the fog had lifted, and there was a boat on the north rocks.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "By",
+       2.6,
+       2.74
+      ],
+      [
+       "morning",
+       2.74,
+       3.16
+      ],
+      [
+       "the",
+       3.16,
+       3.23
+      ],
+      [
+       "fog",
+       3.23,
+       3.65
+      ],
+      [
+       "had",
+       3.65,
+       3.78
+      ],
+      [
+       "lifted,",
+       3.78,
+       4.27
+      ],
+      [
+       "and",
+       4.58,
+       4.72
+      ],
+      [
+       "there",
+       4.72,
+       4.81
+      ],
+      [
+       "was",
+       4.81,
+       4.95
+      ],
+      [
+       "a",
+       4.95,
+       5.0
+      ],
+      [
+       "boat",
+       5.0,
+       5.44
+      ],
+      [
+       "on",
+       5.44,
+       5.61
+      ],
+      [
+       "the",
+       5.61,
+       5.67
+      ],
+      [
+       "north",
+       5.67,
+       6.04
+      ],
+      [
+       "rocks.",
+       6.04,
+       6.65
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rocks2",
+   "parent": "rocks",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -170,
+     -168
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      14.5,
+      -47
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "a": 6.806,
+   "b": 10.747,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 7.431,
+     "d": 2.676,
+     "sub": "Nobody hurt. Nobody on board, either.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nobody",
+       7.431,
+       7.911
+      ],
+      [
+       "hurt.",
+       7.911,
+       8.381
+      ],
+      [
+       "Nobody",
+       8.621,
+       9.131
+      ],
+      [
+       "on",
+       9.131,
+       9.321
+      ],
+      [
+       "board,",
+       9.321,
+       9.681
+      ],
+      [
+       "either.",
+       9.681,
+       10.111
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -13.5,
+     -10.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 10.747,
+   "b": 15.756,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 11.597,
+     "d": 3.999,
+     "sub": "The harbour master, Dunn, had already decided whose fault it was.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       11.597,
+       11.667
+      ],
+      [
+       "harbour",
+       11.667,
+       12.027
+      ],
+      [
+       "master,",
+       12.027,
+       12.557
+      ],
+      [
+       "Dunn,",
+       12.557,
+       12.967
+      ],
+      [
+       "had",
+       13.297,
+       13.417
+      ],
+      [
+       "already",
+       13.417,
+       13.827
+      ],
+      [
+       "decided",
+       13.827,
+       14.437
+      ],
+      [
+       "whose",
+       14.437,
+       14.677
+      ],
+      [
+       "fault",
+       14.677,
+       14.977
+      ],
+      [
+       "it",
+       14.977,
+       15.037
+      ],
+      [
+       "was.",
+       15.037,
+       15.597
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     2,
+     2
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "a": 15.756,
+   "b": 20.393,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 15.931,
+     "d": 4.302,
+     "sub": "Your lamp went out, Gus. I have three witnesses and a hole in a hull.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Your",
+       15.931,
+       16.101
+      ],
+      [
+       "lamp",
+       16.101,
+       16.461
+      ],
+      [
+       "went",
+       16.461,
+       16.651
+      ],
+      [
+       "out,",
+       16.651,
+       16.871
+      ],
+      [
+       "Gus.",
+       16.871,
+       17.331
+      ],
+      [
+       "I",
+       17.651,
+       17.751
+      ],
+      [
+       "have",
+       17.751,
+       17.931
+      ],
+      [
+       "three",
+       17.931,
+       18.211
+      ],
+      [
+       "witnesses",
+       18.211,
+       18.881
+      ],
+      [
+       "and",
+       18.881,
+       19.041
+      ],
+      [
+       "a",
+       19.041,
+       19.081
+      ],
+      [
+       "hole",
+       19.081,
+       19.501
+      ],
+      [
+       "in",
+       19.501,
+       19.621
+      ],
+      [
+       "a",
+       19.621,
+       19.671
+      ],
+      [
+       "hull.",
+       19.671,
+       20.231
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay3",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     58,
+     58
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 20.393,
+   "b": 25.371,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 20.968,
+     "d": 3.923,
+     "sub": "Three days. Prove it wasn\u2019t you, or the council takes the key.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       20.968,
+       21.238
+      ],
+      [
+       "days.",
+       21.238,
+       21.788
+      ],
+      [
+       "Prove",
+       21.958,
+       22.208
+      ],
+      [
+       "it",
+       22.208,
+       22.278
+      ],
+      [
+       "wasn\u2019t",
+       22.278,
+       22.648
+      ],
+      [
+       "you,",
+       22.648,
+       23.158
+      ],
+      [
+       "or",
+       23.158,
+       23.318
+      ],
+      [
+       "the",
+       23.318,
+       23.408
+      ],
+      [
+       "council",
+       23.408,
+       23.888
+      ],
+      [
+       "takes",
+       23.888,
+       24.258
+      ],
+      [
+       "the",
+       24.258,
+       24.348
+      ],
+      [
+       "key.",
+       24.348,
+       24.888
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     24,
+     24
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 25.371,
+   "b": 29.58,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 26.181,
+     "d": 3.239,
+     "sub": "Gus said nothing. He was not thinking about the council.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       26.181,
+       26.561
+      ],
+      [
+       "said",
+       26.561,
+       26.771
+      ],
+      [
+       "nothing.",
+       26.771,
+       27.251
+      ],
+      [
+       "He",
+       27.561,
+       27.641
+      ],
+      [
+       "was",
+       27.641,
+       27.791
+      ],
+      [
+       "not",
+       27.791,
+       28.031
+      ],
+      [
+       "thinking",
+       28.031,
+       28.441
+      ],
+      [
+       "about",
+       28.441,
+       28.681
+      ],
+      [
+       "the",
+       28.681,
+       28.751
+      ],
+      [
+       "council.",
+       28.751,
+       29.421
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -33
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 29.58,
+   "b": 42.742,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 30.255,
+     "d": 4.187,
+     "sub": "He was thinking about the lamp. It had not failed. It had been switched off.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       30.255,
+       30.325
+      ],
+      [
+       "was",
+       30.325,
+       30.505
+      ],
+      [
+       "thinking",
+       30.505,
+       30.805
+      ],
+      [
+       "about",
+       30.805,
+       31.045
+      ],
+      [
+       "the",
+       31.045,
+       31.115
+      ],
+      [
+       "lamp.",
+       31.115,
+       31.695
+      ],
+      [
+       "It",
+       31.695,
+       31.785
+      ],
+      [
+       "had",
+       31.785,
+       31.935
+      ],
+      [
+       "not",
+       31.935,
+       32.205
+      ],
+      [
+       "failed.",
+       32.205,
+       32.825
+      ],
+      [
+       "It",
+       33.185,
+       33.255
+      ],
+      [
+       "had",
+       33.255,
+       33.395
+      ],
+      [
+       "been",
+       33.395,
+       33.565
+      ],
+      [
+       "switched",
+       33.565,
+       34.005
+      ],
+      [
+       "off.",
+       34.005,
+       34.445
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.162
+  }
+ ],
+ "hook": "By morning, there was a boat on the north rocks.",
+ "hookEnd": 2.3,
+ "ask": "Three days to prove it wasn\u2019t him. Where would you start?",
+ "askAt": 34.742,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 37.942,
+ "outro": "log",
+ "next": {
+  "part": 3,
+  "title": "The lamp-room clock is twelve seconds slow",
+  "when": "TOMORROW"
+ }
+}

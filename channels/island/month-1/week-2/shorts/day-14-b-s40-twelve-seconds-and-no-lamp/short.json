@@ -1,0 +1,331 @@
+{
+ "code": "S40",
+ "day": "2026-12-05",
+ "slot": 2,
+ "title": "Twelve seconds and no lamp",
+ "hook": "Three eleven. The ferry’s lights in the rain. Gus at the cliff edge.",
+ "ask": "Twelve seconds. One lantern. Is it enough?",
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/dramatic/Body of Water - TrackTribe.mp3",
+  "hit": [
+   18.09,
+   40.0
+  ],
+  "fadeIn": 0.8,
+  "credit": "Body of Water · TrackTribe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "ship",
+   "time": "storm",
+   "cam": {
+    "type": "map",
+    "from": [
+     -58,
+     54,
+     82
+    ],
+    "to": [
+     -50,
+     48,
+     70
+    ],
+    "look": [
+     16,
+     4,
+     -36
+    ],
+    "look2": [
+     18,
+     5,
+     -40
+    ]
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n1",
+     "text": "The Lantern came out of the rain at three ten, every window lit, forty families aboard."
+    },
+    {
+     "id": "n2",
+     "text": "On the cliff, Gus raised his lantern to the line.",
+     "pause": 0.6
+    }
+   ],
+   "props": [
+    "ship"
+   ],
+   "events": [
+    {
+     "t": 2.5,
+     "kind": "flash"
+    },
+    {
+     "t": 6.0,
+     "kind": "horn"
+    }
+   ],
+   "weather": "rain",
+   "lead": 1.0,
+   "parent": "ship",
+   "amb": "creaks"
+  },
+  {
+   "id": "cliff1",
+   "parent": "cliff",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     203.5,
+     206.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      168.5,
+      171.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.4,
+      -12.0
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      13.2,
+      -11.6
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Three eleven. Far below, under the rock, a low light opened its eye.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "weather": "rain",
+   "lamp": {
+    "flicker": 7.199999999999999,
+    "len": 0.9
+   },
+   "events": [
+    {
+     "t": 1.4,
+     "kind": "flash"
+    }
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "cliff2",
+   "parent": "cliff",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     123,
+     123
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw",
+    "orig": {
+     "az": [
+      158,
+      158
+     ],
+     "d": [
+      7.92,
+      7.92
+     ],
+     "h": [
+      2.38,
+      2.38
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.4,
+      -12.0
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      13.2,
+      -11.6
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Three twelve.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "weather": "rain",
+   "lamp": {
+    "flicker": 1.8149999999999986,
+    "len": 0.9
+   },
+   "amb": "creaks"
+  },
+  {
+   "id": "dark1",
+   "parent": "dark",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     95,
+     92
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw",
+    "orig": {
+     "az": [
+      130,
+      127
+     ],
+     "d": [
+      7.92,
+      14.84
+     ],
+     "h": [
+      2.38,
+      6.83
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.4,
+      -12.0
+     ],
+     "pose": "up",
+     "face": "r",
+     "lit": 0.5,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "The tower went dark. And the wind took his lantern down to an ember.",
+     "pause": 1.2
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.4,
+   "min": 3.0,
+   "weather": "rain",
+   "lamp": "off",
+   "events": [
+    {
+     "t": 2.0,
+     "kind": "flash"
+    }
+   ],
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "storm at night, a ferry full of lit windows near black rocks, an old keeper on a cliff edge holding up a lantern with a tiny ember",
+ "thumbText": "12 SECONDS",
+ "label": "THE KEEPER'S ISLAND · 40",
+ "next": {
+  "part": 41,
+  "title": "She came back for the coat",
+  "when": "TOMORROW"
+ },
+ "outro": "mabel",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

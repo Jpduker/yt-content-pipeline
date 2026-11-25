@@ -1,0 +1,881 @@
+{
+ "code": "S15",
+ "title": "Under the lighthouse there is a harbour",
+ "label": "THE KEEPER'S ISLAND \u00b7 15",
+ "DUR": 42.595,
+ "shots": [
+  {
+   "id": "hatch1",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -25.5,
+     -22.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "to": [
+      13.4,
+      -13.6
+     ],
+     "walk": [
+      0.5,
+      3.2
+     ],
+     "pose": "up",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "to": [
+      12.4,
+      -13.0
+     ],
+     "walk": [
+      0.8,
+      3.4
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 6.053,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 3.293,
+     "sub": "Mabel went first. Cats do not wait for permission.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel",
+       2.6,
+       3.0
+      ],
+      [
+       "went",
+       3.0,
+       3.23
+      ],
+      [
+       "first.",
+       3.23,
+       3.8
+      ],
+      [
+       "Cats",
+       4.11,
+       4.44
+      ],
+      [
+       "do",
+       4.44,
+       4.55
+      ],
+      [
+       "not",
+       4.55,
+       4.8
+      ],
+      [
+       "wait",
+       4.8,
+       5.07
+      ],
+      [
+       "for",
+       5.07,
+       5.23
+      ],
+      [
+       "permission.",
+       5.23,
+       5.89
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hatch2",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -54,
+     -52
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "to": [
+      13.4,
+      -13.6
+     ],
+     "walk": [
+      -5.368,
+      -2.668
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "to": [
+      12.4,
+      -13.0
+     ],
+     "walk": [
+      -5.068,
+      -2.468
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 6.053,
+   "b": 11.145,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 6.528,
+     "d": 3.897,
+     "sub": "Gus relit his lantern with a shaking match and followed her down.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       6.528,
+       6.898
+      ],
+      [
+       "relit",
+       6.898,
+       7.228
+      ],
+      [
+       "his",
+       7.228,
+       7.388
+      ],
+      [
+       "lantern",
+       7.388,
+       7.888
+      ],
+      [
+       "with",
+       7.888,
+       8.068
+      ],
+      [
+       "a",
+       8.068,
+       8.098
+      ],
+      [
+       "shaking",
+       8.098,
+       8.658
+      ],
+      [
+       "match",
+       8.658,
+       9.038
+      ],
+      [
+       "and",
+       9.238,
+       9.368
+      ],
+      [
+       "followed",
+       9.368,
+       9.838
+      ],
+      [
+       "her",
+       9.838,
+       9.938
+      ],
+      [
+       "down.",
+       9.938,
+       10.428
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stairs1",
+   "parent": "stairs",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -61.5,
+     -58.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -103.4,
+      -101.2
+     ],
+     "to": [
+      -101.4,
+      -99.2
+     ],
+     "walk": [
+      0.4,
+      4.0
+     ],
+     "pose": "up",
+     "face": "r",
+     "y": 3.2,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102,
+      -99.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": null,
+   "a": 11.145,
+   "b": 14.44,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 11.705,
+     "d": 2.575,
+     "sub": "Ninety-one steps. He counted every one.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Ninety-one",
+       11.705,
+       12.385
+      ],
+      [
+       "steps.",
+       12.385,
+       12.935
+      ],
+      [
+       "He",
+       13.145,
+       13.245
+      ],
+      [
+       "counted",
+       13.245,
+       13.655
+      ],
+      [
+       "every",
+       13.655,
+       13.965
+      ],
+      [
+       "one.",
+       13.965,
+       14.275
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stairs2",
+   "parent": "stairs",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -104,
+     -104
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -103.4,
+      -101.2
+     ],
+     "to": [
+      -101.4,
+      -99.2
+     ],
+     "walk": [
+      -2.71,
+      0.89
+     ],
+     "pose": "up",
+     "face": "r",
+     "y": 3.2,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102,
+      -99.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "under": null,
+   "a": 14.44,
+   "b": 22.812,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 14.915,
+     "d": 7.177,
+     "sub": "At the bottom the tunnel opened, and the lantern light fell away into a space far too big to be inside an island.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       14.915,
+       15.035
+      ],
+      [
+       "the",
+       15.035,
+       15.105
+      ],
+      [
+       "bottom",
+       15.105,
+       15.635
+      ],
+      [
+       "the",
+       15.635,
+       15.725
+      ],
+      [
+       "tunnel",
+       15.725,
+       16.165
+      ],
+      [
+       "opened,",
+       16.165,
+       16.645
+      ],
+      [
+       "and",
+       17.035,
+       17.155
+      ],
+      [
+       "the",
+       17.155,
+       17.215
+      ],
+      [
+       "lantern",
+       17.215,
+       17.675
+      ],
+      [
+       "light",
+       17.675,
+       17.935
+      ],
+      [
+       "fell",
+       17.935,
+       18.205
+      ],
+      [
+       "away",
+       18.205,
+       18.575
+      ],
+      [
+       "into",
+       18.575,
+       18.845
+      ],
+      [
+       "a",
+       18.845,
+       18.875
+      ],
+      [
+       "space",
+       18.875,
+       19.395
+      ],
+      [
+       "far",
+       19.395,
+       19.805
+      ],
+      [
+       "too",
+       19.805,
+       20.115
+      ],
+      [
+       "big",
+       20.115,
+       20.415
+      ],
+      [
+       "to",
+       20.415,
+       20.525
+      ],
+      [
+       "be",
+       20.525,
+       20.825
+      ],
+      [
+       "inside",
+       20.825,
+       21.355
+      ],
+      [
+       "an",
+       21.355,
+       21.475
+      ],
+      [
+       "island.",
+       21.475,
+       22.095
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cave1",
+   "parent": "cave",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     6,
+     41
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -100.6,
+      -98.4
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -99.6,
+      -97.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [],
+   "a": 22.812,
+   "b": 29.304,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 23.432,
+     "d": 5.712,
+     "sub": "Water, glowing green. A beach of black sand. Crates, rope, a jetty of old wood.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Water,",
+       23.432,
+       23.802
+      ],
+      [
+       "glowing",
+       23.802,
+       24.242
+      ],
+      [
+       "green.",
+       24.242,
+       24.772
+      ],
+      [
+       "A",
+       25.052,
+       25.122
+      ],
+      [
+       "beach",
+       25.122,
+       25.452
+      ],
+      [
+       "of",
+       25.452,
+       25.562
+      ],
+      [
+       "black",
+       25.562,
+       25.872
+      ],
+      [
+       "sand.",
+       25.872,
+       26.432
+      ],
+      [
+       "Crates,",
+       26.772,
+       27.162
+      ],
+      [
+       "rope,",
+       27.162,
+       27.642
+      ],
+      [
+       "a",
+       27.642,
+       27.722
+      ],
+      [
+       "jetty",
+       27.722,
+       28.212
+      ],
+      [
+       "of",
+       28.212,
+       28.332
+      ],
+      [
+       "old",
+       28.332,
+       28.672
+      ],
+      [
+       "wood.",
+       28.672,
+       29.142
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cave2",
+   "parent": "cave",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -28,
+     -31
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -100.6,
+      -98.4
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -99.6,
+      -97.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [],
+   "a": 29.304,
+   "b": 42.595,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 29.929,
+     "d": 4.366,
+     "sub": "A harbour. Under the lighthouse. And the sand was full of fresh footprints.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       29.929,
+       29.999
+      ],
+      [
+       "harbour.",
+       29.999,
+       30.609
+      ],
+      [
+       "Under",
+       30.609,
+       30.869
+      ],
+      [
+       "the",
+       30.869,
+       30.959
+      ],
+      [
+       "lighthouse.",
+       30.959,
+       31.729
+      ],
+      [
+       "And",
+       32.089,
+       32.229
+      ],
+      [
+       "the",
+       32.229,
+       32.289
+      ],
+      [
+       "sand",
+       32.289,
+       32.669
+      ],
+      [
+       "was",
+       32.669,
+       32.819
+      ],
+      [
+       "full",
+       32.819,
+       33.119
+      ],
+      [
+       "of",
+       33.119,
+       33.199
+      ],
+      [
+       "fresh",
+       33.199,
+       33.539
+      ],
+      [
+       "footprints.",
+       33.539,
+       34.299
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.291
+  }
+ ],
+ "hook": "Gus walked into the dark. The stairs kept going down.",
+ "hookEnd": 2.3,
+ "ask": "A harbour no map shows. Who has been sailing in here?",
+ "askAt": 34.595,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 37.795,
+ "outro": "lamp",
+ "next": {
+  "part": 16,
+  "title": "A second lamp under the first",
+  "when": "TONIGHT"
+ }
+}

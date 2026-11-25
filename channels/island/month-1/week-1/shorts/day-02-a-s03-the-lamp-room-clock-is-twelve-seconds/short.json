@@ -1,0 +1,519 @@
+{
+ "code": "S03",
+ "day": "2026-11-17",
+ "slot": 1,
+ "title": "The lamp-room clock is twelve seconds slow",
+ "label": "THE KEEPER'S ISLAND · 3",
+ "hook": "The lamp-room clock was twelve seconds slow. Nobody had touched it.",
+ "ask": "Who climbs a lighthouse… from the sea?",
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Missing Persons - Jeremy Blake.mp3",
+  "hit": [
+   18.9,
+   111.8
+  ],
+  "fadeIn": 0.8,
+  "credit": "Missing Persons · Jeremy Blake · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "tower1",
+   "parent": "tower",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Gus climbed to the lamp room at noon. The first thing he checked was the clock."
+    }
+   ],
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "tower2",
+   "parent": "tower",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     20,
+     22
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Twelve seconds slow. Exactly twelve.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     54,
+     56
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      20.2,
+      -19.6
+     ],
+     "to": [
+      21.6,
+      -20.6
+     ],
+     "walk": [
+      0.5,
+      2.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "A clock does not lose twelve seconds on its own. Somebody had stopped the pendulum, and started it again.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a"
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     96,
+     98
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      20.2,
+      -19.6
+     ],
+     "to": [
+      21.6,
+      -20.6
+     ],
+     "walk": [
+      -7.051,
+      -5.351
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "On the stairs, still damp, were footprints. Webbed ones.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a"
+  },
+  {
+   "id": "prints1",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     51,
+     51
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Mabel, as usual, said nothing. Then she put her paw beside one.",
+     "pause": 0.7
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a"
+  },
+  {
+   "id": "prints2",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     86,
+     121
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw",
+    "orig": {
+     "az": [
+      121,
+      156
+     ],
+     "d": [
+      7.92,
+      7.52
+     ],
+     "h": [
+      2.38,
+      2.38
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "Too big for a gull. Far too big. Those were a diver’s fins.",
+     "pause": 0.3
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a"
+  },
+  {
+   "id": "prints3",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     87,
+     84
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n7",
+     "text": "Someone had come up from the sea.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a"
+  }
+ ],
+ "next": {
+  "part": 4,
+  "title": "Pip saw someone on the rocks",
+  "when": "TONIGHT"
+ },
+ "outro": "lamp",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

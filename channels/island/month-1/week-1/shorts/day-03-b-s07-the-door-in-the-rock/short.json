@@ -1,0 +1,414 @@
+{
+ "code": "S07",
+ "day": "2026-11-19",
+ "slot": 1,
+ "title": "The door in the rock",
+ "label": "THE KEEPER'S ISLAND · 7",
+ "hook": "Thirty years on this island. Gus had never seen this door.",
+ "ask": "Four marks. Who on the island would know them?",
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Missing Persons - Jeremy Blake.mp3",
+  "hit": [
+   25.2,
+   78.6
+  ],
+  "fadeIn": 0.8,
+  "credit": "Missing Persons · Jeremy Blake · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "walk1",
+   "parent": "walk",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.6,
+    "d": 14,
+    "lead": 2.4,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      0.4,
+      7.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.5,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      0.6,
+      7.7
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "The paint led along the cliff path, under the headland, to a door set into the rock."
+    }
+   ],
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "walk2",
+   "parent": "walk",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -18
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      -7.613,
+      -0.513
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.5,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      -7.413,
+      -0.313
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Thirty years. Gus had walked past it every single day.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "hatch1",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -29.5,
+     -26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "No handle. No keyhole. Four brass marks, worn smooth, in a square.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 1.2,
+     "kind": "lock"
+    }
+   ]
+  },
+  {
+   "id": "hatch2",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -46,
+     -11
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Mabel sniffed the gap under it. Then she sat down very fast, which she only does for two things.",
+     "pause": 0.3
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard"
+  },
+  {
+   "id": "hatch3",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -48,
+     -46
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Fish. And fear.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "close1",
+   "parent": "close",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -54,
+     -57
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "Gus had seen those four marks once before. In a story. One his grandmother used to tell to make children behave.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.5,
+   "tail": 1.0,
+   "min": 3.0
+  }
+ ],
+ "next": {
+  "part": 8,
+  "title": "Old Wren knows the marks",
+  "when": "TONIGHT"
+ },
+ "outro": "mabel",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [
+  "5/6 shots move: keep at least a quarter still (stillness → motion → stillness)"
+ ]
+}

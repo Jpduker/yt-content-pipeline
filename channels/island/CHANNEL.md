@@ -1,4 +1,5 @@
-# The Keeper's Island (channel 1, pre-launch)
+# Tiny Worlds, Big Secrets (channel, pre-launch) · first series: The Keeper's Island
+**Channel name decided by Vivek 2026-11-25: "Tiny Worlds, Big Secrets".** One channel, many tiny worlds over time (other places, eras: vintage, 1800s, 1900s, modern, future, ancient). The Keeper's Island is series 1. Handle to claim: @TinyWorldsBigSecrets (check it is free).
 One world, one never-ending mystery. Strategy: memory/CHANNEL-PLAN.md.
 - **Look:** mid-century cartoon (riddles) · ukiyo-e hanging-scroll prints (Old Tales).
 - **Voice:** Gus, Kokoro am_michael (narrates riddles and tells the Old Tales).

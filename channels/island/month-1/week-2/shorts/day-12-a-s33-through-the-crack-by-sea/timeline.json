@@ -1,0 +1,839 @@
+{
+ "code": "S33",
+ "title": "Through the crack by sea",
+ "label": "THE KEEPER'S ISLAND \u00b7 33",
+ "DUR": 40.017,
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "wave",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      35.2
+     ],
+     "to": [
+      -3.0,
+      37.0
+     ],
+     "walk": [
+      0.3,
+      2.4
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 6.532,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 3.772,
+     "sub": "Marlo had been thinking about the crack in the cliff since Pip found it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       2.6,
+       3.11
+      ],
+      [
+       "had",
+       3.11,
+       3.26
+      ],
+      [
+       "been",
+       3.26,
+       3.42
+      ],
+      [
+       "thinking",
+       3.42,
+       3.82
+      ],
+      [
+       "about",
+       3.82,
+       4.06
+      ],
+      [
+       "the",
+       4.06,
+       4.13
+      ],
+      [
+       "crack",
+       4.13,
+       4.58
+      ],
+      [
+       "in",
+       4.58,
+       4.68
+      ],
+      [
+       "the",
+       4.68,
+       4.75
+      ],
+      [
+       "cliff",
+       4.75,
+       5.19
+      ],
+      [
+       "since",
+       5.33,
+       5.55
+      ],
+      [
+       "Pip",
+       5.55,
+       5.8
+      ],
+      [
+       "found",
+       5.8,
+       5.91
+      ],
+      [
+       "it.",
+       5.91,
+       6.37
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -180,
+     -178
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "wave",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      35.2
+     ],
+     "to": [
+      -3.0,
+      37.0
+     ],
+     "walk": [
+      -6.047,
+      -3.947
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 6.532,
+   "b": 13.216,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 7.007,
+     "d": 5.489,
+     "sub": "At low tide, she said, a small boat fits through. She had done it at sixteen, on a dare.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       7.007,
+       7.137
+      ],
+      [
+       "low",
+       7.137,
+       7.407
+      ],
+      [
+       "tide,",
+       7.407,
+       7.817
+      ],
+      [
+       "she",
+       7.817,
+       7.957
+      ],
+      [
+       "said,",
+       7.957,
+       8.317
+      ],
+      [
+       "a",
+       8.557,
+       8.617
+      ],
+      [
+       "small",
+       8.617,
+       9.037
+      ],
+      [
+       "boat",
+       9.037,
+       9.337
+      ],
+      [
+       "fits",
+       9.337,
+       9.667
+      ],
+      [
+       "through.",
+       9.667,
+       10.107
+      ],
+      [
+       "She",
+       10.507,
+       10.657
+      ],
+      [
+       "had",
+       10.657,
+       10.777
+      ],
+      [
+       "done",
+       10.777,
+       10.947
+      ],
+      [
+       "it",
+       10.947,
+       11.027
+      ],
+      [
+       "at",
+       11.027,
+       11.147
+      ],
+      [
+       "sixteen,",
+       11.147,
+       11.787
+      ],
+      [
+       "on",
+       11.787,
+       11.957
+      ],
+      [
+       "a",
+       11.957,
+       11.987
+      ],
+      [
+       "dare.",
+       11.987,
+       12.497
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cave1",
+   "parent": "cave",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -173.5,
+     -170.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -92.6,
+      -86.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      -94,
+      -87.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 13.216,
+   "b": 18.37,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 13.636,
+     "d": 4.574,
+     "sub": "They came in under the rock, oars shipped, the cave glowing green around them.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "They",
+       13.636,
+       13.736
+      ],
+      [
+       "came",
+       13.736,
+       14.046
+      ],
+      [
+       "in",
+       14.046,
+       14.156
+      ],
+      [
+       "under",
+       14.156,
+       14.306
+      ],
+      [
+       "the",
+       14.306,
+       14.396
+      ],
+      [
+       "rock,",
+       14.396,
+       15.116
+      ],
+      [
+       "oars",
+       15.116,
+       15.436
+      ],
+      [
+       "shipped,",
+       15.436,
+       15.946
+      ],
+      [
+       "the",
+       16.256,
+       16.346
+      ],
+      [
+       "cave",
+       16.346,
+       16.786
+      ],
+      [
+       "glowing",
+       16.786,
+       17.206
+      ],
+      [
+       "green",
+       17.206,
+       17.576
+      ],
+      [
+       "around",
+       17.576,
+       18.006
+      ],
+      [
+       "them.",
+       18.006,
+       18.206
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cave2",
+   "parent": "cave",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -224,
+     -224
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -92.6,
+      -86.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      -94,
+      -87.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 18.37,
+   "b": 23.58,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 18.845,
+     "d": 4.015,
+     "sub": "The under-lamp was cold. The foghorn was cold. But the sand\u2026",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       18.845,
+       18.975
+      ],
+      [
+       "under-lamp",
+       18.975,
+       19.495
+      ],
+      [
+       "was",
+       19.495,
+       19.635
+      ],
+      [
+       "cold.",
+       19.635,
+       20.205
+      ],
+      [
+       "The",
+       20.205,
+       20.485
+      ],
+      [
+       "foghorn",
+       20.485,
+       21.145
+      ],
+      [
+       "was",
+       21.145,
+       21.305
+      ],
+      [
+       "cold.",
+       21.305,
+       21.885
+      ],
+      [
+       "But",
+       21.885,
+       22.145
+      ],
+      [
+       "the",
+       22.145,
+       22.225
+      ],
+      [
+       "sand\u2026",
+       22.225,
+       22.855
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prints1",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -42,
+     -42
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -95.4,
+      -90.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -94,
+      -89.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 23.58,
+   "b": 28.751,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 24.25,
+     "d": 4.341,
+     "sub": "Fin-prints. Dozens. Walking up from the water to the horn, and back.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Fin-prints.",
+       24.25,
+       25.02
+      ],
+      [
+       "Dozens.",
+       25.02,
+       25.76
+      ],
+      [
+       "Walking",
+       26.12,
+       26.54
+      ],
+      [
+       "up",
+       26.54,
+       26.68
+      ],
+      [
+       "from",
+       26.68,
+       26.87
+      ],
+      [
+       "the",
+       26.87,
+       26.93
+      ],
+      [
+       "water",
+       26.93,
+       27.3
+      ],
+      [
+       "to",
+       27.3,
+       27.41
+      ],
+      [
+       "the",
+       27.41,
+       27.49
+      ],
+      [
+       "horn,",
+       27.49,
+       28.0
+      ],
+      [
+       "and",
+       28.0,
+       28.15
+      ],
+      [
+       "back.",
+       28.15,
+       28.59
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prints2",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -70,
+     -73
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -95.4,
+      -90.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -94,
+      -89.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 28.751,
+   "b": 40.017,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 29.426,
+     "d": 2.291,
+     "sub": "Made since the storm. Since she left.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Made",
+       29.426,
+       29.736
+      ],
+      [
+       "since",
+       29.736,
+       29.966
+      ],
+      [
+       "the",
+       29.966,
+       30.066
+      ],
+      [
+       "storm.",
+       30.066,
+       30.686
+      ],
+      [
+       "Since",
+       30.846,
+       31.046
+      ],
+      [
+       "she",
+       31.046,
+       31.186
+      ],
+      [
+       "left.",
+       31.186,
+       31.716
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.266
+  }
+ ],
+ "hook": "There is a second way into the cave. Only a ferry pilot would know it.",
+ "hookEnd": 2.3,
+ "ask": "Fresh fin-prints, after the stranger was gone. Who else swims into that cave?",
+ "askAt": 32.017,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 35.217,
+ "outro": "lamp",
+ "next": {
+  "part": 34,
+  "title": "The contract in the sand",
+  "when": "TONIGHT"
+ }
+}

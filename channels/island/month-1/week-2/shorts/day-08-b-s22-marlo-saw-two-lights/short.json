@@ -1,0 +1,264 @@
+{
+ "code": "S22",
+ "day": "2026-11-26",
+ "slot": 2,
+ "title": "Marlo saw two lights",
+ "hook": "The ferry pilot saw the wreck happen. Nobody asked her.",
+ "ask": "Which light was lying? The high one, or the low one?",
+ "music": {
+  "mood": "dusk",
+  "track": "yt-audio-library/mystery/Foggy - Nat Keefe.mp3",
+  "hit": [
+   23.81,
+   77.5
+  ],
+  "fadeIn": 0.8,
+  "credit": "Foggy · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.6
+     ],
+     "to": [
+      -3.2,
+      36.2
+     ],
+     "walk": [
+      0.3,
+      2.4
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Marlo runs the ferry. She is twenty-two, she has crossed this water four thousand times, and nobody on the council has ever asked her a thing."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "amb": "creaks"
+  },
+  {
+   "id": "talk1",
+   "parent": "talk",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -156,
+     -156
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "wave",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "That night I was out late. I saw the lamp go dark. Twelve seconds. Then I saw the other one.",
+     "dlg": "MARLO"
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "talk2",
+   "parent": "talk",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -100,
+     -100
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "wave",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "Low, by the water. Steady. And that boat turned toward it like it had been told to.",
+     "dlg": "MARLO",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  },
+  {
+   "id": "map",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -30,
+     28,
+     40
+    ],
+    "look": [
+     14,
+     6,
+     -24
+    ],
+    "look2": [
+     16,
+     8,
+     -30
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Two lights. One high, one low. Gus closed his eyes and saw the whole thing at once.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "parent": "map",
+   "amb": "creaks"
+  }
+ ],
+ "label": "THE KEEPER'S ISLAND · 22",
+ "next": {
+  "part": 23,
+  "title": "Leading lights",
+  "when": "TOMORROW"
+ },
+ "outro": "mabel",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

@@ -1,0 +1,831 @@
+{
+ "code": "S24",
+ "title": "The second key",
+ "label": "THE KEEPER'S ISLAND \u00b7 24",
+ "DUR": 41.755,
+ "shots": [
+  {
+   "id": "lock1",
+   "parent": "lock",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -93.6,
+      -97.0
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 2.8,
+     "kind": "lock"
+    }
+   ],
+   "a": 0.0,
+   "b": 9.217,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.457,
+     "sub": "Back in the cave, Gus tried his own lamp key in the old brass door. It turned like it had been waiting.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Back",
+       2.6,
+       2.85
+      ],
+      [
+       "in",
+       2.85,
+       2.95
+      ],
+      [
+       "the",
+       2.95,
+       3.02
+      ],
+      [
+       "cave,",
+       3.02,
+       3.56
+      ],
+      [
+       "Gus",
+       3.9,
+       4.25
+      ],
+      [
+       "tried",
+       4.25,
+       4.59
+      ],
+      [
+       "his",
+       4.59,
+       4.74
+      ],
+      [
+       "own",
+       4.74,
+       5.04
+      ],
+      [
+       "lamp",
+       5.04,
+       5.36
+      ],
+      [
+       "key",
+       5.36,
+       5.7
+      ],
+      [
+       "in",
+       5.7,
+       5.83
+      ],
+      [
+       "the",
+       5.83,
+       5.95
+      ],
+      [
+       "old",
+       5.95,
+       6.21
+      ],
+      [
+       "brass",
+       6.21,
+       6.66
+      ],
+      [
+       "door.",
+       6.66,
+       7.12
+      ],
+      [
+       "It",
+       7.53,
+       7.66
+      ],
+      [
+       "turned",
+       7.66,
+       7.99
+      ],
+      [
+       "like",
+       7.99,
+       8.22
+      ],
+      [
+       "it",
+       8.22,
+       8.31
+      ],
+      [
+       "had",
+       8.31,
+       8.48
+      ],
+      [
+       "been",
+       8.48,
+       8.63
+      ],
+      [
+       "waiting.",
+       8.63,
+       9.05
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lock2",
+   "parent": "lock",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     62,
+     62
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -93.6,
+      -97.0
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 9.217,
+   "b": 14.864,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.692,
+     "d": 4.452,
+     "sub": "Two locks. Two keys. One for the lamp above, one for the lamp below.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Two",
+       9.692,
+       9.892
+      ],
+      [
+       "locks.",
+       9.892,
+       10.402
+      ],
+      [
+       "Two",
+       10.402,
+       10.642
+      ],
+      [
+       "keys.",
+       10.642,
+       11.222
+      ],
+      [
+       "One",
+       11.622,
+       11.822
+      ],
+      [
+       "for",
+       11.822,
+       11.942
+      ],
+      [
+       "the",
+       11.942,
+       12.022
+      ],
+      [
+       "lamp",
+       12.022,
+       12.362
+      ],
+      [
+       "above,",
+       12.362,
+       12.822
+      ],
+      [
+       "one",
+       12.822,
+       13.042
+      ],
+      [
+       "for",
+       13.042,
+       13.182
+      ],
+      [
+       "the",
+       13.182,
+       13.262
+      ],
+      [
+       "lamp",
+       13.262,
+       13.642
+      ],
+      [
+       "below.",
+       13.642,
+       14.142
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     22.5,
+     25.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 14.864,
+   "b": 20.248,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.484,
+     "d": 4.604,
+     "sub": "The second key, said the island, had always lived in the post office safe.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       15.484,
+       15.564
+      ],
+      [
+       "second",
+       15.564,
+       15.984
+      ],
+      [
+       "key,",
+       15.984,
+       16.404
+      ],
+      [
+       "said",
+       16.404,
+       16.634
+      ],
+      [
+       "the",
+       16.634,
+       16.774
+      ],
+      [
+       "island,",
+       16.774,
+       17.294
+      ],
+      [
+       "had",
+       17.634,
+       17.764
+      ],
+      [
+       "always",
+       17.764,
+       18.284
+      ],
+      [
+       "lived",
+       18.284,
+       18.634
+      ],
+      [
+       "in",
+       18.634,
+       18.724
+      ],
+      [
+       "the",
+       18.724,
+       18.784
+      ],
+      [
+       "post",
+       18.784,
+       19.164
+      ],
+      [
+       "office",
+       19.164,
+       19.584
+      ],
+      [
+       "safe.",
+       19.584,
+       20.084
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post2",
+   "parent": "post",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     6,
+     41
+    ],
+    "d": [
+     7.5,
+     7.13
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 20.248,
+   "b": 23.96,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.823,
+     "d": 2.417,
+     "sub": "Wren opened the safe without being asked.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Wren",
+       20.823,
+       21.123
+      ],
+      [
+       "opened",
+       21.123,
+       21.523
+      ],
+      [
+       "the",
+       21.523,
+       21.583
+      ],
+      [
+       "safe",
+       21.583,
+       22.053
+      ],
+      [
+       "without",
+       22.053,
+       22.373
+      ],
+      [
+       "being",
+       22.373,
+       22.623
+      ],
+      [
+       "asked.",
+       22.623,
+       23.243
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "empty1",
+   "parent": "empty",
+   "hero0": "wren",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     62,
+     62
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 23.96,
+   "b": 29.171,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 24.58,
+     "d": 4.431,
+     "sub": "Empty. A clean square in the dust where a key had lain for sixty years.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Empty.",
+       24.58,
+       25.06
+      ],
+      [
+       "A",
+       25.21,
+       25.27
+      ],
+      [
+       "clean",
+       25.27,
+       25.62
+      ],
+      [
+       "square",
+       25.62,
+       26.09
+      ],
+      [
+       "in",
+       26.09,
+       26.18
+      ],
+      [
+       "the",
+       26.18,
+       26.26
+      ],
+      [
+       "dust",
+       26.26,
+       26.69
+      ],
+      [
+       "where",
+       26.69,
+       27.05
+      ],
+      [
+       "a",
+       27.05,
+       27.08
+      ],
+      [
+       "key",
+       27.08,
+       27.38
+      ],
+      [
+       "had",
+       27.38,
+       27.51
+      ],
+      [
+       "lain",
+       27.51,
+       27.88
+      ],
+      [
+       "for",
+       27.88,
+       28.02
+      ],
+      [
+       "sixty",
+       28.02,
+       28.42
+      ],
+      [
+       "years.",
+       28.42,
+       29.01
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "empty2",
+   "parent": "empty",
+   "hero0": "wren",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     78,
+     78
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 29.171,
+   "b": 41.755,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 29.846,
+     "d": 3.009,
+     "sub": "I know who has it, Gus. I gave it to her myself.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "I",
+       29.846,
+       29.986
+      ],
+      [
+       "know",
+       29.986,
+       30.216
+      ],
+      [
+       "who",
+       30.216,
+       30.386
+      ],
+      [
+       "has",
+       30.386,
+       30.606
+      ],
+      [
+       "it,",
+       30.606,
+       30.786
+      ],
+      [
+       "Gus.",
+       30.786,
+       31.276
+      ],
+      [
+       "I",
+       31.486,
+       31.596
+      ],
+      [
+       "gave",
+       31.596,
+       31.846
+      ],
+      [
+       "it",
+       31.846,
+       31.936
+      ],
+      [
+       "to",
+       31.936,
+       32.036
+      ],
+      [
+       "her",
+       32.036,
+       32.136
+      ],
+      [
+       "myself.",
+       32.136,
+       32.856
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.984
+  }
+ ],
+ "hook": "The under-lamp has a lock. Only a keeper\u2019s key fits it.",
+ "hookEnd": 2.3,
+ "ask": "Sixty years in a safe, and gone the week the wrecks began. Who took it?",
+ "askAt": 33.155,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 36.955,
+ "outro": "lamp",
+ "next": {
+  "part": 25,
+  "title": "Wren\u2019s promise",
+  "when": "TOMORROW"
+ }
+}

@@ -257,11 +257,16 @@ export function buildWorld(aspect) {
   const portrait = aspect < 1;
 
   // Resolve a character's position/pose for this shot at time t → { x, y, z, pose, flip }
-  function block(spec, lt, dur) {
+  // Low solids a character can be blocked into by mistake (2026-11-25: Mabel and Rollo were placed INSIDE the cottage's garden wall in
+  // S05, S20 and every chapter's night-watch scene, hidden from every angle). Small animals sit / stand on top; anyone taller steps clear.
+  const SEATS = [{ x0: -5, x1: 9, z0: -13.65, z1: -13.15, top: 4.97 }], SMALL = new Set(['mabel', 'rollo', 'pip']);
+  function block(spec, lt, dur, who) {
     const u = clamp(lt / Math.max(.01, dur)), at = spec.at, to = spec.to || spec.at;
     const w0 = spec.walk ? spec.walk[0] : 0, w1 = spec.walk ? spec.walk[1] : dur;
     const k = spec.to ? clamp((lt - w0) / Math.max(.01, w1 - w0)) : 0;
-    const x = lerp(at[0], to[0], k), z = lerp(at[1], to[1], k), y = spec.y != null ? spec.y : groundY(x, z) + (spec.dy || 0);
+    let x = lerp(at[0], to[0], k), z = lerp(at[1], to[1], k), y = spec.y != null ? spec.y : groundY(x, z) + (spec.dy || 0);
+    if (spec.y == null) for (const q of SEATS) if (x > q.x0 && x < q.x1 && z > q.z0 - .25 && z < q.z1 + .25) {
+      if (SMALL.has(who)) { if (z > q.z0 - .05 && z < q.z1 + .05) y = q.top; } else z = z < (q.z0 + q.z1) / 2 ? q.z0 - .3 : q.z1 + .3; }
     const walking = spec.to && lt > w0 && lt < w1;
     let pose = spec.pose || 'idle'; if (walking) pose = spec.walkPose || (spec.fly ? 'fly' : 'walk');
     if (spec.poses) for (const [tt, p] of spec.poses) if (lt >= tt) pose = p;
@@ -328,7 +333,7 @@ export function buildWorld(aspect) {
     const B = {}; let hero = null; carried.visible = false;
     for (const k in cast) cast[k].root.visible = false;
     for (const k in (shot.cast || {})) {
-      const c = cast[k]; if (!c) continue; const b = block(shot.cast[k], lt, dur); B[k] = b;
+      const c = cast[k]; if (!c) continue; const b = block(shot.cast[k], lt, dur, k); B[k] = b;
       c.root.visible = !b.hidden; c.root.position.set(b.x, b.y, b.z); c.frame(poseFrame(k, b.pose, t, k.length)); c.root.scale.set(b.sx, b.sy, b.sx);
       if (shot.cast[k].carry) { carried.visible = !b.hidden; carried.position.set(b.x + (b.flip ? .32 : -.32), b.y + .05, b.z); } c.mesh.castShadow = shot.cast[k].shadow ?? (k !== 'stranger' && k !== 'shade');
       if (!hero || shot.cast[k].hero) hero = k;

@@ -1,0 +1,866 @@
+{
+ "code": "S07",
+ "title": "The door in the rock",
+ "label": "THE KEEPER'S ISLAND \u00b7 7",
+ "DUR": 44.625,
+ "shots": [
+  {
+   "id": "walk1",
+   "parent": "walk",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.6,
+    "d": 14,
+    "lead": 2.4,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      0.4,
+      7.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.5,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      0.6,
+      7.7
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 7.898,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.138,
+     "sub": "The paint led along the cliff path, under the headland, to a door set into the rock.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       2.6,
+       2.68
+      ],
+      [
+       "paint",
+       2.68,
+       3.05
+      ],
+      [
+       "led",
+       3.05,
+       3.28
+      ],
+      [
+       "along",
+       3.28,
+       3.7
+      ],
+      [
+       "the",
+       3.7,
+       3.76
+      ],
+      [
+       "cliff",
+       3.76,
+       4.05
+      ],
+      [
+       "path,",
+       4.05,
+       4.59
+      ],
+      [
+       "under",
+       4.87,
+       5.08
+      ],
+      [
+       "the",
+       5.08,
+       5.18
+      ],
+      [
+       "headland,",
+       5.18,
+       6.01
+      ],
+      [
+       "to",
+       6.01,
+       6.2
+      ],
+      [
+       "a",
+       6.2,
+       6.24
+      ],
+      [
+       "door",
+       6.24,
+       6.62
+      ],
+      [
+       "set",
+       6.62,
+       6.9
+      ],
+      [
+       "into",
+       6.9,
+       7.07
+      ],
+      [
+       "the",
+       7.07,
+       7.16
+      ],
+      [
+       "rock.",
+       7.16,
+       7.74
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walk2",
+   "parent": "walk",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -18
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      -7.613,
+      -0.513
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.5,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      -7.413,
+      -0.313
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 7.898,
+   "b": 12.691,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.523,
+     "d": 3.528,
+     "sub": "Thirty years. Gus had walked past it every single day.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Thirty",
+       8.523,
+       8.783
+      ],
+      [
+       "years.",
+       8.783,
+       9.333
+      ],
+      [
+       "Gus",
+       9.653,
+       9.953
+      ],
+      [
+       "had",
+       9.953,
+       10.073
+      ],
+      [
+       "walked",
+       10.073,
+       10.413
+      ],
+      [
+       "past",
+       10.413,
+       10.823
+      ],
+      [
+       "it",
+       10.823,
+       10.923
+      ],
+      [
+       "every",
+       10.923,
+       11.203
+      ],
+      [
+       "single",
+       11.203,
+       11.673
+      ],
+      [
+       "day.",
+       11.673,
+       12.043
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hatch1",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -29.5,
+     -26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 1.2,
+     "kind": "lock"
+    }
+   ],
+   "a": 12.691,
+   "b": 18.454,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 13.501,
+     "d": 4.793,
+     "sub": "No handle. No keyhole. Four brass marks, worn smooth, in a square.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "No",
+       13.501,
+       13.731
+      ],
+      [
+       "handle.",
+       13.731,
+       14.351
+      ],
+      [
+       "No",
+       14.351,
+       14.561
+      ],
+      [
+       "keyhole.",
+       14.561,
+       15.151
+      ],
+      [
+       "Four",
+       15.511,
+       15.791
+      ],
+      [
+       "brass",
+       15.791,
+       16.181
+      ],
+      [
+       "marks,",
+       16.181,
+       16.641
+      ],
+      [
+       "worn",
+       16.641,
+       17.031
+      ],
+      [
+       "smooth,",
+       17.031,
+       17.561
+      ],
+      [
+       "in",
+       17.561,
+       17.651
+      ],
+      [
+       "a",
+       17.651,
+       17.681
+      ],
+      [
+       "square.",
+       17.681,
+       18.291
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hatch2",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -46,
+     -11
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "a": 18.454,
+   "b": 25.202,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 18.779,
+     "d": 6.263,
+     "sub": "Mabel sniffed the gap under it. Then she sat down very fast, which she only does for two things.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel",
+       18.779,
+       19.159
+      ],
+      [
+       "sniffed",
+       19.159,
+       19.589
+      ],
+      [
+       "the",
+       19.589,
+       19.699
+      ],
+      [
+       "gap",
+       19.699,
+       20.079
+      ],
+      [
+       "under",
+       20.079,
+       20.389
+      ],
+      [
+       "it.",
+       20.389,
+       20.499
+      ],
+      [
+       "Then",
+       20.959,
+       21.159
+      ],
+      [
+       "she",
+       21.159,
+       21.309
+      ],
+      [
+       "sat",
+       21.309,
+       21.589
+      ],
+      [
+       "down",
+       21.589,
+       21.929
+      ],
+      [
+       "very",
+       21.929,
+       22.239
+      ],
+      [
+       "fast,",
+       22.239,
+       22.829
+      ],
+      [
+       "which",
+       22.829,
+       23.169
+      ],
+      [
+       "she",
+       23.169,
+       23.299
+      ],
+      [
+       "only",
+       23.299,
+       23.639
+      ],
+      [
+       "does",
+       23.639,
+       24.019
+      ],
+      [
+       "for",
+       24.019,
+       24.139
+      ],
+      [
+       "two",
+       24.139,
+       24.399
+      ],
+      [
+       "things.",
+       24.399,
+       25.039
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hatch3",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -48,
+     -46
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 25.202,
+   "b": 28.202,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 25.877,
+     "d": 1.042,
+     "sub": "Fish. And fear.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Fish.",
+       25.877,
+       26.217
+      ],
+      [
+       "And",
+       26.217,
+       26.367
+      ],
+      [
+       "fear.",
+       26.367,
+       26.917
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "close1",
+   "parent": "close",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -54,
+     -57
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.5,
+   "tail": 1.0,
+   "min": 3.0,
+   "a": 28.202,
+   "b": 44.625,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 29.052,
+     "d": 7.273,
+     "sub": "Gus had seen those four marks once before. In a story. One his grandmother used to tell to make children behave.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       29.052,
+       29.362
+      ],
+      [
+       "had",
+       29.362,
+       29.502
+      ],
+      [
+       "seen",
+       29.502,
+       29.832
+      ],
+      [
+       "those",
+       29.832,
+       30.092
+      ],
+      [
+       "four",
+       30.092,
+       30.422
+      ],
+      [
+       "marks",
+       30.422,
+       30.842
+      ],
+      [
+       "once",
+       30.842,
+       31.102
+      ],
+      [
+       "before.",
+       31.102,
+       31.702
+      ],
+      [
+       "In",
+       32.082,
+       32.192
+      ],
+      [
+       "a",
+       32.192,
+       32.232
+      ],
+      [
+       "story.",
+       32.232,
+       32.932
+      ],
+      [
+       "One",
+       33.412,
+       33.572
+      ],
+      [
+       "his",
+       33.572,
+       33.732
+      ],
+      [
+       "grandmother",
+       33.732,
+       34.372
+      ],
+      [
+       "used",
+       34.372,
+       34.642
+      ],
+      [
+       "to",
+       34.642,
+       34.722
+      ],
+      [
+       "tell",
+       34.722,
+       35.002
+      ],
+      [
+       "to",
+       35.002,
+       35.102
+      ],
+      [
+       "make",
+       35.102,
+       35.332
+      ],
+      [
+       "children",
+       35.332,
+       35.822
+      ],
+      [
+       "behave.",
+       35.822,
+       36.322
+      ]
+     ]
+    }
+   ],
+   "camEnd": 8.423
+  }
+ ],
+ "hook": "Thirty years on this island. Gus had never seen this door.",
+ "hookEnd": 2.3,
+ "ask": "Four marks. Who on the island would know them?",
+ "askAt": 36.625,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 39.825,
+ "outro": "mabel",
+ "next": {
+  "part": 8,
+  "title": "Old Wren knows the marks",
+  "when": "TONIGHT"
+ }
+}

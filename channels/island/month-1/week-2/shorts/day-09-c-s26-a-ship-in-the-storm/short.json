@@ -1,0 +1,305 @@
+{
+ "code": "S26",
+ "day": "2026-11-28",
+ "slot": 2,
+ "title": "A ship in the storm",
+ "hook": "Storm. Three o’clock. A real ship this time, with people on it.",
+ "ask": "Douse the false light, or relight the true one? He can only reach one in time.",
+ "askLen": 3.8,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/mystery/Missing Persons - Jeremy Blake.mp3",
+  "hit": [
+   20.74,
+   78.6
+  ],
+  "fadeIn": 0.8,
+  "credit": "Missing Persons · Jeremy Blake · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "ship",
+   "time": "storm",
+   "cam": {
+    "type": "map",
+    "from": [
+     -56,
+     52,
+     80
+    ],
+    "to": [
+     -48,
+     46,
+     66
+    ],
+    "look": [
+     16,
+     4,
+     -36
+    ],
+    "look2": [
+     18,
+     5,
+     -40
+    ]
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n1",
+     "text": "The storm came in at midnight. At three, through the rain, a ship’s lights. A real ferry, full of passengers, coming home."
+    },
+    {
+     "id": "n2",
+     "text": "At three eleven, Gus watched the top lamp flicker.",
+     "pause": 0.6
+    }
+   ],
+   "props": [
+    "ship"
+   ],
+   "lamp": {
+    "flicker": 9.4,
+    "len": 0.9
+   },
+   "events": [
+    {
+     "t": 3.0,
+     "kind": "flash"
+    },
+    {
+     "t": 6.5,
+     "kind": "horn"
+    }
+   ],
+   "weather": "rain",
+   "lead": 1.0,
+   "parent": "ship",
+   "amb": "creaks"
+  },
+  {
+   "id": "run1",
+   "parent": "run",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.6,
+    "d": 13.5,
+    "lead": 2.4,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      0.2,
+      5.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.6,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      0.3,
+      5.2
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "He could run up ninety-one steps to the tower, or down ninety-one steps to the cave.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "weather": "rain",
+   "lamp": "off",
+   "events": [
+    {
+     "t": 1.6,
+     "kind": "flash"
+    }
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "run2",
+   "parent": "run",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     22
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      -5.764,
+      -0.964
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.6,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      -5.664,
+      -0.764
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Twelve seconds. One staircase.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "weather": "rain",
+   "lamp": "off",
+   "amb": "creaks"
+  },
+  {
+   "id": "hatch1",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -15.5,
+     -12.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      13.4,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "He chose down.",
+     "pause": 1.2
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.2,
+   "min": 3.0,
+   "weather": "rain",
+   "lamp": "off",
+   "events": [
+    {
+     "t": 0.6,
+     "kind": "flash"
+    },
+    {
+     "t": 2.0,
+     "kind": "creak"
+    }
+   ],
+   "amb": "creaks"
+  }
+ ],
+ "label": "THE KEEPER'S ISLAND · 26",
+ "next": {
+  "part": 27,
+  "title": "The keeper and the stranger",
+  "when": "TOMORROW"
+ },
+ "outro": "log",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

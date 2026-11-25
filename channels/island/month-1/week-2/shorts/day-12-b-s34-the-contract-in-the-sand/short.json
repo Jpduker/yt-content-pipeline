@@ -1,0 +1,410 @@
+{
+ "code": "S34",
+ "day": "2026-12-02",
+ "slot": 2,
+ "title": "The contract in the sand",
+ "hook": "Rollo found paper in the cave. Rollo cannot read. Gus can.",
+ "ask": "The debt was never owed to the sea. So who is Silas Crane collecting for?",
+ "askLen": 3.8,
+ "music": {
+  "mood": "dread",
+  "track": "yt-audio-library/dramatic/Body of Water - TrackTribe.mp3",
+  "hit": [
+   19.82,
+   237.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Body of Water · TrackTribe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "rollo1",
+   "parent": "rollo",
+   "hero0": "rollo",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     53.5,
+     56.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Rollo had come along in Gus’s coat pocket, uninvited. He found the paper wedged under a crate, and tried to eat it."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "rollo2",
+   "parent": "rollo",
+   "hero0": "rollo",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     11,
+     11
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Gus got it back. Mostly.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "read1",
+   "parent": "read",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     88,
+     123
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Old paper, salt-stained. Four ships for four years of life. Payable to the bearer.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "read2",
+   "parent": "read",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     77,
+     77
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw",
+    "orig": {
+     "az": [
+      42,
+      42
+     ],
+     "d": [
+      7.92,
+      6.73
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Signed with an M. Witnessed in a thin, sloping hand: S. Crane.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "wide1",
+   "parent": "wide",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -60,
+     -60
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -90.4,
+      -89.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Payable to the bearer. Whoever holds the paper is owed the ships.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "wide2",
+   "parent": "wide",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -100,
+     -103
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -90.4,
+      -89.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "And the bearer had just sailed into their harbour.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard"
+  }
+ ],
+ "thumb": "in a glowing sea cave, a tiny mouse holding a torn salt-stained paper contract, an old keeper reading it by lantern",
+ "thumbText": "PAYABLE TO THE BEARER",
+ "label": "THE KEEPER'S ISLAND · 34",
+ "next": {
+  "part": 35,
+  "title": "Dunn’s confession",
+  "when": "TOMORROW"
+ },
+ "outro": "mabel",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

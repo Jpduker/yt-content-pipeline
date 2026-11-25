@@ -1,0 +1,358 @@
+{
+ "code": "S09",
+ "day": "2026-11-20",
+ "slot": 1,
+ "title": "The lock opens on the third try",
+ "label": "THE KEEPER'S ISLAND · 9",
+ "hook": "The order of the marks was in the story. Gus had three tries.",
+ "ask": "Something behind the door was breathing. Would you go in?",
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   16.97,
+   91.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "hatch1",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -27.5,
+     -24.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Door, door, door, burned. Gus pressed the marks in the order of the tale."
+    }
+   ],
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 3.2,
+     "kind": "lock"
+    },
+    {
+     "t": 6.2,
+     "kind": "lock"
+    }
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "hatch2",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -46,
+     -46
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Nothing. He pressed them backwards. Nothing.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  },
+  {
+   "id": "third1",
+   "parent": "third",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -8,
+     -8
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Then Mabel pressed the fourth one. The burned one. Alone.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 2.2,
+   "min": 3.0,
+   "events": [
+    {
+     "t": 3.4,
+     "kind": "lock"
+    },
+    {
+     "t": 3.9,
+     "kind": "thump"
+    },
+    {
+     "t": 4.4,
+     "kind": "creak"
+    }
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "open1",
+   "parent": "open",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -60,
+     -58
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "up",
+     "face": "l",
+     "lit": 0.7,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "The door swung in. Cold air came out, smelling of salt and old rope.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "open2",
+   "parent": "open",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -70,
+     -73
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "up",
+     "face": "l",
+     "lit": 0.7,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Gus lifted his lantern. The flame leaned toward the dark, as if something in there were breathing it in.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  }
+ ],
+ "next": {
+  "part": 10,
+  "title": "One of the footprints has no shadow",
+  "when": "TONIGHT"
+ },
+ "outro": "lamp",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [
+  "4/5 shots move: keep at least a quarter still (stillness → motion → stillness)"
+ ]
+}

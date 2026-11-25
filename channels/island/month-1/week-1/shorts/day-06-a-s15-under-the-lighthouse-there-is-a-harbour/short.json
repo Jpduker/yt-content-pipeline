@@ -1,0 +1,448 @@
+{
+ "code": "S15",
+ "day": "2026-11-23",
+ "slot": 1,
+ "title": "Under the lighthouse there is a harbour",
+ "hook": "Gus walked into the dark. The stairs kept going down.",
+ "ask": "A harbour no map shows. Who has been sailing in here?",
+ "music": {
+  "mood": "dread",
+  "track": "yt-audio-library/dramatic/Body of Water - TrackTribe.mp3",
+  "hit": [
+   22.81,
+   43.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Body of Water · TrackTribe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "hatch1",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -25.5,
+     -22.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "to": [
+      13.4,
+      -13.6
+     ],
+     "walk": [
+      0.5,
+      3.2
+     ],
+     "pose": "up",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "to": [
+      12.4,
+      -13.0
+     ],
+     "walk": [
+      0.8,
+      3.4
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Mabel went first. Cats do not wait for permission."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "hatch2",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -54,
+     -52
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "to": [
+      13.4,
+      -13.6
+     ],
+     "walk": [
+      -5.368,
+      -2.668
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "to": [
+      12.4,
+      -13.0
+     ],
+     "walk": [
+      -5.068,
+      -2.468
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Gus relit his lantern with a shaking match and followed her down.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  },
+  {
+   "id": "stairs1",
+   "parent": "stairs",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -61.5,
+     -58.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -103.4,
+      -101.2
+     ],
+     "to": [
+      -101.4,
+      -99.2
+     ],
+     "walk": [
+      0.4,
+      4.0
+     ],
+     "pose": "up",
+     "face": "r",
+     "y": 3.2,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102,
+      -99.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Ninety-one steps. He counted every one."
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": null
+  },
+  {
+   "id": "stairs2",
+   "parent": "stairs",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -104,
+     -104
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -103.4,
+      -101.2
+     ],
+     "to": [
+      -101.4,
+      -99.2
+     ],
+     "walk": [
+      -2.71,
+      0.89
+     ],
+     "pose": "up",
+     "face": "r",
+     "y": 3.2,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102,
+      -99.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "At the bottom the tunnel opened, and the lantern light fell away into a space far too big to be inside an island.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "under": null
+  },
+  {
+   "id": "cave1",
+   "parent": "cave",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     6,
+     41
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -100.6,
+      -98.4
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -99.6,
+      -97.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Water, glowing green. A beach of black sand. Crates, rope, a jetty of old wood.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": []
+  },
+  {
+   "id": "cave2",
+   "parent": "cave",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -28,
+     -31
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -100.6,
+      -98.4
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -99.6,
+      -97.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "A harbour. Under the lighthouse. And the sand was full of fresh footprints.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": []
+  }
+ ],
+ "label": "THE KEEPER'S ISLAND · 15",
+ "next": {
+  "part": 16,
+  "title": "A second lamp under the first",
+  "when": "TONIGHT"
+ },
+ "outro": "lamp",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

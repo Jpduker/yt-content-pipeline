@@ -1,0 +1,456 @@
+{
+ "code": "S19",
+ "day": "2026-11-25",
+ "slot": 1,
+ "title": "Waiting in the dark harbour",
+ "hook": "This time, they would be waiting when the lamp went out.",
+ "ask": "Someone just walked out of the sea. Would you stay hidden?",
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/dramatic/Body of Water - TrackTribe.mp3",
+  "hit": [
+   27.95,
+   104.0
+  ],
+  "fadeIn": 0.8,
+  "credit": "Body of Water · TrackTribe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "hide1",
+   "parent": "hide",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -21.5,
+     -18.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -99.6,
+      -100.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.25
+    },
+    "mabel": {
+     "at": [
+      -100.4,
+      -99.6
+     ],
+     "pose": "sit",
+     "face": "r",
+     "hero": 1
+    },
+    "rollo": {
+     "at": [
+      -98.6,
+      -100.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Three o’clock. Gus, Mabel, and Rollo, who had insisted, crouched behind the crates."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "hide2",
+   "parent": "hide",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     0,
+     35
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw",
+    "orig": {
+     "az": [
+      -70,
+      -35
+     ],
+     "d": [
+      7.92,
+      7.52
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -99.6,
+      -100.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.25
+    },
+    "mabel": {
+     "at": [
+      -100.4,
+      -99.6
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "rollo": {
+     "at": [
+      -98.6,
+      -100.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "The lantern was turned down to a bead. Nobody breathed loudly. Rollo had brought snacks.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "water1",
+   "parent": "water",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -94.0,
+      -85.8
+     ],
+     "to": [
+      -93.8,
+      -90.0
+     ],
+     "walk": [
+      2.0,
+      6.0
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Three eleven. The water moved.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 2.0,
+     "kind": "splash"
+    }
+   ]
+  },
+  {
+   "id": "water2",
+   "parent": "water",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     99,
+     99
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw",
+    "orig": {
+     "az": [
+      64,
+      64
+     ],
+     "d": [
+      7.92,
+      7.92
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -94.0,
+      -85.8
+     ],
+     "to": [
+      -93.8,
+      -90.0
+     ],
+     "walk": [
+      -1.014,
+      2.986
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Something rose out of it. A hood. Shoulders. A yellow coat, streaming wet, walking up the shelf as if the sea were a staircase.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "light1",
+   "parent": "light",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -31.5,
+     -28.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.8,
+      -95.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -99.6,
+      -100.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.25
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Three twelve. Far above, the real lamp went dark.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": 6.200000000000001
+  },
+  {
+   "id": "light2",
+   "parent": "light",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -70,
+     -73
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.8,
+      -95.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -99.6,
+      -100.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.25
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "And down here, the stranger lit the other one.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "under": 1.815999999999999,
+   "events": [
+    {
+     "t": 1.816,
+     "kind": "match"
+    }
+   ]
+  }
+ ],
+ "label": "THE KEEPER'S ISLAND · 19",
+ "next": {
+  "part": 20,
+  "title": "Rollo sneezes",
+  "when": "TONIGHT"
+ },
+ "outro": "mabel",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

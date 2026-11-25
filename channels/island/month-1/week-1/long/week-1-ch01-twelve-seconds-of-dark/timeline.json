@@ -1,0 +1,13802 @@
+{
+ "code": "CH01",
+ "title": "The Keeper\u2019s Island \u00b7 Chapter 1: Twelve Seconds of Dark",
+ "label": null,
+ "DUR": 556.376,
+ "shots": [
+  {
+   "id": "cold",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -30,
+     28,
+     40
+    ],
+    "look": [
+     16,
+     8,
+     -18
+    ],
+    "look2": [
+     19,
+     11,
+     -22
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lamp": {
+    "flicker": 3.2,
+    "len": 0.9
+   },
+   "events": [
+    {
+     "t": 6.0,
+     "kind": "horn"
+    }
+   ],
+   "lead": 1.6,
+   "tail": 3.0,
+   "mood": "dread",
+   "parent": "cold",
+   "a": 0.0,
+   "b": 5.34,
+   "vo": [
+    {
+     "id": "c1",
+     "t": 1.42,
+     "d": 1.52,
+     "sub": "Twelve minutes past three.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Twelve",
+       1.42,
+       1.71
+      ],
+      [
+       "minutes",
+       1.71,
+       2.01
+      ],
+      [
+       "past",
+       2.01,
+       2.39
+      ],
+      [
+       "three.",
+       2.39,
+       2.94
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "card",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -60,
+     56,
+     84
+    ],
+    "to": [
+     -58,
+     55,
+     82
+    ],
+    "look": [
+     8,
+     4,
+     -10
+    ]
+   },
+   "cast": {},
+   "card": {
+    "label": "CHAPTER  I",
+    "title": "Twelve Seconds of Dark"
+   },
+   "lamp": "off",
+   "min": 4.6,
+   "lead": 0,
+   "tail": 0,
+   "mood": "mystery",
+   "parent": "card",
+   "a": 5.34,
+   "b": 9.94,
+   "vo": []
+  },
+  {
+   "id": "S01-map",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -58,
+     54,
+     82
+    ],
+    "to": [
+     -50,
+     48,
+     70
+    ],
+    "look": [
+     8,
+     4,
+     -10
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ]
+   },
+   "cast": {},
+   "lead": 1.0,
+   "tail": 1.0,
+   "mood": "mystery",
+   "lamp": "on",
+   "parent": "S01-map",
+   "a": 9.94,
+   "b": 20.978,
+   "vo": [
+    {
+     "id": "s01_n1",
+     "t": 10.64,
+     "d": 4.511,
+     "sub": "On the Keeper's Island, the lamp has turned every night for a hundred years.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       10.64,
+       10.79
+      ],
+      [
+       "the",
+       10.79,
+       10.87
+      ],
+      [
+       "Keeper's",
+       10.87,
+       11.36
+      ],
+      [
+       "Island,",
+       11.36,
+       11.85
+      ],
+      [
+       "the",
+       12.22,
+       12.29
+      ],
+      [
+       "lamp",
+       12.29,
+       12.67
+      ],
+      [
+       "has",
+       12.67,
+       12.83
+      ],
+      [
+       "turned",
+       12.83,
+       13.28
+      ],
+      [
+       "every",
+       13.28,
+       13.55
+      ],
+      [
+       "night",
+       13.55,
+       13.83
+      ],
+      [
+       "for",
+       13.83,
+       14.04
+      ],
+      [
+       "a",
+       14.04,
+       14.07
+      ],
+      [
+       "hundred",
+       14.07,
+       14.55
+      ],
+      [
+       "years.",
+       14.55,
+       15.15
+      ]
+     ]
+    },
+    {
+     "id": "s01_n2",
+     "t": 16.101,
+     "d": 4.077,
+     "sub": "Gus has kept it for thirty of them. He has never once missed a turn.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       16.101,
+       16.411
+      ],
+      [
+       "has",
+       16.411,
+       16.571
+      ],
+      [
+       "kept",
+       16.571,
+       16.851
+      ],
+      [
+       "it",
+       16.851,
+       16.951
+      ],
+      [
+       "for",
+       16.951,
+       17.111
+      ],
+      [
+       "thirty",
+       17.111,
+       17.611
+      ],
+      [
+       "of",
+       17.611,
+       17.741
+      ],
+      [
+       "them.",
+       17.741,
+       18.021
+      ],
+      [
+       "He",
+       18.401,
+       18.491
+      ],
+      [
+       "has",
+       18.491,
+       18.651
+      ],
+      [
+       "never",
+       18.651,
+       18.891
+      ],
+      [
+       "once",
+       18.891,
+       19.291
+      ],
+      [
+       "missed",
+       19.291,
+       19.631
+      ],
+      [
+       "a",
+       19.631,
+       19.681
+      ],
+      [
+       "turn.",
+       19.681,
+       20.181
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01-door1",
+   "parent": "S01-door",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     36.5,
+     39.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "lamp": {
+    "flicker": 3.6000000000000028,
+    "len": 0.8,
+    "back": 16.400000000000002
+   },
+   "a": 20.978,
+   "b": 23.987,
+   "vo": [
+    {
+     "id": "s01_n3",
+     "t": 21.778,
+     "d": 2.049,
+     "sub": "Tonight, at twelve minutes past three\u2026",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Tonight,",
+       21.778,
+       22.198
+      ],
+      [
+       "at",
+       22.198,
+       22.318
+      ],
+      [
+       "twelve",
+       22.318,
+       22.618
+      ],
+      [
+       "minutes",
+       22.618,
+       22.918
+      ],
+      [
+       "past",
+       22.918,
+       23.338
+      ],
+      [
+       "three\u2026",
+       23.338,
+       23.828
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01-door2",
+   "parent": "S01-door",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     18,
+     18
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 4.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "lamp": {
+    "flicker": 0.476,
+    "len": 0.8,
+    "back": 13.275999999999998
+   },
+   "events": [
+    {
+     "t": 4.876,
+     "kind": "horn"
+    }
+   ],
+   "a": 23.987,
+   "b": 29.001,
+   "vo": [
+    {
+     "id": "s01_n4",
+     "t": 24.962,
+     "d": 0.839,
+     "sub": "it stopped.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "it",
+       24.962,
+       25.122
+      ],
+      [
+       "stopped.",
+       25.122,
+       25.802
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01-dark1",
+   "parent": "S01-dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     5
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "lamp": {
+    "on_at": 1.0000000000000004
+   },
+   "a": 29.001,
+   "b": 33.931,
+   "vo": [
+    {
+     "id": "s01_n5",
+     "t": 29.861,
+     "d": 3.91,
+     "sub": "Twelve seconds of dark. Then the lamp came back by itself.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Twelve",
+       29.861,
+       30.161
+      ],
+      [
+       "seconds",
+       30.161,
+       30.611
+      ],
+      [
+       "of",
+       30.611,
+       30.711
+      ],
+      [
+       "dark.",
+       30.711,
+       31.231
+      ],
+      [
+       "Then",
+       31.561,
+       31.821
+      ],
+      [
+       "the",
+       31.821,
+       31.891
+      ],
+      [
+       "lamp",
+       31.891,
+       32.291
+      ],
+      [
+       "came",
+       32.291,
+       32.571
+      ],
+      [
+       "back",
+       32.571,
+       32.841
+      ],
+      [
+       "by",
+       32.841,
+       33.071
+      ],
+      [
+       "itself.",
+       33.071,
+       33.771
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01-dark2",
+   "parent": "S01-dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -32,
+     -32
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "lamp": {
+    "on_at": -4.045
+   },
+   "a": 33.931,
+   "b": 39.731,
+   "vo": [
+    {
+     "id": "s01_n6",
+     "t": 34.706,
+     "d": 4.225,
+     "sub": "Out at sea, a horn answered. Something had been sailing toward the light.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Out",
+       34.706,
+       34.886
+      ],
+      [
+       "at",
+       34.886,
+       34.996
+      ],
+      [
+       "sea,",
+       34.996,
+       35.526
+      ],
+      [
+       "a",
+       35.526,
+       35.576
+      ],
+      [
+       "horn",
+       35.576,
+       35.956
+      ],
+      [
+       "answered.",
+       35.956,
+       36.556
+      ],
+      [
+       "Something",
+       36.946,
+       37.376
+      ],
+      [
+       "had",
+       37.376,
+       37.506
+      ],
+      [
+       "been",
+       37.506,
+       37.666
+      ],
+      [
+       "sailing",
+       37.666,
+       38.186
+      ],
+      [
+       "toward",
+       38.186,
+       38.506
+      ],
+      [
+       "the",
+       38.506,
+       38.576
+      ],
+      [
+       "light.",
+       38.576,
+       38.926
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ritual1",
+   "parent": "ritual",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.4,
+    "d": 13.5,
+    "lead": 2.0,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      8.5,
+      -11.6
+     ],
+     "walk": [
+      0.4,
+      12.5
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3,
+      -10.7
+     ],
+     "to": [
+      7,
+      -11.2
+     ],
+     "walk": [
+      0.6,
+      12.7
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "day",
+   "a": 39.731,
+   "b": 45.272,
+   "vo": [
+    {
+     "id": "a1",
+     "t": 40.291,
+     "d": 4.821,
+     "sub": "Every morning for thirty years, Gus has walked the same path to the same tower.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Every",
+       40.291,
+       40.541
+      ],
+      [
+       "morning",
+       40.541,
+       40.901
+      ],
+      [
+       "for",
+       40.901,
+       41.051
+      ],
+      [
+       "thirty",
+       41.051,
+       41.451
+      ],
+      [
+       "years,",
+       41.451,
+       41.961
+      ],
+      [
+       "Gus",
+       42.351,
+       42.691
+      ],
+      [
+       "has",
+       42.691,
+       42.881
+      ],
+      [
+       "walked",
+       42.881,
+       43.191
+      ],
+      [
+       "the",
+       43.191,
+       43.291
+      ],
+      [
+       "same",
+       43.291,
+       43.651
+      ],
+      [
+       "path",
+       43.651,
+       44.051
+      ],
+      [
+       "to",
+       44.051,
+       44.161
+      ],
+      [
+       "the",
+       44.161,
+       44.251
+      ],
+      [
+       "same",
+       44.251,
+       44.581
+      ],
+      [
+       "tower.",
+       44.581,
+       45.111
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ritual2",
+   "parent": "ritual",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     22
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      8.5,
+      -11.6
+     ],
+     "walk": [
+      -5.256,
+      6.844
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3,
+      -10.7
+     ],
+     "to": [
+      7,
+      -11.2
+     ],
+     "walk": [
+      -5.056,
+      7.044
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "day",
+   "a": 45.272,
+   "b": 50.963,
+   "vo": [
+    {
+     "id": "a2",
+     "t": 45.447,
+     "d": 5.356,
+     "sub": "He winds the clock. He trims the wick. He writes one line in the log: lamp kept.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       45.447,
+       45.557
+      ],
+      [
+       "winds",
+       45.557,
+       46.067
+      ],
+      [
+       "the",
+       46.067,
+       46.147
+      ],
+      [
+       "clock.",
+       46.147,
+       46.827
+      ],
+      [
+       "He",
+       46.827,
+       46.927
+      ],
+      [
+       "trims",
+       46.927,
+       47.347
+      ],
+      [
+       "the",
+       47.347,
+       47.417
+      ],
+      [
+       "wick.",
+       47.417,
+       47.857
+      ],
+      [
+       "He",
+       48.207,
+       48.317
+      ],
+      [
+       "writes",
+       48.317,
+       48.607
+      ],
+      [
+       "one",
+       48.607,
+       48.887
+      ],
+      [
+       "line",
+       48.887,
+       49.257
+      ],
+      [
+       "in",
+       49.257,
+       49.347
+      ],
+      [
+       "the",
+       49.347,
+       49.417
+      ],
+      [
+       "log:",
+       49.417,
+       49.957
+      ],
+      [
+       "lamp",
+       49.957,
+       50.307
+      ],
+      [
+       "kept.",
+       50.307,
+       50.807
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ritual3",
+   "parent": "ritual",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -28
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      8.5,
+      -11.6
+     ],
+     "walk": [
+      -10.762,
+      1.338
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3,
+      -10.7
+     ],
+     "to": [
+      7,
+      -11.2
+     ],
+     "walk": [
+      -10.562,
+      1.538
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "day",
+   "a": 50.963,
+   "b": 55.843,
+   "vo": [
+    {
+     "id": "a3",
+     "t": 51.438,
+     "d": 4.245,
+     "sub": "The island has exactly one rule, older than anyone living on it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       51.438,
+       51.578
+      ],
+      [
+       "island",
+       51.578,
+       51.998
+      ],
+      [
+       "has",
+       51.998,
+       52.208
+      ],
+      [
+       "exactly",
+       52.208,
+       52.768
+      ],
+      [
+       "one",
+       52.768,
+       53.138
+      ],
+      [
+       "rule,",
+       53.138,
+       53.608
+      ],
+      [
+       "older",
+       53.978,
+       54.328
+      ],
+      [
+       "than",
+       54.328,
+       54.518
+      ],
+      [
+       "anyone",
+       54.518,
+       55.008
+      ],
+      [
+       "living",
+       55.008,
+       55.348
+      ],
+      [
+       "on",
+       55.348,
+       55.548
+      ],
+      [
+       "it.",
+       55.548,
+       55.678
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ritual4",
+   "parent": "ritual",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -44,
+     -44
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      8.5,
+      -11.6
+     ],
+     "walk": [
+      -15.557,
+      -3.457
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3,
+      -10.7
+     ],
+     "to": [
+      7,
+      -11.2
+     ],
+     "walk": [
+      -15.357,
+      -3.257
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "day",
+   "a": 55.843,
+   "b": 61.113,
+   "vo": [
+    {
+     "id": "a4",
+     "t": 56.218,
+     "d": 4.415,
+     "sub": "The lamp never goes out. Not for weather. Not for war. Not for anyone.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       56.218,
+       56.288
+      ],
+      [
+       "lamp",
+       56.288,
+       56.668
+      ],
+      [
+       "never",
+       56.668,
+       56.928
+      ],
+      [
+       "goes",
+       56.928,
+       57.268
+      ],
+      [
+       "out.",
+       57.268,
+       57.558
+      ],
+      [
+       "Not",
+       57.888,
+       58.128
+      ],
+      [
+       "for",
+       58.128,
+       58.258
+      ],
+      [
+       "weather.",
+       58.258,
+       58.668
+      ],
+      [
+       "Not",
+       58.668,
+       58.968
+      ],
+      [
+       "for",
+       58.968,
+       59.118
+      ],
+      [
+       "war.",
+       59.118,
+       59.598
+      ],
+      [
+       "Not",
+       59.598,
+       59.898
+      ],
+      [
+       "for",
+       59.898,
+       60.118
+      ],
+      [
+       "anyone.",
+       60.118,
+       60.628
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02-rocks1",
+   "parent": "S02-rocks",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      14.5,
+      -47
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "mood": "day",
+   "a": 61.113,
+   "b": 66.019,
+   "vo": [
+    {
+     "id": "s02_n1",
+     "t": 61.813,
+     "d": 4.046,
+     "sub": "By morning the fog had lifted, and there was a boat on the north rocks.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "By",
+       61.813,
+       61.953
+      ],
+      [
+       "morning",
+       61.953,
+       62.373
+      ],
+      [
+       "the",
+       62.373,
+       62.443
+      ],
+      [
+       "fog",
+       62.443,
+       62.863
+      ],
+      [
+       "had",
+       62.863,
+       62.993
+      ],
+      [
+       "lifted,",
+       62.993,
+       63.483
+      ],
+      [
+       "and",
+       63.793,
+       63.933
+      ],
+      [
+       "there",
+       63.933,
+       64.023
+      ],
+      [
+       "was",
+       64.023,
+       64.163
+      ],
+      [
+       "a",
+       64.163,
+       64.213
+      ],
+      [
+       "boat",
+       64.213,
+       64.653
+      ],
+      [
+       "on",
+       64.653,
+       64.823
+      ],
+      [
+       "the",
+       64.823,
+       64.883
+      ],
+      [
+       "north",
+       64.883,
+       65.253
+      ],
+      [
+       "rocks.",
+       65.253,
+       65.863
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02-rocks2",
+   "parent": "S02-rocks",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -170,
+     -168
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      14.5,
+      -47
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "mood": "day",
+   "a": 66.019,
+   "b": 69.96,
+   "vo": [
+    {
+     "id": "s02_n2",
+     "t": 66.644,
+     "d": 2.676,
+     "sub": "Nobody hurt. Nobody on board, either.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nobody",
+       66.644,
+       67.124
+      ],
+      [
+       "hurt.",
+       67.124,
+       67.594
+      ],
+      [
+       "Nobody",
+       67.834,
+       68.344
+      ],
+      [
+       "on",
+       68.344,
+       68.534
+      ],
+      [
+       "board,",
+       68.534,
+       68.894
+      ],
+      [
+       "either.",
+       68.894,
+       69.324
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02-quay1",
+   "parent": "S02-quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -13.5,
+     -10.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "day",
+   "a": 69.96,
+   "b": 74.969,
+   "vo": [
+    {
+     "id": "s02_n3",
+     "t": 70.81,
+     "d": 3.999,
+     "sub": "The harbour master, Dunn, had already decided whose fault it was.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       70.81,
+       70.88
+      ],
+      [
+       "harbour",
+       70.88,
+       71.24
+      ],
+      [
+       "master,",
+       71.24,
+       71.77
+      ],
+      [
+       "Dunn,",
+       71.77,
+       72.18
+      ],
+      [
+       "had",
+       72.51,
+       72.63
+      ],
+      [
+       "already",
+       72.63,
+       73.04
+      ],
+      [
+       "decided",
+       73.04,
+       73.65
+      ],
+      [
+       "whose",
+       73.65,
+       73.89
+      ],
+      [
+       "fault",
+       73.89,
+       74.19
+      ],
+      [
+       "it",
+       74.19,
+       74.25
+      ],
+      [
+       "was.",
+       74.25,
+       74.81
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02-quay2",
+   "parent": "S02-quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     2,
+     2
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "day",
+   "a": 74.969,
+   "b": 79.606,
+   "vo": [
+    {
+     "id": "s02_d1",
+     "t": 75.144,
+     "d": 4.302,
+     "sub": "Your lamp went out, Gus. I have three witnesses and a hole in a hull.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Your",
+       75.144,
+       75.314
+      ],
+      [
+       "lamp",
+       75.314,
+       75.674
+      ],
+      [
+       "went",
+       75.674,
+       75.864
+      ],
+      [
+       "out,",
+       75.864,
+       76.084
+      ],
+      [
+       "Gus.",
+       76.084,
+       76.544
+      ],
+      [
+       "I",
+       76.864,
+       76.964
+      ],
+      [
+       "have",
+       76.964,
+       77.144
+      ],
+      [
+       "three",
+       77.144,
+       77.424
+      ],
+      [
+       "witnesses",
+       77.424,
+       78.094
+      ],
+      [
+       "and",
+       78.094,
+       78.254
+      ],
+      [
+       "a",
+       78.254,
+       78.294
+      ],
+      [
+       "hole",
+       78.294,
+       78.714
+      ],
+      [
+       "in",
+       78.714,
+       78.834
+      ],
+      [
+       "a",
+       78.834,
+       78.884
+      ],
+      [
+       "hull.",
+       78.884,
+       79.444
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02-quay3",
+   "parent": "S02-quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     58,
+     58
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "day",
+   "a": 79.606,
+   "b": 84.584,
+   "vo": [
+    {
+     "id": "s02_d2",
+     "t": 80.181,
+     "d": 3.923,
+     "sub": "Three days. Prove it wasn\u2019t you, or the council takes the key.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       80.181,
+       80.451
+      ],
+      [
+       "days.",
+       80.451,
+       81.001
+      ],
+      [
+       "Prove",
+       81.171,
+       81.421
+      ],
+      [
+       "it",
+       81.421,
+       81.491
+      ],
+      [
+       "wasn\u2019t",
+       81.491,
+       81.861
+      ],
+      [
+       "you,",
+       81.861,
+       82.371
+      ],
+      [
+       "or",
+       82.371,
+       82.531
+      ],
+      [
+       "the",
+       82.531,
+       82.621
+      ],
+      [
+       "council",
+       82.621,
+       83.101
+      ],
+      [
+       "takes",
+       83.101,
+       83.471
+      ],
+      [
+       "the",
+       83.471,
+       83.561
+      ],
+      [
+       "key.",
+       83.561,
+       84.101
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02-gus1",
+   "parent": "S02-gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     4,
+     39
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "day",
+   "a": 84.584,
+   "b": 88.793,
+   "vo": [
+    {
+     "id": "s02_n4",
+     "t": 85.394,
+     "d": 3.239,
+     "sub": "Gus said nothing. He was not thinking about the council.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       85.394,
+       85.774
+      ],
+      [
+       "said",
+       85.774,
+       85.984
+      ],
+      [
+       "nothing.",
+       85.984,
+       86.464
+      ],
+      [
+       "He",
+       86.774,
+       86.854
+      ],
+      [
+       "was",
+       86.854,
+       87.004
+      ],
+      [
+       "not",
+       87.004,
+       87.244
+      ],
+      [
+       "thinking",
+       87.244,
+       87.654
+      ],
+      [
+       "about",
+       87.654,
+       87.894
+      ],
+      [
+       "the",
+       87.894,
+       87.964
+      ],
+      [
+       "council.",
+       87.964,
+       88.634
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02-gus2",
+   "parent": "S02-gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -40
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "day",
+   "a": 88.793,
+   "b": 94.455,
+   "vo": [
+    {
+     "id": "s02_n5",
+     "t": 89.468,
+     "d": 4.187,
+     "sub": "He was thinking about the lamp. It had not failed. It had been switched off.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       89.468,
+       89.538
+      ],
+      [
+       "was",
+       89.538,
+       89.718
+      ],
+      [
+       "thinking",
+       89.718,
+       90.018
+      ],
+      [
+       "about",
+       90.018,
+       90.258
+      ],
+      [
+       "the",
+       90.258,
+       90.328
+      ],
+      [
+       "lamp.",
+       90.328,
+       90.908
+      ],
+      [
+       "It",
+       90.908,
+       90.998
+      ],
+      [
+       "had",
+       90.998,
+       91.148
+      ],
+      [
+       "not",
+       91.148,
+       91.418
+      ],
+      [
+       "failed.",
+       91.418,
+       92.038
+      ],
+      [
+       "It",
+       92.398,
+       92.468
+      ],
+      [
+       "had",
+       92.468,
+       92.608
+      ],
+      [
+       "been",
+       92.608,
+       92.778
+      ],
+      [
+       "switched",
+       92.778,
+       93.218
+      ],
+      [
+       "off.",
+       93.218,
+       93.658
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03-tower1",
+   "parent": "S03-tower",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "a": 94.455,
+   "b": 100.046,
+   "vo": [
+    {
+     "id": "s03_n1",
+     "t": 95.155,
+     "d": 4.731,
+     "sub": "Gus climbed to the lamp room at noon. The first thing he checked was the clock.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       95.155,
+       95.475
+      ],
+      [
+       "climbed",
+       95.475,
+       95.935
+      ],
+      [
+       "to",
+       95.935,
+       96.025
+      ],
+      [
+       "the",
+       96.025,
+       96.115
+      ],
+      [
+       "lamp",
+       96.115,
+       96.515
+      ],
+      [
+       "room",
+       96.515,
+       96.815
+      ],
+      [
+       "at",
+       96.815,
+       96.905
+      ],
+      [
+       "noon.",
+       96.905,
+       97.435
+      ],
+      [
+       "The",
+       97.825,
+       97.895
+      ],
+      [
+       "first",
+       97.895,
+       98.255
+      ],
+      [
+       "thing",
+       98.255,
+       98.435
+      ],
+      [
+       "he",
+       98.435,
+       98.535
+      ],
+      [
+       "checked",
+       98.535,
+       98.965
+      ],
+      [
+       "was",
+       98.965,
+       99.165
+      ],
+      [
+       "the",
+       99.165,
+       99.245
+      ],
+      [
+       "clock.",
+       99.245,
+       99.885
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03-tower2",
+   "parent": "S03-tower",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     20,
+     22
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "a": 100.046,
+   "b": 104.021,
+   "vo": [
+    {
+     "id": "s03_n2",
+     "t": 100.671,
+     "d": 2.71,
+     "sub": "Twelve seconds slow. Exactly twelve.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Twelve",
+       100.671,
+       100.981
+      ],
+      [
+       "seconds",
+       100.981,
+       101.411
+      ],
+      [
+       "slow.",
+       101.411,
+       101.911
+      ],
+      [
+       "Exactly",
+       102.161,
+       102.731
+      ],
+      [
+       "twelve.",
+       102.731,
+       103.381
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03-door1",
+   "parent": "S03-door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     60,
+     60
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      20.2,
+      -19.6
+     ],
+     "to": [
+      21.6,
+      -20.6
+     ],
+     "walk": [
+      0.5,
+      2.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery",
+   "a": 104.021,
+   "b": 111.457,
+   "vo": [
+    {
+     "id": "s03_n3",
+     "t": 104.781,
+     "d": 6.516,
+     "sub": "A clock does not lose twelve seconds on its own. Somebody had stopped the pendulum, and started it again.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       104.781,
+       104.851
+      ],
+      [
+       "clock",
+       104.851,
+       105.341
+      ],
+      [
+       "does",
+       105.341,
+       105.521
+      ],
+      [
+       "not",
+       105.521,
+       105.801
+      ],
+      [
+       "lose",
+       105.801,
+       106.231
+      ],
+      [
+       "twelve",
+       106.231,
+       106.571
+      ],
+      [
+       "seconds",
+       106.571,
+       107.031
+      ],
+      [
+       "on",
+       107.031,
+       107.121
+      ],
+      [
+       "its",
+       107.121,
+       107.291
+      ],
+      [
+       "own.",
+       107.291,
+       107.741
+      ],
+      [
+       "Somebody",
+       108.241,
+       108.731
+      ],
+      [
+       "had",
+       108.731,
+       108.911
+      ],
+      [
+       "stopped",
+       108.911,
+       109.281
+      ],
+      [
+       "the",
+       109.281,
+       109.361
+      ],
+      [
+       "pendulum,",
+       109.361,
+       110.081
+      ],
+      [
+       "and",
+       110.081,
+       110.251
+      ],
+      [
+       "started",
+       110.251,
+       110.761
+      ],
+      [
+       "it",
+       110.761,
+       110.841
+      ],
+      [
+       "again.",
+       110.841,
+       111.301
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03-door2",
+   "parent": "S03-door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     8,
+     10
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      20.2,
+      -19.6
+     ],
+     "to": [
+      21.6,
+      -20.6
+     ],
+     "walk": [
+      -7.051,
+      -5.351
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery",
+   "a": 111.457,
+   "b": 116.08,
+   "vo": [
+    {
+     "id": "s03_n4",
+     "t": 112.132,
+     "d": 3.308,
+     "sub": "On the stairs, still damp, were footprints. Webbed ones.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       112.132,
+       112.292
+      ],
+      [
+       "the",
+       112.292,
+       112.372
+      ],
+      [
+       "stairs,",
+       112.372,
+       112.862
+      ],
+      [
+       "still",
+       112.862,
+       113.172
+      ],
+      [
+       "damp,",
+       113.172,
+       113.492
+      ],
+      [
+       "were",
+       113.492,
+       113.562
+      ],
+      [
+       "footprints.",
+       113.562,
+       114.232
+      ],
+      [
+       "Webbed",
+       114.562,
+       114.902
+      ],
+      [
+       "ones.",
+       114.902,
+       115.442
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03-prints1",
+   "parent": "S03-prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     77,
+     112
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery",
+   "a": 116.08,
+   "b": 121.171,
+   "vo": [
+    {
+     "id": "s03_n5",
+     "t": 116.85,
+     "d": 4.161,
+     "sub": "Mabel, as usual, said nothing. Then she put her paw beside one.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel,",
+       116.85,
+       117.39
+      ],
+      [
+       "as",
+       117.39,
+       117.65
+      ],
+      [
+       "usual,",
+       117.65,
+       118.16
+      ],
+      [
+       "said",
+       118.16,
+       118.44
+      ],
+      [
+       "nothing.",
+       118.44,
+       118.87
+      ],
+      [
+       "Then",
+       119.27,
+       119.45
+      ],
+      [
+       "she",
+       119.45,
+       119.6
+      ],
+      [
+       "put",
+       119.6,
+       119.75
+      ],
+      [
+       "her",
+       119.75,
+       119.84
+      ],
+      [
+       "paw",
+       119.84,
+       120.18
+      ],
+      [
+       "beside",
+       120.18,
+       120.69
+      ],
+      [
+       "one.",
+       120.69,
+       121.01
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03-prints2",
+   "parent": "S03-prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     149,
+     149
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery",
+   "a": 121.171,
+   "b": 125.78,
+   "vo": [
+    {
+     "id": "s03_n6",
+     "t": 121.496,
+     "d": 4.124,
+     "sub": "Too big for a gull. Far too big. Those were a diver\u2019s fins.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Too",
+       121.496,
+       121.706
+      ],
+      [
+       "big",
+       121.706,
+       121.996
+      ],
+      [
+       "for",
+       121.996,
+       122.196
+      ],
+      [
+       "a",
+       122.196,
+       122.236
+      ],
+      [
+       "gull.",
+       122.236,
+       122.696
+      ],
+      [
+       "Far",
+       122.696,
+       123.036
+      ],
+      [
+       "too",
+       123.036,
+       123.316
+      ],
+      [
+       "big.",
+       123.316,
+       123.686
+      ],
+      [
+       "Those",
+       123.686,
+       124.276
+      ],
+      [
+       "were",
+       124.276,
+       124.416
+      ],
+      [
+       "a",
+       124.416,
+       124.456
+      ],
+      [
+       "diver\u2019s",
+       124.456,
+       124.996
+      ],
+      [
+       "fins.",
+       124.996,
+       125.616
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03-prints3",
+   "parent": "S03-prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     65,
+     67
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.6,
+      -20.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      23,
+      -19.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    22.4,
+    9.3,
+    -19.4
+   ],
+   "printsCol": "#3a5a6a",
+   "mood": "mystery",
+   "a": 125.78,
+   "b": 128.839,
+   "vo": [
+    {
+     "id": "s03_n7",
+     "t": 126.355,
+     "d": 1.684,
+     "sub": "Someone had come up from the sea.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Someone",
+       126.355,
+       126.735
+      ],
+      [
+       "had",
+       126.735,
+       126.925
+      ],
+      [
+       "come",
+       126.925,
+       127.195
+      ],
+      [
+       "up",
+       127.195,
+       127.325
+      ],
+      [
+       "from",
+       127.325,
+       127.515
+      ],
+      [
+       "the",
+       127.515,
+       127.585
+      ],
+      [
+       "sea.",
+       127.585,
+       128.025
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04-fly",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "az": [
+     -35,
+     -25
+    ],
+    "d": [
+     9,
+     8
+    ],
+    "h": [
+     2.4,
+     2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      -4,
+      -4
+     ],
+     "to": [
+      10,
+      -30
+     ],
+     "pose": "fly",
+     "y": 9,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.6,
+   "mood": "day",
+   "parent": "S04-fly",
+   "a": 128.839,
+   "b": 140.59,
+   "vo": [
+    {
+     "id": "s04_n1",
+     "t": 129.539,
+     "d": 4.75,
+     "sub": "Pip the gull flies over the island every morning, mostly to be seen flying.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       129.539,
+       129.759
+      ],
+      [
+       "the",
+       129.759,
+       129.849
+      ],
+      [
+       "gull",
+       129.849,
+       130.189
+      ],
+      [
+       "flies",
+       130.189,
+       130.749
+      ],
+      [
+       "over",
+       130.749,
+       130.889
+      ],
+      [
+       "the",
+       130.889,
+       131.049
+      ],
+      [
+       "island",
+       131.049,
+       131.479
+      ],
+      [
+       "every",
+       131.479,
+       131.749
+      ],
+      [
+       "morning,",
+       131.749,
+       132.289
+      ],
+      [
+       "mostly",
+       132.659,
+       133.069
+      ],
+      [
+       "to",
+       133.069,
+       133.169
+      ],
+      [
+       "be",
+       133.169,
+       133.289
+      ],
+      [
+       "seen",
+       133.289,
+       133.659
+      ],
+      [
+       "flying.",
+       133.659,
+       134.279
+      ]
+     ]
+    },
+    {
+     "id": "s04_n2",
+     "t": 135.139,
+     "d": 4.971,
+     "sub": "He saw the wreck. He saw Gus on the stairs. And on the north rocks, he saw a coat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       135.139,
+       135.219
+      ],
+      [
+       "saw",
+       135.219,
+       135.489
+      ],
+      [
+       "the",
+       135.489,
+       135.589
+      ],
+      [
+       "wreck.",
+       135.589,
+       136.049
+      ],
+      [
+       "He",
+       136.319,
+       136.429
+      ],
+      [
+       "saw",
+       136.429,
+       136.669
+      ],
+      [
+       "Gus",
+       136.669,
+       137.049
+      ],
+      [
+       "on",
+       137.049,
+       137.209
+      ],
+      [
+       "the",
+       137.209,
+       137.279
+      ],
+      [
+       "stairs.",
+       137.279,
+       137.939
+      ],
+      [
+       "And",
+       138.219,
+       138.359
+      ],
+      [
+       "on",
+       138.359,
+       138.499
+      ],
+      [
+       "the",
+       138.499,
+       138.559
+      ],
+      [
+       "north",
+       138.559,
+       138.869
+      ],
+      [
+       "rocks,",
+       138.869,
+       139.259
+      ],
+      [
+       "he",
+       139.259,
+       139.369
+      ],
+      [
+       "saw",
+       139.369,
+       139.649
+      ],
+      [
+       "a",
+       139.649,
+       139.689
+      ],
+      [
+       "coat.",
+       139.689,
+       140.109
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04-rocks",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "at": [
+     12,
+     1.1,
+     -46
+    ],
+    "az": [
+     15,
+     0
+    ],
+    "d": [
+     14,
+     12
+    ],
+    "h": [
+     6.5,
+     5.5
+    ],
+    "orig": {
+     "az": [
+      -20,
+      -35
+     ],
+     "d": [
+      14,
+      12
+     ],
+     "h": [
+      6.5,
+      5.5
+     ]
+    }
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      6,
+      -38
+     ],
+     "to": [
+      12,
+      -41
+     ],
+     "pose": "fly",
+     "y": 5,
+     "fly": 1
+    }
+   },
+   "props": [
+    "wreck"
+   ],
+   "lead": 0.9,
+   "tail": 0.9,
+   "mood": "day",
+   "parent": "S04-rocks",
+   "a": 140.59,
+   "b": 147.269,
+   "vo": [
+    {
+     "id": "s04_n3",
+     "t": 141.72,
+     "d": 4.829,
+     "sub": "A yellow coat, hood up, facing the lighthouse. Standing where no boat could land.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       141.72,
+       141.81
+      ],
+      [
+       "yellow",
+       141.81,
+       142.18
+      ],
+      [
+       "coat,",
+       142.18,
+       142.74
+      ],
+      [
+       "hood",
+       142.74,
+       142.88
+      ],
+      [
+       "up,",
+       142.88,
+       143.06
+      ],
+      [
+       "facing",
+       143.06,
+       143.51
+      ],
+      [
+       "the",
+       143.51,
+       143.57
+      ],
+      [
+       "lighthouse.",
+       143.57,
+       144.3
+      ],
+      [
+       "Standing",
+       144.65,
+       145.12
+      ],
+      [
+       "where",
+       145.12,
+       145.24
+      ],
+      [
+       "no",
+       145.24,
+       145.5
+      ],
+      [
+       "boat",
+       145.5,
+       145.81
+      ],
+      [
+       "could",
+       145.81,
+       146.0
+      ],
+      [
+       "land.",
+       146.0,
+       146.55
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04-empty1",
+   "parent": "S04-empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -36.5,
+     -33.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.7,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "mood": "day",
+   "a": 147.269,
+   "b": 152.295,
+   "vo": [
+    {
+     "id": "s04_n4",
+     "t": 148.059,
+     "d": 4.076,
+     "sub": "Pip screamed it to the whole harbour. Gulls are not taken seriously.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       148.059,
+       148.259
+      ],
+      [
+       "screamed",
+       148.259,
+       148.749
+      ],
+      [
+       "it",
+       148.749,
+       148.839
+      ],
+      [
+       "to",
+       148.839,
+       148.929
+      ],
+      [
+       "the",
+       148.929,
+       149.019
+      ],
+      [
+       "whole",
+       149.019,
+       149.299
+      ],
+      [
+       "harbour.",
+       149.299,
+       149.819
+      ],
+      [
+       "Gulls",
+       150.169,
+       150.639
+      ],
+      [
+       "are",
+       150.639,
+       150.729
+      ],
+      [
+       "not",
+       150.729,
+       150.999
+      ],
+      [
+       "taken",
+       150.999,
+       151.349
+      ],
+      [
+       "seriously.",
+       151.349,
+       152.139
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04-empty2",
+   "parent": "S04-empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -55,
+     -53
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "mood": "day",
+   "a": 152.295,
+   "b": 155.874,
+   "vo": [
+    {
+     "id": "s04_n5",
+     "t": 152.67,
+     "d": 3.044,
+     "sub": "By the time Gus looked up\u2026 the rocks were empty.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "By",
+       152.67,
+       152.79
+      ],
+      [
+       "the",
+       152.79,
+       152.88
+      ],
+      [
+       "time",
+       152.88,
+       153.31
+      ],
+      [
+       "Gus",
+       153.31,
+       153.6
+      ],
+      [
+       "looked",
+       153.6,
+       153.88
+      ],
+      [
+       "up\u2026",
+       153.88,
+       154.23
+      ],
+      [
+       "the",
+       154.23,
+       154.5
+      ],
+      [
+       "rocks",
+       154.5,
+       154.94
+      ],
+      [
+       "were",
+       154.94,
+       155.13
+      ],
+      [
+       "empty.",
+       155.13,
+       155.71
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04-empty3",
+   "parent": "S04-empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     1,
+     3
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "mood": "day",
+   "a": 155.874,
+   "b": 159.335,
+   "vo": [
+    {
+     "id": "s04_n6",
+     "t": 156.499,
+     "d": 2.036,
+     "sub": "But the coat had left something behind.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "But",
+       156.499,
+       156.609
+      ],
+      [
+       "the",
+       156.609,
+       156.679
+      ],
+      [
+       "coat",
+       156.679,
+       157.009
+      ],
+      [
+       "had",
+       157.009,
+       157.129
+      ],
+      [
+       "left",
+       157.129,
+       157.379
+      ],
+      [
+       "something",
+       157.379,
+       157.839
+      ],
+      [
+       "behind.",
+       157.839,
+       158.539
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "solve1",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -34
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "props": [
+    "wreck"
+   ],
+   "solve": {
+    "q": "Which way does a diver leave an island unseen?",
+    "secs": 5
+   },
+   "lead": 0.6,
+   "tail": 6.2,
+   "mood": "mystery",
+   "parent": "solve1",
+   "a": 159.335,
+   "b": 180.095,
+   "vo": [
+    {
+     "id": "q1",
+     "t": 159.755,
+     "d": 2.976,
+     "sub": "Stop here for a second. You have seen three things.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Stop",
+       159.755,
+       160.105
+      ],
+      [
+       "here",
+       160.105,
+       160.305
+      ],
+      [
+       "for",
+       160.305,
+       160.465
+      ],
+      [
+       "a",
+       160.465,
+       160.505
+      ],
+      [
+       "second.",
+       160.505,
+       161.245
+      ],
+      [
+       "You",
+       161.245,
+       161.335
+      ],
+      [
+       "have",
+       161.335,
+       161.455
+      ],
+      [
+       "seen",
+       161.455,
+       161.815
+      ],
+      [
+       "three",
+       161.815,
+       162.125
+      ],
+      [
+       "things.",
+       162.125,
+       162.735
+      ]
+     ]
+    },
+    {
+     "id": "q2",
+     "t": 163.181,
+     "d": 6.1,
+     "sub": "A clock stopped by hand. Fins on the stairs. A coat on rocks where no boat can land.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       163.181,
+       163.251
+      ],
+      [
+       "clock",
+       163.251,
+       163.661
+      ],
+      [
+       "stopped",
+       163.661,
+       164.031
+      ],
+      [
+       "by",
+       164.031,
+       164.241
+      ],
+      [
+       "hand.",
+       164.241,
+       164.771
+      ],
+      [
+       "Fins",
+       165.061,
+       165.461
+      ],
+      [
+       "on",
+       165.461,
+       165.611
+      ],
+      [
+       "the",
+       165.611,
+       165.671
+      ],
+      [
+       "stairs.",
+       165.671,
+       166.421
+      ],
+      [
+       "A",
+       166.781,
+       166.851
+      ],
+      [
+       "coat",
+       166.851,
+       167.171
+      ],
+      [
+       "on",
+       167.171,
+       167.401
+      ],
+      [
+       "rocks",
+       167.401,
+       167.801
+      ],
+      [
+       "where",
+       167.801,
+       167.951
+      ],
+      [
+       "no",
+       167.951,
+       168.211
+      ],
+      [
+       "boat",
+       168.211,
+       168.541
+      ],
+      [
+       "can",
+       168.541,
+       168.741
+      ],
+      [
+       "land.",
+       168.741,
+       169.281
+      ]
+     ]
+    },
+    {
+     "id": "q3",
+     "t": 169.731,
+     "d": 5.404,
+     "sub": "Somebody came out of the sea, climbed the tower, and left by a way nobody watches.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Somebody",
+       169.731,
+       170.231
+      ],
+      [
+       "came",
+       170.231,
+       170.541
+      ],
+      [
+       "out",
+       170.541,
+       170.621
+      ],
+      [
+       "of",
+       170.621,
+       170.711
+      ],
+      [
+       "the",
+       170.711,
+       170.791
+      ],
+      [
+       "sea,",
+       170.791,
+       171.291
+      ],
+      [
+       "climbed",
+       171.571,
+       171.911
+      ],
+      [
+       "the",
+       171.911,
+       171.981
+      ],
+      [
+       "tower,",
+       171.981,
+       172.531
+      ],
+      [
+       "and",
+       172.841,
+       172.971
+      ],
+      [
+       "left",
+       172.971,
+       173.291
+      ],
+      [
+       "by",
+       173.291,
+       173.501
+      ],
+      [
+       "a",
+       173.501,
+       173.551
+      ],
+      [
+       "way",
+       173.551,
+       173.851
+      ],
+      [
+       "nobody",
+       173.851,
+       174.381
+      ],
+      [
+       "watches.",
+       174.381,
+       175.131
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05-cottage1",
+   "parent": "S05-cottage",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      23.5,
+      26.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "a": 180.095,
+   "b": 186.434,
+   "vo": [
+    {
+     "id": "s05_n1",
+     "t": 180.795,
+     "d": 5.479,
+     "sub": "That evening Gus set a watch on the lamp. Mabel came because the cottage was cold.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       180.795,
+       180.985
+      ],
+      [
+       "evening",
+       180.985,
+       181.495
+      ],
+      [
+       "Gus",
+       181.495,
+       181.855
+      ],
+      [
+       "set",
+       181.855,
+       182.035
+      ],
+      [
+       "a",
+       182.035,
+       182.065
+      ],
+      [
+       "watch",
+       182.065,
+       182.545
+      ],
+      [
+       "on",
+       182.545,
+       182.665
+      ],
+      [
+       "the",
+       182.665,
+       182.725
+      ],
+      [
+       "lamp.",
+       182.725,
+       183.225
+      ],
+      [
+       "Mabel",
+       183.645,
+       184.055
+      ],
+      [
+       "came",
+       184.055,
+       184.435
+      ],
+      [
+       "because",
+       184.435,
+       184.725
+      ],
+      [
+       "the",
+       184.725,
+       184.805
+      ],
+      [
+       "cottage",
+       184.805,
+       185.385
+      ],
+      [
+       "was",
+       185.385,
+       185.595
+      ],
+      [
+       "cold.",
+       185.595,
+       186.275
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05-cottage2",
+   "parent": "S05-cottage",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     13,
+     13
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw",
+    "orig": {
+     "az": [
+      13,
+      13
+     ],
+     "d": [
+      7.92,
+      7.92
+     ],
+     "h": [
+      2.38,
+      2.38
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "a": 186.434,
+   "b": 190.766,
+   "vo": [
+    {
+     "id": "s05_n2",
+     "t": 187.009,
+     "d": 3.277,
+     "sub": "Rollo the mouse came for the sandwiches, and said so.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Rollo",
+       187.009,
+       187.509
+      ],
+      [
+       "the",
+       187.509,
+       187.599
+      ],
+      [
+       "mouse",
+       187.599,
+       187.969
+      ],
+      [
+       "came",
+       187.969,
+       188.239
+      ],
+      [
+       "for",
+       188.239,
+       188.369
+      ],
+      [
+       "the",
+       188.369,
+       188.469
+      ],
+      [
+       "sandwiches,",
+       188.469,
+       189.259
+      ],
+      [
+       "and",
+       189.469,
+       189.629
+      ],
+      [
+       "said",
+       189.629,
+       189.879
+      ],
+      [
+       "so.",
+       189.879,
+       190.289
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05-night1",
+   "parent": "S05-night",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     13.5,
+     16.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      13.5,
+      16.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "a": 190.766,
+   "b": 196.151,
+   "vo": [
+    {
+     "id": "s05_n3",
+     "t": 191.576,
+     "d": 4.415,
+     "sub": "Midnight. One. Two. Mabel slept. Rollo finished the sandwiches.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Midnight.",
+       191.576,
+       192.046
+      ],
+      [
+       "One.",
+       192.046,
+       192.356
+      ],
+      [
+       "Two.",
+       192.356,
+       192.876
+      ],
+      [
+       "Mabel",
+       192.876,
+       193.356
+      ],
+      [
+       "slept.",
+       193.356,
+       194.216
+      ],
+      [
+       "Rollo",
+       194.216,
+       194.656
+      ],
+      [
+       "finished",
+       194.656,
+       195.006
+      ],
+      [
+       "the",
+       195.006,
+       195.086
+      ],
+      [
+       "sandwiches.",
+       195.086,
+       195.986
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05-night2",
+   "parent": "S05-night",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -5,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "a": 196.151,
+   "b": 201.768,
+   "vo": [
+    {
+     "id": "s05_n4",
+     "t": 196.926,
+     "d": 4.522,
+     "sub": "Three eleven. Gus raised his lantern so the lamp would know he was there.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       196.926,
+       197.246
+      ],
+      [
+       "eleven.",
+       197.246,
+       197.856
+      ],
+      [
+       "Gus",
+       198.296,
+       198.626
+      ],
+      [
+       "raised",
+       198.626,
+       199.066
+      ],
+      [
+       "his",
+       199.066,
+       199.206
+      ],
+      [
+       "lantern",
+       199.206,
+       199.706
+      ],
+      [
+       "so",
+       199.706,
+       199.856
+      ],
+      [
+       "the",
+       199.856,
+       199.926
+      ],
+      [
+       "lamp",
+       199.926,
+       200.346
+      ],
+      [
+       "would",
+       200.346,
+       200.466
+      ],
+      [
+       "know",
+       200.466,
+       200.786
+      ],
+      [
+       "he",
+       200.786,
+       200.896
+      ],
+      [
+       "was",
+       200.896,
+       201.096
+      ],
+      [
+       "there.",
+       201.096,
+       201.446
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05-out1",
+   "parent": "S05-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.2,
+    "d": 13,
+    "lead": 1.5,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "mood": "dusk",
+   "lamp": {
+    "out": 0.9999999999999785
+   },
+   "a": 201.768,
+   "b": 204.322,
+   "vo": [
+    {
+     "id": "s05_n5",
+     "t": 202.838,
+     "d": 1.324,
+     "sub": "Three twelve. Dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       202.838,
+       203.088
+      ],
+      [
+       "twelve.",
+       203.088,
+       203.568
+      ],
+      [
+       "Dark.",
+       203.568,
+       204.158
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05-out2",
+   "parent": "S05-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     26,
+     61
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "mood": "dusk",
+   "lamp": {
+    "out": -1.4190000000000227
+   },
+   "a": 204.322,
+   "b": 210.476,
+   "vo": [
+    {
+     "id": "s05_n6",
+     "t": 204.747,
+     "d": 5.569,
+     "sub": "And far along the cliff path, something was moving. A small light. Swinging, like a lantern.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       204.747,
+       204.877
+      ],
+      [
+       "far",
+       204.877,
+       205.217
+      ],
+      [
+       "along",
+       205.217,
+       205.507
+      ],
+      [
+       "the",
+       205.507,
+       205.567
+      ],
+      [
+       "cliff",
+       205.567,
+       205.827
+      ],
+      [
+       "path,",
+       205.827,
+       206.217
+      ],
+      [
+       "something",
+       206.217,
+       206.637
+      ],
+      [
+       "was",
+       206.637,
+       206.797
+      ],
+      [
+       "moving.",
+       206.797,
+       207.267
+      ],
+      [
+       "A",
+       207.667,
+       207.727
+      ],
+      [
+       "small",
+       207.727,
+       208.117
+      ],
+      [
+       "light.",
+       208.117,
+       208.577
+      ],
+      [
+       "Swinging,",
+       208.877,
+       209.437
+      ],
+      [
+       "like",
+       209.437,
+       209.647
+      ],
+      [
+       "a",
+       209.647,
+       209.687
+      ],
+      [
+       "lantern.",
+       209.687,
+       210.317
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05-out3",
+   "parent": "S05-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -20
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "mood": "dusk",
+   "lamp": {
+    "out": -7.688000000000017
+   },
+   "a": 210.476,
+   "b": 215.438,
+   "vo": [
+    {
+     "id": "s05_n7",
+     "t": 211.101,
+     "d": 3.537,
+     "sub": "Gus looked down at his own. Still lit. Still in his hand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       211.101,
+       211.451
+      ],
+      [
+       "looked",
+       211.451,
+       211.671
+      ],
+      [
+       "down",
+       211.671,
+       211.971
+      ],
+      [
+       "at",
+       211.971,
+       212.031
+      ],
+      [
+       "his",
+       212.031,
+       212.191
+      ],
+      [
+       "own.",
+       212.191,
+       212.741
+      ],
+      [
+       "Still",
+       212.741,
+       213.021
+      ],
+      [
+       "lit.",
+       213.021,
+       213.331
+      ],
+      [
+       "Still",
+       213.541,
+       213.891
+      ],
+      [
+       "in",
+       213.891,
+       213.961
+      ],
+      [
+       "his",
+       213.961,
+       214.091
+      ],
+      [
+       "hand.",
+       214.091,
+       214.641
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06-tower1",
+   "parent": "S06-tower",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "cables"
+   ],
+   "mood": "tense",
+   "lamp": "off",
+   "a": 215.438,
+   "b": 220.844,
+   "vo": [
+    {
+     "id": "s06_n1",
+     "t": 216.138,
+     "d": 4.546,
+     "sub": "At dawn Gus went up with his lantern. Behind the lamp run three cables.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       216.138,
+       216.278
+      ],
+      [
+       "dawn",
+       216.278,
+       216.728
+      ],
+      [
+       "Gus",
+       216.728,
+       216.998
+      ],
+      [
+       "went",
+       216.998,
+       217.188
+      ],
+      [
+       "up",
+       217.188,
+       217.348
+      ],
+      [
+       "with",
+       217.348,
+       217.458
+      ],
+      [
+       "his",
+       217.458,
+       217.618
+      ],
+      [
+       "lantern.",
+       217.618,
+       218.218
+      ],
+      [
+       "Behind",
+       218.618,
+       218.988
+      ],
+      [
+       "the",
+       218.988,
+       219.048
+      ],
+      [
+       "lamp",
+       219.048,
+       219.448
+      ],
+      [
+       "run",
+       219.448,
+       219.668
+      ],
+      [
+       "three",
+       219.668,
+       219.998
+      ],
+      [
+       "cables.",
+       219.998,
+       220.688
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06-tower2",
+   "parent": "S06-tower",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     12
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "cables"
+   ],
+   "mood": "tense",
+   "lamp": "off",
+   "a": 220.844,
+   "b": 227.461,
+   "vo": [
+    {
+     "id": "s06_n2",
+     "t": 221.469,
+     "d": 5.352,
+     "sub": "Two were whole, and wet with sea-mist. The third was cut clean through. And it was dry.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Two",
+       221.469,
+       221.699
+      ],
+      [
+       "were",
+       221.699,
+       221.839
+      ],
+      [
+       "whole,",
+       221.839,
+       222.299
+      ],
+      [
+       "and",
+       222.299,
+       222.489
+      ],
+      [
+       "wet",
+       222.489,
+       222.699
+      ],
+      [
+       "with",
+       222.699,
+       222.899
+      ],
+      [
+       "sea-mist.",
+       222.899,
+       223.579
+      ],
+      [
+       "The",
+       223.939,
+       224.019
+      ],
+      [
+       "third",
+       224.019,
+       224.409
+      ],
+      [
+       "was",
+       224.409,
+       224.609
+      ],
+      [
+       "cut",
+       224.609,
+       224.829
+      ],
+      [
+       "clean",
+       224.829,
+       225.229
+      ],
+      [
+       "through.",
+       225.229,
+       225.679
+      ],
+      [
+       "And",
+       225.919,
+       226.059
+      ],
+      [
+       "it",
+       226.059,
+       226.119
+      ],
+      [
+       "was",
+       226.119,
+       226.289
+      ],
+      [
+       "dry.",
+       226.289,
+       226.819
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06-door1",
+   "parent": "S06-door",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     45,
+     45
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "tense",
+   "a": 227.461,
+   "b": 233.564,
+   "vo": [
+    {
+     "id": "s06_n3",
+     "t": 228.221,
+     "d": 5.183,
+     "sub": "Dry means cut from inside, after the mist. And whoever did it left in a hurry.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dry",
+       228.221,
+       228.581
+      ],
+      [
+       "means",
+       228.581,
+       228.931
+      ],
+      [
+       "cut",
+       228.931,
+       229.191
+      ],
+      [
+       "from",
+       229.191,
+       229.401
+      ],
+      [
+       "inside,",
+       229.401,
+       230.181
+      ],
+      [
+       "after",
+       230.181,
+       230.481
+      ],
+      [
+       "the",
+       230.481,
+       230.581
+      ],
+      [
+       "mist.",
+       230.581,
+       231.101
+      ],
+      [
+       "And",
+       231.491,
+       231.671
+      ],
+      [
+       "whoever",
+       231.671,
+       232.031
+      ],
+      [
+       "did",
+       232.031,
+       232.181
+      ],
+      [
+       "it",
+       232.181,
+       232.291
+      ],
+      [
+       "left",
+       232.291,
+       232.681
+      ],
+      [
+       "in",
+       232.681,
+       232.781
+      ],
+      [
+       "a",
+       232.781,
+       232.811
+      ],
+      [
+       "hurry.",
+       232.811,
+       233.391
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06-door2",
+   "parent": "S06-door",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -7,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "tense",
+   "a": 233.564,
+   "b": 240.125,
+   "vo": [
+    {
+     "id": "s06_n4",
+     "t": 234.239,
+     "d": 5.406,
+     "sub": "The window was open. The stairs were\u2026 painted. Dunn had painted them that very morning.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       234.239,
+       234.299
+      ],
+      [
+       "window",
+       234.299,
+       234.779
+      ],
+      [
+       "was",
+       234.779,
+       234.979
+      ],
+      [
+       "open.",
+       234.979,
+       235.479
+      ],
+      [
+       "The",
+       235.789,
+       235.859
+      ],
+      [
+       "stairs",
+       235.859,
+       236.439
+      ],
+      [
+       "were\u2026",
+       236.439,
+       236.549
+      ],
+      [
+       "painted.",
+       236.549,
+       237.159
+      ],
+      [
+       "Dunn",
+       237.529,
+       237.799
+      ],
+      [
+       "had",
+       237.799,
+       237.979
+      ],
+      [
+       "painted",
+       237.979,
+       238.419
+      ],
+      [
+       "them",
+       238.419,
+       238.639
+      ],
+      [
+       "that",
+       238.639,
+       238.829
+      ],
+      [
+       "very",
+       238.829,
+       239.149
+      ],
+      [
+       "morning.",
+       239.149,
+       239.639
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06-prints1",
+   "parent": "S06-prints",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     114,
+     116
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    21.8,
+    9.3,
+    -19.2
+   ],
+   "mood": "tense",
+   "a": 240.125,
+   "b": 249.093,
+   "vo": [
+    {
+     "id": "s06_n5",
+     "t": 241.045,
+     "d": 7.248,
+     "sub": "Yellow paint. On the stairs, going down. Across the grass. Toward a door in the rock that Gus had never seen.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Yellow",
+       241.045,
+       241.405
+      ],
+      [
+       "paint.",
+       241.405,
+       241.905
+      ],
+      [
+       "On",
+       242.285,
+       242.455
+      ],
+      [
+       "the",
+       242.455,
+       242.525
+      ],
+      [
+       "stairs,",
+       242.525,
+       243.125
+      ],
+      [
+       "going",
+       243.125,
+       243.505
+      ],
+      [
+       "down.",
+       243.505,
+       244.075
+      ],
+      [
+       "Across",
+       244.075,
+       244.435
+      ],
+      [
+       "the",
+       244.435,
+       244.515
+      ],
+      [
+       "grass.",
+       244.515,
+       245.085
+      ],
+      [
+       "Toward",
+       245.385,
+       245.775
+      ],
+      [
+       "a",
+       245.775,
+       245.825
+      ],
+      [
+       "door",
+       245.825,
+       246.225
+      ],
+      [
+       "in",
+       246.225,
+       246.315
+      ],
+      [
+       "the",
+       246.315,
+       246.395
+      ],
+      [
+       "rock",
+       246.395,
+       246.825
+      ],
+      [
+       "that",
+       246.825,
+       247.005
+      ],
+      [
+       "Gus",
+       247.005,
+       247.355
+      ],
+      [
+       "had",
+       247.355,
+       247.505
+      ],
+      [
+       "never",
+       247.505,
+       247.785
+      ],
+      [
+       "seen.",
+       247.785,
+       248.295
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint1",
+   "parent": "paint",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -21.5,
+     -18.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      13.4,
+      -11.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      12.2,
+      -11.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "mood": "tense",
+   "a": 249.093,
+   "b": 254.329,
+   "vo": [
+    {
+     "id": "b1",
+     "t": 249.513,
+     "d": 4.656,
+     "sub": "Paint does not lie. Whoever cut the cable walked through it, and kept walking.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Paint",
+       249.513,
+       249.813
+      ],
+      [
+       "does",
+       249.813,
+       250.033
+      ],
+      [
+       "not",
+       250.033,
+       250.313
+      ],
+      [
+       "lie.",
+       250.313,
+       250.843
+      ],
+      [
+       "Whoever",
+       251.263,
+       251.573
+      ],
+      [
+       "cut",
+       251.573,
+       251.843
+      ],
+      [
+       "the",
+       251.843,
+       251.943
+      ],
+      [
+       "cable",
+       251.943,
+       252.333
+      ],
+      [
+       "walked",
+       252.333,
+       252.643
+      ],
+      [
+       "through",
+       252.643,
+       253.053
+      ],
+      [
+       "it,",
+       253.053,
+       253.133
+      ],
+      [
+       "and",
+       253.133,
+       253.273
+      ],
+      [
+       "kept",
+       253.273,
+       253.563
+      ],
+      [
+       "walking.",
+       253.563,
+       254.173
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paint2",
+   "parent": "paint",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -38,
+     -3
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      13.4,
+      -11.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      12.2,
+      -11.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "mood": "tense",
+   "a": 254.329,
+   "b": 259.585,
+   "vo": [
+    {
+     "id": "b2",
+     "t": 254.754,
+     "d": 4.351,
+     "sub": "Not toward the harbour. Not toward the village. Toward the rock itself.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Not",
+       254.754,
+       255.064
+      ],
+      [
+       "toward",
+       255.064,
+       255.364
+      ],
+      [
+       "the",
+       255.364,
+       255.434
+      ],
+      [
+       "harbour.",
+       255.434,
+       255.964
+      ],
+      [
+       "Not",
+       256.214,
+       256.474
+      ],
+      [
+       "toward",
+       256.474,
+       256.794
+      ],
+      [
+       "the",
+       256.794,
+       256.864
+      ],
+      [
+       "village.",
+       256.864,
+       257.384
+      ],
+      [
+       "Toward",
+       257.584,
+       257.944
+      ],
+      [
+       "the",
+       257.944,
+       258.014
+      ],
+      [
+       "rock",
+       258.014,
+       258.404
+      ],
+      [
+       "itself.",
+       258.404,
+       259.104
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07-walk1",
+   "parent": "S07-walk",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.6,
+    "d": 14,
+    "lead": 2.4,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      0.4,
+      7.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.5,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      0.6,
+      7.7
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "a": 259.585,
+   "b": 265.583,
+   "vo": [
+    {
+     "id": "s07_n1",
+     "t": 260.285,
+     "d": 5.138,
+     "sub": "The paint led along the cliff path, under the headland, to a door set into the rock.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       260.285,
+       260.365
+      ],
+      [
+       "paint",
+       260.365,
+       260.735
+      ],
+      [
+       "led",
+       260.735,
+       260.965
+      ],
+      [
+       "along",
+       260.965,
+       261.385
+      ],
+      [
+       "the",
+       261.385,
+       261.445
+      ],
+      [
+       "cliff",
+       261.445,
+       261.735
+      ],
+      [
+       "path,",
+       261.735,
+       262.275
+      ],
+      [
+       "under",
+       262.555,
+       262.765
+      ],
+      [
+       "the",
+       262.765,
+       262.865
+      ],
+      [
+       "headland,",
+       262.865,
+       263.695
+      ],
+      [
+       "to",
+       263.695,
+       263.885
+      ],
+      [
+       "a",
+       263.885,
+       263.925
+      ],
+      [
+       "door",
+       263.925,
+       264.305
+      ],
+      [
+       "set",
+       264.305,
+       264.585
+      ],
+      [
+       "into",
+       264.585,
+       264.755
+      ],
+      [
+       "the",
+       264.755,
+       264.845
+      ],
+      [
+       "rock.",
+       264.845,
+       265.425
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07-walk2",
+   "parent": "S07-walk",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -18
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      -5.713,
+      1.387
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.5,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      -5.513,
+      1.587
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "a": 265.583,
+   "b": 270.376,
+   "vo": [
+    {
+     "id": "s07_n2",
+     "t": 266.208,
+     "d": 3.528,
+     "sub": "Thirty years. Gus had walked past it every single day.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Thirty",
+       266.208,
+       266.468
+      ],
+      [
+       "years.",
+       266.468,
+       267.018
+      ],
+      [
+       "Gus",
+       267.338,
+       267.638
+      ],
+      [
+       "had",
+       267.638,
+       267.758
+      ],
+      [
+       "walked",
+       267.758,
+       268.098
+      ],
+      [
+       "past",
+       268.098,
+       268.508
+      ],
+      [
+       "it",
+       268.508,
+       268.608
+      ],
+      [
+       "every",
+       268.608,
+       268.888
+      ],
+      [
+       "single",
+       268.888,
+       269.358
+      ],
+      [
+       "day.",
+       269.358,
+       269.728
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07-hatch1",
+   "parent": "S07-hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -29.5,
+     -26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "events": [
+    {
+     "t": 1.2,
+     "kind": "lock"
+    }
+   ],
+   "a": 270.376,
+   "b": 276.139,
+   "vo": [
+    {
+     "id": "s07_n3",
+     "t": 271.186,
+     "d": 4.793,
+     "sub": "No handle. No keyhole. Four brass marks, worn smooth, in a square.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "No",
+       271.186,
+       271.416
+      ],
+      [
+       "handle.",
+       271.416,
+       272.036
+      ],
+      [
+       "No",
+       272.036,
+       272.246
+      ],
+      [
+       "keyhole.",
+       272.246,
+       272.836
+      ],
+      [
+       "Four",
+       273.196,
+       273.476
+      ],
+      [
+       "brass",
+       273.476,
+       273.866
+      ],
+      [
+       "marks,",
+       273.866,
+       274.326
+      ],
+      [
+       "worn",
+       274.326,
+       274.716
+      ],
+      [
+       "smooth,",
+       274.716,
+       275.246
+      ],
+      [
+       "in",
+       275.246,
+       275.336
+      ],
+      [
+       "a",
+       275.336,
+       275.366
+      ],
+      [
+       "square.",
+       275.366,
+       275.976
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07-hatch2",
+   "parent": "S07-hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -6,
+     -6
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "mystery",
+   "a": 276.139,
+   "b": 282.887,
+   "vo": [
+    {
+     "id": "s07_n4",
+     "t": 276.464,
+     "d": 6.263,
+     "sub": "Mabel sniffed the gap under it. Then she sat down very fast, which she only does for two things.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel",
+       276.464,
+       276.844
+      ],
+      [
+       "sniffed",
+       276.844,
+       277.274
+      ],
+      [
+       "the",
+       277.274,
+       277.384
+      ],
+      [
+       "gap",
+       277.384,
+       277.764
+      ],
+      [
+       "under",
+       277.764,
+       278.074
+      ],
+      [
+       "it.",
+       278.074,
+       278.184
+      ],
+      [
+       "Then",
+       278.644,
+       278.844
+      ],
+      [
+       "she",
+       278.844,
+       278.994
+      ],
+      [
+       "sat",
+       278.994,
+       279.274
+      ],
+      [
+       "down",
+       279.274,
+       279.614
+      ],
+      [
+       "very",
+       279.614,
+       279.924
+      ],
+      [
+       "fast,",
+       279.924,
+       280.514
+      ],
+      [
+       "which",
+       280.514,
+       280.854
+      ],
+      [
+       "she",
+       280.854,
+       280.984
+      ],
+      [
+       "only",
+       280.984,
+       281.324
+      ],
+      [
+       "does",
+       281.324,
+       281.704
+      ],
+      [
+       "for",
+       281.704,
+       281.824
+      ],
+      [
+       "two",
+       281.824,
+       282.084
+      ],
+      [
+       "things.",
+       282.084,
+       282.724
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07-hatch3",
+   "parent": "S07-hatch",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -48,
+     -46
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "a": 282.887,
+   "b": 285.887,
+   "vo": [
+    {
+     "id": "s07_n5",
+     "t": 283.562,
+     "d": 1.042,
+     "sub": "Fish. And fear.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Fish.",
+       283.562,
+       283.902
+      ],
+      [
+       "And",
+       283.902,
+       284.052
+      ],
+      [
+       "fear.",
+       284.052,
+       284.602
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07-close1",
+   "parent": "S07-close",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -10,
+     -8
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.5,
+   "tail": 1.0,
+   "min": 3.0,
+   "mood": "mystery",
+   "a": 285.887,
+   "b": 294.81,
+   "vo": [
+    {
+     "id": "s07_n6",
+     "t": 286.737,
+     "d": 7.273,
+     "sub": "Gus had seen those four marks once before. In a story. One his grandmother used to tell to make children behave.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       286.737,
+       287.047
+      ],
+      [
+       "had",
+       287.047,
+       287.187
+      ],
+      [
+       "seen",
+       287.187,
+       287.517
+      ],
+      [
+       "those",
+       287.517,
+       287.777
+      ],
+      [
+       "four",
+       287.777,
+       288.107
+      ],
+      [
+       "marks",
+       288.107,
+       288.527
+      ],
+      [
+       "once",
+       288.527,
+       288.787
+      ],
+      [
+       "before.",
+       288.787,
+       289.387
+      ],
+      [
+       "In",
+       289.767,
+       289.877
+      ],
+      [
+       "a",
+       289.877,
+       289.917
+      ],
+      [
+       "story.",
+       289.917,
+       290.617
+      ],
+      [
+       "One",
+       291.097,
+       291.257
+      ],
+      [
+       "his",
+       291.257,
+       291.417
+      ],
+      [
+       "grandmother",
+       291.417,
+       292.057
+      ],
+      [
+       "used",
+       292.057,
+       292.327
+      ],
+      [
+       "to",
+       292.327,
+       292.407
+      ],
+      [
+       "tell",
+       292.407,
+       292.687
+      ],
+      [
+       "to",
+       292.687,
+       292.787
+      ],
+      [
+       "make",
+       292.787,
+       293.017
+      ],
+      [
+       "children",
+       293.017,
+       293.507
+      ],
+      [
+       "behave.",
+       293.507,
+       294.007
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08-post1",
+   "parent": "S08-post",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.41,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.06,
+     13.78
+    ],
+    "h": [
+     6.47,
+     6.34
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "a": 294.81,
+   "b": 301.736,
+   "vo": [
+    {
+     "id": "s08_n1",
+     "t": 295.51,
+     "d": 6.066,
+     "sub": "Old Wren keeps the post office, the island\u2019s letters, and every story nobody wants told.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Old",
+       295.51,
+       295.8
+      ],
+      [
+       "Wren",
+       295.8,
+       296.15
+      ],
+      [
+       "keeps",
+       296.15,
+       296.47
+      ],
+      [
+       "the",
+       296.47,
+       296.55
+      ],
+      [
+       "post",
+       296.55,
+       296.93
+      ],
+      [
+       "office,",
+       296.93,
+       297.46
+      ],
+      [
+       "the",
+       297.72,
+       297.88
+      ],
+      [
+       "island\u2019s",
+       297.88,
+       298.33
+      ],
+      [
+       "letters,",
+       298.33,
+       298.83
+      ],
+      [
+       "and",
+       299.11,
+       299.32
+      ],
+      [
+       "every",
+       299.32,
+       299.59
+      ],
+      [
+       "story",
+       299.59,
+       300.09
+      ],
+      [
+       "nobody",
+       300.09,
+       300.61
+      ],
+      [
+       "wants",
+       300.61,
+       300.99
+      ],
+      [
+       "told.",
+       300.99,
+       301.58
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08-post2",
+   "parent": "S08-post",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     0,
+     2
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "a": 301.736,
+   "b": 306.725,
+   "vo": [
+    {
+     "id": "s08_n2",
+     "t": 302.211,
+     "d": 4.194,
+     "sub": "Gus drew the four marks in the dust. She did not look at them for long.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       302.211,
+       302.581
+      ],
+      [
+       "drew",
+       302.581,
+       302.841
+      ],
+      [
+       "the",
+       302.841,
+       302.921
+      ],
+      [
+       "four",
+       302.921,
+       303.291
+      ],
+      [
+       "marks",
+       303.291,
+       303.761
+      ],
+      [
+       "in",
+       303.761,
+       303.881
+      ],
+      [
+       "the",
+       303.881,
+       303.951
+      ],
+      [
+       "dust.",
+       303.951,
+       304.461
+      ],
+      [
+       "She",
+       304.801,
+       304.961
+      ],
+      [
+       "did",
+       304.961,
+       305.091
+      ],
+      [
+       "not",
+       305.091,
+       305.361
+      ],
+      [
+       "look",
+       305.361,
+       305.561
+      ],
+      [
+       "at",
+       305.561,
+       305.631
+      ],
+      [
+       "them",
+       305.631,
+       305.791
+      ],
+      [
+       "for",
+       305.791,
+       305.931
+      ],
+      [
+       "long.",
+       305.931,
+       306.401
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08-tale1",
+   "parent": "S08-tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     32,
+     32
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "a": 306.725,
+   "b": 312.353,
+   "vo": [
+    {
+     "id": "s08_d1",
+     "t": 307.145,
+     "d": 5.048,
+     "sub": "The man who sold his shadow. He paid with four marks, one for each year the sea let him live.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       307.145,
+       307.225
+      ],
+      [
+       "man",
+       307.225,
+       307.465
+      ],
+      [
+       "who",
+       307.465,
+       307.575
+      ],
+      [
+       "sold",
+       307.575,
+       307.885
+      ],
+      [
+       "his",
+       307.885,
+       307.995
+      ],
+      [
+       "shadow.",
+       307.995,
+       308.425
+      ],
+      [
+       "He",
+       308.905,
+       309.025
+      ],
+      [
+       "paid",
+       309.025,
+       309.325
+      ],
+      [
+       "with",
+       309.325,
+       309.475
+      ],
+      [
+       "four",
+       309.475,
+       309.665
+      ],
+      [
+       "marks,",
+       309.665,
+       310.195
+      ],
+      [
+       "one",
+       310.195,
+       310.445
+      ],
+      [
+       "for",
+       310.445,
+       310.555
+      ],
+      [
+       "each",
+       310.555,
+       310.865
+      ],
+      [
+       "year",
+       310.865,
+       310.975
+      ],
+      [
+       "the",
+       310.975,
+       311.065
+      ],
+      [
+       "sea",
+       311.065,
+       311.325
+      ],
+      [
+       "let",
+       311.325,
+       311.525
+      ],
+      [
+       "him",
+       311.525,
+       311.665
+      ],
+      [
+       "live.",
+       311.665,
+       312.195
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08-tale2",
+   "parent": "S08-tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     88,
+     88
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "a": 312.353,
+   "b": 317.666,
+   "vo": [
+    {
+     "id": "s08_d2",
+     "t": 312.978,
+     "d": 4.208,
+     "sub": "Three he carved on his door. The fourth was never drawn, Gus. It was burned.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       312.978,
+       313.258
+      ],
+      [
+       "he",
+       313.258,
+       313.388
+      ],
+      [
+       "carved",
+       313.388,
+       313.818
+      ],
+      [
+       "on",
+       313.818,
+       313.888
+      ],
+      [
+       "his",
+       313.888,
+       314.058
+      ],
+      [
+       "door.",
+       314.058,
+       314.418
+      ],
+      [
+       "The",
+       314.738,
+       314.828
+      ],
+      [
+       "fourth",
+       314.828,
+       315.168
+      ],
+      [
+       "was",
+       315.168,
+       315.288
+      ],
+      [
+       "never",
+       315.288,
+       315.558
+      ],
+      [
+       "drawn,",
+       315.558,
+       315.968
+      ],
+      [
+       "Gus.",
+       315.968,
+       316.378
+      ],
+      [
+       "It",
+       316.378,
+       316.518
+      ],
+      [
+       "was",
+       316.518,
+       316.648
+      ],
+      [
+       "burned.",
+       316.648,
+       317.188
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08-dark1",
+   "parent": "S08-dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -71.5,
+     -68.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "lamp": "off",
+   "a": 317.666,
+   "b": 322.843,
+   "vo": [
+    {
+     "id": "s08_n3",
+     "t": 318.386,
+     "d": 4.297,
+     "sub": "Then she closed the shutters, which she never does before the lamp comes on.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       318.386,
+       318.546
+      ],
+      [
+       "she",
+       318.546,
+       318.686
+      ],
+      [
+       "closed",
+       318.686,
+       319.186
+      ],
+      [
+       "the",
+       319.186,
+       319.266
+      ],
+      [
+       "shutters,",
+       319.266,
+       319.956
+      ],
+      [
+       "which",
+       320.196,
+       320.436
+      ],
+      [
+       "she",
+       320.436,
+       320.536
+      ],
+      [
+       "never",
+       320.536,
+       320.836
+      ],
+      [
+       "does",
+       320.836,
+       321.226
+      ],
+      [
+       "before",
+       321.226,
+       321.496
+      ],
+      [
+       "the",
+       321.496,
+       321.586
+      ],
+      [
+       "lamp",
+       321.586,
+       321.936
+      ],
+      [
+       "comes",
+       321.936,
+       322.286
+      ],
+      [
+       "on.",
+       322.286,
+       322.686
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08-dark2",
+   "parent": "S08-dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -90,
+     -90
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "lamp": "off",
+   "a": 322.843,
+   "b": 329.086,
+   "vo": [
+    {
+     "id": "s08_n4",
+     "t": 323.518,
+     "d": 4.768,
+     "sub": "That night, for the first time in a hundred years, the lamp did not come on at all.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       323.518,
+       323.718
+      ],
+      [
+       "night,",
+       323.718,
+       324.008
+      ],
+      [
+       "for",
+       324.008,
+       324.138
+      ],
+      [
+       "the",
+       324.138,
+       324.218
+      ],
+      [
+       "first",
+       324.218,
+       324.618
+      ],
+      [
+       "time",
+       324.618,
+       324.928
+      ],
+      [
+       "in",
+       324.928,
+       324.998
+      ],
+      [
+       "a",
+       324.998,
+       325.038
+      ],
+      [
+       "hundred",
+       325.038,
+       325.528
+      ],
+      [
+       "years,",
+       325.528,
+       326.048
+      ],
+      [
+       "the",
+       326.358,
+       326.438
+      ],
+      [
+       "lamp",
+       326.438,
+       326.858
+      ],
+      [
+       "did",
+       326.858,
+       327.028
+      ],
+      [
+       "not",
+       327.028,
+       327.278
+      ],
+      [
+       "come",
+       327.278,
+       327.558
+      ],
+      [
+       "on",
+       327.558,
+       327.798
+      ],
+      [
+       "at",
+       327.798,
+       327.888
+      ],
+      [
+       "all.",
+       327.888,
+       328.288
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "count1",
+   "parent": "count",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dread",
+   "lamp": "off",
+   "a": 329.086,
+   "b": 334.764,
+   "vo": [
+    {
+     "id": "k1",
+     "t": 329.646,
+     "d": 4.958,
+     "sub": "That night the island had no light at all, and Gus could not sleep. So he counted.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       329.646,
+       329.806
+      ],
+      [
+       "night",
+       329.806,
+       330.086
+      ],
+      [
+       "the",
+       330.086,
+       330.276
+      ],
+      [
+       "island",
+       330.276,
+       330.666
+      ],
+      [
+       "had",
+       330.666,
+       330.856
+      ],
+      [
+       "no",
+       330.856,
+       331.066
+      ],
+      [
+       "light",
+       331.066,
+       331.396
+      ],
+      [
+       "at",
+       331.396,
+       331.496
+      ],
+      [
+       "all,",
+       331.496,
+       331.886
+      ],
+      [
+       "and",
+       331.886,
+       332.076
+      ],
+      [
+       "Gus",
+       332.076,
+       332.376
+      ],
+      [
+       "could",
+       332.376,
+       332.566
+      ],
+      [
+       "not",
+       332.566,
+       332.826
+      ],
+      [
+       "sleep.",
+       332.826,
+       333.326
+      ],
+      [
+       "So",
+       333.686,
+       333.856
+      ],
+      [
+       "he",
+       333.856,
+       333.946
+      ],
+      [
+       "counted.",
+       333.946,
+       334.606
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "count2",
+   "parent": "count",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -2,
+     -2
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "dread",
+   "lamp": "off",
+   "a": 334.764,
+   "b": 341.887,
+   "vo": [
+    {
+     "id": "k2",
+     "t": 334.939,
+     "d": 6.788,
+     "sub": "One. A clock, stopped by hand. Two. A cable, cut from inside. Three. A door, older than the tower.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "One.",
+       334.939,
+       335.169
+      ],
+      [
+       "A",
+       335.169,
+       335.229
+      ],
+      [
+       "clock,",
+       335.229,
+       335.639
+      ],
+      [
+       "stopped",
+       335.639,
+       336.009
+      ],
+      [
+       "by",
+       336.009,
+       336.179
+      ],
+      [
+       "hand.",
+       336.179,
+       336.729
+      ],
+      [
+       "Two.",
+       336.729,
+       337.129
+      ],
+      [
+       "A",
+       337.439,
+       337.509
+      ],
+      [
+       "cable,",
+       337.509,
+       337.999
+      ],
+      [
+       "cut",
+       337.999,
+       338.219
+      ],
+      [
+       "from",
+       338.219,
+       338.399
+      ],
+      [
+       "inside.",
+       338.399,
+       339.019
+      ],
+      [
+       "Three.",
+       339.019,
+       339.579
+      ],
+      [
+       "A",
+       339.919,
+       339.989
+      ],
+      [
+       "door,",
+       339.989,
+       340.579
+      ],
+      [
+       "older",
+       340.579,
+       340.939
+      ],
+      [
+       "than",
+       340.939,
+       341.099
+      ],
+      [
+       "the",
+       341.099,
+       341.179
+      ],
+      [
+       "tower.",
+       341.179,
+       341.729
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "count3",
+   "parent": "count",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     36,
+     71
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "mood": "dread",
+   "lamp": "off",
+   "a": 341.887,
+   "b": 345.212,
+   "vo": [
+    {
+     "id": "k3",
+     "t": 342.362,
+     "d": 2.69,
+     "sub": "Four. A stranger who never casts a shadow.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Four.",
+       342.362,
+       342.872
+      ],
+      [
+       "A",
+       342.872,
+       342.932
+      ],
+      [
+       "stranger",
+       342.932,
+       343.572
+      ],
+      [
+       "who",
+       343.572,
+       343.692
+      ],
+      [
+       "never",
+       343.692,
+       343.942
+      ],
+      [
+       "casts",
+       343.942,
+       344.372
+      ],
+      [
+       "a",
+       344.372,
+       344.412
+      ],
+      [
+       "shadow.",
+       344.412,
+       345.052
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "count4",
+   "parent": "count",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dread",
+   "lamp": "off",
+   "a": 345.212,
+   "b": 350.502,
+   "vo": [
+    {
+     "id": "k4",
+     "t": 345.787,
+     "d": 4.075,
+     "sub": "And five. Every clue led to the same place. Under his own feet.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       345.787,
+       345.917
+      ],
+      [
+       "five.",
+       345.917,
+       346.467
+      ],
+      [
+       "Every",
+       346.577,
+       346.837
+      ],
+      [
+       "clue",
+       346.837,
+       347.257
+      ],
+      [
+       "led",
+       347.257,
+       347.477
+      ],
+      [
+       "to",
+       347.477,
+       347.557
+      ],
+      [
+       "the",
+       347.557,
+       347.657
+      ],
+      [
+       "same",
+       347.657,
+       348.007
+      ],
+      [
+       "place.",
+       348.007,
+       348.477
+      ],
+      [
+       "Under",
+       348.847,
+       349.087
+      ],
+      [
+       "his",
+       349.087,
+       349.227
+      ],
+      [
+       "own",
+       349.227,
+       349.497
+      ],
+      [
+       "feet.",
+       349.497,
+       349.847
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09-hatch1",
+   "parent": "S09-hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -27.5,
+     -24.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "tense",
+   "events": [
+    {
+     "t": 3.2,
+     "kind": "lock"
+    }
+   ],
+   "a": 350.502,
+   "b": 356.174,
+   "vo": [
+    {
+     "id": "s09_n1",
+     "t": 351.202,
+     "d": 4.812,
+     "sub": "Door, door, door, burned. Gus pressed the marks in the order of the tale.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Door,",
+       351.202,
+       351.572
+      ],
+      [
+       "door,",
+       351.572,
+       352.042
+      ],
+      [
+       "door,",
+       352.042,
+       352.482
+      ],
+      [
+       "burned.",
+       352.482,
+       353.082
+      ],
+      [
+       "Gus",
+       353.562,
+       353.872
+      ],
+      [
+       "pressed",
+       353.872,
+       354.212
+      ],
+      [
+       "the",
+       354.212,
+       354.282
+      ],
+      [
+       "marks",
+       354.282,
+       354.752
+      ],
+      [
+       "in",
+       354.752,
+       354.862
+      ],
+      [
+       "the",
+       354.862,
+       354.992
+      ],
+      [
+       "order",
+       354.992,
+       355.312
+      ],
+      [
+       "of",
+       355.312,
+       355.412
+      ],
+      [
+       "the",
+       355.412,
+       355.492
+      ],
+      [
+       "tale.",
+       355.492,
+       356.012
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09-hatch2",
+   "parent": "S09-hatch",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -46,
+     -46
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "tense",
+   "events": [
+    {
+     "t": 0.413,
+     "kind": "lock"
+    }
+   ],
+   "a": 356.174,
+   "b": 359.522,
+   "vo": [
+    {
+     "id": "s09_n2",
+     "t": 356.799,
+     "d": 2.403,
+     "sub": "Nothing. He pressed them backwards. Nothing.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nothing.",
+       356.799,
+       357.329
+      ],
+      [
+       "He",
+       357.329,
+       357.459
+      ],
+      [
+       "pressed",
+       357.459,
+       357.769
+      ],
+      [
+       "them",
+       357.769,
+       357.919
+      ],
+      [
+       "backwards.",
+       357.919,
+       358.669
+      ],
+      [
+       "Nothing.",
+       358.669,
+       359.199
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09-third1",
+   "parent": "S09-third",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -8,
+     -8
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 2.2,
+   "min": 3.0,
+   "mood": "tense",
+   "events": [
+    {
+     "t": 3.4,
+     "kind": "lock"
+    },
+    {
+     "t": 3.9,
+     "kind": "thump"
+    },
+    {
+     "t": 4.4,
+     "kind": "creak"
+    }
+   ],
+   "a": 359.522,
+   "b": 365.568,
+   "vo": [
+    {
+     "id": "s09_n3",
+     "t": 360.442,
+     "d": 3.366,
+     "sub": "Then Mabel pressed the fourth one. The burned one. Alone.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       360.442,
+       360.602
+      ],
+      [
+       "Mabel",
+       360.602,
+       360.952
+      ],
+      [
+       "pressed",
+       360.952,
+       361.272
+      ],
+      [
+       "the",
+       361.272,
+       361.332
+      ],
+      [
+       "fourth",
+       361.332,
+       361.702
+      ],
+      [
+       "one.",
+       361.702,
+       362.022
+      ],
+      [
+       "The",
+       362.022,
+       362.302
+      ],
+      [
+       "burned",
+       362.302,
+       362.762
+      ],
+      [
+       "one.",
+       362.762,
+       363.202
+      ],
+      [
+       "Alone.",
+       363.202,
+       363.812
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09-open1",
+   "parent": "S09-open",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -48,
+     -13
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "up",
+     "face": "l",
+     "lit": 0.7,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "tense",
+   "a": 365.568,
+   "b": 371.142,
+   "vo": [
+    {
+     "id": "s09_n4",
+     "t": 366.288,
+     "d": 4.694,
+     "sub": "The door swung in. Cold air came out, smelling of salt and old rope.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       366.288,
+       366.368
+      ],
+      [
+       "door",
+       366.368,
+       366.668
+      ],
+      [
+       "swung",
+       366.668,
+       367.058
+      ],
+      [
+       "in.",
+       367.058,
+       367.388
+      ],
+      [
+       "Cold",
+       367.798,
+       368.148
+      ],
+      [
+       "air",
+       368.148,
+       368.328
+      ],
+      [
+       "came",
+       368.328,
+       368.648
+      ],
+      [
+       "out,",
+       368.648,
+       369.018
+      ],
+      [
+       "smelling",
+       369.018,
+       369.528
+      ],
+      [
+       "of",
+       369.528,
+       369.608
+      ],
+      [
+       "salt",
+       369.608,
+       370.128
+      ],
+      [
+       "and",
+       370.128,
+       370.238
+      ],
+      [
+       "old",
+       370.238,
+       370.468
+      ],
+      [
+       "rope.",
+       370.468,
+       370.978
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09-open2",
+   "parent": "S09-open",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -50,
+     -50
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "pose": "up",
+     "face": "l",
+     "lit": 0.7,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "tense",
+   "a": 371.142,
+   "b": 378.896,
+   "vo": [
+    {
+     "id": "s09_n5",
+     "t": 371.817,
+     "d": 6.279,
+     "sub": "Gus lifted his lantern. The flame leaned toward the dark, as if something in there were breathing it in.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       371.817,
+       372.177
+      ],
+      [
+       "lifted",
+       372.177,
+       372.567
+      ],
+      [
+       "his",
+       372.567,
+       372.727
+      ],
+      [
+       "lantern.",
+       372.727,
+       373.327
+      ],
+      [
+       "The",
+       373.807,
+       373.877
+      ],
+      [
+       "flame",
+       373.877,
+       374.437
+      ],
+      [
+       "leaned",
+       374.437,
+       374.817
+      ],
+      [
+       "toward",
+       374.817,
+       375.157
+      ],
+      [
+       "the",
+       375.157,
+       375.227
+      ],
+      [
+       "dark,",
+       375.227,
+       375.737
+      ],
+      [
+       "as",
+       375.967,
+       376.157
+      ],
+      [
+       "if",
+       376.157,
+       376.247
+      ],
+      [
+       "something",
+       376.247,
+       376.777
+      ],
+      [
+       "in",
+       376.777,
+       376.937
+      ],
+      [
+       "there",
+       376.937,
+       377.087
+      ],
+      [
+       "were",
+       377.087,
+       377.277
+      ],
+      [
+       "breathing",
+       377.277,
+       377.717
+      ],
+      [
+       "it",
+       377.717,
+       377.827
+      ],
+      [
+       "in.",
+       377.827,
+       378.097
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10-tunnel1",
+   "parent": "S10-tunnel",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     68.5,
+     71.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -102.8,
+      -97.6
+     ],
+     "to": [
+      -101.2,
+      -96.8
+     ],
+     "walk": [
+      0.4,
+      3.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -103.4,
+      -98.2
+     ],
+     "to": [
+      -102.0,
+      -97.4
+     ],
+     "walk": [
+      0.8,
+      3.2
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "mood": "dread",
+   "a": 378.896,
+   "b": 385.036,
+   "vo": [
+    {
+     "id": "s10_n1",
+     "t": 379.596,
+     "d": 5.28,
+     "sub": "Inside, the tunnel ran down toward the sound of the sea. The floor was wet sand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Inside,",
+       379.596,
+       380.196
+      ],
+      [
+       "the",
+       380.196,
+       380.286
+      ],
+      [
+       "tunnel",
+       380.286,
+       380.646
+      ],
+      [
+       "ran",
+       380.646,
+       380.966
+      ],
+      [
+       "down",
+       380.966,
+       381.336
+      ],
+      [
+       "toward",
+       381.336,
+       381.616
+      ],
+      [
+       "the",
+       381.616,
+       381.696
+      ],
+      [
+       "sound",
+       381.696,
+       382.036
+      ],
+      [
+       "of",
+       382.036,
+       382.116
+      ],
+      [
+       "the",
+       382.116,
+       382.196
+      ],
+      [
+       "sea.",
+       382.196,
+       382.676
+      ],
+      [
+       "The",
+       383.136,
+       383.216
+      ],
+      [
+       "floor",
+       383.216,
+       383.726
+      ],
+      [
+       "was",
+       383.726,
+       383.956
+      ],
+      [
+       "wet",
+       383.956,
+       384.236
+      ],
+      [
+       "sand.",
+       384.236,
+       384.876
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10-tunnel2",
+   "parent": "S10-tunnel",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     18,
+     18
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -102.8,
+      -97.6
+     ],
+     "to": [
+      -101.2,
+      -96.8
+     ],
+     "walk": [
+      -5.855,
+      -3.255
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -103.4,
+      -98.2
+     ],
+     "to": [
+      -102.0,
+      -97.4
+     ],
+     "walk": [
+      -5.455,
+      -3.055
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "mood": "dread",
+   "a": 385.036,
+   "b": 389.74,
+   "vo": [
+    {
+     "id": "s10_n2",
+     "t": 385.661,
+     "d": 3.599,
+     "sub": "And in the sand, two sets of footprints. Fins. And boots.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       385.661,
+       385.791
+      ],
+      [
+       "in",
+       385.791,
+       385.881
+      ],
+      [
+       "the",
+       385.881,
+       385.961
+      ],
+      [
+       "sand,",
+       385.961,
+       386.471
+      ],
+      [
+       "two",
+       386.471,
+       386.681
+      ],
+      [
+       "sets",
+       386.681,
+       386.951
+      ],
+      [
+       "of",
+       386.951,
+       387.031
+      ],
+      [
+       "footprints.",
+       387.031,
+       387.651
+      ],
+      [
+       "Fins.",
+       387.941,
+       388.541
+      ],
+      [
+       "And",
+       388.541,
+       388.691
+      ],
+      [
+       "boots.",
+       388.691,
+       389.261
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10-shadow1",
+   "parent": "S10-shadow",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     84,
+     84
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "mood": "dread",
+   "a": 389.74,
+   "b": 396.32,
+   "vo": [
+    {
+     "id": "s10_n3",
+     "t": 390.41,
+     "d": 5.75,
+     "sub": "Gus held the lantern low. The fin-prints threw little shadows on the wall, the way prints do.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       390.41,
+       390.72
+      ],
+      [
+       "held",
+       390.72,
+       390.97
+      ],
+      [
+       "the",
+       390.97,
+       391.03
+      ],
+      [
+       "lantern",
+       391.03,
+       391.52
+      ],
+      [
+       "low.",
+       391.52,
+       392.0
+      ],
+      [
+       "The",
+       392.46,
+       392.53
+      ],
+      [
+       "fin-prints",
+       392.53,
+       393.19
+      ],
+      [
+       "threw",
+       393.19,
+       393.44
+      ],
+      [
+       "little",
+       393.44,
+       393.64
+      ],
+      [
+       "shadows",
+       393.64,
+       394.27
+      ],
+      [
+       "on",
+       394.27,
+       394.37
+      ],
+      [
+       "the",
+       394.37,
+       394.43
+      ],
+      [
+       "wall,",
+       394.43,
+       395.11
+      ],
+      [
+       "the",
+       395.11,
+       395.19
+      ],
+      [
+       "way",
+       395.19,
+       395.4
+      ],
+      [
+       "prints",
+       395.4,
+       395.84
+      ],
+      [
+       "do.",
+       395.84,
+       396.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10-shadow2",
+   "parent": "S10-shadow",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     42,
+     42
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -100.4,
+    0.45,
+    -96.6
+   ],
+   "printsCol": "#2a3a40",
+   "mood": "dread",
+   "a": 396.32,
+   "b": 399.32,
+   "vo": [
+    {
+     "id": "s10_n4",
+     "t": 397.195,
+     "d": 1.421,
+     "sub": "The boot-prints threw none.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       397.195,
+       397.285
+      ],
+      [
+       "boot-prints",
+       397.285,
+       397.895
+      ],
+      [
+       "threw",
+       397.895,
+       398.175
+      ],
+      [
+       "none.",
+       398.175,
+       398.615
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10-out1",
+   "parent": "S10-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     22,
+     24
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "push",
+    "size": "mw",
+    "orig": {
+     "az": [
+      22,
+      24
+     ],
+     "d": [
+      7.92,
+      6.49
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "up",
+     "face": "r",
+     "poses": [
+      [
+       3.2,
+       "look"
+      ]
+     ],
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102.2,
+      -97.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dread",
+   "lamp": "off",
+   "events": [
+    {
+     "t": 3.2,
+     "kind": "whoosh"
+    }
+   ],
+   "a": 399.32,
+   "b": 402.574,
+   "vo": [
+    {
+     "id": "s10_n5",
+     "t": 400.04,
+     "d": 2.374,
+     "sub": "Mabel\u2019s fur stood up along her whole back.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel\u2019s",
+       400.04,
+       400.5
+      ],
+      [
+       "fur",
+       400.5,
+       400.83
+      ],
+      [
+       "stood",
+       400.83,
+       401.07
+      ],
+      [
+       "up",
+       401.07,
+       401.24
+      ],
+      [
+       "along",
+       401.24,
+       401.52
+      ],
+      [
+       "her",
+       401.52,
+       401.64
+      ],
+      [
+       "whole",
+       401.64,
+       401.93
+      ],
+      [
+       "back.",
+       401.93,
+       402.41
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10-out2",
+   "parent": "S10-out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     64,
+     64
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "up",
+     "face": "r",
+     "poses": [
+      [
+       -0.169,
+       "look"
+      ]
+     ],
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -102.2,
+      -97.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dread",
+   "lamp": "off",
+   "a": 402.574,
+   "b": 410.252,
+   "vo": [
+    {
+     "id": "s10_n6",
+     "t": 403.249,
+     "d": 6.203,
+     "sub": "And then Gus\u2019s lantern went out. Not the lamp. His lantern. In his hand. Without a breath of wind.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       403.249,
+       403.369
+      ],
+      [
+       "then",
+       403.369,
+       403.539
+      ],
+      [
+       "Gus\u2019s",
+       403.539,
+       403.989
+      ],
+      [
+       "lantern",
+       403.989,
+       404.439
+      ],
+      [
+       "went",
+       404.439,
+       404.639
+      ],
+      [
+       "out.",
+       404.639,
+       405.279
+      ],
+      [
+       "Not",
+       405.279,
+       405.529
+      ],
+      [
+       "the",
+       405.529,
+       405.619
+      ],
+      [
+       "lamp.",
+       405.619,
+       406.149
+      ],
+      [
+       "His",
+       406.469,
+       406.639
+      ],
+      [
+       "lantern.",
+       406.639,
+       407.239
+      ],
+      [
+       "In",
+       407.239,
+       407.339
+      ],
+      [
+       "his",
+       407.339,
+       407.479
+      ],
+      [
+       "hand.",
+       407.479,
+       408.049
+      ],
+      [
+       "Without",
+       408.049,
+       408.389
+      ],
+      [
+       "a",
+       408.389,
+       408.429
+      ],
+      [
+       "breath",
+       408.429,
+       408.779
+      ],
+      [
+       "of",
+       408.779,
+       408.919
+      ],
+      [
+       "wind.",
+       408.919,
+       409.449
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "solve21",
+   "parent": "solve2",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     40,
+     40
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.6,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "solve": {
+    "q": "What in a sea-cave can steal the air from a flame?",
+    "secs": 5
+   },
+   "mood": "dread",
+   "lamp": "off",
+   "a": 410.252,
+   "b": 415.04,
+   "vo": [
+    {
+     "id": "r1",
+     "t": 410.672,
+     "d": 4.208,
+     "sub": "Before you go on. A flame needs three things. Fuel. Heat. Air.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Before",
+       410.672,
+       410.922
+      ],
+      [
+       "you",
+       410.922,
+       411.062
+      ],
+      [
+       "go",
+       411.062,
+       411.162
+      ],
+      [
+       "on.",
+       411.162,
+       411.602
+      ],
+      [
+       "A",
+       411.812,
+       411.852
+      ],
+      [
+       "flame",
+       411.852,
+       412.272
+      ],
+      [
+       "needs",
+       412.272,
+       412.562
+      ],
+      [
+       "three",
+       412.562,
+       412.802
+      ],
+      [
+       "things.",
+       412.802,
+       413.312
+      ],
+      [
+       "Fuel.",
+       413.312,
+       413.802
+      ],
+      [
+       "Heat.",
+       413.802,
+       414.252
+      ],
+      [
+       "Air.",
+       414.472,
+       414.872
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "solve22",
+   "parent": "solve2",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     110,
+     145
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -101.2,
+      -96.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.6,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 6.2,
+   "min": 3.0,
+   "cut": "hard",
+   "solve": {
+    "q": "What in a sea-cave can steal the air from a flame?",
+    "secs": 5
+   },
+   "mood": "dread",
+   "lamp": "off",
+   "a": 415.04,
+   "b": 425.573,
+   "vo": [
+    {
+     "id": "r2",
+     "t": 415.465,
+     "d": 5.148,
+     "sub": "Gus\u2019s lantern had oil, and it was hot. So in that tunnel, something took the third.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus\u2019s",
+       415.465,
+       415.895
+      ],
+      [
+       "lantern",
+       415.895,
+       416.355
+      ],
+      [
+       "had",
+       416.355,
+       416.645
+      ],
+      [
+       "oil,",
+       416.645,
+       417.065
+      ],
+      [
+       "and",
+       417.065,
+       417.175
+      ],
+      [
+       "it",
+       417.175,
+       417.235
+      ],
+      [
+       "was",
+       417.235,
+       417.385
+      ],
+      [
+       "hot.",
+       417.385,
+       417.855
+      ],
+      [
+       "So",
+       418.275,
+       418.565
+      ],
+      [
+       "in",
+       418.565,
+       418.665
+      ],
+      [
+       "that",
+       418.665,
+       418.875
+      ],
+      [
+       "tunnel,",
+       418.875,
+       419.255
+      ],
+      [
+       "something",
+       419.255,
+       419.695
+      ],
+      [
+       "took",
+       419.695,
+       419.905
+      ],
+      [
+       "the",
+       419.905,
+       419.995
+      ],
+      [
+       "third.",
+       419.995,
+       420.615
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11-village1",
+   "parent": "S11-village",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -15.5,
+     -12.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      11
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      -0.2,
+      11.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "wren": {
+     "at": [
+      -5.2,
+      10.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -4.1,
+      11.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "tense",
+   "lamp": "on",
+   "a": 425.573,
+   "b": 431.343,
+   "vo": [
+    {
+     "id": "s11_n1",
+     "t": 426.273,
+     "d": 4.91,
+     "sub": "Day three. The council met on the quay at noon, because Dunn liked an audience.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Day",
+       426.273,
+       426.433
+      ],
+      [
+       "three.",
+       426.433,
+       426.933
+      ],
+      [
+       "The",
+       427.333,
+       427.413
+      ],
+      [
+       "council",
+       427.413,
+       427.883
+      ],
+      [
+       "met",
+       427.883,
+       428.133
+      ],
+      [
+       "on",
+       428.133,
+       428.313
+      ],
+      [
+       "the",
+       428.313,
+       428.383
+      ],
+      [
+       "quay",
+       428.383,
+       428.683
+      ],
+      [
+       "at",
+       428.683,
+       428.783
+      ],
+      [
+       "noon,",
+       428.783,
+       429.293
+      ],
+      [
+       "because",
+       429.293,
+       429.673
+      ],
+      [
+       "Dunn",
+       429.673,
+       430.063
+      ],
+      [
+       "liked",
+       430.063,
+       430.363
+      ],
+      [
+       "an",
+       430.363,
+       430.433
+      ],
+      [
+       "audience.",
+       430.433,
+       431.183
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11-village2",
+   "parent": "S11-village",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -34,
+     -32
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      11
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      -0.2,
+      11.4
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "wren": {
+     "at": [
+      -5.2,
+      10.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -4.1,
+      11.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "tense",
+   "lamp": "on",
+   "a": 431.343,
+   "b": 437.367,
+   "vo": [
+    {
+     "id": "s11_n2",
+     "t": 431.968,
+     "d": 5.079,
+     "sub": "Gus had no proof. He had a story about a door, and a cat who would not go near it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       431.968,
+       432.298
+      ],
+      [
+       "had",
+       432.298,
+       432.518
+      ],
+      [
+       "no",
+       432.518,
+       432.718
+      ],
+      [
+       "proof.",
+       432.718,
+       433.318
+      ],
+      [
+       "He",
+       433.698,
+       433.808
+      ],
+      [
+       "had",
+       433.808,
+       433.938
+      ],
+      [
+       "a",
+       433.938,
+       433.968
+      ],
+      [
+       "story",
+       433.968,
+       434.488
+      ],
+      [
+       "about",
+       434.488,
+       434.758
+      ],
+      [
+       "a",
+       434.758,
+       434.808
+      ],
+      [
+       "door,",
+       434.808,
+       435.408
+      ],
+      [
+       "and",
+       435.408,
+       435.538
+      ],
+      [
+       "a",
+       435.538,
+       435.578
+      ],
+      [
+       "cat",
+       435.578,
+       435.948
+      ],
+      [
+       "who",
+       435.948,
+       436.058
+      ],
+      [
+       "would",
+       436.058,
+       436.198
+      ],
+      [
+       "not",
+       436.198,
+       436.418
+      ],
+      [
+       "go",
+       436.418,
+       436.648
+      ],
+      [
+       "near",
+       436.648,
+       436.908
+      ],
+      [
+       "it.",
+       436.908,
+       437.048
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11-noon",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     30,
+     40
+    ],
+    "to": [
+     -30,
+     26,
+     26
+    ],
+    "look": [
+     14,
+     10,
+     -18
+    ],
+    "look2": [
+     18,
+     12,
+     -22
+    ],
+    "fov": 34,
+    "band": 0.5
+   },
+   "cast": {},
+   "lamp": {
+    "flicker": 3.0,
+    "len": 0.8
+   },
+   "lead": 0.8,
+   "tail": 1.2,
+   "mood": "tense",
+   "parent": "S11-noon",
+   "a": 437.367,
+   "b": 443.733,
+   "vo": [
+    {
+     "id": "s11_n3",
+     "t": 438.727,
+     "d": 4.046,
+     "sub": "Then, at twelve o\u2019clock exactly, in full sun\u2026 the lamp went out.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then,",
+       438.727,
+       438.967
+      ],
+      [
+       "at",
+       438.967,
+       439.057
+      ],
+      [
+       "twelve",
+       439.057,
+       439.377
+      ],
+      [
+       "o\u2019clock",
+       439.377,
+       439.737
+      ],
+      [
+       "exactly,",
+       439.737,
+       440.397
+      ],
+      [
+       "in",
+       440.617,
+       440.737
+      ],
+      [
+       "full",
+       440.737,
+       441.077
+      ],
+      [
+       "sun\u2026",
+       441.077,
+       441.537
+      ],
+      [
+       "the",
+       441.687,
+       441.767
+      ],
+      [
+       "lamp",
+       441.767,
+       442.167
+      ],
+      [
+       "went",
+       442.167,
+       442.337
+      ],
+      [
+       "out.",
+       442.337,
+       442.777
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11-rocks1",
+   "parent": "S11-rocks",
+   "hero0": "stranger",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -31.5,
+     -28.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "mood": "tense",
+   "lamp": "off",
+   "a": 443.733,
+   "b": 448.136,
+   "vo": [
+    {
+     "id": "s11_n4",
+     "t": 444.403,
+     "d": 3.573,
+     "sub": "Every head on the quay turned to the tower. Every head but one.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Every",
+       444.403,
+       444.663
+      ],
+      [
+       "head",
+       444.663,
+       444.893
+      ],
+      [
+       "on",
+       444.893,
+       445.033
+      ],
+      [
+       "the",
+       445.033,
+       445.103
+      ],
+      [
+       "quay",
+       445.103,
+       445.443
+      ],
+      [
+       "turned",
+       445.443,
+       445.793
+      ],
+      [
+       "to",
+       445.793,
+       445.873
+      ],
+      [
+       "the",
+       445.873,
+       445.953
+      ],
+      [
+       "tower.",
+       445.953,
+       446.493
+      ],
+      [
+       "Every",
+       446.863,
+       447.113
+      ],
+      [
+       "head",
+       447.113,
+       447.413
+      ],
+      [
+       "but",
+       447.413,
+       447.533
+      ],
+      [
+       "one.",
+       447.533,
+       447.973
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11-rocks2",
+   "parent": "S11-rocks",
+   "hero0": "stranger",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -50,
+     -48
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "mood": "tense",
+   "lamp": "off",
+   "a": 448.136,
+   "b": 456.371,
+   "vo": [
+    {
+     "id": "s11_n5",
+     "t": 448.811,
+     "d": 6.76,
+     "sub": "On the north rocks stood the yellow coat. Facing away from the lighthouse. Facing the quay. Facing Gus.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       448.811,
+       448.971
+      ],
+      [
+       "the",
+       448.971,
+       449.041
+      ],
+      [
+       "north",
+       449.041,
+       449.341
+      ],
+      [
+       "rocks",
+       449.341,
+       449.691
+      ],
+      [
+       "stood",
+       449.691,
+       449.921
+      ],
+      [
+       "the",
+       449.921,
+       449.991
+      ],
+      [
+       "yellow",
+       449.991,
+       450.401
+      ],
+      [
+       "coat.",
+       450.401,
+       451.161
+      ],
+      [
+       "Facing",
+       451.161,
+       451.591
+      ],
+      [
+       "away",
+       451.591,
+       451.871
+      ],
+      [
+       "from",
+       451.871,
+       452.071
+      ],
+      [
+       "the",
+       452.071,
+       452.131
+      ],
+      [
+       "lighthouse.",
+       452.131,
+       452.861
+      ],
+      [
+       "Facing",
+       453.111,
+       453.631
+      ],
+      [
+       "the",
+       453.631,
+       453.711
+      ],
+      [
+       "quay.",
+       453.711,
+       454.221
+      ],
+      [
+       "Facing",
+       454.521,
+       455.021
+      ],
+      [
+       "Gus.",
+       455.021,
+       455.571
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12-office1",
+   "parent": "S12-office",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "a": 456.371,
+   "b": 462.374,
+   "vo": [
+    {
+     "id": "s12_n1",
+     "t": 457.071,
+     "d": 5.143,
+     "sub": "A lamp that fails in daylight is nobody\u2019s carelessness. Even Dunn could see that.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       457.071,
+       457.131
+      ],
+      [
+       "lamp",
+       457.131,
+       457.541
+      ],
+      [
+       "that",
+       457.541,
+       457.721
+      ],
+      [
+       "fails",
+       457.721,
+       458.181
+      ],
+      [
+       "in",
+       458.181,
+       458.331
+      ],
+      [
+       "daylight",
+       458.331,
+       458.861
+      ],
+      [
+       "is",
+       458.861,
+       459.031
+      ],
+      [
+       "nobody\u2019s",
+       459.031,
+       459.631
+      ],
+      [
+       "carelessness.",
+       459.631,
+       460.401
+      ],
+      [
+       "Even",
+       460.821,
+       461.141
+      ],
+      [
+       "Dunn",
+       461.141,
+       461.481
+      ],
+      [
+       "could",
+       461.481,
+       461.661
+      ],
+      [
+       "see",
+       461.661,
+       461.901
+      ],
+      [
+       "that.",
+       461.901,
+       462.211
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12-office2",
+   "parent": "S12-office",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "a": 462.374,
+   "b": 467.615,
+   "vo": [
+    {
+     "id": "s12_n2",
+     "t": 462.849,
+     "d": 4.446,
+     "sub": "So he did something he had never done. He opened the old logbook for Gus.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "So",
+       462.849,
+       463.039
+      ],
+      [
+       "he",
+       463.039,
+       463.109
+      ],
+      [
+       "did",
+       463.109,
+       463.319
+      ],
+      [
+       "something",
+       463.319,
+       463.779
+      ],
+      [
+       "he",
+       463.779,
+       463.909
+      ],
+      [
+       "had",
+       463.909,
+       464.039
+      ],
+      [
+       "never",
+       464.039,
+       464.349
+      ],
+      [
+       "done.",
+       464.349,
+       464.779
+      ],
+      [
+       "He",
+       465.159,
+       465.289
+      ],
+      [
+       "opened",
+       465.289,
+       465.609
+      ],
+      [
+       "the",
+       465.609,
+       465.709
+      ],
+      [
+       "old",
+       465.709,
+       465.999
+      ],
+      [
+       "logbook",
+       465.999,
+       466.549
+      ],
+      [
+       "for",
+       466.549,
+       466.719
+      ],
+      [
+       "Gus.",
+       466.719,
+       467.299
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12-log1",
+   "parent": "S12-log",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     58,
+     58
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "a": 467.615,
+   "b": 473.987,
+   "vo": [
+    {
+     "id": "s12_d1",
+     "t": 468.035,
+     "d": 5.792,
+     "sub": "Sixty years of nights, Gus. The lamp failed once before. One night. Twelve seconds.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Sixty",
+       468.035,
+       468.445
+      ],
+      [
+       "years",
+       468.445,
+       468.725
+      ],
+      [
+       "of",
+       468.725,
+       468.805
+      ],
+      [
+       "nights,",
+       468.805,
+       469.245
+      ],
+      [
+       "Gus.",
+       469.245,
+       469.785
+      ],
+      [
+       "The",
+       470.135,
+       470.215
+      ],
+      [
+       "lamp",
+       470.215,
+       470.525
+      ],
+      [
+       "failed",
+       470.525,
+       470.925
+      ],
+      [
+       "once",
+       470.925,
+       471.225
+      ],
+      [
+       "before.",
+       471.225,
+       471.825
+      ],
+      [
+       "One",
+       472.065,
+       472.305
+      ],
+      [
+       "night.",
+       472.305,
+       472.855
+      ],
+      [
+       "Twelve",
+       472.855,
+       473.175
+      ],
+      [
+       "seconds.",
+       473.175,
+       473.825
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12-log2",
+   "parent": "S12-log",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     26,
+     26
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "a": 473.987,
+   "b": 476.987,
+   "vo": [
+    {
+     "id": "s12_d2",
+     "t": 474.762,
+     "d": 1.218,
+     "sub": "Look at the date.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Look",
+       474.762,
+       475.062
+      ],
+      [
+       "at",
+       475.062,
+       475.192
+      ],
+      [
+       "the",
+       475.192,
+       475.292
+      ],
+      [
+       "date.",
+       475.292,
+       475.982
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12-gus1",
+   "parent": "S12-gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -31.5,
+     -28.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "mystery",
+   "a": 476.987,
+   "b": 481.74,
+   "vo": [
+    {
+     "id": "s12_n3",
+     "t": 477.657,
+     "d": 3.923,
+     "sub": "Gus knew the date before he read it. Everyone on the island knew it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       477.657,
+       477.997
+      ],
+      [
+       "knew",
+       477.997,
+       478.137
+      ],
+      [
+       "the",
+       478.137,
+       478.217
+      ],
+      [
+       "date",
+       478.217,
+       478.567
+      ],
+      [
+       "before",
+       478.567,
+       478.907
+      ],
+      [
+       "he",
+       478.907,
+       479.007
+      ],
+      [
+       "read",
+       479.007,
+       479.347
+      ],
+      [
+       "it.",
+       479.347,
+       479.487
+      ],
+      [
+       "Everyone",
+       479.927,
+       480.397
+      ],
+      [
+       "on",
+       480.397,
+       480.627
+      ],
+      [
+       "the",
+       480.627,
+       480.767
+      ],
+      [
+       "island",
+       480.767,
+       481.227
+      ],
+      [
+       "knew",
+       481.227,
+       481.437
+      ],
+      [
+       "it.",
+       481.437,
+       481.577
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12-gus2",
+   "parent": "S12-gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -50,
+     -50
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "mystery",
+   "a": 481.74,
+   "b": 484.788,
+   "vo": [
+    {
+     "id": "s12_n4",
+     "t": 482.415,
+     "d": 1.573,
+     "sub": "It was the night he was born.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       482.415,
+       482.515
+      ],
+      [
+       "was",
+       482.515,
+       482.725
+      ],
+      [
+       "the",
+       482.725,
+       482.805
+      ],
+      [
+       "night",
+       482.805,
+       483.165
+      ],
+      [
+       "he",
+       483.165,
+       483.285
+      ],
+      [
+       "was",
+       483.285,
+       483.435
+      ],
+      [
+       "born.",
+       483.435,
+       483.985
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13-map",
+   "time": "storm",
+   "cam": {
+    "type": "map",
+    "from": [
+     -56,
+     52,
+     80
+    ],
+    "to": [
+     -48,
+     46,
+     66
+    ],
+    "look": [
+     8,
+     4,
+     -10
+    ],
+    "look2": [
+     10,
+     5,
+     -12
+    ]
+   },
+   "cast": {},
+   "events": [
+    {
+     "t": 1.0,
+     "kind": "horn"
+    },
+    {
+     "t": 4.2,
+     "kind": "flash"
+    },
+    {
+     "t": 9.0,
+     "kind": "horn"
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.6,
+   "mood": "dread",
+   "parent": "S13-map",
+   "a": 484.788,
+   "b": 494.64,
+   "vo": [
+    {
+     "id": "s13_n1",
+     "t": 485.488,
+     "d": 3.673,
+     "sub": "That night a storm came in from the north, and with it, the horn.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       485.488,
+       485.658
+      ],
+      [
+       "night",
+       485.658,
+       485.918
+      ],
+      [
+       "a",
+       485.918,
+       485.978
+      ],
+      [
+       "storm",
+       485.978,
+       486.498
+      ],
+      [
+       "came",
+       486.498,
+       486.768
+      ],
+      [
+       "in",
+       486.768,
+       486.878
+      ],
+      [
+       "from",
+       486.878,
+       487.068
+      ],
+      [
+       "the",
+       487.068,
+       487.148
+      ],
+      [
+       "north,",
+       487.148,
+       487.698
+      ],
+      [
+       "and",
+       488.028,
+       488.198
+      ],
+      [
+       "with",
+       488.198,
+       488.368
+      ],
+      [
+       "it,",
+       488.368,
+       488.528
+      ],
+      [
+       "the",
+       488.528,
+       488.628
+      ],
+      [
+       "horn.",
+       488.628,
+       489.158
+      ]
+     ]
+    },
+    {
+     "id": "s13_n2",
+     "t": 489.611,
+     "d": 4.549,
+     "sub": "Long. Low. Close. The whole village went to the windows to see the ship.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Long.",
+       489.611,
+       490.151
+      ],
+      [
+       "Low.",
+       490.151,
+       490.711
+      ],
+      [
+       "Close.",
+       490.711,
+       491.231
+      ],
+      [
+       "The",
+       491.601,
+       491.741
+      ],
+      [
+       "whole",
+       491.741,
+       492.041
+      ],
+      [
+       "village",
+       492.041,
+       492.451
+      ],
+      [
+       "went",
+       492.451,
+       492.641
+      ],
+      [
+       "to",
+       492.641,
+       492.701
+      ],
+      [
+       "the",
+       492.701,
+       492.781
+      ],
+      [
+       "windows",
+       492.781,
+       493.281
+      ],
+      [
+       "to",
+       493.281,
+       493.391
+      ],
+      [
+       "see",
+       493.391,
+       493.601
+      ],
+      [
+       "the",
+       493.601,
+       493.681
+      ],
+      [
+       "ship.",
+       493.681,
+       494.161
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13-jetty1",
+   "parent": "S13-jetty",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     198.5,
+     201.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      36
+     ],
+     "to": [
+      -3,
+      40.5
+     ],
+     "walk": [
+      0.3,
+      3.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      35
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.6,
+   "min": 3.0,
+   "weather": "rain",
+   "mood": "dread",
+   "events": [
+    {
+     "t": 2.0,
+     "kind": "flash"
+    },
+    {
+     "t": 5.5,
+     "kind": "horn"
+    }
+   ],
+   "a": 494.64,
+   "b": 500.775,
+   "vo": [
+    {
+     "id": "s13_n3",
+     "t": 495.55,
+     "d": 4.745,
+     "sub": "There was no ship. The sea was empty to the horizon, and the horn kept coming.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "There",
+       495.55,
+       495.66
+      ],
+      [
+       "was",
+       495.66,
+       495.83
+      ],
+      [
+       "no",
+       495.83,
+       496.04
+      ],
+      [
+       "ship.",
+       496.04,
+       496.53
+      ],
+      [
+       "The",
+       496.94,
+       497.02
+      ],
+      [
+       "sea",
+       497.02,
+       497.33
+      ],
+      [
+       "was",
+       497.33,
+       497.6
+      ],
+      [
+       "empty",
+       497.6,
+       497.98
+      ],
+      [
+       "to",
+       497.98,
+       498.07
+      ],
+      [
+       "the",
+       498.07,
+       498.16
+      ],
+      [
+       "horizon,",
+       498.16,
+       498.88
+      ],
+      [
+       "and",
+       498.88,
+       499.03
+      ],
+      [
+       "the",
+       499.03,
+       499.09
+      ],
+      [
+       "horn",
+       499.09,
+       499.53
+      ],
+      [
+       "kept",
+       499.53,
+       499.84
+      ],
+      [
+       "coming.",
+       499.84,
+       500.29
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13-down1",
+   "parent": "S13-down",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     150,
+     150
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      40.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "weather": "rain",
+   "mood": "dread",
+   "events": [
+    {
+     "t": 2.6,
+     "kind": "horn"
+    }
+   ],
+   "a": 500.775,
+   "b": 504.961,
+   "vo": [
+    {
+     "id": "s13_n4",
+     "t": 501.645,
+     "d": 3.156,
+     "sub": "Gus knelt on the jetty and put his ear to the planks.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       501.645,
+       501.955
+      ],
+      [
+       "knelt",
+       501.955,
+       502.305
+      ],
+      [
+       "on",
+       502.305,
+       502.425
+      ],
+      [
+       "the",
+       502.425,
+       502.495
+      ],
+      [
+       "jetty",
+       502.495,
+       503.005
+      ],
+      [
+       "and",
+       503.235,
+       503.375
+      ],
+      [
+       "put",
+       503.375,
+       503.515
+      ],
+      [
+       "his",
+       503.515,
+       503.665
+      ],
+      [
+       "ear",
+       503.665,
+       503.935
+      ],
+      [
+       "to",
+       503.935,
+       504.035
+      ],
+      [
+       "the",
+       504.035,
+       504.115
+      ],
+      [
+       "planks.",
+       504.115,
+       504.805
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13-down2",
+   "parent": "S13-down",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     206,
+     206
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3,
+      40.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "weather": "rain",
+   "mood": "dread",
+   "events": [
+    {
+     "t": 1.699,
+     "kind": "flash"
+    }
+   ],
+   "a": 504.961,
+   "b": 510.406,
+   "vo": [
+    {
+     "id": "s13_n5",
+     "t": 505.636,
+     "d": 3.97,
+     "sub": "It was not coming from the sea. It was coming from under the island.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       505.636,
+       505.716
+      ],
+      [
+       "was",
+       505.716,
+       505.896
+      ],
+      [
+       "not",
+       505.896,
+       506.156
+      ],
+      [
+       "coming",
+       506.156,
+       506.576
+      ],
+      [
+       "from",
+       506.576,
+       506.766
+      ],
+      [
+       "the",
+       506.766,
+       506.846
+      ],
+      [
+       "sea.",
+       506.846,
+       507.336
+      ],
+      [
+       "It",
+       507.716,
+       507.796
+      ],
+      [
+       "was",
+       507.796,
+       507.966
+      ],
+      [
+       "coming",
+       507.966,
+       508.326
+      ],
+      [
+       "from",
+       508.326,
+       508.596
+      ],
+      [
+       "under",
+       508.596,
+       508.786
+      ],
+      [
+       "the",
+       508.786,
+       508.966
+      ],
+      [
+       "island.",
+       508.966,
+       509.606
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14-quay1",
+   "parent": "S14-quay",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -13.5,
+     -10.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      11,
+      11.5
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "a": 510.406,
+   "b": 516.701,
+   "vo": [
+    {
+     "id": "s14_n1",
+     "t": 511.106,
+     "d": 5.435,
+     "sub": "At dawn on the fourth day, Gus walked down to the quay and put the lamp key in Dunn\u2019s hand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       511.106,
+       511.246
+      ],
+      [
+       "dawn",
+       511.246,
+       511.656
+      ],
+      [
+       "on",
+       511.656,
+       511.776
+      ],
+      [
+       "the",
+       511.776,
+       511.836
+      ],
+      [
+       "fourth",
+       511.836,
+       512.236
+      ],
+      [
+       "day,",
+       512.236,
+       512.586
+      ],
+      [
+       "Gus",
+       512.976,
+       513.276
+      ],
+      [
+       "walked",
+       513.276,
+       513.666
+      ],
+      [
+       "down",
+       513.666,
+       513.936
+      ],
+      [
+       "to",
+       513.936,
+       514.026
+      ],
+      [
+       "the",
+       514.026,
+       514.106
+      ],
+      [
+       "quay",
+       514.106,
+       514.486
+      ],
+      [
+       "and",
+       514.486,
+       514.596
+      ],
+      [
+       "put",
+       514.596,
+       514.766
+      ],
+      [
+       "the",
+       514.766,
+       514.836
+      ],
+      [
+       "lamp",
+       514.836,
+       515.196
+      ],
+      [
+       "key",
+       515.196,
+       515.526
+      ],
+      [
+       "in",
+       515.526,
+       515.696
+      ],
+      [
+       "Dunn\u2019s",
+       515.696,
+       515.996
+      ],
+      [
+       "hand.",
+       515.996,
+       516.536
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14-quay2",
+   "parent": "S14-quay",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     5
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      11,
+      11.5
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "a": 516.701,
+   "b": 520.562,
+   "vo": [
+    {
+     "id": "s14_n2",
+     "t": 517.276,
+     "d": 2.966,
+     "sub": "Dunn did not take it. He had read the logbook too.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dunn",
+       517.276,
+       517.596
+      ],
+      [
+       "did",
+       517.596,
+       517.756
+      ],
+      [
+       "not",
+       517.756,
+       518.006
+      ],
+      [
+       "take",
+       518.006,
+       518.326
+      ],
+      [
+       "it.",
+       518.326,
+       518.496
+      ],
+      [
+       "He",
+       518.776,
+       518.876
+      ],
+      [
+       "had",
+       518.876,
+       518.986
+      ],
+      [
+       "read",
+       518.986,
+       519.246
+      ],
+      [
+       "the",
+       519.246,
+       519.316
+      ],
+      [
+       "logbook",
+       519.316,
+       519.786
+      ],
+      [
+       "too.",
+       519.786,
+       520.236
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14-talk1",
+   "parent": "S14-talk",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     40,
+     40
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.6,
+   "min": 3.0,
+   "mood": "dusk",
+   "a": 520.562,
+   "b": 526.187,
+   "vo": [
+    {
+     "id": "s14_d1",
+     "t": 521.432,
+     "d": 4.275,
+     "sub": "Keep it. Whatever is under this island wants the keeper, not the key.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Keep",
+       521.432,
+       521.672
+      ],
+      [
+       "it.",
+       521.672,
+       522.032
+      ],
+      [
+       "Whatever",
+       522.032,
+       522.492
+      ],
+      [
+       "is",
+       522.492,
+       522.652
+      ],
+      [
+       "under",
+       522.652,
+       522.882
+      ],
+      [
+       "this",
+       522.882,
+       523.192
+      ],
+      [
+       "island",
+       523.312,
+       523.662
+      ],
+      [
+       "wants",
+       523.662,
+       524.042
+      ],
+      [
+       "the",
+       524.042,
+       524.132
+      ],
+      [
+       "keeper,",
+       524.132,
+       524.642
+      ],
+      [
+       "not",
+       524.862,
+       525.042
+      ],
+      [
+       "the",
+       525.042,
+       525.162
+      ],
+      [
+       "key.",
+       525.162,
+       525.702
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14-end",
+   "time": "dawn",
+   "cam": {
+    "type": "map",
+    "from": [
+     -50,
+     44,
+     70
+    ],
+    "to": [
+     -60,
+     56,
+     84
+    ],
+    "look": [
+     10,
+     5,
+     -12
+    ],
+    "look2": [
+     8,
+     4,
+     -10
+    ],
+    "fov": 38,
+    "band": 0.45
+   },
+   "cast": {},
+   "lamp": "off",
+   "lead": 0.8,
+   "tail": 1.2,
+   "mood": "dusk",
+   "parent": "S14-end",
+   "a": 526.187,
+   "b": 536.793,
+   "vo": [
+    {
+     "id": "s14_n3",
+     "t": 527.047,
+     "d": 4.566,
+     "sub": "So Gus went home, fed the cat, trimmed his lantern, and waited for dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "So",
+       527.047,
+       527.237
+      ],
+      [
+       "Gus",
+       527.237,
+       527.497
+      ],
+      [
+       "went",
+       527.497,
+       527.697
+      ],
+      [
+       "home,",
+       527.697,
+       528.157
+      ],
+      [
+       "fed",
+       528.317,
+       528.597
+      ],
+      [
+       "the",
+       528.597,
+       528.667
+      ],
+      [
+       "cat,",
+       528.667,
+       529.327
+      ],
+      [
+       "trimmed",
+       529.327,
+       529.667
+      ],
+      [
+       "his",
+       529.667,
+       529.817
+      ],
+      [
+       "lantern,",
+       529.817,
+       530.367
+      ],
+      [
+       "and",
+       530.367,
+       530.547
+      ],
+      [
+       "waited",
+       530.547,
+       530.877
+      ],
+      [
+       "for",
+       530.877,
+       531.037
+      ],
+      [
+       "dark.",
+       531.037,
+       531.617
+      ]
+     ]
+    },
+    {
+     "id": "s14_n4",
+     "t": 532.563,
+     "d": 3.27,
+     "sub": "Because tonight he was going down the tunnel. All the way.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Because",
+       532.563,
+       532.853
+      ],
+      [
+       "tonight",
+       532.853,
+       533.323
+      ],
+      [
+       "he",
+       533.323,
+       533.433
+      ],
+      [
+       "was",
+       533.433,
+       533.573
+      ],
+      [
+       "going",
+       533.573,
+       533.933
+      ],
+      [
+       "down",
+       533.933,
+       534.173
+      ],
+      [
+       "the",
+       534.173,
+       534.243
+      ],
+      [
+       "tunnel.",
+       534.243,
+       534.703
+      ],
+      [
+       "All",
+       535.043,
+       535.333
+      ],
+      [
+       "the",
+       535.333,
+       535.403
+      ],
+      [
+       "way.",
+       535.403,
+       535.833
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tease1",
+   "parent": "tease",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -27.5,
+     -24.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "to": [
+      13.4,
+      -13.6
+     ],
+     "walk": [
+      1.0,
+      3.6
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "to": [
+      12.3,
+      -13.0
+     ],
+     "walk": [
+      1.4,
+      3.8
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "mood": "dusk",
+   "lamp": "off",
+   "a": 536.793,
+   "b": 542.612,
+   "vo": [
+    {
+     "id": "t1",
+     "t": 537.353,
+     "d": 5.099,
+     "sub": "At twelve minutes past three, the keeper of the lamp walked into the dark on purpose.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       537.353,
+       537.493
+      ],
+      [
+       "twelve",
+       537.493,
+       537.833
+      ],
+      [
+       "minutes",
+       537.833,
+       538.143
+      ],
+      [
+       "past",
+       538.143,
+       538.543
+      ],
+      [
+       "three,",
+       538.543,
+       539.073
+      ],
+      [
+       "the",
+       539.443,
+       539.533
+      ],
+      [
+       "keeper",
+       539.533,
+       539.943
+      ],
+      [
+       "of",
+       539.943,
+       540.023
+      ],
+      [
+       "the",
+       540.023,
+       540.093
+      ],
+      [
+       "lamp",
+       540.093,
+       540.533
+      ],
+      [
+       "walked",
+       540.533,
+       540.923
+      ],
+      [
+       "into",
+       540.923,
+       541.073
+      ],
+      [
+       "the",
+       541.073,
+       541.183
+      ],
+      [
+       "dark",
+       541.183,
+       541.603
+      ],
+      [
+       "on",
+       541.603,
+       541.763
+      ],
+      [
+       "purpose.",
+       541.763,
+       542.453
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tease2",
+   "parent": "tease",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -34,
+     -37
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.6,
+      -12.9
+     ],
+     "to": [
+      13.4,
+      -13.6
+     ],
+     "walk": [
+      -4.634,
+      -2.034
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      11.4,
+      -12.4
+     ],
+     "to": [
+      12.3,
+      -13.0
+     ],
+     "walk": [
+      -4.234,
+      -1.834
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "mood": "dusk",
+   "lamp": "off",
+   "a": 542.612,
+   "b": 548.376,
+   "vo": [
+    {
+     "id": "t2",
+     "t": 543.087,
+     "d": 4.489,
+     "sub": "Behind him, for the first time in a hundred years, nobody kept the light.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Behind",
+       543.087,
+       543.567
+      ],
+      [
+       "him,",
+       543.567,
+       543.947
+      ],
+      [
+       "for",
+       543.947,
+       544.067
+      ],
+      [
+       "the",
+       544.067,
+       544.147
+      ],
+      [
+       "first",
+       544.147,
+       544.537
+      ],
+      [
+       "time",
+       544.537,
+       544.847
+      ],
+      [
+       "in",
+       544.847,
+       544.927
+      ],
+      [
+       "a",
+       544.927,
+       544.957
+      ],
+      [
+       "hundred",
+       544.957,
+       545.447
+      ],
+      [
+       "years,",
+       545.447,
+       545.947
+      ],
+      [
+       "nobody",
+       546.297,
+       546.817
+      ],
+      [
+       "kept",
+       546.817,
+       547.117
+      ],
+      [
+       "the",
+       547.117,
+       547.207
+      ],
+      [
+       "light.",
+       547.207,
+       547.577
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -50,
+     44,
+     70
+    ],
+    "to": [
+     -60,
+     56,
+     84
+    ],
+    "look": [
+     10,
+     5,
+     -12
+    ],
+    "look2": [
+     8,
+     4,
+     -10
+    ],
+    "fov": 38
+   },
+   "cast": {},
+   "title": {
+    "title": "THE KEEPER\u2019S ISLAND",
+    "tag": "Chapter II \u00b7 The Tunnel \u2014 next week",
+    "credit": "Original story, characters and music \u00b7 Voices: Kokoro TTS"
+   },
+   "lamp": "off",
+   "min": 8.0,
+   "lead": 0,
+   "tail": 0,
+   "mood": "dusk",
+   "parent": "title",
+   "a": 548.376,
+   "b": 556.376,
+   "vo": []
+  }
+ ],
+ "hook": null,
+ "hookEnd": 0,
+ "ask": null,
+ "askAt": null,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": null,
+ "outro": null,
+ "next": null
+}

@@ -1,0 +1,604 @@
+{
+ "code": "S26",
+ "title": "A ship in the storm",
+ "label": "THE KEEPER'S ISLAND \u00b7 26",
+ "DUR": 35.125,
+ "shots": [
+  {
+   "id": "ship",
+   "time": "storm",
+   "cam": {
+    "type": "map",
+    "from": [
+     -56,
+     52,
+     80
+    ],
+    "to": [
+     -48,
+     46,
+     66
+    ],
+    "look": [
+     16,
+     4,
+     -36
+    ],
+    "look2": [
+     18,
+     5,
+     -40
+    ]
+   },
+   "cast": {},
+   "props": [
+    "ship"
+   ],
+   "lamp": {
+    "flicker": 9.4,
+    "len": 0.9
+   },
+   "events": [
+    {
+     "t": 3.0,
+     "kind": "flash"
+    },
+    {
+     "t": 6.5,
+     "kind": "horn"
+    }
+   ],
+   "weather": "rain",
+   "lead": 1.0,
+   "parent": "ship",
+   "a": 0.0,
+   "b": 14.893,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 7.907,
+     "sub": "The storm came in at midnight. At three, through the rain, a ship\u2019s lights. A real ferry, full of passengers, coming home.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       2.6,
+       2.67
+      ],
+      [
+       "storm",
+       2.67,
+       3.12
+      ],
+      [
+       "came",
+       3.12,
+       3.45
+      ],
+      [
+       "in",
+       3.45,
+       3.55
+      ],
+      [
+       "at",
+       3.55,
+       3.65
+      ],
+      [
+       "midnight.",
+       3.65,
+       4.19
+      ],
+      [
+       "At",
+       4.62,
+       4.76
+      ],
+      [
+       "three,",
+       4.76,
+       5.23
+      ],
+      [
+       "through",
+       5.23,
+       5.48
+      ],
+      [
+       "the",
+       5.48,
+       5.56
+      ],
+      [
+       "rain,",
+       5.56,
+       6.04
+      ],
+      [
+       "a",
+       6.04,
+       6.13
+      ],
+      [
+       "ship\u2019s",
+       6.13,
+       6.52
+      ],
+      [
+       "lights.",
+       6.52,
+       7.09
+      ],
+      [
+       "A",
+       7.51,
+       7.56
+      ],
+      [
+       "real",
+       7.56,
+       7.96
+      ],
+      [
+       "ferry,",
+       7.96,
+       8.53
+      ],
+      [
+       "full",
+       8.53,
+       8.82
+      ],
+      [
+       "of",
+       8.82,
+       8.9
+      ],
+      [
+       "passengers,",
+       8.9,
+       9.68
+      ],
+      [
+       "coming",
+       9.68,
+       10.03
+      ],
+      [
+       "home.",
+       10.03,
+       10.51
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 10.957,
+     "d": 3.216,
+     "sub": "At three eleven, Gus watched the top lamp flicker.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       10.957,
+       11.097
+      ],
+      [
+       "three",
+       11.097,
+       11.347
+      ],
+      [
+       "eleven,",
+       11.347,
+       12.147
+      ],
+      [
+       "Gus",
+       12.147,
+       12.487
+      ],
+      [
+       "watched",
+       12.487,
+       12.877
+      ],
+      [
+       "the",
+       12.877,
+       12.957
+      ],
+      [
+       "top",
+       12.957,
+       13.307
+      ],
+      [
+       "lamp",
+       13.307,
+       13.617
+      ],
+      [
+       "flicker.",
+       13.617,
+       14.177
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run1",
+   "parent": "run",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.6,
+    "d": 13.5,
+    "lead": 2.4,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      0.2,
+      5.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.6,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      0.3,
+      5.2
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "weather": "rain",
+   "lamp": "off",
+   "events": [
+    {
+     "t": 1.6,
+     "kind": "flash"
+    }
+   ],
+   "a": 14.893,
+   "b": 20.742,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.513,
+     "d": 5.069,
+     "sub": "He could run up ninety-one steps to the tower, or down ninety-one steps to the cave.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       15.513,
+       15.593
+      ],
+      [
+       "could",
+       15.593,
+       15.753
+      ],
+      [
+       "run",
+       15.753,
+       15.973
+      ],
+      [
+       "up",
+       15.973,
+       16.123
+      ],
+      [
+       "ninety-one",
+       16.123,
+       16.873
+      ],
+      [
+       "steps",
+       16.873,
+       17.233
+      ],
+      [
+       "to",
+       17.233,
+       17.323
+      ],
+      [
+       "the",
+       17.323,
+       17.423
+      ],
+      [
+       "tower,",
+       17.423,
+       17.723
+      ],
+      [
+       "or",
+       17.723,
+       17.963
+      ],
+      [
+       "down",
+       18.493,
+       18.863
+      ],
+      [
+       "ninety-one",
+       18.863,
+       19.533
+      ],
+      [
+       "steps",
+       19.533,
+       19.943
+      ],
+      [
+       "to",
+       19.943,
+       20.033
+      ],
+      [
+       "the",
+       20.033,
+       20.123
+      ],
+      [
+       "cave.",
+       20.123,
+       20.573
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run2",
+   "parent": "run",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     22
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      -5.764,
+      -0.964
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      1.6,
+      -10.6
+     ],
+     "to": [
+      10.8,
+      -12.2
+     ],
+     "walk": [
+      -5.664,
+      -0.764
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "weather": "rain",
+   "lamp": "off",
+   "a": 20.742,
+   "b": 24.094,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 21.317,
+     "d": 2.057,
+     "sub": "Twelve seconds. One staircase.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Twelve",
+       21.317,
+       21.647
+      ],
+      [
+       "seconds.",
+       21.647,
+       22.167
+      ],
+      [
+       "One",
+       22.167,
+       22.557
+      ],
+      [
+       "staircase.",
+       22.557,
+       23.377
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hatch1",
+   "parent": "hatch",
+   "hero0": "gus",
+   "time": "storm",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -15.5,
+     -12.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      13.4,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.2,
+   "min": 3.0,
+   "weather": "rain",
+   "lamp": "off",
+   "events": [
+    {
+     "t": 0.6,
+     "kind": "flash"
+    },
+    {
+     "t": 2.0,
+     "kind": "creak"
+    }
+   ],
+   "a": 24.094,
+   "b": 35.125,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 25.114,
+     "d": 1.111,
+     "sub": "He chose down.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       25.114,
+       25.234
+      ],
+      [
+       "chose",
+       25.234,
+       25.634
+      ],
+      [
+       "down.",
+       25.634,
+       26.224
+      ]
+     ]
+    }
+   ],
+   "camEnd": 2.431
+  }
+ ],
+ "hook": "Storm. Three o\u2019clock. A real ship this time, with people on it.",
+ "hookEnd": 2.3,
+ "ask": "Douse the false light, or relight the true one? He can only reach one in time.",
+ "askAt": 26.525,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 30.325,
+ "outro": "log",
+ "next": {
+  "part": 27,
+  "title": "The keeper and the stranger",
+  "when": "TOMORROW"
+ }
+}

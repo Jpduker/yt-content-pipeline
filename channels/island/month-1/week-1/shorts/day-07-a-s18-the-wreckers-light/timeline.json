@@ -1,0 +1,738 @@
+{
+ "code": "S18",
+ "title": "The wreckers\u2019 light",
+ "label": "THE KEEPER'S ISLAND \u00b7 18",
+ "DUR": 37.919,
+ "shots": [
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.41,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.06,
+     13.78
+    ],
+    "h": [
+     6.47,
+     6.34
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 0.0,
+   "b": 9.488,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.168,
+     "sub": "Old Wren did not look surprised. She looked like someone who had been waiting sixty years for this visit.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Old",
+       2.6,
+       2.91
+      ],
+      [
+       "Wren",
+       2.91,
+       3.38
+      ],
+      [
+       "did",
+       3.38,
+       3.6
+      ],
+      [
+       "not",
+       3.6,
+       3.87
+      ],
+      [
+       "look",
+       3.87,
+       4.06
+      ],
+      [
+       "surprised.",
+       4.06,
+       4.92
+      ],
+      [
+       "She",
+       5.32,
+       5.45
+      ],
+      [
+       "looked",
+       5.45,
+       5.69
+      ],
+      [
+       "like",
+       5.69,
+       5.87
+      ],
+      [
+       "someone",
+       5.87,
+       6.26
+      ],
+      [
+       "who",
+       6.26,
+       6.38
+      ],
+      [
+       "had",
+       6.38,
+       6.49
+      ],
+      [
+       "been",
+       6.49,
+       6.64
+      ],
+      [
+       "waiting",
+       6.64,
+       7.1
+      ],
+      [
+       "sixty",
+       7.1,
+       7.54
+      ],
+      [
+       "years",
+       7.54,
+       8.01
+      ],
+      [
+       "for",
+       8.01,
+       8.13
+      ],
+      [
+       "this",
+       8.13,
+       8.33
+      ],
+      [
+       "visit.",
+       8.33,
+       8.77
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale1",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     30,
+     30
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 9.488,
+   "b": 15.612,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 9.908,
+     "d": 5.544,
+     "sub": "Before the tower, this island had wreckers. A false light on a stormy night, and the sea brought them a ship.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Before",
+       9.908,
+       10.138
+      ],
+      [
+       "the",
+       10.138,
+       10.228
+      ],
+      [
+       "tower,",
+       10.228,
+       10.648
+      ],
+      [
+       "this",
+       10.648,
+       10.868
+      ],
+      [
+       "island",
+       10.868,
+       11.258
+      ],
+      [
+       "had",
+       11.258,
+       11.448
+      ],
+      [
+       "wreckers.",
+       11.448,
+       12.028
+      ],
+      [
+       "A",
+       12.508,
+       12.558
+      ],
+      [
+       "false",
+       12.558,
+       12.928
+      ],
+      [
+       "light",
+       12.928,
+       13.208
+      ],
+      [
+       "on",
+       13.208,
+       13.288
+      ],
+      [
+       "a",
+       13.288,
+       13.318
+      ],
+      [
+       "stormy",
+       13.318,
+       13.698
+      ],
+      [
+       "night,",
+       13.698,
+       14.138
+      ],
+      [
+       "and",
+       14.138,
+       14.278
+      ],
+      [
+       "the",
+       14.278,
+       14.338
+      ],
+      [
+       "sea",
+       14.338,
+       14.608
+      ],
+      [
+       "brought",
+       14.608,
+       14.828
+      ],
+      [
+       "them",
+       14.828,
+       14.958
+      ],
+      [
+       "a",
+       14.958,
+       14.998
+      ],
+      [
+       "ship.",
+       14.998,
+       15.448
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale2",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     86,
+     86
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 15.612,
+   "b": 20.267,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 16.087,
+     "d": 3.46,
+     "sub": "They kept a ledger of every wreck. And every name that lit the lamp.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "They",
+       16.087,
+       16.197
+      ],
+      [
+       "kept",
+       16.197,
+       16.487
+      ],
+      [
+       "a",
+       16.487,
+       16.527
+      ],
+      [
+       "ledger",
+       16.527,
+       16.897
+      ],
+      [
+       "of",
+       16.897,
+       16.997
+      ],
+      [
+       "every",
+       16.997,
+       17.277
+      ],
+      [
+       "wreck.",
+       17.277,
+       17.727
+      ],
+      [
+       "And",
+       17.947,
+       18.097
+      ],
+      [
+       "every",
+       18.097,
+       18.367
+      ],
+      [
+       "name",
+       18.367,
+       18.657
+      ],
+      [
+       "that",
+       18.657,
+       18.797
+      ],
+      [
+       "lit",
+       18.797,
+       18.977
+      ],
+      [
+       "the",
+       18.977,
+       19.057
+      ],
+      [
+       "lamp.",
+       19.057,
+       19.547
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "book1",
+   "parent": "book",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -16.5,
+     -13.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 20.267,
+   "b": 27.411,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 20.937,
+     "d": 6.314,
+     "sub": "She opened it at the last page. One line, sixty years old, in careful, familiar handwriting.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "She",
+       20.937,
+       21.137
+      ],
+      [
+       "opened",
+       21.137,
+       21.507
+      ],
+      [
+       "it",
+       21.507,
+       21.587
+      ],
+      [
+       "at",
+       21.587,
+       21.697
+      ],
+      [
+       "the",
+       21.697,
+       21.777
+      ],
+      [
+       "last",
+       21.777,
+       22.207
+      ],
+      [
+       "page.",
+       22.207,
+       22.787
+      ],
+      [
+       "One",
+       23.307,
+       23.507
+      ],
+      [
+       "line,",
+       23.507,
+       24.037
+      ],
+      [
+       "sixty",
+       24.037,
+       24.417
+      ],
+      [
+       "years",
+       24.417,
+       24.707
+      ],
+      [
+       "old,",
+       24.707,
+       25.177
+      ],
+      [
+       "in",
+       25.177,
+       25.317
+      ],
+      [
+       "careful,",
+       25.317,
+       25.857
+      ],
+      [
+       "familiar",
+       25.857,
+       26.497
+      ],
+      [
+       "handwriting.",
+       26.497,
+       27.237
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "book2",
+   "parent": "book",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -23,
+     -26
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 27.411,
+   "b": 37.919,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 28.086,
+     "d": 1.533,
+     "sub": "It was his grandfather\u2019s.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       28.086,
+       28.186
+      ],
+      [
+       "was",
+       28.186,
+       28.416
+      ],
+      [
+       "his",
+       28.416,
+       28.576
+      ],
+      [
+       "grandfather\u2019s.",
+       28.576,
+       29.616
+      ]
+     ]
+    }
+   ],
+   "camEnd": 2.508
+  }
+ ],
+ "hook": "A hundred years ago, this island lived on shipwrecks.",
+ "hookEnd": 2.3,
+ "ask": "Whose name would you expect in a wrecker\u2019s ledger?",
+ "askAt": 29.919,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 33.119,
+ "outro": "lamp",
+ "next": {
+  "part": 19,
+  "title": "Waiting in the dark harbour",
+  "when": "TOMORROW"
+ }
+}

@@ -1,0 +1,329 @@
+{
+ "code": "S17",
+ "day": "2026-11-24",
+ "slot": 1,
+ "title": "Pip finds the slit in the cliff",
+ "hook": "From the sea, the cliff has an eye. Only gulls had ever seen it.",
+ "ask": "Two lights, one high, one low. Which one would you steer by?",
+ "music": {
+  "mood": "day",
+  "track": "yt-audio-library/mystery/Tiptoe - Nat Keefe.mp3",
+  "hit": [
+   19.61,
+   63.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Tiptoe · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "fly",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "az": [
+     -35,
+     -25
+    ],
+    "d": [
+     9,
+     8
+    ],
+    "h": [
+     2.4,
+     2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      -2,
+      -26
+     ],
+     "to": [
+      12,
+      -42
+     ],
+     "pose": "fly",
+     "y": 8,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "At sunrise Pip was sent out with one job. Find where that light comes out."
+    },
+    {
+     "id": "n2",
+     "text": "He circled the north cliff eleven times, mostly to be admired.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 1.0,
+   "parent": "fly"
+  },
+  {
+   "id": "cliff1",
+   "parent": "cliff",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      10.5,
+      -42.5
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "On the twelfth, he saw it. A slit in the rock just above the waterline, black, the width of a door.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "cliff2",
+   "parent": "cliff",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -124,
+     -89
+    ],
+    "d": [
+     3.75,
+     3.56
+    ],
+    "h": [
+     1.12,
+     1.12
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      10.5,
+      -42.5
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "From out at sea, a light in there would sit low and steady. Right below the lighthouse.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "report1",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     18.5,
+     21.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Gus went very quiet. Every keeper knows what two lights, one above the other, mean to a sailor.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "report2",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     12,
+     9
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "They mean: line us up, and you are safe.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard"
+  }
+ ],
+ "label": "THE KEEPER'S ISLAND · 17",
+ "next": {
+  "part": 18,
+  "title": "The wreckers’ light",
+  "when": "TONIGHT"
+ },
+ "outro": "log",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

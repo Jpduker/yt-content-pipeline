@@ -1,0 +1,840 @@
+{
+ "code": "S25",
+ "title": "Wren\u2019s promise",
+ "label": "THE KEEPER'S ISLAND \u00b7 25",
+ "DUR": 40.31,
+ "shots": [
+  {
+   "id": "garden1",
+   "parent": "garden",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.41,
+    "az": [
+     -26.5,
+     -23.5
+    ],
+    "d": [
+     14.06,
+     13.78
+    ],
+    "h": [
+     6.47,
+     6.34
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      9.2
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 0.0,
+   "b": 8.99,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.67,
+     "sub": "They sat in the sun outside the post office, and for a long time Wren just held the locket.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "They",
+       2.6,
+       2.71
+      ],
+      [
+       "sat",
+       2.71,
+       3.0
+      ],
+      [
+       "in",
+       3.0,
+       3.1
+      ],
+      [
+       "the",
+       3.1,
+       3.18
+      ],
+      [
+       "sun",
+       3.18,
+       3.56
+      ],
+      [
+       "outside",
+       3.56,
+       4.03
+      ],
+      [
+       "the",
+       4.03,
+       4.09
+      ],
+      [
+       "post",
+       4.09,
+       4.5
+      ],
+      [
+       "office,",
+       4.5,
+       5.01
+      ],
+      [
+       "and",
+       5.4,
+       5.55
+      ],
+      [
+       "for",
+       5.55,
+       5.75
+      ],
+      [
+       "a",
+       5.75,
+       5.79
+      ],
+      [
+       "long",
+       5.79,
+       6.16
+      ],
+      [
+       "time",
+       6.16,
+       6.71
+      ],
+      [
+       "Wren",
+       6.71,
+       7.11
+      ],
+      [
+       "just",
+       7.11,
+       7.41
+      ],
+      [
+       "held",
+       7.41,
+       7.65
+      ],
+      [
+       "the",
+       7.65,
+       7.71
+      ],
+      [
+       "locket.",
+       7.71,
+       8.26
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truth1",
+   "parent": "truth",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     -21,
+     -21
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 8.99,
+   "b": 14.877,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 9.41,
+     "d": 5.307,
+     "sub": "The night you were born, a ship hit the rocks. Your mother rowed out to it alone. She never came back.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       9.41,
+       9.49
+      ],
+      [
+       "night",
+       9.49,
+       9.77
+      ],
+      [
+       "you",
+       9.77,
+       9.85
+      ],
+      [
+       "were",
+       9.85,
+       9.92
+      ],
+      [
+       "born,",
+       9.92,
+       10.31
+      ],
+      [
+       "a",
+       10.31,
+       10.34
+      ],
+      [
+       "ship",
+       10.34,
+       10.66
+      ],
+      [
+       "hit",
+       10.66,
+       10.83
+      ],
+      [
+       "the",
+       10.83,
+       10.93
+      ],
+      [
+       "rocks.",
+       10.93,
+       11.48
+      ],
+      [
+       "Your",
+       11.88,
+       12.01
+      ],
+      [
+       "mother",
+       12.01,
+       12.26
+      ],
+      [
+       "rowed",
+       12.26,
+       12.52
+      ],
+      [
+       "out",
+       12.52,
+       12.71
+      ],
+      [
+       "to",
+       12.71,
+       12.83
+      ],
+      [
+       "it",
+       12.83,
+       12.96
+      ],
+      [
+       "alone.",
+       12.96,
+       13.41
+      ],
+      [
+       "She",
+       13.57,
+       13.71
+      ],
+      [
+       "never",
+       13.71,
+       13.96
+      ],
+      [
+       "came",
+       13.96,
+       14.25
+      ],
+      [
+       "back.",
+       14.25,
+       14.72
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truth2",
+   "parent": "truth",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     35,
+     35
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 14.877,
+   "b": 21.189,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 15.452,
+     "d": 5.017,
+     "sub": "Except she did, Gus. This autumn. She came to my door in a yellow coat, and asked me for the key.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Except",
+       15.452,
+       15.792
+      ],
+      [
+       "she",
+       15.792,
+       15.932
+      ],
+      [
+       "did,",
+       15.932,
+       16.182
+      ],
+      [
+       "Gus.",
+       16.182,
+       16.582
+      ],
+      [
+       "This",
+       16.582,
+       16.792
+      ],
+      [
+       "autumn.",
+       16.792,
+       17.162
+      ],
+      [
+       "She",
+       17.632,
+       17.772
+      ],
+      [
+       "came",
+       17.772,
+       18.002
+      ],
+      [
+       "to",
+       18.002,
+       18.092
+      ],
+      [
+       "my",
+       18.092,
+       18.252
+      ],
+      [
+       "door",
+       18.252,
+       18.522
+      ],
+      [
+       "in",
+       18.522,
+       18.602
+      ],
+      [
+       "a",
+       18.602,
+       18.632
+      ],
+      [
+       "yellow",
+       18.632,
+       18.952
+      ],
+      [
+       "coat,",
+       18.952,
+       19.342
+      ],
+      [
+       "and",
+       19.342,
+       19.442
+      ],
+      [
+       "asked",
+       19.442,
+       19.722
+      ],
+      [
+       "me",
+       19.722,
+       19.842
+      ],
+      [
+       "for",
+       19.842,
+       19.962
+      ],
+      [
+       "the",
+       19.962,
+       20.042
+      ],
+      [
+       "key.",
+       20.042,
+       20.472
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -52,
+     -17
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 21.189,
+   "b": 26.796,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 21.859,
+     "d": 4.777,
+     "sub": "Gus had spent his whole life keeping a light for a mother he thought the sea had taken.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       21.859,
+       22.169
+      ],
+      [
+       "had",
+       22.169,
+       22.319
+      ],
+      [
+       "spent",
+       22.319,
+       22.609
+      ],
+      [
+       "his",
+       22.609,
+       22.739
+      ],
+      [
+       "whole",
+       22.739,
+       23.089
+      ],
+      [
+       "life",
+       23.089,
+       23.449
+      ],
+      [
+       "keeping",
+       23.449,
+       23.839
+      ],
+      [
+       "a",
+       23.839,
+       23.869
+      ],
+      [
+       "light",
+       23.869,
+       24.229
+      ],
+      [
+       "for",
+       24.229,
+       24.449
+      ],
+      [
+       "a",
+       24.449,
+       24.479
+      ],
+      [
+       "mother",
+       24.479,
+       24.859
+      ],
+      [
+       "he",
+       25.189,
+       25.289
+      ],
+      [
+       "thought",
+       25.289,
+       25.589
+      ],
+      [
+       "the",
+       25.589,
+       25.699
+      ],
+      [
+       "sea",
+       25.699,
+       25.999
+      ],
+      [
+       "had",
+       25.999,
+       26.179
+      ],
+      [
+       "taken.",
+       26.179,
+       26.639
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 26.796,
+   "b": 40.31,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 27.471,
+     "d": 3.939,
+     "sub": "The sea had given her back. And she had come home to put the light out.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       27.471,
+       27.551
+      ],
+      [
+       "sea",
+       27.551,
+       27.861
+      ],
+      [
+       "had",
+       27.861,
+       27.991
+      ],
+      [
+       "given",
+       27.991,
+       28.281
+      ],
+      [
+       "her",
+       28.281,
+       28.421
+      ],
+      [
+       "back.",
+       28.421,
+       28.961
+      ],
+      [
+       "And",
+       29.291,
+       29.411
+      ],
+      [
+       "she",
+       29.411,
+       29.541
+      ],
+      [
+       "had",
+       29.541,
+       29.651
+      ],
+      [
+       "come",
+       29.651,
+       29.931
+      ],
+      [
+       "home",
+       29.931,
+       30.261
+      ],
+      [
+       "to",
+       30.261,
+       30.361
+      ],
+      [
+       "put",
+       30.361,
+       30.551
+      ],
+      [
+       "the",
+       30.551,
+       30.641
+      ],
+      [
+       "light",
+       30.641,
+       31.001
+      ],
+      [
+       "out.",
+       31.001,
+       31.411
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.914
+  }
+ ],
+ "hook": "Wren kept one secret for sixty years. Today she broke her promise.",
+ "hookEnd": 2.3,
+ "ask": "If your mother were alive, and lighting false lamps\u2026 what would you do?",
+ "askAt": 31.71,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 35.51,
+ "outro": "mabel",
+ "next": {
+  "part": 26,
+  "title": "A ship in the storm",
+  "when": "TONIGHT"
+ }
+}

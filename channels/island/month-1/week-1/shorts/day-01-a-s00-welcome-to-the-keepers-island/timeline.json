@@ -1,0 +1,758 @@
+{
+ "code": "S00",
+ "title": "Welcome to the Keeper\u2019s Island",
+ "label": "THE KEEPER'S ISLAND",
+ "DUR": 43.067,
+ "shots": [
+  {
+   "id": "map",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -58,
+     54,
+     82
+    ],
+    "to": [
+     -46,
+     44,
+     64
+    ],
+    "look": [
+     8,
+     4,
+     -10
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ]
+   },
+   "cast": {},
+   "lamp": "on",
+   "lead": 1.0,
+   "parent": "map",
+   "a": 0.0,
+   "b": 11.061,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.8,
+     "d": 7.541,
+     "sub": "This is the Keeper\u2019s Island. One lighthouse, two hundred people, and a lamp that has not missed a night in thirty years.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "This",
+       2.8,
+       3.02
+      ],
+      [
+       "is",
+       3.02,
+       3.22
+      ],
+      [
+       "the",
+       3.22,
+       3.31
+      ],
+      [
+       "Keeper\u2019s",
+       3.31,
+       3.83
+      ],
+      [
+       "Island.",
+       3.83,
+       4.42
+      ],
+      [
+       "One",
+       4.89,
+       5.12
+      ],
+      [
+       "lighthouse,",
+       5.12,
+       5.82
+      ],
+      [
+       "two",
+       5.82,
+       6.1
+      ],
+      [
+       "hundred",
+       6.1,
+       6.43
+      ],
+      [
+       "people,",
+       6.43,
+       6.97
+      ],
+      [
+       "and",
+       7.24,
+       7.36
+      ],
+      [
+       "a",
+       7.36,
+       7.39
+      ],
+      [
+       "lamp",
+       7.39,
+       7.81
+      ],
+      [
+       "that",
+       7.81,
+       7.96
+      ],
+      [
+       "has",
+       7.96,
+       8.12
+      ],
+      [
+       "not",
+       8.12,
+       8.34
+      ],
+      [
+       "missed",
+       8.34,
+       8.68
+      ],
+      [
+       "a",
+       8.68,
+       8.73
+      ],
+      [
+       "night",
+       8.73,
+       9.08
+      ],
+      [
+       "in",
+       9.08,
+       9.22
+      ],
+      [
+       "thirty",
+       9.22,
+       9.64
+      ],
+      [
+       "years.",
+       9.64,
+       10.34
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home1",
+   "parent": "home",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     34.5,
+     37.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    },
+    "rollo": {
+     "at": [
+      20.4,
+      -19.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 11.061,
+   "b": 15.741,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 11.631,
+     "d": 3.95,
+     "sub": "Gus keeps the lamp. Mabel, his cat, keeps an eye on Gus.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       11.631,
+       11.971
+      ],
+      [
+       "keeps",
+       11.971,
+       12.291
+      ],
+      [
+       "the",
+       12.291,
+       12.371
+      ],
+      [
+       "lamp.",
+       12.371,
+       12.831
+      ],
+      [
+       "Mabel,",
+       13.161,
+       13.581
+      ],
+      [
+       "his",
+       13.581,
+       13.741
+      ],
+      [
+       "cat,",
+       13.741,
+       14.111
+      ],
+      [
+       "keeps",
+       14.111,
+       14.431
+      ],
+      [
+       "an",
+       14.431,
+       14.581
+      ],
+      [
+       "eye",
+       14.581,
+       14.851
+      ],
+      [
+       "on",
+       14.851,
+       15.061
+      ],
+      [
+       "Gus.",
+       15.061,
+       15.581
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home2",
+   "parent": "home",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     36,
+     36
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      20.4,
+      -19.8
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 15.741,
+   "b": 20.177,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 16.166,
+     "d": 3.291,
+     "sub": "And Rollo, the mouse, keeps an eye on the sandwiches.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       16.166,
+       16.306
+      ],
+      [
+       "Rollo,",
+       16.306,
+       16.756
+      ],
+      [
+       "the",
+       16.756,
+       16.846
+      ],
+      [
+       "mouse,",
+       16.846,
+       17.346
+      ],
+      [
+       "keeps",
+       17.606,
+       17.896
+      ],
+      [
+       "an",
+       17.896,
+       18.036
+      ],
+      [
+       "eye",
+       18.036,
+       18.366
+      ],
+      [
+       "on",
+       18.366,
+       18.506
+      ],
+      [
+       "the",
+       18.506,
+       18.576
+      ],
+      [
+       "sandwiches.",
+       18.576,
+       19.456
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "at": [
+     9.5,
+     0.9,
+     13.4
+    ],
+    "az": [
+     -24,
+     -12
+    ],
+    "d": [
+     11,
+     10
+    ],
+    "h": [
+     4.8,
+     4.5
+    ]
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.8,
+      13.1
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "wren": {
+     "at": [
+      8.6,
+      12.9
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "marlo": {
+     "at": [
+      11.0,
+      13.5
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "pip": {
+     "at": [
+      10.4,
+      14.6
+     ],
+     "pose": "fly",
+     "y": 2.0,
+     "fly": 1
+    }
+   },
+   "lead": 0.6,
+   "parent": "quay",
+   "a": 20.177,
+   "b": 29.664,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.847,
+     "d": 8.097,
+     "sub": "Dunn runs the harbour. Old Wren knows every old story. Marlo pilots the ferry. And Pip, the gull, sees everything.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dunn",
+       20.847,
+       21.247
+      ],
+      [
+       "runs",
+       21.247,
+       21.537
+      ],
+      [
+       "the",
+       21.537,
+       21.617
+      ],
+      [
+       "harbour.",
+       21.617,
+       22.127
+      ],
+      [
+       "Old",
+       22.437,
+       22.667
+      ],
+      [
+       "Wren",
+       22.667,
+       22.947
+      ],
+      [
+       "knows",
+       22.947,
+       23.307
+      ],
+      [
+       "every",
+       23.307,
+       23.587
+      ],
+      [
+       "old",
+       23.587,
+       23.847
+      ],
+      [
+       "story.",
+       23.847,
+       24.447
+      ],
+      [
+       "Marlo",
+       24.847,
+       25.317
+      ],
+      [
+       "pilots",
+       25.317,
+       25.837
+      ],
+      [
+       "the",
+       25.837,
+       25.917
+      ],
+      [
+       "ferry.",
+       25.917,
+       26.447
+      ],
+      [
+       "And",
+       26.747,
+       26.917
+      ],
+      [
+       "Pip,",
+       26.917,
+       27.247
+      ],
+      [
+       "the",
+       27.247,
+       27.487
+      ],
+      [
+       "gull,",
+       27.487,
+       27.957
+      ],
+      [
+       "sees",
+       27.957,
+       28.407
+      ],
+      [
+       "everything.",
+       28.407,
+       28.937
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rocks1",
+   "parent": "rocks",
+   "hero0": "stranger",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -41.5,
+     -38.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "props": [
+    "wreck"
+   ],
+   "a": 29.664,
+   "b": 43.067,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 30.584,
+     "d": 3.783,
+     "sub": "And someone in a yellow coat has started coming up out of the sea.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       30.584,
+       30.734
+      ],
+      [
+       "someone",
+       30.734,
+       31.214
+      ],
+      [
+       "in",
+       31.214,
+       31.384
+      ],
+      [
+       "a",
+       31.384,
+       31.434
+      ],
+      [
+       "yellow",
+       31.434,
+       31.844
+      ],
+      [
+       "coat",
+       31.844,
+       32.554
+      ],
+      [
+       "has",
+       32.554,
+       32.694
+      ],
+      [
+       "started",
+       32.694,
+       33.134
+      ],
+      [
+       "coming",
+       33.134,
+       33.484
+      ],
+      [
+       "up",
+       33.484,
+       33.634
+      ],
+      [
+       "out",
+       33.634,
+       33.744
+      ],
+      [
+       "of",
+       33.744,
+       33.844
+      ],
+      [
+       "the",
+       33.844,
+       33.914
+      ],
+      [
+       "sea.",
+       33.914,
+       34.364
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.003
+  }
+ ],
+ "hook": "One island. One lamp. And the people who live in its light.",
+ "hookEnd": 2.3,
+ "ask": "Starting tonight: who is the woman in the yellow coat?",
+ "askAt": 34.667,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 38.267,
+ "outro": "lamp",
+ "next": {
+  "part": 1,
+  "title": "Every night at 3:12, this lighthouse goes dark",
+  "when": "TONIGHT"
+ }
+}

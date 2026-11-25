@@ -1,0 +1,874 @@
+{
+ "code": "S16",
+ "title": "A second lamp under the first",
+ "label": "THE KEEPER'S ISLAND \u00b7 16",
+ "DUR": 41.475,
+ "shots": [
+  {
+   "id": "plinth1",
+   "parent": "plinth",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -95.5,
+      -96.6
+     ],
+     "to": [
+      -93.6,
+      -97.0
+     ],
+     "walk": [
+      0.3,
+      2.6
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 7.864,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.104,
+     "sub": "On a stone block at the water\u2019s edge stood something Gus knew better than his own face.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       2.6,
+       2.72
+      ],
+      [
+       "a",
+       2.72,
+       2.76
+      ],
+      [
+       "stone",
+       2.76,
+       3.28
+      ],
+      [
+       "block",
+       3.28,
+       3.62
+      ],
+      [
+       "at",
+       3.62,
+       3.69
+      ],
+      [
+       "the",
+       3.69,
+       3.75
+      ],
+      [
+       "water\u2019s",
+       3.75,
+       4.24
+      ],
+      [
+       "edge",
+       4.24,
+       4.64
+      ],
+      [
+       "stood",
+       4.98,
+       5.23
+      ],
+      [
+       "something",
+       5.23,
+       5.66
+      ],
+      [
+       "Gus",
+       5.66,
+       5.99
+      ],
+      [
+       "knew",
+       5.99,
+       6.21
+      ],
+      [
+       "better",
+       6.21,
+       6.55
+      ],
+      [
+       "than",
+       6.55,
+       6.69
+      ],
+      [
+       "his",
+       6.69,
+       6.83
+      ],
+      [
+       "own",
+       6.83,
+       7.1
+      ],
+      [
+       "face.",
+       7.1,
+       7.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plinth2",
+   "parent": "plinth",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -34,
+     -34
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -95.5,
+      -96.6
+     ],
+     "to": [
+      -93.6,
+      -97.0
+     ],
+     "walk": [
+      -7.379,
+      -5.079
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 7.864,
+   "b": 13.862,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.339,
+     "d": 4.803,
+     "sub": "A lamp. Brass, lens, wick. A keeper\u2019s lamp, smaller and older than his own.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       8.339,
+       8.409
+      ],
+      [
+       "lamp.",
+       8.409,
+       8.789
+      ],
+      [
+       "Brass,",
+       8.789,
+       9.309
+      ],
+      [
+       "lens,",
+       9.309,
+       9.689
+      ],
+      [
+       "wick.",
+       9.689,
+       10.089
+      ],
+      [
+       "A",
+       10.479,
+       10.539
+      ],
+      [
+       "keeper\u2019s",
+       10.539,
+       10.989
+      ],
+      [
+       "lamp,",
+       10.989,
+       11.329
+      ],
+      [
+       "smaller",
+       11.329,
+       11.939
+      ],
+      [
+       "and",
+       11.939,
+       12.039
+      ],
+      [
+       "older",
+       12.039,
+       12.469
+      ],
+      [
+       "than",
+       12.469,
+       12.619
+      ],
+      [
+       "his",
+       12.619,
+       12.779
+      ],
+      [
+       "own.",
+       12.779,
+       13.139
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "touch1",
+   "parent": "touch",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     61,
+     96
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -93.6,
+      -97.0
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 13.862,
+   "b": 16.342,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.482,
+     "d": 1.7,
+     "sub": "He laid his hand on the glass.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       14.482,
+       14.572
+      ],
+      [
+       "laid",
+       14.572,
+       14.812
+      ],
+      [
+       "his",
+       14.812,
+       14.962
+      ],
+      [
+       "hand",
+       14.962,
+       15.392
+      ],
+      [
+       "on",
+       15.392,
+       15.522
+      ],
+      [
+       "the",
+       15.522,
+       15.582
+      ],
+      [
+       "glass.",
+       15.582,
+       16.182
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "touch2",
+   "parent": "touch",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     15,
+     15
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -93.6,
+      -97.0
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "a": 16.342,
+   "b": 18.251,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 17.117,
+     "d": 0.974,
+     "sub": "It was warm.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       17.117,
+       17.237
+      ],
+      [
+       "was",
+       17.237,
+       17.447
+      ],
+      [
+       "warm.",
+       17.447,
+       18.087
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "touch3",
+   "parent": "touch",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     67,
+     67
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -93.6,
+      -97.0
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 18.251,
+   "b": 23.209,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 18.626,
+     "d": 3.863,
+     "sub": "Somebody had lit this lamp tonight, while the real one was dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Somebody",
+       18.626,
+       19.186
+      ],
+      [
+       "had",
+       19.186,
+       19.376
+      ],
+      [
+       "lit",
+       19.376,
+       19.626
+      ],
+      [
+       "this",
+       19.626,
+       19.846
+      ],
+      [
+       "lamp",
+       19.846,
+       20.126
+      ],
+      [
+       "tonight,",
+       20.126,
+       20.546
+      ],
+      [
+       "while",
+       20.876,
+       21.036
+      ],
+      [
+       "the",
+       21.036,
+       21.116
+      ],
+      [
+       "real",
+       21.116,
+       21.526
+      ],
+      [
+       "one",
+       21.526,
+       21.776
+      ],
+      [
+       "was",
+       21.776,
+       21.966
+      ],
+      [
+       "dark.",
+       21.966,
+       22.476
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crack1",
+   "parent": "crack",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -60,
+     -60
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -93.6,
+      -97.0
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": 0.19999999999999823,
+   "a": 23.209,
+   "b": 31.002,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 23.879,
+     "d": 6.963,
+     "sub": "And its lens was not pointed at the sky. It faced a crack in the rock, a slit that opened onto the sea\u2026",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       23.879,
+       24.009
+      ],
+      [
+       "its",
+       24.009,
+       24.169
+      ],
+      [
+       "lens",
+       24.169,
+       24.649
+      ],
+      [
+       "was",
+       24.649,
+       24.829
+      ],
+      [
+       "not",
+       24.829,
+       25.099
+      ],
+      [
+       "pointed",
+       25.099,
+       25.569
+      ],
+      [
+       "at",
+       25.569,
+       25.649
+      ],
+      [
+       "the",
+       25.649,
+       25.729
+      ],
+      [
+       "sky.",
+       25.729,
+       26.309
+      ],
+      [
+       "It",
+       26.769,
+       26.879
+      ],
+      [
+       "faced",
+       26.879,
+       27.299
+      ],
+      [
+       "a",
+       27.299,
+       27.339
+      ],
+      [
+       "crack",
+       27.339,
+       27.839
+      ],
+      [
+       "in",
+       27.839,
+       27.959
+      ],
+      [
+       "the",
+       27.959,
+       28.019
+      ],
+      [
+       "rock,",
+       28.019,
+       28.549
+      ],
+      [
+       "a",
+       28.869,
+       28.929
+      ],
+      [
+       "slit",
+       28.929,
+       29.319
+      ],
+      [
+       "that",
+       29.319,
+       29.489
+      ],
+      [
+       "opened",
+       29.489,
+       29.929
+      ],
+      [
+       "onto",
+       29.929,
+       30.229
+      ],
+      [
+       "the",
+       30.229,
+       30.329
+      ],
+      [
+       "sea\u2026",
+       30.329,
+       30.839
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crack2",
+   "parent": "crack",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -80,
+     -83
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -93.6,
+      -97.0
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "under": -7.708000000000002,
+   "a": 31.002,
+   "b": 41.475,
+   "vo": [
+    {
+     "id": "n7",
+     "t": 31.677,
+     "d": 1.498,
+     "sub": "straight at the north rocks.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "straight",
+       31.677,
+       32.057
+      ],
+      [
+       "at",
+       32.057,
+       32.147
+      ],
+      [
+       "the",
+       32.147,
+       32.227
+      ],
+      [
+       "north",
+       32.227,
+       32.557
+      ],
+      [
+       "rocks.",
+       32.557,
+       33.177
+      ]
+     ]
+    }
+   ],
+   "camEnd": 2.473
+  }
+ ],
+ "hook": "Someone built a lighthouse under the lighthouse.",
+ "hookEnd": 2.3,
+ "ask": "Why would anyone need a second lamp\u2026 pointed at the rocks?",
+ "askAt": 33.475,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 36.675,
+ "outro": "mabel",
+ "next": {
+  "part": 17,
+  "title": "Pip finds the slit in the cliff",
+  "when": "TOMORROW"
+ }
+}

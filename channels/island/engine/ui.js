@@ -27,34 +27,58 @@ function buildTags() {
 // places or custom tags (no character) keep the old top-left slot.
 let SCR = {};
 const hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
-function nameTag(t, v) {
-  const a = ss(seg(t, v.t, v.t + .45)) * (1 - ss(seg(t, v.t + v.d, v.t + v.d + .5))); if (a <= 0) return;
-  const k = v.big ? 1.3 : 1, c = v.who && SCR[v.who];
-  g.save(); g.textBaseline = 'alphabetic';
+function tagSize(v) {   // card width/height from its text (cached: the same on every frame)
+  if (v.bw) return; const k = v.big ? 1.3 : 1; g.save();
   g.font = `600 ${Math.round(36 * k)}px Cinzel`; const nw = g.measureText(v.name).width; g.font = `italic 500 ${Math.round(30 * k)}px "Cormorant Garamond"`; const rw = g.measureText(v.role).width;
-  const bw = Math.max(nw, rw) + 52 * k, bh = 88 * k, gap = 22;
+  g.restore(); v.k = k; v.bw = Math.max(nw, rw) + 52 * k; v.bh = 88 * k;
+}
+const S0f = () => portrait ? SAFE : { x0: 40, x1: W - 40, y0: 40, y1: H - 40 };
+function tagRect(v, c, side) {   // where v's card sits on `side` of its character's screen box c (clamped into the safe area, above the caption band)
+  const bw = v.bw, bh = v.bh, gap = 22, S0 = S0f(), hx = (c.x0 + c.x1) / 2 * W, top = c.y0 * H, mid = (c.y0 * .7 + c.y1 * .3) * H;
+  const p = { down: [hx - bw / 2, top - gap - bh], left: [c.x1 * W + gap, mid - bh / 2], right: [c.x0 * W - gap - bw, mid - bh / 2] }[side];
+  const yMax = portrait ? 1140 - bh : S0.y1 - 6 - bh;   // never down into the caption / dialogue band
+  return { x: Math.min(Math.max(p[0], S0.x0 + 6), S0.x1 - 6 - bw), y: Math.min(Math.max(p[1], S0.y0 + 6), yMax), w: bw, h: bh, x0: p[0], y0: p[1], hx, top, mid };
+}
+// the side is chosen ONCE per card, from the scene when the card is fully in (deterministic, so every render worker agrees); cards already
+// on screen at that moment are obstacles too (2026-11-25: two cards for two characters standing close drew on top of each other)
+function decideTag(v) {
+  if (v.side) return; tagSize(v);
+  // the card waits until its character is actually in frame (2026-11-25: S41 the Stranger walks in from below the frame; her card
+  // showed over empty sea); never in frame while the card would be up → no card
+  const inF = o => o && (o.x0 + o.x1) / 2 > .04 && (o.x0 + o.x1) / 2 < .96 && o.y1 > .12 && o.y0 < .86;
+  let tc = v.t + .5, S1 = (window.__screenAt && window.__screenAt(tc)) || SCR;
+  while (!inF(S1[v.who]) && tc < v.t + v.d - .8) { tc += .25; S1 = (window.__screenAt && window.__screenAt(tc)) || SCR; }
+  const c1 = S1[v.who]; if (!inF(c1)) { v.side = 'down'; v.skip = true; return; }
+  if (tc > v.t + .5) { const sh = tc - .5 - v.t; v.t += sh; v.d -= sh; }
+  const obs = [];   // [rect, weight]
+  if (TL.hook && tc < TL.hookEnd) obs.push([{ x: 100, y: 280, w: 790, h: 280 }, 3]); if (TL.ask && v.t + v.d > TL.askAt) obs.push([{ x: 100, y: 280, w: 790, h: 280 }, 3]);
+  obs.push([{ x: 0, y: (portrait ? 1150 : H - 320), w: W, h: 320 }, 3]);   // captions / dialogue band
+  for (const [kk, o] of Object.entries(S1)) obs.push([{ x: o.x0 * W, y: o.y0 * H, w: (o.x1 - o.x0) * W, h: (o.y1 - o.y0) * H }, 2]);   // every body, its own included
+  for (const u of TAGS) {   // earlier cards still up at tc
+    if (u === v || !u.who || u.t > v.t || (u.t === v.t && TAGS.indexOf(u) > TAGS.indexOf(v)) || u.t + u.d + .5 < tc) continue;
+    decideTag(u); if (u.skip || !S1[u.who]) continue; const r = tagRect(u, S1[u.who], u.side); obs.push([{ x: r.x - 8, y: r.y - 8, w: r.w + 16, h: r.h + 16 }, 2]);
+  }
+  let b1 = null;
+  for (const dir of ['down', 'left', 'right']) { const r = tagRect(v, c1, dir);
+    const bad = obs.reduce((m, [o, wt]) => Math.max(m, hit(r, o) ? wt : 0), 0) + (Math.abs(r.x - r.x0) > v.bw * .5 || Math.abs(r.y - r.y0) > 40 ? 1 : 0);
+    if (!b1 || bad < b1.bad) b1 = { dir, bad }; if (!bad) break; }
+  v.side = b1.dir; v.skip = b1.bad >= 2;   // every place would cover someone or another card: better no card than a card over them
+}
+let FR = [], FRt = -1;   // cards drawn in the current frame
+function nameTag(t, v) {
+  if (t !== FRt) { FR = []; FRt = t; }
+  if (v.who && !v.side && t >= v.t && SCR[v.who]) decideTag(v);   // may move v.t later (character not in frame yet), so before the fade
+  const a = ss(seg(t, v.t, v.t + .45)) * (1 - ss(seg(t, v.t + v.d, v.t + v.d + .5))); if (a <= 0) return;
+  tagSize(v); const k = v.k, bw = v.bw, bh = v.bh, c = v.who && SCR[v.who];
+  g.save(); g.textBaseline = 'alphabetic';
   if (!c) {   // a place / custom card: old fixed slot, top-left
     const x = 84 - (1 - a) * 20, y = (portrait ? 600 : 110) + (v.slot || 0) * 118 * k; tagCard(x, y, bw, bh, k, v, a, null); g.restore(); return; }
-  const hx = (c.x0 + c.x1) / 2 * W, top = c.y0 * H, mid = (c.y0 * .7 + c.y1 * .3) * H, L = c.x0 * W, R = c.x1 * W;
-  const S0 = portrait ? SAFE : { x0: 40, x1: W - 40, y0: 40, y1: H - 40 };
-  // the side is chosen ONCE per card, from the scene when the card is fully in (deterministic, so every render worker agrees), then the
-  // card follows the head on that side; per frame it only slides to stay inside the safe area
-  if (!v.side) {
-    const S1 = (window.__screenAt && window.__screenAt(v.t + .5)) || SCR, c1 = S1[v.who] || c, hx1 = (c1.x0 + c1.x1) / 2 * W, top1 = c1.y0 * H, mid1 = (c1.y0 * .7 + c1.y1 * .3) * H;
-    const plates = []; if (TL.hook && v.t + .5 < TL.hookEnd) plates.push({ x: 100, y: 280, w: 790, h: 280 }); if (TL.ask && v.t + v.d > TL.askAt) plates.push({ x: 100, y: 280, w: 790, h: 280 });
-    plates.push({ x: 0, y: (portrait ? 1150 : H - 320), w: W, h: 320 });   // captions / dialogue band
-    const bod = Object.entries(S1).filter(([kk]) => kk !== v.who).map(([, o]) => ({ x: o.x0 * W, y: o.y0 * H, w: (o.x1 - o.x0) * W, h: (o.y1 - o.y0) * H }));
-    const own = { x: c1.x0 * W, y: top1, w: (c1.x1 - c1.x0) * W, h: (c1.y1 - c1.y0) * H };
-    const c1s = [[hx1 - bw / 2, top1 - gap - bh, 'down'], [c1.x1 * W + gap, mid1 - bh / 2, 'left'], [c1.x0 * W - gap - bw, mid1 - bh / 2, 'right']];
-    let b1 = null;
-    for (const [x0, y0, dir] of c1s) { const x = Math.min(Math.max(x0, S0.x0 + 6), S0.x1 - 6 - bw), y = Math.min(Math.max(y0, S0.y0 + 6), S0.y1 - 6 - bh), r = { x, y, w: bw, h: bh };
-      const bad = plates.some(u => hit(r, u)) * 3 + bod.some(b => hit(r, b)) * 2 + hit(r, own) * 2 + (Math.abs(x - x0) > bw * .5 || Math.abs(y - y0) > 40);
-      if (!b1 || bad < b1.bad) b1 = { dir, bad }; if (!bad) break; }
-    v.side = b1.dir;
-  }
-  const pick = { down: [hx - bw / 2, top - gap - bh], left: [R + gap, mid - bh / 2], right: [L - gap - bw, mid - bh / 2] }[v.side];
-  const best = { x: Math.min(Math.max(pick[0], S0.x0 + 6), S0.x1 - 6 - bw), y: Math.min(Math.max(pick[1], S0.y0 + 6), S0.y1 - 6 - bh), dir: v.side };
-  tagCard(best.x, best.y + (1 - a) * 10, bw, bh, k, v, a, { dir: best.dir, hx: Math.min(Math.max(hx, best.x + 24), best.x + bw - 24), hy: top, mid });
+  decideTag(v); if (v.skip) { g.restore(); return; }
+  const r = tagRect(v, c, v.side);
+  for (const o of FR) if (hit({ x: r.x - 6, y: r.y - 6, w: r.w + 12, h: r.h + 12 }, o)) r.y = Math.max(S0f().y0 + 6, o.y - bh - 10);   // safety net: stack above a card already drawn
+  if (FR.some(o => hit(r, o))) { g.restore(); return; }
+  FR.push({ x: r.x, y: r.y, w: bw, h: bh });
+  tagCard(r.x, r.y + (1 - a) * 10, bw, bh, k, v, a, { dir: v.side, hx: Math.min(Math.max(r.hx, r.x + 24), r.x + bw - 24), hy: r.top, mid: r.mid });
   g.restore();
 }
 function tagCard(x, y, bw, bh, k, v, a, ptr) {
@@ -123,7 +147,7 @@ function phrases(v) {
 function allPhrases() { if (TL._ph) return TL._ph; const P = []; for (const s of TL.shots) for (const v of s.vo) if (!v.dlg) for (const ws of phrases(v)) { ws.cut = s.b; P.push(ws); } P.sort((a, b) => a[0][1] - b[0][1]); return (TL._ph = P); }
 function captions(t) {   // a caption never crosses a cut (2026-11-18 review: 'Rollo sneezed.' sat on the next shot)
   const P = allPhrases(); let i = -1;
-  for (let k = 0; k < P.length; k++) { const a = P[k][0][1] - .06, nx = k + 1 < P.length ? P[k + 1][0][1] - .06 : Infinity, b = Math.min(P[k][P[k].length - 1][2] + .25, nx, P[k].cut ?? Infinity); if (t >= a && t < b) { i = k; break; } }
+  for (let k = 0; k < P.length; k++) { const a = P[k][0][1] - .06, nx = k + 1 < P.length ? P[k + 1][0][1] - .06 : Infinity, dn = (TL._dl || (TL._dl = TL.shots.flatMap(s => s.vo.filter(v => v.dlg).map(v => v.t - .3)))).find(x => x > a) ?? Infinity, b = Math.min(P[k][P[k].length - 1][2] + .25, nx, P[k].cut ?? Infinity, dn); if (t >= a && t < b) { i = k; break; } }
   if (i < 0) return; const ws = P[i], a = ss(seg(t, ws[0][1] - .06, ws[0][1] + .06));
   g.save(); g.textAlign = 'left'; g.textBaseline = 'alphabetic'; const fs = portrait ? 64 : 54; g.font = `italic 600 ${fs}px "Cormorant Garamond"`;
   const sp = g.measureText(' ').width, widths = ws.map(w => g.measureText(w[0]).width), tw = widths.reduce((x, y) => x + y, 0) + sp * (ws.length - 1);
@@ -135,7 +159,11 @@ function captions(t) {   // a caption never crosses a cut (2026-11-18 review: 'R
   g.restore();
 }
 function dialogue(t, v) {
-  const d = v.d || 3, a = ss(seg(t, v.t - .25, v.t)) * (1 - ss(seg(t, v.t + d + .2, v.t + d + .45)));   // in on the first word, out .45 s after the last
+  // in on the first word, out .45 s after the last, but fully gone before the next dialogue box starts to come in
+  // (2026-11-25: CH02 S27, two lines of the Stranger .6 s apart drew two boxes on top of each other for a frame)
+  const d = v.d || 3, nt = (TL._dlt || (TL._dlt = TL.shots.flatMap(s => s.vo.filter(u => u.dlg).map(u => u.t)).sort((x, y) => x - y))).find(x => x > v.t + .01) ?? Infinity;
+  const o1 = Math.min(v.t + d + .45, nt - .26), o0 = Math.min(v.t + d + .2, o1 - .12);
+  const a = ss(seg(t, v.t - .25, v.t)) * (1 - ss(seg(t, o0, o1)));
   if (a <= 0) return;
   g.save(); g.globalAlpha = a;
   const bw = portrait ? 840 : 1180, bh = portrait ? 250 : 210, x = portrait ? SAFE.x0 + 10 : W / 2 - bw / 2, y = (portrait ? 1160 : H - 300) + (1 - a) * 14; box('dialogue', x, y - 22, bw, bh + 22);

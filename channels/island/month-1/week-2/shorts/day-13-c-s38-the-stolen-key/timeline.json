@@ -1,0 +1,766 @@
+{
+ "code": "S38",
+ "title": "The stolen key",
+ "label": "THE KEEPER'S ISLAND \u00b7 38",
+ "DUR": 35.724,
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -156,
+     -156
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 7.915,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 2.6,
+     "d": 5.155,
+     "sub": "Forty families are waiting on that boat, Gus. If I don\u2019t sail, Crane just waits for the next one.",
+     "dlg": "MARLO",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Forty",
+       2.6,
+       2.86
+      ],
+      [
+       "families",
+       2.86,
+       3.44
+      ],
+      [
+       "are",
+       3.44,
+       3.54
+      ],
+      [
+       "waiting",
+       3.54,
+       3.93
+      ],
+      [
+       "on",
+       3.93,
+       4.02
+      ],
+      [
+       "that",
+       4.02,
+       4.21
+      ],
+      [
+       "boat,",
+       4.21,
+       4.49
+      ],
+      [
+       "Gus.",
+       4.49,
+       4.97
+      ],
+      [
+       "If",
+       5.22,
+       5.36
+      ],
+      [
+       "I",
+       5.36,
+       5.45
+      ],
+      [
+       "don\u2019t",
+       5.45,
+       5.6
+      ],
+      [
+       "sail,",
+       5.6,
+       6.01
+      ],
+      [
+       "Crane",
+       6.01,
+       6.36
+      ],
+      [
+       "just",
+       6.36,
+       6.6
+      ],
+      [
+       "waits",
+       6.6,
+       6.95
+      ],
+      [
+       "for",
+       6.95,
+       7.06
+      ],
+      [
+       "the",
+       7.06,
+       7.14
+      ],
+      [
+       "next",
+       7.14,
+       7.44
+      ],
+      [
+       "one.",
+       7.44,
+       7.75
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -100,
+     -100
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 7.915,
+   "b": 11.472,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 8.49,
+     "d": 2.262,
+     "sub": "So we don\u2019t stop the ferry. We stop him.",
+     "dlg": "MARLO",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "So",
+       8.49,
+       8.67
+      ],
+      [
+       "we",
+       8.67,
+       8.77
+      ],
+      [
+       "don\u2019t",
+       8.77,
+       8.93
+      ],
+      [
+       "stop",
+       8.93,
+       9.3
+      ],
+      [
+       "the",
+       9.3,
+       9.39
+      ],
+      [
+       "ferry.",
+       9.39,
+       9.88
+      ],
+      [
+       "We",
+       9.88,
+       10.04
+      ],
+      [
+       "stop",
+       10.04,
+       10.39
+      ],
+      [
+       "him.",
+       10.39,
+       10.75
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cottage1",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.6,
+      -14.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.2,
+      -14.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 11.472,
+   "b": 16.709,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 11.892,
+     "d": 4.657,
+     "sub": "Gus came home to a broken window and a drawer pulled out onto the floor.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       11.892,
+       12.192
+      ],
+      [
+       "came",
+       12.192,
+       12.472
+      ],
+      [
+       "home",
+       12.472,
+       12.912
+      ],
+      [
+       "to",
+       12.912,
+       13.102
+      ],
+      [
+       "a",
+       13.102,
+       13.132
+      ],
+      [
+       "broken",
+       13.132,
+       13.682
+      ],
+      [
+       "window",
+       13.682,
+       14.182
+      ],
+      [
+       "and",
+       14.542,
+       14.662
+      ],
+      [
+       "a",
+       14.662,
+       14.712
+      ],
+      [
+       "drawer",
+       14.712,
+       15.172
+      ],
+      [
+       "pulled",
+       15.172,
+       15.542
+      ],
+      [
+       "out",
+       15.542,
+       15.772
+      ],
+      [
+       "onto",
+       15.772,
+       15.942
+      ],
+      [
+       "the",
+       15.942,
+       16.032
+      ],
+      [
+       "floor.",
+       16.032,
+       16.552
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cottage2",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     47,
+     47
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.6,
+      -14.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.2,
+      -14.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 16.709,
+   "b": 21.7,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 17.184,
+     "d": 3.796,
+     "sub": "The coat was still on its hook. The locket was still in his pocket.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       17.184,
+       17.264
+      ],
+      [
+       "coat",
+       17.264,
+       17.624
+      ],
+      [
+       "was",
+       17.624,
+       17.744
+      ],
+      [
+       "still",
+       17.744,
+       18.034
+      ],
+      [
+       "on",
+       18.034,
+       18.164
+      ],
+      [
+       "its",
+       18.164,
+       18.314
+      ],
+      [
+       "hook.",
+       18.314,
+       18.784
+      ],
+      [
+       "The",
+       19.094,
+       19.204
+      ],
+      [
+       "locket",
+       19.204,
+       19.684
+      ],
+      [
+       "was",
+       19.684,
+       19.844
+      ],
+      [
+       "still",
+       19.844,
+       20.194
+      ],
+      [
+       "in",
+       20.194,
+       20.264
+      ],
+      [
+       "his",
+       20.264,
+       20.404
+      ],
+      [
+       "pocket.",
+       20.404,
+       20.984
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drawer1",
+   "parent": "drawer",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -5,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.6,
+      -14.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 21.7,
+   "b": 24.371,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 22.62,
+     "d": 1.591,
+     "sub": "Only one thing was missing.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Only",
+       22.62,
+       22.91
+      ],
+      [
+       "one",
+       22.91,
+       23.22
+      ],
+      [
+       "thing",
+       23.22,
+       23.53
+      ],
+      [
+       "was",
+       23.53,
+       23.72
+      ],
+      [
+       "missing.",
+       23.72,
+       24.21
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drawer2",
+   "parent": "drawer",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -25,
+     -28
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.6,
+      -14.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 24.371,
+   "b": 35.724,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 25.046,
+     "d": 1.778,
+     "sub": "The brass key to the lamp below.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       25.046,
+       25.116
+      ],
+      [
+       "brass",
+       25.116,
+       25.506
+      ],
+      [
+       "key",
+       25.506,
+       25.776
+      ],
+      [
+       "to",
+       25.776,
+       25.846
+      ],
+      [
+       "the",
+       25.846,
+       25.926
+      ],
+      [
+       "lamp",
+       25.926,
+       26.246
+      ],
+      [
+       "below.",
+       26.246,
+       26.826
+      ]
+     ]
+    }
+   ],
+   "camEnd": 2.753
+  }
+ ],
+ "hook": "Marlo would not cancel the ferry. And the key was gone.",
+ "hookEnd": 2.3,
+ "ask": "Crane has both keys now. How do you stop a light you cannot reach?",
+ "askAt": 27.124,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 30.924,
+ "outro": "log",
+ "next": {
+  "part": 39,
+  "title": "The plan",
+  "when": "TOMORROW"
+ }
+}

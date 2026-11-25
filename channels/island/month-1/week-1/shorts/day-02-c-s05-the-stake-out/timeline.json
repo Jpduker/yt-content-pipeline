@@ -1,0 +1,1010 @@
+{
+ "code": "S05",
+ "title": "The stake-out",
+ "label": "THE KEEPER'S ISLAND \u00b7 5",
+ "DUR": 44.743,
+ "shots": [
+  {
+   "id": "cottage1",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      23.5,
+      26.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.239,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.479,
+     "sub": "That evening Gus set a watch on the lamp. Mabel came because the cottage was cold.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       2.6,
+       2.79
+      ],
+      [
+       "evening",
+       2.79,
+       3.3
+      ],
+      [
+       "Gus",
+       3.3,
+       3.66
+      ],
+      [
+       "set",
+       3.66,
+       3.84
+      ],
+      [
+       "a",
+       3.84,
+       3.87
+      ],
+      [
+       "watch",
+       3.87,
+       4.35
+      ],
+      [
+       "on",
+       4.35,
+       4.47
+      ],
+      [
+       "the",
+       4.47,
+       4.53
+      ],
+      [
+       "lamp.",
+       4.53,
+       5.03
+      ],
+      [
+       "Mabel",
+       5.45,
+       5.86
+      ],
+      [
+       "came",
+       5.86,
+       6.24
+      ],
+      [
+       "because",
+       6.24,
+       6.53
+      ],
+      [
+       "the",
+       6.53,
+       6.61
+      ],
+      [
+       "cottage",
+       6.61,
+       7.19
+      ],
+      [
+       "was",
+       7.19,
+       7.4
+      ],
+      [
+       "cold.",
+       7.4,
+       8.08
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cottage2",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     51,
+     86
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw",
+    "orig": {
+     "az": [
+      51,
+      86
+     ],
+     "d": [
+      7.92,
+      7.52
+     ],
+     "h": [
+      2.38,
+      2.38
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.239,
+   "b": 12.571,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.814,
+     "d": 3.277,
+     "sub": "Rollo the mouse came for the sandwiches, and said so.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Rollo",
+       8.814,
+       9.314
+      ],
+      [
+       "the",
+       9.314,
+       9.404
+      ],
+      [
+       "mouse",
+       9.404,
+       9.774
+      ],
+      [
+       "came",
+       9.774,
+       10.044
+      ],
+      [
+       "for",
+       10.044,
+       10.174
+      ],
+      [
+       "the",
+       10.174,
+       10.274
+      ],
+      [
+       "sandwiches,",
+       10.274,
+       11.064
+      ],
+      [
+       "and",
+       11.274,
+       11.434
+      ],
+      [
+       "said",
+       11.434,
+       11.684
+      ],
+      [
+       "so.",
+       11.684,
+       12.094
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "night1",
+   "parent": "night",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     13.5,
+     16.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      13.5,
+      16.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 12.571,
+   "b": 17.956,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 13.381,
+     "d": 4.415,
+     "sub": "Midnight. One. Two. Mabel slept. Rollo finished the sandwiches.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Midnight.",
+       13.381,
+       13.851
+      ],
+      [
+       "One.",
+       13.851,
+       14.161
+      ],
+      [
+       "Two.",
+       14.161,
+       14.681
+      ],
+      [
+       "Mabel",
+       14.681,
+       15.161
+      ],
+      [
+       "slept.",
+       15.161,
+       16.021
+      ],
+      [
+       "Rollo",
+       16.021,
+       16.461
+      ],
+      [
+       "finished",
+       16.461,
+       16.811
+      ],
+      [
+       "the",
+       16.811,
+       16.891
+      ],
+      [
+       "sandwiches.",
+       16.891,
+       17.791
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "night2",
+   "parent": "night",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -5,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 17.956,
+   "b": 23.573,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 18.731,
+     "d": 4.522,
+     "sub": "Three eleven. Gus raised his lantern so the lamp would know he was there.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       18.731,
+       19.051
+      ],
+      [
+       "eleven.",
+       19.051,
+       19.661
+      ],
+      [
+       "Gus",
+       20.101,
+       20.431
+      ],
+      [
+       "raised",
+       20.431,
+       20.871
+      ],
+      [
+       "his",
+       20.871,
+       21.011
+      ],
+      [
+       "lantern",
+       21.011,
+       21.511
+      ],
+      [
+       "so",
+       21.511,
+       21.661
+      ],
+      [
+       "the",
+       21.661,
+       21.731
+      ],
+      [
+       "lamp",
+       21.731,
+       22.151
+      ],
+      [
+       "would",
+       22.151,
+       22.271
+      ],
+      [
+       "know",
+       22.271,
+       22.591
+      ],
+      [
+       "he",
+       22.591,
+       22.701
+      ],
+      [
+       "was",
+       22.701,
+       22.901
+      ],
+      [
+       "there.",
+       22.901,
+       23.251
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "out1",
+   "parent": "out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.2,
+    "d": 13,
+    "lead": 1.5,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "lamp": {
+    "out": 0.9999999999999998
+   },
+   "a": 23.573,
+   "b": 26.127,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 24.643,
+     "d": 1.324,
+     "sub": "Three twelve. Dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       24.643,
+       24.893
+      ],
+      [
+       "twelve.",
+       24.893,
+       25.373
+      ],
+      [
+       "Dark.",
+       25.373,
+       25.963
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "out2",
+   "parent": "out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     0,
+     0
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "lamp": {
+    "out": -1.4189999999999978
+   },
+   "a": 26.127,
+   "b": 32.281,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 26.552,
+     "d": 5.569,
+     "sub": "And far along the cliff path, something was moving. A small light. Swinging, like a lantern.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       26.552,
+       26.682
+      ],
+      [
+       "far",
+       26.682,
+       27.022
+      ],
+      [
+       "along",
+       27.022,
+       27.312
+      ],
+      [
+       "the",
+       27.312,
+       27.372
+      ],
+      [
+       "cliff",
+       27.372,
+       27.632
+      ],
+      [
+       "path,",
+       27.632,
+       28.022
+      ],
+      [
+       "something",
+       28.022,
+       28.442
+      ],
+      [
+       "was",
+       28.442,
+       28.602
+      ],
+      [
+       "moving.",
+       28.602,
+       29.072
+      ],
+      [
+       "A",
+       29.472,
+       29.532
+      ],
+      [
+       "small",
+       29.532,
+       29.922
+      ],
+      [
+       "light.",
+       29.922,
+       30.382
+      ],
+      [
+       "Swinging,",
+       30.682,
+       31.242
+      ],
+      [
+       "like",
+       31.242,
+       31.452
+      ],
+      [
+       "a",
+       31.452,
+       31.492
+      ],
+      [
+       "lantern.",
+       31.492,
+       32.122
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "out3",
+   "parent": "out",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -40,
+     -43
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "farlight": {
+    "from": [
+     2.2,
+     5.1,
+     -11.8
+    ],
+    "to": [
+     0.8,
+     5.1,
+     -11.6
+    ]
+   },
+   "lamp": {
+    "out": -7.687999999999999
+   },
+   "a": 32.281,
+   "b": 44.743,
+   "vo": [
+    {
+     "id": "n7",
+     "t": 32.906,
+     "d": 3.537,
+     "sub": "Gus looked down at his own. Still lit. Still in his hand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       32.906,
+       33.256
+      ],
+      [
+       "looked",
+       33.256,
+       33.476
+      ],
+      [
+       "down",
+       33.476,
+       33.776
+      ],
+      [
+       "at",
+       33.776,
+       33.836
+      ],
+      [
+       "his",
+       33.836,
+       33.996
+      ],
+      [
+       "own.",
+       33.996,
+       34.546
+      ],
+      [
+       "Still",
+       34.546,
+       34.826
+      ],
+      [
+       "lit.",
+       34.826,
+       35.136
+      ],
+      [
+       "Still",
+       35.346,
+       35.696
+      ],
+      [
+       "in",
+       35.696,
+       35.766
+      ],
+      [
+       "his",
+       35.766,
+       35.896
+      ],
+      [
+       "hand.",
+       35.896,
+       36.446
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.462
+  }
+ ],
+ "hook": "They waited all night for 3:12. Rollo ate the sandwiches.",
+ "hookEnd": 2.3,
+ "ask": "Whose lantern was on the path\u2026 while Gus held his?",
+ "askAt": 36.743,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 39.943,
+ "outro": "log",
+ "next": {
+  "part": 6,
+  "title": "Three cables, one cut",
+  "when": "TONIGHT"
+ }
+}

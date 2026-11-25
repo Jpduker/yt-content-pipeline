@@ -1,0 +1,670 @@
+{
+ "code": "S14",
+ "title": "Three days are up",
+ "label": "THE KEEPER'S ISLAND \u00b7 14",
+ "DUR": 36.227,
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -13.5,
+     -10.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      11,
+      11.5
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.195,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.435,
+     "sub": "At dawn on the fourth day, Gus walked down to the quay and put the lamp key in Dunn\u2019s hand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.74
+      ],
+      [
+       "dawn",
+       2.74,
+       3.15
+      ],
+      [
+       "on",
+       3.15,
+       3.27
+      ],
+      [
+       "the",
+       3.27,
+       3.33
+      ],
+      [
+       "fourth",
+       3.33,
+       3.73
+      ],
+      [
+       "day,",
+       3.73,
+       4.08
+      ],
+      [
+       "Gus",
+       4.47,
+       4.77
+      ],
+      [
+       "walked",
+       4.77,
+       5.16
+      ],
+      [
+       "down",
+       5.16,
+       5.43
+      ],
+      [
+       "to",
+       5.43,
+       5.52
+      ],
+      [
+       "the",
+       5.52,
+       5.6
+      ],
+      [
+       "quay",
+       5.6,
+       5.98
+      ],
+      [
+       "and",
+       5.98,
+       6.09
+      ],
+      [
+       "put",
+       6.09,
+       6.26
+      ],
+      [
+       "the",
+       6.26,
+       6.33
+      ],
+      [
+       "lamp",
+       6.33,
+       6.69
+      ],
+      [
+       "key",
+       6.69,
+       7.02
+      ],
+      [
+       "in",
+       7.02,
+       7.19
+      ],
+      [
+       "Dunn\u2019s",
+       7.19,
+       7.49
+      ],
+      [
+       "hand.",
+       7.49,
+       8.03
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      11,
+      11.5
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.195,
+   "b": 12.056,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.77,
+     "d": 2.966,
+     "sub": "Dunn did not take it. He had read the logbook too.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dunn",
+       8.77,
+       9.09
+      ],
+      [
+       "did",
+       9.09,
+       9.25
+      ],
+      [
+       "not",
+       9.25,
+       9.5
+      ],
+      [
+       "take",
+       9.5,
+       9.82
+      ],
+      [
+       "it.",
+       9.82,
+       9.99
+      ],
+      [
+       "He",
+       10.27,
+       10.37
+      ],
+      [
+       "had",
+       10.37,
+       10.48
+      ],
+      [
+       "read",
+       10.48,
+       10.74
+      ],
+      [
+       "the",
+       10.74,
+       10.81
+      ],
+      [
+       "logbook",
+       10.81,
+       11.28
+      ],
+      [
+       "too.",
+       11.28,
+       11.73
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk1",
+   "parent": "talk",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     64,
+     64
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      6.2,
+      13
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.3,
+      12.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.6,
+   "min": 3.0,
+   "a": 12.056,
+   "b": 17.681,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 12.926,
+     "d": 4.275,
+     "sub": "Keep it. Whatever is under this island wants the keeper, not the key.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Keep",
+       12.926,
+       13.166
+      ],
+      [
+       "it.",
+       13.166,
+       13.526
+      ],
+      [
+       "Whatever",
+       13.526,
+       13.986
+      ],
+      [
+       "is",
+       13.986,
+       14.146
+      ],
+      [
+       "under",
+       14.146,
+       14.376
+      ],
+      [
+       "this",
+       14.376,
+       14.686
+      ],
+      [
+       "island",
+       14.806,
+       15.156
+      ],
+      [
+       "wants",
+       15.156,
+       15.536
+      ],
+      [
+       "the",
+       15.536,
+       15.626
+      ],
+      [
+       "keeper,",
+       15.626,
+       16.136
+      ],
+      [
+       "not",
+       16.356,
+       16.536
+      ],
+      [
+       "the",
+       16.536,
+       16.656
+      ],
+      [
+       "key.",
+       16.656,
+       17.196
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "time": "dawn",
+   "cam": {
+    "type": "map",
+    "from": [
+     -50,
+     44,
+     70
+    ],
+    "to": [
+     -60,
+     56,
+     84
+    ],
+    "look": [
+     10,
+     5,
+     -12
+    ],
+    "look2": [
+     8,
+     4,
+     -10
+    ],
+    "fov": 38,
+    "band": 0.45
+   },
+   "cast": {},
+   "lamp": "off",
+   "lead": 0.8,
+   "tail": 1.2,
+   "parent": "end",
+   "a": 17.681,
+   "b": 36.227,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 18.541,
+     "d": 4.566,
+     "sub": "So Gus went home, fed the cat, trimmed his lantern, and waited for dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "So",
+       18.541,
+       18.731
+      ],
+      [
+       "Gus",
+       18.731,
+       18.991
+      ],
+      [
+       "went",
+       18.991,
+       19.191
+      ],
+      [
+       "home,",
+       19.191,
+       19.651
+      ],
+      [
+       "fed",
+       19.811,
+       20.091
+      ],
+      [
+       "the",
+       20.091,
+       20.161
+      ],
+      [
+       "cat,",
+       20.161,
+       20.821
+      ],
+      [
+       "trimmed",
+       20.821,
+       21.161
+      ],
+      [
+       "his",
+       21.161,
+       21.311
+      ],
+      [
+       "lantern,",
+       21.311,
+       21.861
+      ],
+      [
+       "and",
+       21.861,
+       22.041
+      ],
+      [
+       "waited",
+       22.041,
+       22.371
+      ],
+      [
+       "for",
+       22.371,
+       22.531
+      ],
+      [
+       "dark.",
+       22.531,
+       23.111
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "t": 24.057,
+     "d": 3.27,
+     "sub": "Because tonight he was going down the tunnel. All the way.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Because",
+       24.057,
+       24.347
+      ],
+      [
+       "tonight",
+       24.347,
+       24.817
+      ],
+      [
+       "he",
+       24.817,
+       24.927
+      ],
+      [
+       "was",
+       24.927,
+       25.067
+      ],
+      [
+       "going",
+       25.067,
+       25.427
+      ],
+      [
+       "down",
+       25.427,
+       25.667
+      ],
+      [
+       "the",
+       25.667,
+       25.737
+      ],
+      [
+       "tunnel.",
+       25.737,
+       26.197
+      ],
+      [
+       "All",
+       26.537,
+       26.827
+      ],
+      [
+       "the",
+       26.827,
+       26.897
+      ],
+      [
+       "way.",
+       26.897,
+       27.327
+      ]
+     ]
+    }
+   ],
+   "camEnd": 9.946
+  }
+ ],
+ "hook": "Three days were up. Gus gave Dunn the key himself.",
+ "hookEnd": 2.3,
+ "ask": "Chapter two begins where the light doesn\u2019t reach. Are you coming down?",
+ "askAt": 27.627,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 31.427,
+ "outro": "log",
+ "next": {
+  "part": 15,
+  "title": "Under the lighthouse there is a harbour",
+  "when": "TOMORROW"
+ }
+}

@@ -1,0 +1,826 @@
+{
+ "code": "S17",
+ "title": "Pip finds the slit in the cliff",
+ "label": "THE KEEPER'S ISLAND \u00b7 17",
+ "DUR": 44.195,
+ "shots": [
+  {
+   "id": "fly",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "az": [
+     -35,
+     -25
+    ],
+    "d": [
+     9,
+     8
+    ],
+    "h": [
+     2.4,
+     2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      -2,
+      -26
+     ],
+     "to": [
+      12,
+      -42
+     ],
+     "pose": "fly",
+     "y": 8,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "lead": 1.0,
+   "parent": "fly",
+   "a": 0.0,
+   "b": 12.577,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.714,
+     "sub": "At sunrise Pip was sent out with one job. Find where that light comes out.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.73
+      ],
+      [
+       "sunrise",
+       2.73,
+       3.33
+      ],
+      [
+       "Pip",
+       3.33,
+       3.69
+      ],
+      [
+       "was",
+       3.69,
+       3.79
+      ],
+      [
+       "sent",
+       3.79,
+       4.05
+      ],
+      [
+       "out",
+       4.05,
+       4.22
+      ],
+      [
+       "with",
+       4.22,
+       4.4
+      ],
+      [
+       "one",
+       4.4,
+       4.69
+      ],
+      [
+       "job.",
+       4.69,
+       5.28
+      ],
+      [
+       "Find",
+       5.65,
+       6.07
+      ],
+      [
+       "where",
+       6.07,
+       6.17
+      ],
+      [
+       "that",
+       6.17,
+       6.38
+      ],
+      [
+       "light",
+       6.38,
+       6.72
+      ],
+      [
+       "comes",
+       6.72,
+       7.07
+      ],
+      [
+       "out.",
+       7.07,
+       7.3
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 7.764,
+     "d": 4.093,
+     "sub": "He circled the north cliff eleven times, mostly to be admired.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       7.764,
+       7.874
+      ],
+      [
+       "circled",
+       7.874,
+       8.314
+      ],
+      [
+       "the",
+       8.314,
+       8.384
+      ],
+      [
+       "north",
+       8.384,
+       8.684
+      ],
+      [
+       "cliff",
+       8.684,
+       8.974
+      ],
+      [
+       "eleven",
+       8.974,
+       9.444
+      ],
+      [
+       "times,",
+       9.444,
+       10.064
+      ],
+      [
+       "mostly",
+       10.384,
+       10.834
+      ],
+      [
+       "to",
+       10.834,
+       10.944
+      ],
+      [
+       "be",
+       10.944,
+       11.124
+      ],
+      [
+       "admired.",
+       11.124,
+       11.854
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cliff1",
+   "parent": "cliff",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      10.5,
+      -42.5
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "a": 12.577,
+   "b": 19.608,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 13.337,
+     "d": 6.111,
+     "sub": "On the twelfth, he saw it. A slit in the rock just above the waterline, black, the width of a door.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       13.337,
+       13.497
+      ],
+      [
+       "the",
+       13.497,
+       13.577
+      ],
+      [
+       "twelfth,",
+       13.577,
+       14.077
+      ],
+      [
+       "he",
+       14.077,
+       14.167
+      ],
+      [
+       "saw",
+       14.167,
+       14.527
+      ],
+      [
+       "it.",
+       14.527,
+       14.667
+      ],
+      [
+       "A",
+       15.137,
+       15.197
+      ],
+      [
+       "slit",
+       15.197,
+       15.557
+      ],
+      [
+       "in",
+       15.557,
+       15.687
+      ],
+      [
+       "the",
+       15.687,
+       15.767
+      ],
+      [
+       "rock",
+       15.767,
+       16.187
+      ],
+      [
+       "just",
+       16.187,
+       16.497
+      ],
+      [
+       "above",
+       16.497,
+       16.787
+      ],
+      [
+       "the",
+       16.787,
+       16.847
+      ],
+      [
+       "waterline,",
+       16.847,
+       17.577
+      ],
+      [
+       "black,",
+       17.577,
+       18.297
+      ],
+      [
+       "the",
+       18.297,
+       18.397
+      ],
+      [
+       "width",
+       18.397,
+       18.757
+      ],
+      [
+       "of",
+       18.757,
+       18.867
+      ],
+      [
+       "a",
+       18.867,
+       18.917
+      ],
+      [
+       "door.",
+       18.917,
+       19.447
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cliff2",
+   "parent": "cliff",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -124,
+     -89
+    ],
+    "d": [
+     3.75,
+     3.56
+    ],
+    "h": [
+     1.12,
+     1.12
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      10.5,
+      -42.5
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "a": 19.608,
+   "b": 26.135,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.183,
+     "d": 5.232,
+     "sub": "From out at sea, a light in there would sit low and steady. Right below the lighthouse.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "From",
+       20.183,
+       20.373
+      ],
+      [
+       "out",
+       20.373,
+       20.553
+      ],
+      [
+       "at",
+       20.553,
+       20.673
+      ],
+      [
+       "sea,",
+       20.673,
+       21.113
+      ],
+      [
+       "a",
+       21.353,
+       21.413
+      ],
+      [
+       "light",
+       21.413,
+       21.733
+      ],
+      [
+       "in",
+       21.733,
+       21.823
+      ],
+      [
+       "there",
+       21.823,
+       21.963
+      ],
+      [
+       "would",
+       21.963,
+       22.153
+      ],
+      [
+       "sit",
+       22.153,
+       22.413
+      ],
+      [
+       "low",
+       22.413,
+       22.853
+      ],
+      [
+       "and",
+       22.853,
+       22.973
+      ],
+      [
+       "steady.",
+       22.973,
+       23.463
+      ],
+      [
+       "Right",
+       23.903,
+       24.153
+      ],
+      [
+       "below",
+       24.153,
+       24.493
+      ],
+      [
+       "the",
+       24.493,
+       24.573
+      ],
+      [
+       "lighthouse.",
+       24.573,
+       25.413
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report1",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     18.5,
+     21.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 26.135,
+   "b": 32.941,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 26.805,
+     "d": 5.976,
+     "sub": "Gus went very quiet. Every keeper knows what two lights, one above the other, mean to a sailor.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       26.805,
+       27.125
+      ],
+      [
+       "went",
+       27.125,
+       27.335
+      ],
+      [
+       "very",
+       27.335,
+       27.595
+      ],
+      [
+       "quiet.",
+       27.595,
+       28.165
+      ],
+      [
+       "Every",
+       28.655,
+       28.905
+      ],
+      [
+       "keeper",
+       28.905,
+       29.275
+      ],
+      [
+       "knows",
+       29.275,
+       29.665
+      ],
+      [
+       "what",
+       29.665,
+       29.855
+      ],
+      [
+       "two",
+       29.855,
+       30.105
+      ],
+      [
+       "lights,",
+       30.105,
+       30.625
+      ],
+      [
+       "one",
+       30.845,
+       30.975
+      ],
+      [
+       "above",
+       30.975,
+       31.225
+      ],
+      [
+       "the",
+       31.225,
+       31.365
+      ],
+      [
+       "other,",
+       31.365,
+       31.655
+      ],
+      [
+       "mean",
+       31.655,
+       31.965
+      ],
+      [
+       "to",
+       31.965,
+       32.155
+      ],
+      [
+       "a",
+       32.155,
+       32.185
+      ],
+      [
+       "sailor.",
+       32.185,
+       32.775
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report2",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     12,
+     9
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 32.941,
+   "b": 44.195,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 33.616,
+     "d": 2.279,
+     "sub": "They mean: line us up, and you are safe.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "They",
+       33.616,
+       33.746
+      ],
+      [
+       "mean:",
+       33.746,
+       34.226
+      ],
+      [
+       "line",
+       34.226,
+       34.546
+      ],
+      [
+       "us",
+       34.546,
+       34.696
+      ],
+      [
+       "up,",
+       34.696,
+       34.966
+      ],
+      [
+       "and",
+       34.966,
+       35.096
+      ],
+      [
+       "you",
+       35.096,
+       35.216
+      ],
+      [
+       "are",
+       35.216,
+       35.306
+      ],
+      [
+       "safe.",
+       35.306,
+       35.896
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.254
+  }
+ ],
+ "hook": "From the sea, the cliff has an eye. Only gulls had ever seen it.",
+ "hookEnd": 2.3,
+ "ask": "Two lights, one high, one low. Which one would you steer by?",
+ "askAt": 36.195,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 39.395,
+ "outro": "log",
+ "next": {
+  "part": 18,
+  "title": "The wreckers\u2019 light",
+  "when": "TONIGHT"
+ }
+}

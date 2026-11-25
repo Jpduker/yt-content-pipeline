@@ -1,0 +1,758 @@
+{
+ "code": "S32",
+ "title": "Wren\u2019s drawing from 1926",
+ "label": "THE KEEPER'S ISLAND \u00b7 32",
+ "DUR": 38.131,
+ "shots": [
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 0.0,
+   "b": 9.599,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.279,
+     "sub": "When Gus said the name Crane, Old Wren went to the back room and came out with a frame, face down.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "When",
+       2.6,
+       2.77
+      ],
+      [
+       "Gus",
+       2.77,
+       3.03
+      ],
+      [
+       "said",
+       3.03,
+       3.29
+      ],
+      [
+       "the",
+       3.29,
+       3.36
+      ],
+      [
+       "name",
+       3.36,
+       3.63
+      ],
+      [
+       "Crane,",
+       3.63,
+       4.23
+      ],
+      [
+       "Old",
+       4.66,
+       4.95
+      ],
+      [
+       "Wren",
+       4.95,
+       5.29
+      ],
+      [
+       "went",
+       5.29,
+       5.5
+      ],
+      [
+       "to",
+       5.5,
+       5.58
+      ],
+      [
+       "the",
+       5.58,
+       5.66
+      ],
+      [
+       "back",
+       5.66,
+       6.02
+      ],
+      [
+       "room",
+       6.02,
+       6.3
+      ],
+      [
+       "and",
+       6.3,
+       6.42
+      ],
+      [
+       "came",
+       6.42,
+       6.71
+      ],
+      [
+       "out",
+       6.71,
+       6.89
+      ],
+      [
+       "with",
+       6.89,
+       7.04
+      ],
+      [
+       "a",
+       7.04,
+       7.07
+      ],
+      [
+       "frame,",
+       7.07,
+       7.74
+      ],
+      [
+       "face",
+       7.99,
+       8.42
+      ],
+      [
+       "down.",
+       8.42,
+       8.87
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale1",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     30,
+     30
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 9.599,
+   "b": 16.139,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 10.019,
+     "d": 5.96,
+     "sub": "The man who sold his shadow did not sell it to the sea, Gus. He sold it to a buyer. My grandmother drew him.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       10.019,
+       10.089
+      ],
+      [
+       "man",
+       10.089,
+       10.339
+      ],
+      [
+       "who",
+       10.339,
+       10.459
+      ],
+      [
+       "sold",
+       10.459,
+       10.779
+      ],
+      [
+       "his",
+       10.779,
+       10.869
+      ],
+      [
+       "shadow",
+       10.869,
+       11.269
+      ],
+      [
+       "did",
+       11.269,
+       11.429
+      ],
+      [
+       "not",
+       11.429,
+       11.669
+      ],
+      [
+       "sell",
+       11.669,
+       11.889
+      ],
+      [
+       "it",
+       11.889,
+       11.999
+      ],
+      [
+       "to",
+       11.999,
+       12.089
+      ],
+      [
+       "the",
+       12.089,
+       12.159
+      ],
+      [
+       "sea,",
+       12.159,
+       12.479
+      ],
+      [
+       "Gus.",
+       12.479,
+       12.939
+      ],
+      [
+       "He",
+       13.299,
+       13.399
+      ],
+      [
+       "sold",
+       13.399,
+       13.699
+      ],
+      [
+       "it",
+       13.699,
+       13.809
+      ],
+      [
+       "to",
+       13.809,
+       13.919
+      ],
+      [
+       "a",
+       13.919,
+       13.989
+      ],
+      [
+       "buyer.",
+       13.989,
+       14.419
+      ],
+      [
+       "My",
+       14.789,
+       14.939
+      ],
+      [
+       "grandmother",
+       14.939,
+       15.399
+      ],
+      [
+       "drew",
+       15.399,
+       15.639
+      ],
+      [
+       "him.",
+       15.639,
+       15.979
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale2",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     86,
+     86
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 16.139,
+   "b": 20.954,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 16.714,
+     "d": 3.52,
+     "sub": "Pale suit. Black hat. A silver cane. Nineteen twenty-six.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pale",
+       16.714,
+       16.974
+      ],
+      [
+       "suit.",
+       16.974,
+       17.324
+      ],
+      [
+       "Black",
+       17.324,
+       17.614
+      ],
+      [
+       "hat.",
+       17.614,
+       18.054
+      ],
+      [
+       "A",
+       18.054,
+       18.114
+      ],
+      [
+       "silver",
+       18.114,
+       18.494
+      ],
+      [
+       "cane.",
+       18.494,
+       19.044
+      ],
+      [
+       "Nineteen",
+       19.044,
+       19.434
+      ],
+      [
+       "twenty-six.",
+       19.434,
+       20.234
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frame1",
+   "parent": "frame",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -16.5,
+     -13.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 20.954,
+   "b": 23.452,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 21.874,
+     "d": 1.418,
+     "sub": "She turned the frame over.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "She",
+       21.874,
+       22.054
+      ],
+      [
+       "turned",
+       22.054,
+       22.334
+      ],
+      [
+       "the",
+       22.334,
+       22.394
+      ],
+      [
+       "frame",
+       22.394,
+       22.834
+      ],
+      [
+       "over.",
+       22.834,
+       23.294
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frame2",
+   "parent": "frame",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -23,
+     -26
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 23.452,
+   "b": 38.131,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 24.127,
+     "d": 5.704,
+     "sub": "The man in the drawing was smiling the same thin smile Gus had seen on the quay that morning.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       24.127,
+       24.187
+      ],
+      [
+       "man",
+       24.187,
+       24.497
+      ],
+      [
+       "in",
+       24.497,
+       24.577
+      ],
+      [
+       "the",
+       24.577,
+       24.657
+      ],
+      [
+       "drawing",
+       24.657,
+       25.117
+      ],
+      [
+       "was",
+       25.117,
+       25.247
+      ],
+      [
+       "smiling",
+       25.247,
+       25.907
+      ],
+      [
+       "the",
+       26.287,
+       26.357
+      ],
+      [
+       "same",
+       26.357,
+       26.827
+      ],
+      [
+       "thin",
+       26.827,
+       27.247
+      ],
+      [
+       "smile",
+       27.247,
+       27.807
+      ],
+      [
+       "Gus",
+       27.807,
+       28.137
+      ],
+      [
+       "had",
+       28.137,
+       28.317
+      ],
+      [
+       "seen",
+       28.317,
+       28.667
+      ],
+      [
+       "on",
+       28.667,
+       28.797
+      ],
+      [
+       "the",
+       28.797,
+       28.867
+      ],
+      [
+       "quay",
+       28.867,
+       29.177
+      ],
+      [
+       "that",
+       29.177,
+       29.357
+      ],
+      [
+       "morning.",
+       29.357,
+       29.817
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.679
+  }
+ ],
+ "hook": "Wren keeps a drawing of the man who bought a shadow. It is a hundred years old.",
+ "hookEnd": 2.3,
+ "ask": "Same suit, same face, a hundred years apart. What is Silas Crane?",
+ "askAt": 30.131,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 33.331,
+ "outro": "log",
+ "next": {
+  "part": 33,
+  "title": "Through the crack by sea",
+  "when": "TOMORROW"
+ }
+}

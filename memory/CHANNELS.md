@@ -44,3 +44,4 @@ All numbers are NexLev estimates (outlier = video or channel views vs peers/aver
 1. Channel #1: **riddles and visual puzzles**: Shorts for reach + 10-min compilations for revenue. Easiest to code-render, Jp likes the format, strongest outliers.
 2. Channel #2: **dark fairy-tale / fable Shorts** in lemo styles: distinctive art, strong Brain Craftt signal.
 3. Later: stickman comedy (writing-heavy), motivation short films (one great film > many posts).
+- 2026-11-25 (Vivek): Island channel name = **"Tiny Worlds, Big Secrets"** (series 1: The Keeper's Island; later series = other tiny worlds and eras). Month-1 package: 3 Shorts/day (day-N a/b/c) for 30 days + a weekly chapter, split into week-1..4 render bats (channels/island/month-1).

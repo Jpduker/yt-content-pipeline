@@ -1,0 +1,743 @@
+{
+ "code": "S04",
+ "title": "Pip saw someone on the rocks",
+ "label": "THE KEEPER'S ISLAND \u00b7 4",
+ "DUR": 39.896,
+ "shots": [
+  {
+   "id": "fly",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "az": [
+     -35,
+     -25
+    ],
+    "d": [
+     9,
+     8
+    ],
+    "h": [
+     2.4,
+     2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      -4,
+      -4
+     ],
+     "to": [
+      10,
+      -30
+     ],
+     "pose": "fly",
+     "y": 9,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "lead": 1.2,
+   "tail": 0.6,
+   "parent": "fly",
+   "a": 0.0,
+   "b": 13.651,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.75,
+     "sub": "Pip the gull flies over the island every morning, mostly to be seen flying.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       2.6,
+       2.82
+      ],
+      [
+       "the",
+       2.82,
+       2.91
+      ],
+      [
+       "gull",
+       2.91,
+       3.25
+      ],
+      [
+       "flies",
+       3.25,
+       3.81
+      ],
+      [
+       "over",
+       3.81,
+       3.95
+      ],
+      [
+       "the",
+       3.95,
+       4.11
+      ],
+      [
+       "island",
+       4.11,
+       4.54
+      ],
+      [
+       "every",
+       4.54,
+       4.81
+      ],
+      [
+       "morning,",
+       4.81,
+       5.35
+      ],
+      [
+       "mostly",
+       5.72,
+       6.13
+      ],
+      [
+       "to",
+       6.13,
+       6.23
+      ],
+      [
+       "be",
+       6.23,
+       6.35
+      ],
+      [
+       "seen",
+       6.35,
+       6.72
+      ],
+      [
+       "flying.",
+       6.72,
+       7.34
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 8.2,
+     "d": 4.971,
+     "sub": "He saw the wreck. He saw Gus on the stairs. And on the north rocks, he saw a coat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       8.2,
+       8.28
+      ],
+      [
+       "saw",
+       8.28,
+       8.55
+      ],
+      [
+       "the",
+       8.55,
+       8.65
+      ],
+      [
+       "wreck.",
+       8.65,
+       9.11
+      ],
+      [
+       "He",
+       9.38,
+       9.49
+      ],
+      [
+       "saw",
+       9.49,
+       9.73
+      ],
+      [
+       "Gus",
+       9.73,
+       10.11
+      ],
+      [
+       "on",
+       10.11,
+       10.27
+      ],
+      [
+       "the",
+       10.27,
+       10.34
+      ],
+      [
+       "stairs.",
+       10.34,
+       11.0
+      ],
+      [
+       "And",
+       11.28,
+       11.42
+      ],
+      [
+       "on",
+       11.42,
+       11.56
+      ],
+      [
+       "the",
+       11.56,
+       11.62
+      ],
+      [
+       "north",
+       11.62,
+       11.93
+      ],
+      [
+       "rocks,",
+       11.93,
+       12.32
+      ],
+      [
+       "he",
+       12.32,
+       12.43
+      ],
+      [
+       "saw",
+       12.43,
+       12.71
+      ],
+      [
+       "a",
+       12.71,
+       12.75
+      ],
+      [
+       "coat.",
+       12.75,
+       13.17
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rocks",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "at": [
+     12,
+     1.1,
+     -46
+    ],
+    "az": [
+     15,
+     0
+    ],
+    "d": [
+     14,
+     12
+    ],
+    "h": [
+     6.5,
+     5.5
+    ],
+    "orig": {
+     "az": [
+      -20,
+      -35
+     ],
+     "d": [
+      14,
+      12
+     ],
+     "h": [
+      6.5,
+      5.5
+     ]
+    }
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      6,
+      -38
+     ],
+     "to": [
+      12,
+      -41
+     ],
+     "pose": "fly",
+     "y": 5,
+     "fly": 1
+    }
+   },
+   "props": [
+    "wreck"
+   ],
+   "lead": 0.9,
+   "tail": 0.9,
+   "parent": "rocks",
+   "a": 13.651,
+   "b": 20.33,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.781,
+     "d": 4.829,
+     "sub": "A yellow coat, hood up, facing the lighthouse. Standing where no boat could land.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       14.781,
+       14.871
+      ],
+      [
+       "yellow",
+       14.871,
+       15.241
+      ],
+      [
+       "coat,",
+       15.241,
+       15.801
+      ],
+      [
+       "hood",
+       15.801,
+       15.941
+      ],
+      [
+       "up,",
+       15.941,
+       16.121
+      ],
+      [
+       "facing",
+       16.121,
+       16.571
+      ],
+      [
+       "the",
+       16.571,
+       16.631
+      ],
+      [
+       "lighthouse.",
+       16.631,
+       17.361
+      ],
+      [
+       "Standing",
+       17.711,
+       18.181
+      ],
+      [
+       "where",
+       18.181,
+       18.301
+      ],
+      [
+       "no",
+       18.301,
+       18.561
+      ],
+      [
+       "boat",
+       18.561,
+       18.871
+      ],
+      [
+       "could",
+       18.871,
+       19.061
+      ],
+      [
+       "land.",
+       19.061,
+       19.611
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "empty1",
+   "parent": "empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -36.5,
+     -33.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.7,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "a": 20.33,
+   "b": 25.356,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 21.12,
+     "d": 4.076,
+     "sub": "Pip screamed it to the whole harbour. Gulls are not taken seriously.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       21.12,
+       21.32
+      ],
+      [
+       "screamed",
+       21.32,
+       21.81
+      ],
+      [
+       "it",
+       21.81,
+       21.9
+      ],
+      [
+       "to",
+       21.9,
+       21.99
+      ],
+      [
+       "the",
+       21.99,
+       22.08
+      ],
+      [
+       "whole",
+       22.08,
+       22.36
+      ],
+      [
+       "harbour.",
+       22.36,
+       22.88
+      ],
+      [
+       "Gulls",
+       23.23,
+       23.7
+      ],
+      [
+       "are",
+       23.7,
+       23.79
+      ],
+      [
+       "not",
+       23.79,
+       24.06
+      ],
+      [
+       "taken",
+       24.06,
+       24.41
+      ],
+      [
+       "seriously.",
+       24.41,
+       25.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "empty2",
+   "parent": "empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -55,
+     -53
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "a": 25.356,
+   "b": 28.935,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 25.731,
+     "d": 3.044,
+     "sub": "By the time Gus looked up\u2026 the rocks were empty.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "By",
+       25.731,
+       25.851
+      ],
+      [
+       "the",
+       25.851,
+       25.941
+      ],
+      [
+       "time",
+       25.941,
+       26.371
+      ],
+      [
+       "Gus",
+       26.371,
+       26.661
+      ],
+      [
+       "looked",
+       26.661,
+       26.941
+      ],
+      [
+       "up\u2026",
+       26.941,
+       27.291
+      ],
+      [
+       "the",
+       27.291,
+       27.561
+      ],
+      [
+       "rocks",
+       27.561,
+       28.001
+      ],
+      [
+       "were",
+       28.001,
+       28.191
+      ],
+      [
+       "empty.",
+       28.191,
+       28.771
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "empty3",
+   "parent": "empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -75,
+     -78
+    ],
+    "d": [
+     3.75,
+     7.03
+    ],
+    "h": [
+     1.12,
+     3.23
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "a": 28.935,
+   "b": 39.896,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 29.56,
+     "d": 2.036,
+     "sub": "But the coat had left something behind.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "But",
+       29.56,
+       29.67
+      ],
+      [
+       "the",
+       29.67,
+       29.74
+      ],
+      [
+       "coat",
+       29.74,
+       30.07
+      ],
+      [
+       "had",
+       30.07,
+       30.19
+      ],
+      [
+       "left",
+       30.19,
+       30.44
+      ],
+      [
+       "something",
+       30.44,
+       30.9
+      ],
+      [
+       "behind.",
+       30.9,
+       31.6
+      ]
+     ]
+    }
+   ],
+   "camEnd": 2.961
+  }
+ ],
+ "hook": "Pip sees everything from up there. This time, he wished he hadn\u2019t.",
+ "hookEnd": 2.3,
+ "ask": "Would you tell the keeper what you saw\u2026 if nobody believed you?",
+ "askAt": 31.896,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 35.096,
+ "outro": "mabel",
+ "next": {
+  "part": 5,
+  "title": "The stake-out",
+  "when": "TOMORROW"
+ }
+}

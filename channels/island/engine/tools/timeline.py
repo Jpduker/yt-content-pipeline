@@ -14,7 +14,7 @@ for i, sh in enumerate(S['shots']):
     for j, ln in enumerate(sh.get('lines', [])):
         if j > 0: cur += .45 + (ln.get('pause', 0) * .5 if ln.get('pause', 0) > .75 else 0)
         elif ln.get('pause'): cur += ln['pause'] * .5
-        d = DUR[ln['id']]; vo.append({ 'id': ln['id'], 't': round(cur, 3), 'd': round(d, 3), 'sub': ln.get('sub', ln['text']), 'dlg': ln.get('dlg'), 'w': [[w, round(cur + a0, 3), round(cur + b0, 3)] for w, a0, b0 in WORDS.get(ln['id'], [])] }); cur += d
+        d = DUR[ln['id']]; vo.append({ 'id': ln['id'], 't': round(cur, 3), 'd': round(d, 3), 'sub': ln.get('sub', ln['text']), 'dlg': ln.get('dlg'), 'emo': ln.get('emo'), 'swell': ln.get('swell'), 'w': [[w, round(cur + a0, 3), round(cur + b0, 3)] for w, a0, b0 in WORDS.get(ln['id'], [])] }); cur += d
     tail = sh.get('tail', .9) * .8
     if i == len(S['shots']) - 1 and S.get('ask'): tail = max(tail, S.get('askLen', 3.2) + .5)
     b = max(a + sh.get('min', 3.0), cur + tail)

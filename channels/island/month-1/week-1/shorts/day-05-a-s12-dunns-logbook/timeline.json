@@ -1,0 +1,811 @@
+{
+ "code": "S12",
+ "title": "Dunn\u2019s logbook",
+ "label": "THE KEEPER'S ISLAND \u00b7 12",
+ "DUR": 37.817,
+ "shots": [
+  {
+   "id": "office1",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 7.903,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.143,
+     "sub": "A lamp that fails in daylight is nobody\u2019s carelessness. Even Dunn could see that.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       2.6,
+       2.66
+      ],
+      [
+       "lamp",
+       2.66,
+       3.07
+      ],
+      [
+       "that",
+       3.07,
+       3.25
+      ],
+      [
+       "fails",
+       3.25,
+       3.71
+      ],
+      [
+       "in",
+       3.71,
+       3.86
+      ],
+      [
+       "daylight",
+       3.86,
+       4.39
+      ],
+      [
+       "is",
+       4.39,
+       4.56
+      ],
+      [
+       "nobody\u2019s",
+       4.56,
+       5.16
+      ],
+      [
+       "carelessness.",
+       5.16,
+       5.93
+      ],
+      [
+       "Even",
+       6.35,
+       6.67
+      ],
+      [
+       "Dunn",
+       6.67,
+       7.01
+      ],
+      [
+       "could",
+       7.01,
+       7.19
+      ],
+      [
+       "see",
+       7.19,
+       7.43
+      ],
+      [
+       "that.",
+       7.43,
+       7.74
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office2",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.4,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 7.903,
+   "b": 13.144,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.378,
+     "d": 4.446,
+     "sub": "So he did something he had never done. He opened the old logbook for Gus.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "So",
+       8.378,
+       8.568
+      ],
+      [
+       "he",
+       8.568,
+       8.638
+      ],
+      [
+       "did",
+       8.638,
+       8.848
+      ],
+      [
+       "something",
+       8.848,
+       9.308
+      ],
+      [
+       "he",
+       9.308,
+       9.438
+      ],
+      [
+       "had",
+       9.438,
+       9.568
+      ],
+      [
+       "never",
+       9.568,
+       9.878
+      ],
+      [
+       "done.",
+       9.878,
+       10.308
+      ],
+      [
+       "He",
+       10.688,
+       10.818
+      ],
+      [
+       "opened",
+       10.818,
+       11.138
+      ],
+      [
+       "the",
+       11.138,
+       11.238
+      ],
+      [
+       "old",
+       11.238,
+       11.528
+      ],
+      [
+       "logbook",
+       11.528,
+       12.078
+      ],
+      [
+       "for",
+       12.078,
+       12.248
+      ],
+      [
+       "Gus.",
+       12.248,
+       12.828
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "log1",
+   "parent": "log",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     58,
+     58
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 13.144,
+   "b": 19.516,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 13.564,
+     "d": 5.792,
+     "sub": "Sixty years of nights, Gus. The lamp failed once before. One night. Twelve seconds.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Sixty",
+       13.564,
+       13.974
+      ],
+      [
+       "years",
+       13.974,
+       14.254
+      ],
+      [
+       "of",
+       14.254,
+       14.334
+      ],
+      [
+       "nights,",
+       14.334,
+       14.774
+      ],
+      [
+       "Gus.",
+       14.774,
+       15.314
+      ],
+      [
+       "The",
+       15.664,
+       15.744
+      ],
+      [
+       "lamp",
+       15.744,
+       16.054
+      ],
+      [
+       "failed",
+       16.054,
+       16.454
+      ],
+      [
+       "once",
+       16.454,
+       16.754
+      ],
+      [
+       "before.",
+       16.754,
+       17.354
+      ],
+      [
+       "One",
+       17.594,
+       17.834
+      ],
+      [
+       "night.",
+       17.834,
+       18.384
+      ],
+      [
+       "Twelve",
+       18.384,
+       18.704
+      ],
+      [
+       "seconds.",
+       18.704,
+       19.354
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "log2",
+   "parent": "log",
+   "hero0": "dunn",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     26,
+     26
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 19.516,
+   "b": 22.516,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 20.291,
+     "d": 1.218,
+     "sub": "Look at the date.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Look",
+       20.291,
+       20.591
+      ],
+      [
+       "at",
+       20.591,
+       20.721
+      ],
+      [
+       "the",
+       20.721,
+       20.821
+      ],
+      [
+       "date.",
+       20.821,
+       21.511
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -31.5,
+     -28.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 22.516,
+   "b": 27.269,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 23.186,
+     "d": 3.923,
+     "sub": "Gus knew the date before he read it. Everyone on the island knew it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       23.186,
+       23.526
+      ],
+      [
+       "knew",
+       23.526,
+       23.666
+      ],
+      [
+       "the",
+       23.666,
+       23.746
+      ],
+      [
+       "date",
+       23.746,
+       24.096
+      ],
+      [
+       "before",
+       24.096,
+       24.436
+      ],
+      [
+       "he",
+       24.436,
+       24.536
+      ],
+      [
+       "read",
+       24.536,
+       24.876
+      ],
+      [
+       "it.",
+       24.876,
+       25.016
+      ],
+      [
+       "Everyone",
+       25.456,
+       25.926
+      ],
+      [
+       "on",
+       25.926,
+       26.156
+      ],
+      [
+       "the",
+       26.156,
+       26.296
+      ],
+      [
+       "island",
+       26.296,
+       26.756
+      ],
+      [
+       "knew",
+       26.756,
+       26.966
+      ],
+      [
+       "it.",
+       26.966,
+       27.106
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -38,
+     -41
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      6.4,
+      13
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 27.269,
+   "b": 37.817,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 27.944,
+     "d": 1.573,
+     "sub": "It was the night he was born.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       27.944,
+       28.044
+      ],
+      [
+       "was",
+       28.044,
+       28.254
+      ],
+      [
+       "the",
+       28.254,
+       28.334
+      ],
+      [
+       "night",
+       28.334,
+       28.694
+      ],
+      [
+       "he",
+       28.694,
+       28.814
+      ],
+      [
+       "was",
+       28.814,
+       28.964
+      ],
+      [
+       "born.",
+       28.964,
+       29.514
+      ]
+     ]
+    }
+   ],
+   "camEnd": 2.548
+  }
+ ],
+ "hook": "Dunn\u2019s logbook goes back sixty years. The lamp has failed before. Once.",
+ "hookEnd": 2.3,
+ "ask": "Twelve seconds, the night Gus was born. Coincidence?",
+ "askAt": 29.817,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 33.017,
+ "outro": "lamp",
+ "next": {
+  "part": 13,
+  "title": "The horn comes from under the island",
+  "when": "TOMORROW"
+ }
+}

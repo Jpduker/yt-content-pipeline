@@ -75,6 +75,10 @@ AMB_FILES = { 'harbour': 'Water Lapping Wind.mp3', 'rocks': 'Waves Crashing on R
 def amb_of(sh):
     if sh.get('amb'): return sh['amb']
     if sh.get('time') in ('day', 'dawn', 'dusk') and 'wreck' in (sh.get('props') or []): return 'rocks'
+    hero = next((k for k, sp in (sh.get('cast') or {}).items() if sp.get('hero')), None); sp = (sh.get('cast') or {}).get(hero) if hero else None
+    if sh.get('time') == 'cave': return None
+    if sp and sh.get('time') in ('day', 'dawn') and -14 < sp['at'][0] < 16 and -7 < sp['at'][1] < 17: return 'harbour'
+    if sh.get('time') in ('night', 'dusk', 'storm'): return 'creaks'
     return None
 realA = np.zeros((N, 2)); realG = np.zeros(N); _cache = {}
 for k, sh in enumerate(shots):
@@ -192,6 +196,7 @@ if TRACK:   # 2026-11-24: a real cue from the YouTube Audio Library, edited to t
     st = (M['hit'][1] - M['hit'][0]) if M.get('hit') else M.get('from', 0.0); s0 = int(max(0, st) * SR); lead = int(max(0, -st) * SR)
     mus = np.zeros((N, 2)); seg = y_[s0:s0 + N - lead]; mus[lead:lead + len(seg)] = seg
     fi = M.get('fadeIn', .6); mus *= np.minimum(1, tt / max(fi, 1e-3))[:, None]
+    if M.get('fadeOut'): mus *= np.clip((DUR - tt) / M['fadeOut'], 0, 1)[:, None]
     for a_, b_, g_ in M.get('dips', []):   # optional hand dips [t0, t1, dB]
         w = (tt >= a_) & (tt < b_); mus[w] *= 10 ** (g_ / 20)
     ev = []
@@ -206,7 +211,41 @@ for t0 in lamp_out:
 
 # —— Levels, ducking, master ——
 def lvl(x, db): r = np.sqrt(np.mean(x[np.abs(x).sum(1) > 1e-4] ** 2)) if np.any(np.abs(x) > 1e-4) else 1; return x * (10 ** (db / 20)) / (r + 1e-9)
-voS = lvl(vo, -17); musS = lvl(mus, -22); ambS = lvl(amb, -30); fxS = lvl(fx, -27)
+# Narration polish (from the mix-engineer skill's lead-vocal chain: presence +2 dB @ 3 kHz, high tame -2 dB @ 7 kHz, 2.5:1 compression):
+# the voice cuts through without the music having to drop further.
+def _peak(x, f0, g, q=1.0):
+    from scipy.signal import iirpeak, lfilter
+    b, a_ = iirpeak(f0, q, fs=SR); return x + (10 ** (g / 20) - 1) * lfilter(b, a_, x, axis=0)
+def _comp(x, thr=-15, ratio=2.5, att=.008, rel=.12):
+    env = uniform_filter1d(np.abs(x).max(1) if x.ndim > 1 else np.abs(x), int(.01 * SR)); edb = 20 * np.log10(env + 1e-9)
+    gr = np.minimum(0, (thr - edb) * (1 - 1 / ratio)); g = 10 ** (uniform_filter1d(gr, int(rel * SR)) / 20); return x * (g[:, None] if x.ndim > 1 else g)
+from scipy.signal import butter as _butter, sosfilt as _sosfilt
+def _bp(x, lo, hi): return _sosfilt(_butter(2, [lo, hi], 'band', fs=SR, output='sos'), x, axis=0)
+vo = _comp(_peak(vo, 3000, 2.0)); vo = vo - .2 * _bp(vo, 7000, 11000)
+voS = lvl(vo, -17); musS = lvl(mus, -22); ambS = lvl(amb, -33); fxS = lvl(fx, -27)
+# —— Music automation by the narration (Vivek 2026-11-25: "the background music is too loud… control the volume in a timely manner with the
+# narrator's voice… include emotions… volume up and down, but not dominate the narration"). A planned gain curve, not only a reflex:
+#  · under a line            music sits U dB below the voice: U = 24 for calm lines (emo 0) … 15 for the most intense (emo 1); default emo .3
+#  · gaps under 1.3 s        it stays down (no pumping between sentences)
+#  · real pauses (≥ 1.3 s), before a reveal, the hook's breath, the question and the outro: it rises to O dB below the voice level
+#    (O = 9, or 5 after a line marked swell=True) and comes back down 0.35 s before the next word
+#  · under narration the music also gets a -4 dB dip at 1-4 kHz (spectral carve: the voice's band) so it is felt, not heard over words
+VREF = rms_db(voS[np.abs(voS).max(1) > 1e-3]) if np.any(np.abs(voS) > 1e-3) else -17
+MREF = rms_db(musS) if np.any(np.abs(musS) > 1e-5) else -22
+plan = np.full(N, np.nan); under = np.zeros(N)
+segs = sorted([(v['t'], v['t'] + v['d'], v.get('emo') if v.get('emo') is not None else .3, v.get('swell')) for v in VO])
+for (a_, b_, e_, sw) in segs:
+    i0, i1 = int(max(0, a_ - .3) * SR), int(min(DUR, b_ + .25) * SR); plan[i0:i1] = VREF - (24 - 9 * e_); under[i0:i1] = 1
+for k, (a_, b_, e_, sw) in enumerate(segs):   # gaps
+    nxt = segs[k + 1][0] if k + 1 < len(segs) else DUR; g0, g1 = b_ + .25, nxt - .3
+    if g1 <= g0: continue
+    lvl_g = (VREF - (24 - 9 * e_)) if (nxt - b_) < 1.3 and k + 1 < len(segs) else VREF - (5 if sw else 9)
+    plan[int(g0 * SR):int(g1 * SR)] = lvl_g
+if segs: plan[:int(max(0, segs[0][0] - .3) * SR)] = VREF - 9
+plan = np.where(np.isnan(plan), VREF - 9, plan)
+plan = uniform_filter1d(plan, int(.5 * SR))   # 0.5 s glides between levels
+musS = musS * (10 ** ((plan - MREF) / 20))[:, None]
+carve = uniform_filter1d(under, int(.3 * SR)); musS = musS - (1 - 10 ** (-4 / 20)) * carve[:, None] * _bp(musS, 1000, 4000)
 # Sidechain ducking (2026-11-18 audio audit: words were only 1-8 dB above the bed): in 20 ms frames, the bed is pulled down so the voice's
 # short-term level stays >= 16 dB above it while anyone speaks; fast attack (looks ahead 80 ms), slow release (350 ms) so it never pumps.
 FR = int(.02 * SR); nF = N // FR + 1
@@ -224,6 +263,9 @@ mix *= np.minimum(1, (DUR - tt) / .6)[:, None]   # fade out with the picture
 pk = np.abs(mix).max(); mix = np.tanh(mix / max(pk, 1e-6) * 1.2) * .9
 os.makedirs(os.path.join(D, 'out'), exist_ok=True); OUT = os.path.join(D, 'out', 'mix.wav')
 sf.write(OUT, mix.astype(np.float32), SR, subtype='FLOAT')
+_lines = [(int(v['t'] * SR), int((v['t'] + v['d']) * SR)) for v in VO]
+MUSGAP = [round(rms_db(voS[a_:b_]) - rms_db(musS[a_:b_]), 1) for a_, b_ in _lines]; AMBGAP = [round(rms_db(voS[a_:b_]) - rms_db(ambS[a_:b_]), 1) for a_, b_ in _lines]
+json.dump({ 'music_below_voice_db': MUSGAP, 'amb_below_voice_db': AMBGAP }, open(os.path.join(D, 'out', 'levels.json'), 'w'))
 sf.write(os.path.join(D, 'out', 'score.wav'), lvl(mus, -20).astype(np.float32), SR, subtype='FLOAT')
 k_ = .9 / max(pk, 1e-6) * 1.2   # stems at the same gain as the mix (before the soft clip), for tools/audio_check.py
 for nm, x in (('vo', voS), ('bed', musS + ambS), ('fx', fxS)): sf.write(os.path.join(D, 'out', f'stem_{nm}.wav'), (x * k_ / 1.2).astype(np.float32), SR, subtype='FLOAT')

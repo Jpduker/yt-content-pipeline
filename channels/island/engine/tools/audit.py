@@ -51,6 +51,8 @@ for smp in A:
                 hx, hy = c['x'] + c['w'] / 2, c['y']; dx = max(u['x'] - hx, 0, hx - (u['x'] + u['w'])); dy = max(u['y'] - hy, 0, hy - (u['y'] + u['h']))
                 if (dx * dx + dy * dy) ** .5 > 200: add('WARN', 'tag-far', t, sid, f"name card {u['n']} is {int((dx*dx+dy*dy)**.5)} px from {u['who']}'s head")
                 if inter(u, c) > .15 * area(u): add('FAIL', 'tag-on-body', t, sid, f"name card {u['n']} covers {u['who']}")
+                for ok_, oc in chars.items():
+                    if ok_ != u['who'] and oc['inFrame'] > .5 and inter(u, oc) > .2 * area(u): add('FAIL', 'tag-on-body', t, sid, f"name card {u['n']} covers {ok_}")
     caps = [u for u in smp['ui'] if u['k'] == 'caption']
     if len(caps) > 1: add('FAIL', 'caption-double', t, sid, 'two captions at once')
     if speaking(t) and not caps: add('FAIL', 'caption-missing', t, sid, 'narration is being spoken but no caption is shown')
@@ -96,6 +98,7 @@ nf = sum(1 for r in out if r[0] == 'FAIL'); nw = len(out) - nf
 md = [f"# Audit · {TL['code']} {TL['title']} · {TL['DUR']:.1f} s · {nf} FAIL, {nw} WARN", '', '| sev | check | shot | time | detail |', '|---|---|---|---|---|']
 md += [f"| {r[0]} | {r[1]} | {r[2]} | {r[3]:.2f}–{r[4]:.2f} s ({r[6]}×) | {r[5]} |" for r in out]
 open(os.path.join(D, 'AUDIT.md'), 'w').write('\n'.join(md) + '\n')
+json.dump([{ 'sev': r[0], 'kind': r[1], 'shot': r[2], 't0': r[3], 't1': r[4], 'msg': r[5], 'n': r[6] } for r in out], open(os.path.join(D, 'issues.json'), 'w'), indent=0)
 if '--quiet' not in sys.argv: print('\n'.join(md))
 else: print(f"{TL['code']}: {nf} FAIL, {nw} WARN")
 sys.exit(1 if nf else 0)

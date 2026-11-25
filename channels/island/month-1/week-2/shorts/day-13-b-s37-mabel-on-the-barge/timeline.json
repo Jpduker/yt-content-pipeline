@@ -1,0 +1,763 @@
+{
+ "code": "S37",
+ "title": "Mabel on the barge",
+ "label": "THE KEEPER'S ISLAND \u00b7 37",
+ "DUR": 39.978,
+ "shots": [
+  {
+   "id": "fly",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "at": [
+     14,
+     2.4,
+     19
+    ],
+    "az": [
+     -50,
+     -40
+    ],
+    "d": [
+     10,
+     9
+    ],
+    "h": [
+     3.6,
+     3.2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      13.2,
+      17.6
+     ],
+     "pose": "fly",
+     "y": 2.4,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "props": [
+    "barge"
+   ],
+   "lead": 1.0,
+   "parent": "fly",
+   "a": 0.0,
+   "b": 10.114,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.794,
+     "sub": "Pip searched all night. At four in the morning he found her, on the one deck on the island no cat should be on.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       2.6,
+       2.8
+      ],
+      [
+       "searched",
+       2.8,
+       3.24
+      ],
+      [
+       "all",
+       3.24,
+       3.47
+      ],
+      [
+       "night.",
+       3.47,
+       3.92
+      ],
+      [
+       "At",
+       4.35,
+       4.49
+      ],
+      [
+       "four",
+       4.49,
+       4.87
+      ],
+      [
+       "in",
+       4.87,
+       4.96
+      ],
+      [
+       "the",
+       4.96,
+       5.02
+      ],
+      [
+       "morning",
+       5.02,
+       5.4
+      ],
+      [
+       "he",
+       5.4,
+       5.51
+      ],
+      [
+       "found",
+       5.51,
+       5.96
+      ],
+      [
+       "her,",
+       5.96,
+       6.18
+      ],
+      [
+       "on",
+       6.52,
+       6.67
+      ],
+      [
+       "the",
+       6.67,
+       6.73
+      ],
+      [
+       "one",
+       6.73,
+       7.05
+      ],
+      [
+       "deck",
+       7.05,
+       7.35
+      ],
+      [
+       "on",
+       7.35,
+       7.47
+      ],
+      [
+       "the",
+       7.47,
+       7.61
+      ],
+      [
+       "island",
+       7.61,
+       8.1
+      ],
+      [
+       "no",
+       8.1,
+       8.34
+      ],
+      [
+       "cat",
+       8.34,
+       8.68
+      ],
+      [
+       "should",
+       8.68,
+       8.85
+      ],
+      [
+       "be",
+       8.85,
+       9.01
+      ],
+      [
+       "on.",
+       9.01,
+       9.39
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deck1",
+   "parent": "deck",
+   "hero0": "mabel",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      -61.5,
+      -58.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "pose": "sit",
+     "face": "l",
+     "y": 0.8,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      11.6,
+      14.4
+     ],
+     "to": [
+      12.8,
+      15.4
+     ],
+     "walk": [
+      0.4,
+      2.6
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 10.114,
+   "b": 16.654,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.734,
+     "d": 5.76,
+     "sub": "Mabel was sitting on Crane\u2019s desk, in the wheelhouse, on top of a ledger. She would not move.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel",
+       10.734,
+       11.144
+      ],
+      [
+       "was",
+       11.144,
+       11.294
+      ],
+      [
+       "sitting",
+       11.294,
+       11.594
+      ],
+      [
+       "on",
+       11.594,
+       11.744
+      ],
+      [
+       "Crane\u2019s",
+       11.744,
+       12.274
+      ],
+      [
+       "desk,",
+       12.274,
+       12.684
+      ],
+      [
+       "in",
+       12.684,
+       12.884
+      ],
+      [
+       "the",
+       12.884,
+       12.944
+      ],
+      [
+       "wheelhouse,",
+       12.944,
+       13.664
+      ],
+      [
+       "on",
+       13.664,
+       13.904
+      ],
+      [
+       "top",
+       13.904,
+       14.204
+      ],
+      [
+       "of",
+       14.204,
+       14.304
+      ],
+      [
+       "a",
+       14.304,
+       14.344
+      ],
+      [
+       "ledger.",
+       14.344,
+       14.914
+      ],
+      [
+       "She",
+       15.334,
+       15.464
+      ],
+      [
+       "would",
+       15.464,
+       15.604
+      ],
+      [
+       "not",
+       15.604,
+       15.844
+      ],
+      [
+       "move.",
+       15.844,
+       16.494
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deck2",
+   "parent": "deck",
+   "hero0": "mabel",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -78,
+     -43
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "pose": "sit",
+     "face": "l",
+     "y": 0.8
+    },
+    "gus": {
+     "at": [
+      11.6,
+      14.4
+     ],
+     "to": [
+      12.8,
+      15.4
+     ],
+     "walk": [
+      -6.255,
+      -4.055
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 16.654,
+   "b": 19.953,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 17.229,
+     "d": 2.004,
+     "sub": "So Gus read what she was sitting on.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "So",
+       17.229,
+       17.409
+      ],
+      [
+       "Gus",
+       17.409,
+       17.759
+      ],
+      [
+       "read",
+       17.759,
+       18.199
+      ],
+      [
+       "what",
+       18.199,
+       18.409
+      ],
+      [
+       "she",
+       18.409,
+       18.489
+      ],
+      [
+       "was",
+       18.489,
+       18.619
+      ],
+      [
+       "sitting",
+       18.619,
+       18.929
+      ],
+      [
+       "on.",
+       18.929,
+       19.219
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ledger1",
+   "parent": "ledger",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     2,
+     2
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.8,
+      15.4
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 19.953,
+   "b": 27.19,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.623,
+     "d": 6.407,
+     "sub": "Four ships. The Keeper\u2019s Daughter, crossed out. The Saltgrass, crossed out. The Wenna Grey, crossed out.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Four",
+       20.623,
+       20.953
+      ],
+      [
+       "ships.",
+       20.953,
+       21.443
+      ],
+      [
+       "The",
+       21.443,
+       21.793
+      ],
+      [
+       "Keeper\u2019s",
+       21.793,
+       22.223
+      ],
+      [
+       "Daughter,",
+       22.223,
+       22.603
+      ],
+      [
+       "crossed",
+       22.603,
+       23.023
+      ],
+      [
+       "out.",
+       23.023,
+       23.533
+      ],
+      [
+       "The",
+       23.533,
+       23.623
+      ],
+      [
+       "Saltgrass,",
+       23.623,
+       24.323
+      ],
+      [
+       "crossed",
+       24.323,
+       24.773
+      ],
+      [
+       "out.",
+       24.773,
+       25.093
+      ],
+      [
+       "The",
+       25.413,
+       25.493
+      ],
+      [
+       "Wenna",
+       25.493,
+       25.823
+      ],
+      [
+       "Grey,",
+       25.823,
+       26.263
+      ],
+      [
+       "crossed",
+       26.263,
+       26.723
+      ],
+      [
+       "out.",
+       26.723,
+       27.023
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ledger2",
+   "parent": "ledger",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -28,
+     -31
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      12.8,
+      15.4
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 27.19,
+   "b": 39.978,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 27.865,
+     "d": 3.813,
+     "sub": "And the fourth, not yet. The Lantern. Saturday. Three twelve.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       27.865,
+       27.975
+      ],
+      [
+       "the",
+       27.975,
+       28.035
+      ],
+      [
+       "fourth,",
+       28.035,
+       28.475
+      ],
+      [
+       "not",
+       28.475,
+       28.715
+      ],
+      [
+       "yet.",
+       28.715,
+       29.335
+      ],
+      [
+       "The",
+       29.335,
+       29.425
+      ],
+      [
+       "Lantern.",
+       29.425,
+       30.065
+      ],
+      [
+       "Saturday.",
+       30.065,
+       30.735
+      ],
+      [
+       "Three",
+       30.735,
+       31.035
+      ],
+      [
+       "twelve.",
+       31.035,
+       31.675
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.788
+  }
+ ],
+ "hook": "Pip found Mabel. She was not lost. She was working.",
+ "hookEnd": 2.3,
+ "ask": "Three names crossed out. Will the fourth be?",
+ "askAt": 31.978,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 35.178,
+ "outro": "mabel",
+ "next": {
+  "part": 38,
+  "title": "The stolen key",
+  "when": "TONIGHT"
+ }
+}

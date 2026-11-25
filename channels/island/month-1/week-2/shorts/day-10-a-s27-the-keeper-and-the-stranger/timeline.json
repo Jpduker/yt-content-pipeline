@@ -1,0 +1,899 @@
+{
+ "code": "S27",
+ "title": "The keeper and the stranger",
+ "label": "THE KEEPER'S ISLAND \u00b7 27",
+ "DUR": 39.75,
+ "shots": [
+  {
+   "id": "face1",
+   "parent": "face",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -26.5,
+     -23.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -95.6,
+      -96.2
+     ],
+     "to": [
+      -94.2,
+      -96.6
+     ],
+     "walk": [
+      0.4,
+      2.4
+     ],
+     "pose": "up",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": "on",
+   "a": 0.0,
+   "b": 8.187,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.427,
+     "sub": "She was there, by the low lamp, hand on the shutter, watching the ship come on through the crack.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "She",
+       2.6,
+       2.76
+      ],
+      [
+       "was",
+       2.76,
+       2.94
+      ],
+      [
+       "there,",
+       2.94,
+       3.25
+      ],
+      [
+       "by",
+       3.25,
+       3.44
+      ],
+      [
+       "the",
+       3.44,
+       3.53
+      ],
+      [
+       "low",
+       3.53,
+       3.82
+      ],
+      [
+       "lamp,",
+       3.82,
+       4.29
+      ],
+      [
+       "hand",
+       4.49,
+       4.89
+      ],
+      [
+       "on",
+       4.89,
+       5.02
+      ],
+      [
+       "the",
+       5.02,
+       5.09
+      ],
+      [
+       "shutter,",
+       5.09,
+       5.57
+      ],
+      [
+       "watching",
+       5.95,
+       6.38
+      ],
+      [
+       "the",
+       6.38,
+       6.44
+      ],
+      [
+       "ship",
+       6.44,
+       6.73
+      ],
+      [
+       "come",
+       6.73,
+       7.02
+      ],
+      [
+       "on",
+       7.02,
+       7.25
+      ],
+      [
+       "through",
+       7.25,
+       7.42
+      ],
+      [
+       "the",
+       7.42,
+       7.49
+      ],
+      [
+       "crack.",
+       7.49,
+       8.03
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "face2",
+   "parent": "face",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -55,
+     -53
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -95.6,
+      -96.2
+     ],
+     "to": [
+      -94.2,
+      -96.6
+     ],
+     "walk": [
+      -7.602,
+      -5.602
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "under": "on",
+   "a": 8.187,
+   "b": 13.077,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.662,
+     "d": 3.695,
+     "sub": "Gus did not shout. He set his lantern down on the sand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       8.662,
+       9.002
+      ],
+      [
+       "did",
+       9.002,
+       9.172
+      ],
+      [
+       "not",
+       9.172,
+       9.462
+      ],
+      [
+       "shout.",
+       9.462,
+       9.902
+      ],
+      [
+       "He",
+       10.242,
+       10.352
+      ],
+      [
+       "set",
+       10.352,
+       10.572
+      ],
+      [
+       "his",
+       10.572,
+       10.712
+      ],
+      [
+       "lantern",
+       10.712,
+       11.232
+      ],
+      [
+       "down",
+       11.232,
+       11.532
+      ],
+      [
+       "on",
+       11.532,
+       11.652
+      ],
+      [
+       "the",
+       11.652,
+       11.722
+      ],
+      [
+       "sand.",
+       11.722,
+       12.352
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speak1",
+   "parent": "speak",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -136,
+     -136
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -94.2,
+      -96.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": "on",
+   "a": 13.077,
+   "b": 17.408,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 13.497,
+     "d": 3.751,
+     "sub": "You kept it lit, little one. Sixty years. I watched you every night.",
+     "dlg": "THE STRANGER",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "You",
+       13.497,
+       13.597
+      ],
+      [
+       "kept",
+       13.597,
+       13.877
+      ],
+      [
+       "it",
+       13.877,
+       13.957
+      ],
+      [
+       "lit,",
+       13.957,
+       14.187
+      ],
+      [
+       "little",
+       14.187,
+       14.407
+      ],
+      [
+       "one.",
+       14.407,
+       14.717
+      ],
+      [
+       "Sixty",
+       14.897,
+       15.307
+      ],
+      [
+       "years.",
+       15.307,
+       15.727
+      ],
+      [
+       "I",
+       15.897,
+       15.997
+      ],
+      [
+       "watched",
+       15.997,
+       16.397
+      ],
+      [
+       "you",
+       16.397,
+       16.477
+      ],
+      [
+       "every",
+       16.477,
+       16.757
+      ],
+      [
+       "night.",
+       16.757,
+       17.247
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speak2",
+   "parent": "speak",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -80,
+     -80
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -94.2,
+      -96.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "under": "on",
+   "a": 17.408,
+   "b": 23.217,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 17.883,
+     "d": 4.614,
+     "sub": "The sea has my debt. A ship for every year it gave me. Four ships. Then I am free.",
+     "dlg": "THE STRANGER",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       17.883,
+       17.953
+      ],
+      [
+       "sea",
+       17.953,
+       18.213
+      ],
+      [
+       "has",
+       18.213,
+       18.433
+      ],
+      [
+       "my",
+       18.433,
+       18.613
+      ],
+      [
+       "debt.",
+       18.613,
+       19.153
+      ],
+      [
+       "A",
+       19.153,
+       19.203
+      ],
+      [
+       "ship",
+       19.203,
+       19.503
+      ],
+      [
+       "for",
+       19.503,
+       19.613
+      ],
+      [
+       "every",
+       19.613,
+       19.923
+      ],
+      [
+       "year",
+       19.923,
+       20.153
+      ],
+      [
+       "it",
+       20.153,
+       20.233
+      ],
+      [
+       "gave",
+       20.233,
+       20.493
+      ],
+      [
+       "me.",
+       20.493,
+       20.723
+      ],
+      [
+       "Four",
+       20.943,
+       21.153
+      ],
+      [
+       "ships.",
+       21.153,
+       21.573
+      ],
+      [
+       "Then",
+       21.573,
+       21.773
+      ],
+      [
+       "I",
+       21.773,
+       21.883
+      ],
+      [
+       "am",
+       21.883,
+       22.053
+      ],
+      [
+       "free.",
+       22.053,
+       22.483
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "douse1",
+   "parent": "douse",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -28,
+     -28
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -93.4,
+      -97.2
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": "on",
+   "a": 23.217,
+   "b": 27.067,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 23.837,
+     "d": 3.07,
+     "sub": "Gus put his hand on the hot shutter, next to hers.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       23.837,
+       24.127
+      ],
+      [
+       "put",
+       24.127,
+       24.297
+      ],
+      [
+       "his",
+       24.297,
+       24.427
+      ],
+      [
+       "hand",
+       24.427,
+       24.767
+      ],
+      [
+       "on",
+       24.767,
+       24.867
+      ],
+      [
+       "the",
+       24.867,
+       24.927
+      ],
+      [
+       "hot",
+       24.927,
+       25.257
+      ],
+      [
+       "shutter,",
+       25.257,
+       25.667
+      ],
+      [
+       "next",
+       25.897,
+       26.147
+      ],
+      [
+       "to",
+       26.147,
+       26.277
+      ],
+      [
+       "hers.",
+       26.277,
+       26.907
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "douse2",
+   "parent": "douse",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -80,
+     -83
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -93.4,
+      -97.2
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.2,
+   "min": 3.0,
+   "cut": "hard",
+   "under": "on",
+   "events": [
+    {
+     "t": 3.035,
+     "kind": "thump"
+    }
+   ],
+   "a": 27.067,
+   "b": 39.75,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 27.742,
+     "d": 3.108,
+     "sub": "Then the man who has never let a light go out, closed one.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       27.742,
+       27.882
+      ],
+      [
+       "the",
+       27.882,
+       27.952
+      ],
+      [
+       "man",
+       27.952,
+       28.322
+      ],
+      [
+       "who",
+       28.322,
+       28.462
+      ],
+      [
+       "has",
+       28.462,
+       28.622
+      ],
+      [
+       "never",
+       28.622,
+       28.902
+      ],
+      [
+       "let",
+       28.902,
+       29.062
+      ],
+      [
+       "a",
+       29.062,
+       29.102
+      ],
+      [
+       "light",
+       29.102,
+       29.392
+      ],
+      [
+       "go",
+       29.392,
+       29.642
+      ],
+      [
+       "out,",
+       29.642,
+       29.902
+      ],
+      [
+       "closed",
+       30.112,
+       30.612
+      ],
+      [
+       "one.",
+       30.612,
+       30.852
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.083
+  }
+ ],
+ "hook": "Mother and son, a hand apart, and a lamp between them.",
+ "hookEnd": 2.3,
+ "ask": "She called him \"little one\". After sixty years. Would you forgive her?",
+ "askAt": 31.15,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 34.95,
+ "outro": "lamp",
+ "next": {
+  "part": 28,
+  "title": "The coat on the rocks",
+  "when": "TONIGHT"
+ }
+}

@@ -1,0 +1,785 @@
+{
+ "code": "S06",
+ "title": "Three cables, one cut",
+ "label": "THE KEEPER'S ISLAND \u00b7 6",
+ "DUR": 43.455,
+ "shots": [
+  {
+   "id": "tower1",
+   "parent": "tower",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 1.2,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "cables"
+   ],
+   "lamp": "off",
+   "a": 0.0,
+   "b": 7.306,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.546,
+     "sub": "At dawn Gus went up with his lantern. Behind the lamp run three cables.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.73
+      ],
+      [
+       "dawn",
+       2.73,
+       3.19
+      ],
+      [
+       "Gus",
+       3.19,
+       3.46
+      ],
+      [
+       "went",
+       3.46,
+       3.65
+      ],
+      [
+       "up",
+       3.65,
+       3.81
+      ],
+      [
+       "with",
+       3.81,
+       3.92
+      ],
+      [
+       "his",
+       3.92,
+       4.08
+      ],
+      [
+       "lantern.",
+       4.08,
+       4.68
+      ],
+      [
+       "Behind",
+       5.08,
+       5.45
+      ],
+      [
+       "the",
+       5.45,
+       5.51
+      ],
+      [
+       "lamp",
+       5.51,
+       5.91
+      ],
+      [
+       "run",
+       5.91,
+       6.13
+      ],
+      [
+       "three",
+       6.13,
+       6.46
+      ],
+      [
+       "cables.",
+       6.46,
+       7.15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tower2",
+   "parent": "tower",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     12
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.8,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "cables"
+   ],
+   "lamp": "off",
+   "a": 7.306,
+   "b": 13.923,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 7.931,
+     "d": 5.352,
+     "sub": "Two were whole, and wet with sea-mist. The third was cut clean through. And it was dry.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Two",
+       7.931,
+       8.161
+      ],
+      [
+       "were",
+       8.161,
+       8.301
+      ],
+      [
+       "whole,",
+       8.301,
+       8.761
+      ],
+      [
+       "and",
+       8.761,
+       8.951
+      ],
+      [
+       "wet",
+       8.951,
+       9.161
+      ],
+      [
+       "with",
+       9.161,
+       9.361
+      ],
+      [
+       "sea-mist.",
+       9.361,
+       10.041
+      ],
+      [
+       "The",
+       10.401,
+       10.481
+      ],
+      [
+       "third",
+       10.481,
+       10.871
+      ],
+      [
+       "was",
+       10.871,
+       11.071
+      ],
+      [
+       "cut",
+       11.071,
+       11.291
+      ],
+      [
+       "clean",
+       11.291,
+       11.691
+      ],
+      [
+       "through.",
+       11.691,
+       12.141
+      ],
+      [
+       "And",
+       12.381,
+       12.521
+      ],
+      [
+       "it",
+       12.521,
+       12.581
+      ],
+      [
+       "was",
+       12.581,
+       12.751
+      ],
+      [
+       "dry.",
+       12.751,
+       13.281
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     45,
+     45
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.8,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 13.923,
+   "b": 20.026,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.683,
+     "d": 5.183,
+     "sub": "Dry means cut from inside, after the mist. And whoever did it left in a hurry.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dry",
+       14.683,
+       15.043
+      ],
+      [
+       "means",
+       15.043,
+       15.393
+      ],
+      [
+       "cut",
+       15.393,
+       15.653
+      ],
+      [
+       "from",
+       15.653,
+       15.863
+      ],
+      [
+       "inside,",
+       15.863,
+       16.643
+      ],
+      [
+       "after",
+       16.643,
+       16.943
+      ],
+      [
+       "the",
+       16.943,
+       17.043
+      ],
+      [
+       "mist.",
+       17.043,
+       17.563
+      ],
+      [
+       "And",
+       17.953,
+       18.133
+      ],
+      [
+       "whoever",
+       18.133,
+       18.493
+      ],
+      [
+       "did",
+       18.493,
+       18.643
+      ],
+      [
+       "it",
+       18.643,
+       18.753
+      ],
+      [
+       "left",
+       18.753,
+       19.143
+      ],
+      [
+       "in",
+       19.143,
+       19.243
+      ],
+      [
+       "a",
+       19.243,
+       19.273
+      ],
+      [
+       "hurry.",
+       19.273,
+       19.853
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -7,
+     -5
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.6,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 20.026,
+   "b": 26.587,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.701,
+     "d": 5.406,
+     "sub": "The window was open. The stairs were\u2026 painted. Dunn had painted them that very morning.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       20.701,
+       20.761
+      ],
+      [
+       "window",
+       20.761,
+       21.241
+      ],
+      [
+       "was",
+       21.241,
+       21.441
+      ],
+      [
+       "open.",
+       21.441,
+       21.941
+      ],
+      [
+       "The",
+       22.251,
+       22.321
+      ],
+      [
+       "stairs",
+       22.321,
+       22.901
+      ],
+      [
+       "were\u2026",
+       22.901,
+       23.011
+      ],
+      [
+       "painted.",
+       23.011,
+       23.621
+      ],
+      [
+       "Dunn",
+       23.991,
+       24.261
+      ],
+      [
+       "had",
+       24.261,
+       24.441
+      ],
+      [
+       "painted",
+       24.441,
+       24.881
+      ],
+      [
+       "them",
+       24.881,
+       25.101
+      ],
+      [
+       "that",
+       25.101,
+       25.291
+      ],
+      [
+       "very",
+       25.291,
+       25.611
+      ],
+      [
+       "morning.",
+       25.611,
+       26.101
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prints1",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     102,
+     99
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.6,
+      -19.9
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    21.8,
+    9.3,
+    -19.2
+   ],
+   "a": 26.587,
+   "b": 43.455,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 27.507,
+     "d": 7.248,
+     "sub": "Yellow paint. On the stairs, going down. Across the grass. Toward a door in the rock that Gus had never seen.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Yellow",
+       27.507,
+       27.867
+      ],
+      [
+       "paint.",
+       27.867,
+       28.367
+      ],
+      [
+       "On",
+       28.747,
+       28.917
+      ],
+      [
+       "the",
+       28.917,
+       28.987
+      ],
+      [
+       "stairs,",
+       28.987,
+       29.587
+      ],
+      [
+       "going",
+       29.587,
+       29.967
+      ],
+      [
+       "down.",
+       29.967,
+       30.537
+      ],
+      [
+       "Across",
+       30.537,
+       30.897
+      ],
+      [
+       "the",
+       30.897,
+       30.977
+      ],
+      [
+       "grass.",
+       30.977,
+       31.547
+      ],
+      [
+       "Toward",
+       31.847,
+       32.237
+      ],
+      [
+       "a",
+       32.237,
+       32.287
+      ],
+      [
+       "door",
+       32.287,
+       32.687
+      ],
+      [
+       "in",
+       32.687,
+       32.777
+      ],
+      [
+       "the",
+       32.777,
+       32.857
+      ],
+      [
+       "rock",
+       32.857,
+       33.287
+      ],
+      [
+       "that",
+       33.287,
+       33.467
+      ],
+      [
+       "Gus",
+       33.467,
+       33.817
+      ],
+      [
+       "had",
+       33.817,
+       33.967
+      ],
+      [
+       "never",
+       33.967,
+       34.247
+      ],
+      [
+       "seen.",
+       34.247,
+       34.757
+      ]
+     ]
+    }
+   ],
+   "camEnd": 8.468
+  }
+ ],
+ "hook": "Three cables. One cut. The cut one was dry.",
+ "hookEnd": 2.3,
+ "ask": "Which way did the cutter leave? Stairs, or window?",
+ "askAt": 35.055,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 38.655,
+ "outro": "lamp",
+ "next": {
+  "part": 7,
+  "title": "The door in the rock",
+  "when": "TOMORROW"
+ }
+}

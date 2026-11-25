@@ -1,0 +1,821 @@
+{
+ "code": "S34",
+ "title": "The contract in the sand",
+ "label": "THE KEEPER'S ISLAND \u00b7 34",
+ "DUR": 42.26,
+ "shots": [
+  {
+   "id": "rollo1",
+   "parent": "rollo",
+   "hero0": "rollo",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     53.5,
+     56.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 10.464,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 7.704,
+     "sub": "Rollo had come along in Gus\u2019s coat pocket, uninvited. He found the paper wedged under a crate, and tried to eat it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Rollo",
+       2.6,
+       3.1
+      ],
+      [
+       "had",
+       3.1,
+       3.28
+      ],
+      [
+       "come",
+       3.28,
+       3.52
+      ],
+      [
+       "along",
+       3.52,
+       3.96
+      ],
+      [
+       "in",
+       3.96,
+       4.12
+      ],
+      [
+       "Gus\u2019s",
+       4.12,
+       4.55
+      ],
+      [
+       "coat",
+       4.55,
+       4.84
+      ],
+      [
+       "pocket,",
+       4.84,
+       5.38
+      ],
+      [
+       "uninvited.",
+       5.73,
+       6.59
+      ],
+      [
+       "He",
+       7.08,
+       7.18
+      ],
+      [
+       "found",
+       7.18,
+       7.52
+      ],
+      [
+       "the",
+       7.52,
+       7.58
+      ],
+      [
+       "paper",
+       7.58,
+       7.98
+      ],
+      [
+       "wedged",
+       7.98,
+       8.5
+      ],
+      [
+       "under",
+       8.5,
+       8.74
+      ],
+      [
+       "a",
+       8.74,
+       8.77
+      ],
+      [
+       "crate,",
+       8.77,
+       9.37
+      ],
+      [
+       "and",
+       9.37,
+       9.52
+      ],
+      [
+       "tried",
+       9.52,
+       9.83
+      ],
+      [
+       "to",
+       9.83,
+       9.92
+      ],
+      [
+       "eat",
+       9.92,
+       9.98
+      ],
+      [
+       "it.",
+       9.98,
+       10.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rollo2",
+   "parent": "rollo",
+   "hero0": "rollo",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     11,
+     11
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 10.464,
+   "b": 13.464,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.939,
+     "d": 1.716,
+     "sub": "Gus got it back. Mostly.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       10.939,
+       11.219
+      ],
+      [
+       "got",
+       11.219,
+       11.409
+      ],
+      [
+       "it",
+       11.409,
+       11.499
+      ],
+      [
+       "back.",
+       11.499,
+       11.939
+      ],
+      [
+       "Mostly.",
+       11.939,
+       12.659
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read1",
+   "parent": "read",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     88,
+     123
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 13.464,
+   "b": 19.817,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.134,
+     "d": 5.523,
+     "sub": "Old paper, salt-stained. Four ships for four years of life. Payable to the bearer.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Old",
+       14.134,
+       14.414
+      ],
+      [
+       "paper,",
+       14.414,
+       14.884
+      ],
+      [
+       "salt-stained.",
+       14.884,
+       15.774
+      ],
+      [
+       "Four",
+       16.124,
+       16.424
+      ],
+      [
+       "ships",
+       16.424,
+       16.784
+      ],
+      [
+       "for",
+       16.784,
+       16.924
+      ],
+      [
+       "four",
+       16.924,
+       17.304
+      ],
+      [
+       "years",
+       17.304,
+       17.644
+      ],
+      [
+       "of",
+       17.644,
+       17.744
+      ],
+      [
+       "life.",
+       17.744,
+       18.214
+      ],
+      [
+       "Payable",
+       18.214,
+       18.894
+      ],
+      [
+       "to",
+       18.894,
+       19.024
+      ],
+      [
+       "the",
+       19.024,
+       19.134
+      ],
+      [
+       "bearer.",
+       19.134,
+       19.654
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read2",
+   "parent": "read",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     77,
+     77
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw",
+    "orig": {
+     "az": [
+      42,
+      42
+     ],
+     "d": [
+      7.92,
+      6.73
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 19.817,
+   "b": 25.599,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.492,
+     "d": 4.387,
+     "sub": "Signed with an M. Witnessed in a thin, sloping hand: S. Crane.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Signed",
+       20.492,
+       20.852
+      ],
+      [
+       "with",
+       20.852,
+       20.982
+      ],
+      [
+       "an",
+       20.982,
+       21.092
+      ],
+      [
+       "M.",
+       21.092,
+       21.522
+      ],
+      [
+       "Witnessed",
+       21.892,
+       22.302
+      ],
+      [
+       "in",
+       22.302,
+       22.392
+      ],
+      [
+       "a",
+       22.392,
+       22.422
+      ],
+      [
+       "thin,",
+       22.422,
+       22.802
+      ],
+      [
+       "sloping",
+       22.802,
+       23.302
+      ],
+      [
+       "hand:",
+       23.302,
+       23.842
+      ],
+      [
+       "S.",
+       23.992,
+       24.252
+      ],
+      [
+       "Crane.",
+       24.252,
+       24.882
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wide1",
+   "parent": "wide",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -60,
+     -60
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -90.4,
+      -89.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 25.599,
+   "b": 30.303,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 26.219,
+     "d": 3.924,
+     "sub": "Payable to the bearer. Whoever holds the paper is owed the ships.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Payable",
+       26.219,
+       26.649
+      ],
+      [
+       "to",
+       26.649,
+       26.759
+      ],
+      [
+       "the",
+       26.759,
+       26.849
+      ],
+      [
+       "bearer.",
+       26.849,
+       27.399
+      ],
+      [
+       "Whoever",
+       27.759,
+       28.069
+      ],
+      [
+       "holds",
+       28.069,
+       28.439
+      ],
+      [
+       "the",
+       28.439,
+       28.519
+      ],
+      [
+       "paper",
+       28.519,
+       28.969
+      ],
+      [
+       "is",
+       28.969,
+       29.139
+      ],
+      [
+       "owed",
+       29.139,
+       29.489
+      ],
+      [
+       "the",
+       29.489,
+       29.559
+      ],
+      [
+       "ships.",
+       29.559,
+       30.139
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wide2",
+   "parent": "wide",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -100,
+     -103
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -90.4,
+      -89.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 30.303,
+   "b": 42.26,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 30.978,
+     "d": 2.382,
+     "sub": "And the bearer had just sailed into their harbour.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       30.978,
+       31.098
+      ],
+      [
+       "the",
+       31.098,
+       31.158
+      ],
+      [
+       "bearer",
+       31.158,
+       31.618
+      ],
+      [
+       "had",
+       31.618,
+       31.848
+      ],
+      [
+       "just",
+       31.848,
+       32.108
+      ],
+      [
+       "sailed",
+       32.108,
+       32.478
+      ],
+      [
+       "into",
+       32.478,
+       32.648
+      ],
+      [
+       "their",
+       32.648,
+       32.808
+      ],
+      [
+       "harbour.",
+       32.808,
+       33.358
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.357
+  }
+ ],
+ "hook": "Rollo found paper in the cave. Rollo cannot read. Gus can.",
+ "hookEnd": 2.3,
+ "ask": "The debt was never owed to the sea. So who is Silas Crane collecting for?",
+ "askAt": 33.66,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 37.46,
+ "outro": "mabel",
+ "next": {
+  "part": 35,
+  "title": "Dunn\u2019s confession",
+  "when": "TOMORROW"
+ }
+}

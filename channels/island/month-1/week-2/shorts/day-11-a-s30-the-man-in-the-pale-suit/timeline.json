@@ -1,0 +1,742 @@
+{
+ "code": "S30",
+ "title": "The man in the pale suit",
+ "label": "THE KEEPER'S ISLAND \u00b7 30",
+ "DUR": 36.03,
+ "shots": [
+  {
+   "id": "meet1",
+   "parent": "meet",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -21.5,
+     -18.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "crane": {
+     "at": [
+      11.0,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "to": [
+      9.4,
+      13.4
+     ],
+     "walk": [
+      0.2,
+      2.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      7.6,
+      13.6
+     ],
+     "pose": "sit",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "props": [
+    "barge"
+   ],
+   "a": 0.0,
+   "b": 9.284,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.964,
+     "sub": "Gus came down to the quay with Mabel. Mabel took one look at the man and sat down very fast.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       2.6,
+       2.91
+      ],
+      [
+       "came",
+       2.91,
+       3.22
+      ],
+      [
+       "down",
+       3.22,
+       3.55
+      ],
+      [
+       "to",
+       3.55,
+       3.64
+      ],
+      [
+       "the",
+       3.64,
+       3.72
+      ],
+      [
+       "quay",
+       3.72,
+       4.03
+      ],
+      [
+       "with",
+       4.03,
+       4.21
+      ],
+      [
+       "Mabel.",
+       4.21,
+       4.68
+      ],
+      [
+       "Mabel",
+       5.13,
+       5.5
+      ],
+      [
+       "took",
+       5.5,
+       5.75
+      ],
+      [
+       "one",
+       5.75,
+       6.01
+      ],
+      [
+       "look",
+       6.01,
+       6.22
+      ],
+      [
+       "at",
+       6.22,
+       6.31
+      ],
+      [
+       "the",
+       6.31,
+       6.38
+      ],
+      [
+       "man",
+       6.38,
+       6.78
+      ],
+      [
+       "and",
+       6.78,
+       6.9
+      ],
+      [
+       "sat",
+       6.9,
+       7.17
+      ],
+      [
+       "down",
+       7.17,
+       7.59
+      ],
+      [
+       "very",
+       7.59,
+       7.91
+      ],
+      [
+       "fast.",
+       7.91,
+       8.56
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offer1",
+   "parent": "offer",
+   "hero0": "crane",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -1,
+     -1
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "crane": {
+     "at": [
+      11.0,
+      13.8
+     ],
+     "pose": "offer",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      9.4,
+      13.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 9.284,
+   "b": 13.804,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 9.704,
+     "d": 3.94,
+     "sub": "I buy what the sea leaves behind. Your rocks have been generous lately.",
+     "dlg": "CRANE",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "I",
+       9.704,
+       9.874
+      ],
+      [
+       "buy",
+       9.874,
+       10.144
+      ],
+      [
+       "what",
+       10.144,
+       10.314
+      ],
+      [
+       "the",
+       10.314,
+       10.374
+      ],
+      [
+       "sea",
+       10.374,
+       10.614
+      ],
+      [
+       "leaves",
+       10.614,
+       10.924
+      ],
+      [
+       "behind.",
+       10.924,
+       11.534
+      ],
+      [
+       "Your",
+       11.774,
+       11.954
+      ],
+      [
+       "rocks",
+       11.954,
+       12.354
+      ],
+      [
+       "have",
+       12.354,
+       12.444
+      ],
+      [
+       "been",
+       12.444,
+       12.644
+      ],
+      [
+       "generous",
+       12.644,
+       13.144
+      ],
+      [
+       "lately.",
+       13.144,
+       13.644
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offer2",
+   "parent": "offer",
+   "hero0": "crane",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     55,
+     55
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "crane": {
+     "at": [
+      11.0,
+      13.8
+     ],
+     "pose": "offer",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      9.4,
+      13.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 13.804,
+   "b": 18.893,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 14.479,
+     "d": 3.694,
+     "sub": "Sell me the salvage rights, keeper, and I will forget your mother\u2019s debt.",
+     "dlg": "CRANE",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Sell",
+       14.479,
+       14.709
+      ],
+      [
+       "me",
+       14.709,
+       14.839
+      ],
+      [
+       "the",
+       14.839,
+       14.909
+      ],
+      [
+       "salvage",
+       14.909,
+       15.399
+      ],
+      [
+       "rights,",
+       15.399,
+       15.769
+      ],
+      [
+       "keeper,",
+       15.769,
+       16.239
+      ],
+      [
+       "and",
+       16.399,
+       16.549
+      ],
+      [
+       "I",
+       16.549,
+       16.629
+      ],
+      [
+       "will",
+       16.629,
+       16.759
+      ],
+      [
+       "forget",
+       16.759,
+       17.139
+      ],
+      [
+       "your",
+       17.139,
+       17.239
+      ],
+      [
+       "mother\u2019s",
+       17.239,
+       17.619
+      ],
+      [
+       "debt.",
+       17.619,
+       18.169
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -54,
+     -52
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      9.4,
+      13.4
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 18.893,
+   "b": 24.771,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 19.513,
+     "d": 5.098,
+     "sub": "Nobody on the island knew about the debt. Nobody but Gus, a cat, a mouse\u2026",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nobody",
+       19.513,
+       20.073
+      ],
+      [
+       "on",
+       20.073,
+       20.223
+      ],
+      [
+       "the",
+       20.223,
+       20.363
+      ],
+      [
+       "island",
+       20.363,
+       20.773
+      ],
+      [
+       "knew",
+       20.773,
+       20.933
+      ],
+      [
+       "about",
+       20.933,
+       21.153
+      ],
+      [
+       "the",
+       21.153,
+       21.243
+      ],
+      [
+       "debt.",
+       21.243,
+       21.663
+      ],
+      [
+       "Nobody",
+       22.083,
+       22.543
+      ],
+      [
+       "but",
+       22.543,
+       22.703
+      ],
+      [
+       "Gus,",
+       22.703,
+       23.323
+      ],
+      [
+       "a",
+       23.323,
+       23.393
+      ],
+      [
+       "cat,",
+       23.393,
+       23.903
+      ],
+      [
+       "a",
+       23.903,
+       23.963
+      ],
+      [
+       "mouse\u2026",
+       23.963,
+       24.613
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -74,
+     -77
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      9.4,
+      13.4
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 24.771,
+   "b": 36.03,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 25.446,
+     "d": 2.284,
+     "sub": "and the woman who had walked back into the sea.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "and",
+       25.446,
+       25.566
+      ],
+      [
+       "the",
+       25.566,
+       25.626
+      ],
+      [
+       "woman",
+       25.626,
+       26.066
+      ],
+      [
+       "who",
+       26.066,
+       26.236
+      ],
+      [
+       "had",
+       26.236,
+       26.336
+      ],
+      [
+       "walked",
+       26.336,
+       26.776
+      ],
+      [
+       "back",
+       26.776,
+       27.066
+      ],
+      [
+       "into",
+       27.066,
+       27.226
+      ],
+      [
+       "the",
+       27.226,
+       27.316
+      ],
+      [
+       "sea.",
+       27.316,
+       27.726
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.259
+  }
+ ],
+ "hook": "Silas Crane made Gus an offer. He already knew the answer.",
+ "hookEnd": 2.3,
+ "ask": "\"Your mother\u2019s debt.\" Who told him?",
+ "askAt": 28.03,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 31.23,
+ "outro": "lamp",
+ "next": {
+  "part": 31,
+  "title": "Pip spies on the barge",
+  "when": "TOMORROW"
+ }
+}

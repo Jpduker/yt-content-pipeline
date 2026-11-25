@@ -1,0 +1,689 @@
+{
+ "code": "S21",
+ "day": "2026-11-26",
+ "slot": 1,
+ "title": "The boat that belonged to nobody",
+ "hook": "The wrecked boat had a name. Dunn had been hiding it.",
+ "ask": "A boat named for a keeper, crewed by nobody. What was it carrying?",
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Searching - Nat Keefe.mp3",
+  "hit": [
+   24.39,
+   75.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Searching · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "harbour",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "at": [
+     7.0,
+     1.8,
+     13.2
+    ],
+    "az": [
+     -63.5,
+     -60.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3.6,
+      14.4
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "to": [
+      7.4,
+      12.6
+     ],
+     "walk": [
+      0.6,
+      5.6
+     ],
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "tag": false
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Gus walked into the harbour at first light, the locket in his fist.",
+     "pause": 0.3
+    }
+   ],
+   "lead": 1.4,
+   "tail": 0.2,
+   "amb": "harbour"
+  },
+  {
+   "id": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 3.0,
+    "at": [
+     8.5,
+     1.9,
+     12.4
+    ],
+    "az": [
+     -48,
+     -48
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1,
+     "poses": [
+      [
+       0.9,
+       "idle"
+      ]
+     ]
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Dunn, the harbour master, saw him coming and stopped writing.",
+     "pause": 0.3
+    }
+   ],
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "amb": "harbour"
+  },
+  {
+   "id": "held",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "at": [
+     8.3,
+     1.6,
+     12.5
+    ],
+    "az": [
+     -34,
+     -32
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Gus held out the locket, and said nothing.",
+     "pause": 0.3
+    }
+   ],
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "amb": "harbour"
+  },
+  {
+   "id": "silence",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "at": [
+     8.5,
+     1.9,
+     12.4
+    ],
+    "az": [
+     -30,
+     -30
+    ],
+    "d": [
+     14.84,
+     14.84
+    ],
+    "h": [
+     6.83,
+     6.83
+    ],
+    "move": "locked",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "lit": 0
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "It worked better than shouting.",
+     "pause": 0.5
+    }
+   ],
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "amb": "harbour"
+  },
+  {
+   "id": "drawer",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "at": [
+     9.6,
+     1.9,
+     12.2
+    ],
+    "az": [
+     -12,
+     -12
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1,
+     "poses": [
+      [
+       1.4,
+       "point"
+      ]
+     ]
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Dunn sighed, unlocked a drawer, and took out a brass plate.",
+     "pause": 0.3
+    }
+   ],
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "amb": "harbour"
+  },
+  {
+   "id": "nocrew",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 3.0,
+    "at": [
+     8.5,
+     1.6,
+     12.4
+    ],
+    "az": [
+     -104,
+     -104
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "No owner. No port. No crew. Just a name, painted on the bow.",
+     "dlg": "DUNN",
+     "pause": 0.3
+    }
+   ],
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "amb": "harbour"
+  },
+  {
+   "id": "plate",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "at": [
+     8.5,
+     1.9,
+     12.4
+    ],
+    "az": [
+     -104,
+     -104
+    ],
+    "d": [
+     9,
+     9
+    ],
+    "h": [
+     3,
+     3
+    ]
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "She was called the Keeper’s Daughter.",
+     "dlg": "DUNN",
+     "pause": 0.6
+    }
+   ],
+   "insert": "plate",
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "amb": "harbour"
+  },
+  {
+   "id": "sister",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "at": [
+     7.4,
+     1.9,
+     12.6
+    ],
+    "az": [
+     -96,
+     -99
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "Gus never had a sister.",
+     "pause": 0.5
+    }
+   ],
+   "min": 2.6,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "amb": "harbour"
+  },
+  {
+   "id": "rocks",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "at": [
+     10.6,
+     1.8,
+     -45.4
+    ],
+    "az": [
+     -128,
+     -124
+    ],
+    "d": [
+     11.88,
+     14.84
+    ],
+    "h": [
+     1.4,
+     8.16
+    ],
+    "move": "crane",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n7",
+     "text": "His mother was the keeper’s only daughter.",
+     "pause": 0.4
+    }
+   ],
+   "props": [
+    "wreck"
+   ],
+   "lead": 0.5,
+   "tail": 0.2
+  },
+  {
+   "id": "sea",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "at": [
+     10.3,
+     1.9,
+     -45.0
+    ],
+    "az": [
+     -104,
+     -107
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n8",
+     "text": "And she was lost at sea, the night he was born.",
+     "pause": 1.0
+    }
+   ],
+   "props": [
+    "wreck"
+   ],
+   "tail": 1.0,
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25
+  }
+ ],
+ "thumb": "a brass boat plate reading THE KEEPER’S DAUGHTER on a harbour master’s desk, a lighthouse keeper in the doorway",
+ "thumbText": "HIS MOTHER’S BOAT?",
+ "label": "THE KEEPER'S ISLAND · 21",
+ "outro": "lamp",
+ "next": {
+  "part": 22,
+  "title": "Marlo saw two lights",
+  "when": "TONIGHT"
+ },
+ "version": "t2"
+}

@@ -16,8 +16,10 @@ for s in TL['shots']:
         for w, a, b in v.get('w', []):
             i, j = int(a * SR), int(b * SR)
             if j - i < SR * .05: continue
-            h = int(SR * .01); fr = np.array([np.mean(vo[k:k + h] ** 2) for k in range(i, j - h + 1, h)])   # the word's voiced core: its loudest 60 % of 10 ms frames
-            core = 10 * np.log10(np.mean(np.sort(fr)[-max(1, int(len(fr) * .6)):]) + 1e-12)                 # (a word's quiet decay tail is not what makes it heard)
+            h = int(SR * .01); n = max(1, int((j - i) / h * .6))                                          # the word's voiced core: as many of its loudest 10 ms frames as 60 % of its length
+            i2, j2 = max(0, i - int(SR * .15)), min(len(vo), j + int(SR * .15))                            # searched ±150 ms: the aligner often pins a short last word ('it.') into the silence after it
+            fr = np.array([np.mean(vo[k:k + h] ** 2) for k in range(i2, j2 - h + 1, h)])
+            core = 10 * np.log10(np.mean(np.sort(fr)[-n:]) + 1e-12)
             snr = core - db(bed[i:j])
             if snr < 9: rows.append(('FAIL', f"word “{w}” at {a:.2f}s is only {snr:.1f} dB above the music/ambience"))
 vopk = pk(vo)
@@ -31,6 +33,17 @@ win = int(SR * .1); env = np.array([np.abs(mix[k:k + win]).max() for k in range(
 for k, q in enumerate(quiet[:-15]):
     run = run + 1 if q else 0
     if run == 12: rows.append(('WARN', f'{run / 10:.1f}s of near-silence at {k / 10 - 1.1:.1f}s'))
+# music must sit under the narration, not on top of it (Vivek 2026-11-25: "too loud… not dominate the narration")
+_lv = os.path.join(D, 'out', 'levels.json')
+if os.path.exists(_lv):
+    LV = json.load(open(_lv))
+    for k, g in enumerate(LV['music_below_voice_db']):
+        if g < 18: rows.append(('FAIL', f'line {k + 1}: music only {g:.1f} dB under the voice (needs ≥ 18)'))
+    for k, g in enumerate(LV['amb_below_voice_db']):
+        if g < 15: rows.append(('FAIL', f'line {k + 1}: ambience only {g:.1f} dB under the voice (needs ≥ 15)'))
+_lv = json.load(open(os.path.join(D, 'out', 'levels.json'))) if os.path.exists(os.path.join(D, 'out', 'levels.json')) else {}
+if 'lufs' not in _lv: rows.append(('FAIL', 'mix is not mastered (run master.py: static gain to -14 LUFS + peak limiter)'))   # 2026-11-25: 21 Shorts slipped through unmastered
+elif abs(_lv['lufs'] + 14) > .6: rows.append(('FAIL', f"mix is {_lv['lufs']} LUFS, not -14 (re-run master.py)"))
 nf = sum(r[0] == 'FAIL' for r in rows)
 print(f"{TL['code']} audio: {nf} FAIL, {len(rows) - nf} WARN | narration peak {vopk:.1f} dBFS, mix peak {pk(mix):.1f} dBFS")
 for r in rows[:30]: print('  ', *r)

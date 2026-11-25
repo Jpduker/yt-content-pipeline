@@ -1,0 +1,322 @@
+{
+ "code": "S04",
+ "day": "2026-11-17",
+ "slot": 2,
+ "title": "Pip saw someone on the rocks",
+ "label": "THE KEEPER'S ISLAND · 4",
+ "hook": "Pip sees everything from up there. This time, he wished he hadn’t.",
+ "ask": "Would you tell the keeper what you saw… if nobody believed you?",
+ "music": {
+  "mood": "day",
+  "track": "yt-audio-library/calm/Ghibli Station - The Mini Vandals.mp3",
+  "hit": [
+   20.33,
+   35.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Ghibli Station · The Mini Vandals · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "fly",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "az": [
+     -35,
+     -25
+    ],
+    "d": [
+     9,
+     8
+    ],
+    "h": [
+     2.4,
+     2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      -4,
+      -4
+     ],
+     "to": [
+      10,
+      -30
+     ],
+     "pose": "fly",
+     "y": 9,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Pip the gull flies over the island every morning, mostly to be seen flying."
+    },
+    {
+     "id": "n2",
+     "text": "He saw the wreck. He saw Gus on the stairs. And on the north rocks, he saw a coat.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 1.2,
+   "tail": 0.6,
+   "parent": "fly",
+   "amb": "harbour"
+  },
+  {
+   "id": "rocks",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "at": [
+     12,
+     1.1,
+     -46
+    ],
+    "az": [
+     15,
+     0
+    ],
+    "d": [
+     14,
+     12
+    ],
+    "h": [
+     6.5,
+     5.5
+    ],
+    "orig": {
+     "az": [
+      -20,
+      -35
+     ],
+     "d": [
+      14,
+      12
+     ],
+     "h": [
+      6.5,
+      5.5
+     ]
+    }
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      6,
+      -38
+     ],
+     "to": [
+      12,
+      -41
+     ],
+     "pose": "fly",
+     "y": 5,
+     "fly": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "A yellow coat, hood up, facing the lighthouse. Standing where no boat could land.",
+     "pause": 1.0
+    }
+   ],
+   "props": [
+    "wreck"
+   ],
+   "lead": 0.9,
+   "tail": 0.9,
+   "parent": "rocks"
+  },
+  {
+   "id": "empty1",
+   "parent": "empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     -36.5,
+     -33.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Pip screamed it to the whole harbour. Gulls are not taken seriously.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.7,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "empty2",
+   "parent": "empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -55,
+     -53
+    ],
+    "d": [
+     3.75,
+     3.08
+    ],
+    "h": [
+     1.12,
+     0.92
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "By the time Gus looked up… the rocks were empty.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "empty3",
+   "parent": "empty",
+   "hero0": "pip",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.6,
+    "az": [
+     -75,
+     -78
+    ],
+    "d": [
+     3.75,
+     7.03
+    ],
+    "h": [
+     1.12,
+     3.23
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      11.2,
+      -42.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "But the coat had left something behind.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ]
+  }
+ ],
+ "next": {
+  "part": 5,
+  "title": "The stake-out",
+  "when": "TOMORROW"
+ },
+ "outro": "mabel",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

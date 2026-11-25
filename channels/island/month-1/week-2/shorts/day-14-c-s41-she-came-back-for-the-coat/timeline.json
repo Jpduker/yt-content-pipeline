@@ -1,0 +1,960 @@
+{
+ "code": "S41",
+ "title": "She came back for the coat",
+ "label": "THE KEEPER'S ISLAND \u00b7 41",
+ "DUR": 46.943,
+ "shots": [
+  {
+   "id": "crane1",
+   "parent": "crane",
+   "hero0": "crane",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -26.5,
+     -23.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "crane": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "stranger": {
+     "at": [
+      -93.8,
+      -86.6
+     ],
+     "to": [
+      -93.4,
+      -93.6
+     ],
+     "walk": [
+      3.0,
+      8.0
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": "on",
+   "events": [
+    {
+     "t": 3.0,
+     "kind": "splash"
+    }
+   ],
+   "a": 0.0,
+   "b": 8.951,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.191,
+     "sub": "In the cave, Silas Crane stood at the under-lamp with the stolen key, counting, the way she used to.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "In",
+       2.6,
+       2.72
+      ],
+      [
+       "the",
+       2.72,
+       2.79
+      ],
+      [
+       "cave,",
+       2.79,
+       3.33
+      ],
+      [
+       "Silas",
+       3.33,
+       3.79
+      ],
+      [
+       "Crane",
+       3.79,
+       4.25
+      ],
+      [
+       "stood",
+       4.25,
+       4.51
+      ],
+      [
+       "at",
+       4.51,
+       4.6
+      ],
+      [
+       "the",
+       4.6,
+       4.74
+      ],
+      [
+       "under-lamp",
+       4.74,
+       5.26
+      ],
+      [
+       "with",
+       5.26,
+       5.36
+      ],
+      [
+       "the",
+       5.36,
+       5.44
+      ],
+      [
+       "stolen",
+       5.44,
+       5.99
+      ],
+      [
+       "key,",
+       5.99,
+       6.41
+      ],
+      [
+       "counting,",
+       6.75,
+       7.38
+      ],
+      [
+       "the",
+       7.71,
+       7.78
+      ],
+      [
+       "way",
+       7.78,
+       7.99
+      ],
+      [
+       "she",
+       7.99,
+       8.18
+      ],
+      [
+       "used",
+       8.18,
+       8.51
+      ],
+      [
+       "to.",
+       8.51,
+       8.79
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crane2",
+   "parent": "crane",
+   "hero0": "crane",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     33,
+     68
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "crane": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "stranger": {
+     "at": [
+      -93.8,
+      -86.6
+     ],
+     "to": [
+      -93.4,
+      -93.6
+     ],
+     "walk": [
+      -5.766,
+      -0.766
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "under": "on",
+   "a": 8.951,
+   "b": 16.221,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.426,
+     "d": 6.075,
+     "sub": "He did not hear the water move behind him. A yellow coat, the one Gus had left on the rocks.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       9.426,
+       9.516
+      ],
+      [
+       "did",
+       9.516,
+       9.686
+      ],
+      [
+       "not",
+       9.686,
+       9.966
+      ],
+      [
+       "hear",
+       9.966,
+       10.166
+      ],
+      [
+       "the",
+       10.166,
+       10.266
+      ],
+      [
+       "water",
+       10.266,
+       10.656
+      ],
+      [
+       "move",
+       10.656,
+       10.936
+      ],
+      [
+       "behind",
+       10.936,
+       11.446
+      ],
+      [
+       "him.",
+       11.446,
+       11.706
+      ],
+      [
+       "A",
+       12.206,
+       12.276
+      ],
+      [
+       "yellow",
+       12.276,
+       12.666
+      ],
+      [
+       "coat,",
+       12.666,
+       13.396
+      ],
+      [
+       "the",
+       13.396,
+       13.476
+      ],
+      [
+       "one",
+       13.476,
+       13.826
+      ],
+      [
+       "Gus",
+       13.826,
+       14.136
+      ],
+      [
+       "had",
+       14.136,
+       14.256
+      ],
+      [
+       "left",
+       14.256,
+       14.606
+      ],
+      [
+       "on",
+       14.606,
+       14.736
+      ],
+      [
+       "the",
+       14.736,
+       14.806
+      ],
+      [
+       "rocks.",
+       14.806,
+       15.496
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shutter1",
+   "parent": "shutter",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -136,
+     -136
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -93.4,
+      -93.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "crane": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "under": 6.000000000000002,
+   "a": 16.221,
+   "b": 20.082,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 16.641,
+     "d": 3.281,
+     "sub": "The paper said bearer, Silas. Tonight, I am bearing it.",
+     "dlg": "THE STRANGER",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       16.641,
+       16.721
+      ],
+      [
+       "paper",
+       16.721,
+       17.091
+      ],
+      [
+       "said",
+       17.091,
+       17.321
+      ],
+      [
+       "bearer,",
+       17.321,
+       17.651
+      ],
+      [
+       "Silas.",
+       17.651,
+       18.291
+      ],
+      [
+       "Tonight,",
+       18.561,
+       18.991
+      ],
+      [
+       "I",
+       18.991,
+       19.081
+      ],
+      [
+       "am",
+       19.081,
+       19.241
+      ],
+      [
+       "bearing",
+       19.241,
+       19.671
+      ],
+      [
+       "it.",
+       19.671,
+       19.921
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shutter2",
+   "parent": "shutter",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -94,
+     -94
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -93.4,
+      -93.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "crane": {
+     "at": [
+      -92.6,
+      -95.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "under": 2.024000000000002,
+   "events": [
+    {
+     "t": 1.224,
+     "kind": "match"
+    }
+   ],
+   "a": 20.082,
+   "b": 25.991,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 20.657,
+     "d": 4.614,
+     "sub": "She put the contract into the flame of the low lamp, and the lamp went out with it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "She",
+       20.657,
+       20.827
+      ],
+      [
+       "put",
+       20.827,
+       21.007
+      ],
+      [
+       "the",
+       21.007,
+       21.087
+      ],
+      [
+       "contract",
+       21.087,
+       21.797
+      ],
+      [
+       "into",
+       21.797,
+       21.937
+      ],
+      [
+       "the",
+       21.937,
+       22.027
+      ],
+      [
+       "flame",
+       22.027,
+       22.557
+      ],
+      [
+       "of",
+       22.557,
+       22.647
+      ],
+      [
+       "the",
+       22.647,
+       22.717
+      ],
+      [
+       "low",
+       22.717,
+       22.987
+      ],
+      [
+       "lamp,",
+       22.987,
+       23.577
+      ],
+      [
+       "and",
+       23.937,
+       24.047
+      ],
+      [
+       "the",
+       24.047,
+       24.107
+      ],
+      [
+       "lamp",
+       24.107,
+       24.497
+      ],
+      [
+       "went",
+       24.497,
+       24.657
+      ],
+      [
+       "out",
+       24.657,
+       24.867
+      ],
+      [
+       "with",
+       24.867,
+       25.097
+      ],
+      [
+       "it.",
+       25.097,
+       25.267
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shadow1",
+   "parent": "shadow",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -116,
+     -81
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -90.2,
+      -93.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "cshadow"
+   ],
+   "under": "off",
+   "a": 25.991,
+   "b": 33.311,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 26.711,
+     "d": 6.44,
+     "sub": "There was a sound like a wave pulling back across stones. When the green light settled, Crane was gone.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "There",
+       26.711,
+       26.811
+      ],
+      [
+       "was",
+       26.811,
+       26.951
+      ],
+      [
+       "a",
+       26.951,
+       26.981
+      ],
+      [
+       "sound",
+       26.981,
+       27.571
+      ],
+      [
+       "like",
+       27.571,
+       27.741
+      ],
+      [
+       "a",
+       27.741,
+       27.771
+      ],
+      [
+       "wave",
+       27.771,
+       28.311
+      ],
+      [
+       "pulling",
+       28.311,
+       28.701
+      ],
+      [
+       "back",
+       28.701,
+       28.961
+      ],
+      [
+       "across",
+       28.961,
+       29.291
+      ],
+      [
+       "stones.",
+       29.291,
+       29.971
+      ],
+      [
+       "When",
+       30.361,
+       30.541
+      ],
+      [
+       "the",
+       30.541,
+       30.611
+      ],
+      [
+       "green",
+       30.611,
+       31.011
+      ],
+      [
+       "light",
+       31.011,
+       31.291
+      ],
+      [
+       "settled,",
+       31.291,
+       32.031
+      ],
+      [
+       "Crane",
+       32.031,
+       32.461
+      ],
+      [
+       "was",
+       32.461,
+       32.611
+      ],
+      [
+       "gone.",
+       32.611,
+       33.151
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shadow2",
+   "parent": "shadow",
+   "hero0": "stranger",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -106,
+     -109
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -90.2,
+      -93.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "cshadow"
+   ],
+   "under": "off",
+   "a": 33.311,
+   "b": 46.943,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 33.986,
+     "d": 4.257,
+     "sub": "Only his shadow was left, on the cave wall. And it was still smiling.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Only",
+       33.986,
+       34.306
+      ],
+      [
+       "his",
+       34.306,
+       34.436
+      ],
+      [
+       "shadow",
+       34.436,
+       34.876
+      ],
+      [
+       "was",
+       34.876,
+       35.086
+      ],
+      [
+       "left,",
+       35.086,
+       35.526
+      ],
+      [
+       "on",
+       35.526,
+       35.686
+      ],
+      [
+       "the",
+       35.686,
+       35.746
+      ],
+      [
+       "cave",
+       35.746,
+       36.116
+      ],
+      [
+       "wall.",
+       36.116,
+       36.546
+      ],
+      [
+       "And",
+       36.926,
+       37.056
+      ],
+      [
+       "it",
+       37.056,
+       37.116
+      ],
+      [
+       "was",
+       37.116,
+       37.236
+      ],
+      [
+       "still",
+       37.236,
+       37.516
+      ],
+      [
+       "smiling.",
+       37.516,
+       38.246
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.232
+  }
+ ],
+ "hook": "Under the island, Crane had his hand on the lamp. Then someone else came out of the sea.",
+ "hookEnd": 2.3,
+ "ask": "Crane fell into the dark. Why did his shadow stay on the wall?",
+ "askAt": 38.543,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 42.143,
+ "outro": "log",
+ "next": {
+  "part": 42,
+  "title": "A shadow at dawn",
+  "when": "TONIGHT"
+ }
+}
