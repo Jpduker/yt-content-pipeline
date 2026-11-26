@@ -1,7 +1,7 @@
 {
  "code": "S18",
- "title": "The wreckers\u2019 light",
- "label": "THE KEEPER'S ISLAND \u00b7 18",
+ "title": "The wreckers’ light",
+ "label": "THE KEEPER'S ISLAND · 18",
  "DUR": 37.919,
  "shots": [
   {
@@ -689,7 +689,7 @@
      "id": "n3",
      "t": 28.086,
      "d": 1.533,
-     "sub": "It was his grandfather\u2019s.",
+     "sub": "It was his grandfather’s.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -710,7 +710,7 @@
        28.576
       ],
       [
-       "grandfather\u2019s.",
+       "grandfather’s.",
        28.576,
        29.616
       ]
@@ -722,7 +722,7 @@
  ],
  "hook": "A hundred years ago, this island lived on shipwrecks.",
  "hookEnd": 2.3,
- "ask": "Whose name would you expect in a wrecker\u2019s ledger?",
+ "ask": "Whose name would you expect in a wrecker’s ledger?",
  "askAt": 29.919,
  "music": {
   "mood": "dusk"
@@ -733,6 +733,6 @@
  "next": {
   "part": 19,
   "title": "Waiting in the dark harbour",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  }
 }

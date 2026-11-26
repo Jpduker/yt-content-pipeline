@@ -1,0 +1,26 @@
+22:19 checking headless Chrome for playwright-core (downloads once, ~100 MB)
+22:19 start month-1 weeks 1 · 30 fps · workers 2 · ss=1 · ANGLE=d3d11
+22:19 day-01-a-s00-welcome-to-the-keepers-island picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-a-s00-welcome-to-the-keepers-island\out\render.log)
+22:24 day-01-a-s00-welcome-to-the-keepers-island OK in 5 min -> final\day-01-a-s00-welcome-to-the-keepers-island.mp4
+22:24 day-01-b-s01-every-night-at-3-12-this-lighthouse-goes picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-b-s01-every-night-at-3-12-this-lighthouse-goes\out\render.log)
+22:29 day-01-b-s01-every-night-at-3-12-this-lighthouse-goes OK in 5.1 min -> final\day-01-b-s01-every-night-at-3-12-this-lighthouse-goes.mp4
+22:29 day-01-c-s02-the-boat-on-the-north-rocks picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-c-s02-the-boat-on-the-north-rocks\out\render.log)
+22:34 day-01-c-s02-the-boat-on-the-north-rocks OK in 5 min -> final\day-01-c-s02-the-boat-on-the-north-rocks.mp4
+22:34 day-02-a-s03-the-lamp-room-clock-is-twelve-seconds picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-02-a-s03-the-lamp-room-clock-is-twelve-seconds\out\render.log)
+22:40 day-02-a-s03-the-lamp-room-clock-is-twelve-seconds OK in 5.4 min -> final\day-02-a-s03-the-lamp-room-clock-is-twelve-seconds.mp4
+22:40 day-02-b-s04-pip-saw-someone-on-the-rocks picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-02-b-s04-pip-saw-someone-on-the-rocks\out\render.log)
+22:45 day-02-b-s04-pip-saw-someone-on-the-rocks OK in 5.3 min -> final\day-02-b-s04-pip-saw-someone-on-the-rocks.mp4
+22:45 day-02-c-s05-the-stake-out picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-02-c-s05-the-stake-out\out\render.log)
+22:48 day-02-c-s05-the-stake-out render failed once (see out\render-fail-1.log): retrying in 20 s
+22:56 day-02-c-s05-the-stake-out OK in 10.7 min -> final\day-02-c-s05-the-stake-out.mp4
+22:56 day-03-a-s06-three-cables-one-cut picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-03-a-s06-three-cables-one-cut\out\render.log)
+23:01 day-03-a-s06-three-cables-one-cut OK in 5.7 min -> final\day-03-a-s06-three-cables-one-cut.mp4
+23:01 day-03-b-s07-the-door-in-the-rock picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-03-b-s07-the-door-in-the-rock\out\render.log)
+23:07 day-03-b-s07-the-door-in-the-rock OK in 6.3 min -> final\day-03-b-s07-the-door-in-the-rock.mp4
+23:07 day-03-c-s08-old-wren-knows-the-marks picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-03-c-s08-old-wren-knows-the-marks\out\render.log)
+23:13 day-03-c-s08-old-wren-knows-the-marks OK in 5.5 min -> final\day-03-c-s08-old-wren-knows-the-marks.mp4
+23:13 day-04-a-s09-the-lock-opens-on-the-third-try picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-04-a-s09-the-lock-opens-on-the-third-try\out\render.log)
+23:19 day-04-a-s09-the-lock-opens-on-the-third-try OK in 5.7 min -> final\day-04-a-s09-the-lock-opens-on-the-third-try.mp4
+23:19 day-04-b-s10-one-of-the-footprints-has-no-shadow picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-04-b-s10-one-of-the-footprints-has-no-shadow\out\render.log)
+23:23 day-04-b-s10-one-of-the-footprints-has-no-shadow OK in 4.5 min -> final\day-04-b-s10-one-of-the-footprints-has-no-shadow.mp4
+23:23 day-04-c-s11-the-lamp-went-dark-at-noon picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-04-c-s11-the-lamp-went-dark-at-noon\out\render.log)

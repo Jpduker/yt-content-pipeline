@@ -1,6 +1,5 @@
 # S41 · She came back for the coat
-**Upload:** month 1 · **day 14, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 52 s** · **File:** final\day-14-c-s41-she-came-back-for-the-coat.mp4 · not made for kids
-**File:** final/2026-12-06-s41-she-came-back-for-the-coat.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 14, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 47 s** · **File:** final\day-14-c-s41-she-came-back-for-the-coat.mp4 · not made for kids
 
 ## Title (≤100 chars)
 She came back for the coat | The Keeper's Island, part 41

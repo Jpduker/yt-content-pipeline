@@ -1,0 +1,370 @@
+{
+ "code": "S53",
+ "day": "2026-12-12",
+ "slot": 1,
+ "title": "Light from every side",
+ "hook": "A shadow needs one dark side. They decided to take it away.",
+ "ask": "Would you stand in the middle of the ring?",
+ "music": {
+  "mood": "dusk",
+  "track": "yt-audio-library/mystery/Wandering - Nat Keefe.mp3",
+  "hit": [
+   24.93,
+   75.4
+  ],
+  "fadeIn": 0.8,
+  "credit": "Wandering · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "board",
+   "time": "dusk",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Saturday at dusk, they worked it out on the back of a ferry timetable."
+    },
+    {
+     "id": "n2",
+     "text": "Every light throws a shadow on its far side. Light something from every side at once, and there is no far side left.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 1.0,
+   "parent": "board",
+   "amb": "creaks"
+  },
+  {
+   "id": "path1",
+   "parent": "path",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.4,
+    "d": 13.5,
+    "lead": 2.0,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      6,
+      -11.4
+     ],
+     "walk": [
+      0.4,
+      9.0
+     ],
+     "pose": "walk",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      -3,
+      -10.6
+     ],
+     "to": [
+      4.5,
+      -11
+     ],
+     "walk": [
+      0.5,
+      9.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      -4.2,
+      -10.6
+     ],
+     "to": [
+      3.2,
+      -11
+     ],
+     "walk": [
+      0.6,
+      9.1
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "The tower above. The under-lamp below. Twelve lanterns in a ring. Wren’s candle, Dunn’s harbour lamp, Marlo’s ferry lights.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "path2",
+   "parent": "path",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     26,
+     61
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.5,
+      -11
+     ],
+     "to": [
+      6,
+      -11.4
+     ],
+     "walk": [
+      -9.127,
+      -0.527
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -3,
+      -10.6
+     ],
+     "to": [
+      4.5,
+      -11
+     ],
+     "walk": [
+      -9.027,
+      -0.527
+     ],
+     "pose": "walk",
+     "face": "r"
+    },
+    "dunn": {
+     "at": [
+      -4.2,
+      -10.6
+     ],
+     "to": [
+      3.2,
+      -11
+     ],
+     "walk": [
+      -8.927,
+      -0.427
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "And Gus’s lantern in the middle. As bait.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  },
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Wren asked who would stand in the middle when the dark came for its keeper.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     32,
+     29
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "Gus said that was the job. It always had been.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "dusk on a headland, villagers placing lanterns in a wide circle around a lighthouse, an old keeper standing in the centre holding his lantern",
+ "thumbText": "THE BAIT",
+ "label": "THE KEEPER'S ISLAND · 53",
+ "next": {
+  "part": 54,
+  "title": "Nowhere to fall",
+  "when": "TOMORROW"
+ },
+ "outro": "log",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

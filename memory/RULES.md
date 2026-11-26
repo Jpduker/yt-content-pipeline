@@ -37,3 +37,5 @@ Short, proven rules. A rule gets here from Jp's explicit instruction or a learni
 - Every mix is mastered in the cloud (tools/master.py: static gain to -14 LUFS + look-ahead limiter at -1.5 dBFS); never loudnorm on the device (single-pass loudnorm rides the music back up in pauses). audio_check FAILs an unmastered mix.
 - A character is never blocked inside scenery (a wall, a cabin): every-angle "occluded" WARN on the same character = staging bug, fix it (world.js SEATS / staging_patches.json), don't accept it. Name cards never overlap each other and wait until their character is in frame.
 - One GPU render at a time on Vivek's GTX 1650 (4 GB): render scripts hold a lock and refuse a second window; a month renders from ONE .bat (render-month.bat). Two windows at once = out of GPU memory + one window replacing the engine under the other (2026-11-26).
+- The ending card and pinned comment name the next part's REAL slot (3 a day: a → this afternoon, b → tonight, c → tomorrow): run tools/month_next.py on the month before packaging.
+- An insert (full-frame close-up) is never the last shot: the question + outro hold over a scene. No name cards on inserts.

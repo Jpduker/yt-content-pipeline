@@ -1,0 +1,11 @@
+22:09 checking headless Chrome for playwright-core (downloads once, ~100 MB)
+22:09 start month-1 week 2 · 30 fps · workers 2 · ss=1 · ANGLE=d3d11
+22:09 day-08-a-s21-the-boat-that-belonged-to-nobody picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-2\shorts\day-08-a-s21-the-boat-that-belonged-to-nobody\out\render.log)
+22:09 day-08-a-s21-the-boat-that-belonged-to-nobody RENDER-FAIL (see out\render.log) - run the .bat again
+22:09 day-08-b-s22-marlo-saw-two-lights picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-2\shorts\day-08-b-s22-marlo-saw-two-lights\out\render.log)
+22:10 day-08-b-s22-marlo-saw-two-lights RENDER-FAIL (see out\render.log) - run the .bat again
+22:10 two failures in a row: stopping
+22:10 week-2-ch02-the-tunnel picture 1920x1080... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-2\long\week-2-ch02-the-tunnel\out\render.log)
+22:10 week-2-ch02-the-tunnel RENDER-FAIL (see out\render.log) - run the .bat again
+22:10 two failures in a row: stopping
+22:10 WEEK 2 DONE

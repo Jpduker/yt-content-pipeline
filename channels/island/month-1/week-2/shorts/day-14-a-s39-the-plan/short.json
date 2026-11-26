@@ -81,10 +81,9 @@
     "pip": {
      "at": [
       -2.2,
-      -11.4
+      -11.0
      ],
-     "pose": "fly",
-     "y": 2.6,
+     "pose": "idle",
      "fly": 1
     }
    },
@@ -330,7 +329,7 @@
  "next": {
   "part": 40,
   "title": "Twelve seconds and no lamp",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

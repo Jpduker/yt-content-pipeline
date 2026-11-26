@@ -1,0 +1,665 @@
+{
+ "code": "S59",
+ "title": "Letters that lean away",
+ "label": "THE KEEPER'S ISLAND · 59",
+ "DUR": 32.715,
+ "shots": [
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -26.5,
+     -23.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      9.2
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.52,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.76,
+     "sub": "Gus carried the ledger to Old Wren, who has read every hand on this island for sixty years.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       2.6,
+       2.91
+      ],
+      [
+       "carried",
+       2.91,
+       3.34
+      ],
+      [
+       "the",
+       3.34,
+       3.41
+      ],
+      [
+       "ledger",
+       3.41,
+       3.84
+      ],
+      [
+       "to",
+       3.84,
+       4.01
+      ],
+      [
+       "Old",
+       4.01,
+       4.3
+      ],
+      [
+       "Wren,",
+       4.3,
+       4.75
+      ],
+      [
+       "who",
+       5.16,
+       5.26
+      ],
+      [
+       "has",
+       5.26,
+       5.4
+      ],
+      [
+       "read",
+       5.4,
+       5.73
+      ],
+      [
+       "every",
+       5.73,
+       6.01
+      ],
+      [
+       "hand",
+       6.01,
+       6.43
+      ],
+      [
+       "on",
+       6.43,
+       6.54
+      ],
+      [
+       "this",
+       6.54,
+       6.78
+      ],
+      [
+       "island",
+       6.78,
+       7.18
+      ],
+      [
+       "for",
+       7.18,
+       7.36
+      ],
+      [
+       "sixty",
+       7.36,
+       7.77
+      ],
+      [
+       "years.",
+       7.77,
+       8.36
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post2",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     1,
+     36
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      9.2
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.52,
+   "b": 14.457,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.945,
+     "d": 4.792,
+     "sub": "Mabel jumped onto the table first, and put her nose right down on the page.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel",
+       8.945,
+       9.335
+      ],
+      [
+       "jumped",
+       9.335,
+       9.755
+      ],
+      [
+       "onto",
+       9.755,
+       9.925
+      ],
+      [
+       "the",
+       9.925,
+       10.015
+      ],
+      [
+       "table",
+       10.015,
+       10.375
+      ],
+      [
+       "first,",
+       10.375,
+       10.935
+      ],
+      [
+       "and",
+       11.215,
+       11.355
+      ],
+      [
+       "put",
+       11.355,
+       11.495
+      ],
+      [
+       "her",
+       11.495,
+       11.595
+      ],
+      [
+       "nose",
+       11.595,
+       12.155
+      ],
+      [
+       "right",
+       12.155,
+       12.475
+      ],
+      [
+       "down",
+       12.475,
+       12.865
+      ],
+      [
+       "on",
+       12.865,
+       12.985
+      ],
+      [
+       "the",
+       12.985,
+       13.055
+      ],
+      [
+       "page.",
+       13.055,
+       13.735
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "day",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer.",
+     "On the"
+    ],
+    "lamp": "r",
+    "lampAt": [
+     0,
+     0.5
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 14.457,
+   "b": 19.5,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.932,
+     "d": 4.408,
+     "sub": "Every letter leaned the same way. Away from the window. Away from the light.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Every",
+       14.932,
+       15.202
+      ],
+      [
+       "letter",
+       15.202,
+       15.492
+      ],
+      [
+       "leaned",
+       15.492,
+       15.772
+      ],
+      [
+       "the",
+       15.772,
+       15.832
+      ],
+      [
+       "same",
+       15.832,
+       16.212
+      ],
+      [
+       "way.",
+       16.212,
+       16.522
+      ],
+      [
+       "Away",
+       16.922,
+       17.202
+      ],
+      [
+       "from",
+       17.202,
+       17.412
+      ],
+      [
+       "the",
+       17.412,
+       17.472
+      ],
+      [
+       "window.",
+       17.472,
+       18.262
+      ],
+      [
+       "Away",
+       18.262,
+       18.552
+      ],
+      [
+       "from",
+       18.552,
+       18.762
+      ],
+      [
+       "the",
+       18.762,
+       18.822
+      ],
+      [
+       "light.",
+       18.822,
+       19.342
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale1",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     -4,
+     -4
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 19.5,
+   "b": 22.295,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 20.12,
+     "d": 2.015,
+     "sub": "Ink doesn’t run from the light, Gus.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Ink",
+       20.12,
+       20.37
+      ],
+      [
+       "doesn’t",
+       20.37,
+       20.7
+      ],
+      [
+       "run",
+       20.7,
+       20.92
+      ],
+      [
+       "from",
+       20.92,
+       21.1
+      ],
+      [
+       "the",
+       21.1,
+       21.18
+      ],
+      [
+       "light,",
+       21.18,
+       21.57
+      ],
+      [
+       "Gus.",
+       21.57,
+       22.13
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale2",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     52,
+     52
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 22.295,
+   "b": 32.715,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 22.97,
+     "d": 1.045,
+     "sub": "Shadows do.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Shadows",
+       22.97,
+       23.44
+      ],
+      [
+       "do.",
+       23.44,
+       24.01
+      ]
+     ]
+    }
+   ],
+   "camEnd": 2.02
+  }
+ ],
+ "hook": "Mabel found the first clue. It was in the shape of the letters.",
+ "hookEnd": 2.3,
+ "ask": "Ink doesn’t run from the light. So what is this ink made of?",
+ "askAt": 24.315,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 27.915,
+ "outro": "log",
+ "next": {
+  "part": 60,
+  "title": "The word that ran away",
+  "when": "TOMORROW"
+ }
+}

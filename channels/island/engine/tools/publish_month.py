@@ -9,7 +9,7 @@ def toc(d, T, s):
     """YouTube chapters rebuilt from this chapter's own timeline: one entry per source Short (its title) or extra scene, merged so each
     lasts >= 10 s, first at 00:00. Replaces the old list in the description (old timestamps were for the old cut)."""
     titles = {}
-    for sd in glob.glob(os.path.join(W, 'shorts', '*', 'short.json')):
+    for sd in glob.glob(os.path.join(W, '..', 'week-*', 'shorts', '*', 'short.json')):   # every week: a chapter retells the week BEFORE it (CH04 = S43–S56, in week 3)
         J = json.load(open(sd)); titles[J.get('code', '')] = J.get('title', '')
     ent = []
     for sh in T['shots']:
@@ -32,7 +32,7 @@ def fix(d, kind):
     p = os.path.join(d, 'PUBLISH.md')
     if not os.path.exists(p): return
     s = open(p).read(); name = os.path.basename(d.rstrip('/')); T = json.load(open(os.path.join(d, 'timeline.json'))); S = json.load(open(os.path.join(d, 'short.json')))
-    dur = T['shots'][-1]['b'] + (4.8 if kind == 'short' else 0)
+    dur = T.get('DUR') or T['shots'][-1]['b']   # the timeline already includes the outro (was +4.8: every Short's length was 5 s too long)
     if kind == 'short':
         m = re.match(r'day-(\d+)-([abc])-', name); day, slot = int(m.group(1)), m.group(2)
         up = f"**Upload:** month 1 · **day {day}, slot {slot}** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, {dur:.0f} s**"
@@ -44,6 +44,13 @@ def fix(d, kind):
         s = toc(d, T, s); s = re.sub(r'\(long-form, 16:9, [\d:]+\)', f'(long-form, 16:9, {int(dur // 60)}:{int(dur % 60):02d})', s, count=1)
     s = s.replace('Original story, characters and music.', 'Original story and characters. Music from the YouTube Audio Library.')
     s = s.replace(' → tomorrow.', ' → next.').replace('Part 2 tomorrow.', 'Next part soon.')
+    s = s.replace(' → tonight.', ' → next.')
+    s = re.sub(r'(?m)^\*\*File:\*\* final/[^\n]*\n', '', s)   # the old generator's own File line (wrong name): the Upload line carries the real one
+    if kind == 'short':   # 3 a day (2026-11-26): the pinned comment names the next part's real time, like the ending card (month_next.py)
+        mm = re.match(r'day-\d+-([abc])-s(\d+)', name)
+        if mm: s = re.sub(r'Part (\d+) (?:tonight|tomorrow|this afternoon|next month)\.', lambda q: f"Part {q.group(1)} {({'a': 'this afternoon', 'b': 'tonight', 'c': 'tomorrow'}[mm.group(1)]) if mm.group(2) != '89' else 'next month'}.", s)
+    if any(l.get('dlg') == 'FENWICK' for sh in S.get('shots', []) for l in sh.get('lines', [])) and 'as Fenwick' not in s:
+        s = re.sub(r'Voices: Kokoro TTS \(([^)]*)\)', lambda q: f"Voices: Kokoro TTS ({q.group(1)}, bm_daniel as Fenwick)", s, count=1)
     s = re.sub(r'(?m)^(.*#shorts) #tinyworldsbigsecrets$', r'\1', s) if not s.split('## Title', 1)[-1].lstrip().startswith('#') else s   # undo the 11-25 title slip
     s = re.sub(r'(?im)^(#shorts[^\n]*)', lambda m_: m_.group(1) if '#tinyworldsbigsecrets' in m_.group(1) else m_.group(1) + ' #tinyworldsbigsecrets', s, count=1)
     if 'Tiny Worlds, Big Secrets' not in s: s = s.replace('## Description\n', '## Description\n', 1).replace('\n## Tags', '\nChannel: Tiny Worlds, Big Secrets · series: The Keeper\'s Island.\n\n## Tags', 1)

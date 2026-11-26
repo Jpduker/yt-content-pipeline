@@ -1,0 +1,358 @@
+{
+ "code": "S64",
+ "day": "2026-12-22",
+ "slot": 2,
+ "title": "The shadow at the end of the jetty",
+ "hook": "Pip saw it slip off the barge. A shadow in a bowler hat.",
+ "ask": "It is waiting for a boat. Whose boat?",
+ "askLen": 3.2,
+ "music": {
+  "mood": "dread",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   28.13,
+   81.7
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "fly1",
+   "parent": "fly",
+   "hero0": "pip",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     143.5,
+     146.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      -36.5,
+      -33.5
+     ],
+     "d": [
+      7.03,
+      6.89
+     ],
+     "h": [
+      3.23,
+      3.17
+     ]
+    }
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      10,
+      22
+     ],
+     "to": [
+      -1,
+      30
+     ],
+     "y": 8,
+     "pose": "fly",
+     "face": "l",
+     "walk": [
+      0.0,
+      10.014
+     ],
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "At dusk Pip saw something slip off the grey barge onto the water. Dark. Upright. Wearing a bowler hat."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "props": [
+    "barge"
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "shade",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -127.5,
+     -124.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      -2.6,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "It slid the whole length of the jetty and stopped at the very end, where the ferry ties up."
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "shade",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -162,
+     -162
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      -2.6,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "It stood there facing the mainland, the way a dog waits by a door.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  },
+  {
+   "id": "report1",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     18.5,
+     21.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Pip told Gus the only way a gull can: by screaming at the cottage window until he came out.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "report2",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     12,
+     9
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Gus understood. It wasn’t running away. It was waiting for its master’s boat.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "dusk at the end of a wooden jetty, a black silhouette in a bowler hat standing alone facing the sea, a seagull circling above",
+ "thumbText": "IT WAITS",
+ "outro": "mabel",
+ "label": "THE KEEPER'S ISLAND · 64",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 65,
+  "title": "Paid in hundred-year-old coins",
+  "when": "TONIGHT"
+ }
+}

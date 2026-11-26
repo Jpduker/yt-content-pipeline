@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "In the harbour office, Dunn drew every curtain, and Gus set the ledger down in the dark.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Then he lit his lantern and brought it, very slowly, toward the page.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "The newest word leaned. Then it slid away, letter by letter, into the fold of the book.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "That\u2019s not ink, Gus. That\u2019s a shadow.",
+  "voice": "bm_george",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "When Gus took the lantern away, the word crept back into its place, as if it had never left.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

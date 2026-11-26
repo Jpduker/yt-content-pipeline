@@ -1,0 +1,476 @@
+{
+ "code": "S46",
+ "day": "2026-12-08",
+ "slot": 2,
+ "title": "A ring of lanterns",
+ "hook": "It could not cross the light. So Gus built a wall of it.",
+ "ask": "Twelve lanterns burn until four. Sunrise is at eight. Then what?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   21.91,
+   107.8
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "ring1",
+   "parent": "ring",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      0.4,
+      -13.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.4,
+      -13.9
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Marlo had watched the lights die from the jetty, and run the whole cliff path with every lantern off the ferry."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -30.0,
+   "amb": "creaks"
+  },
+  {
+   "id": "ring2",
+   "parent": "ring",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     18,
+     18
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      0.4,
+      -13.0
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -0.4,
+      -13.9
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Twelve lanterns, in a ring around the cottage, an arm’s length apart.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -39.046,
+   "amb": "creaks"
+  },
+  {
+   "id": "press1",
+   "parent": "press",
+   "hero0": "shade",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     38,
+     73
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      2.8,
+      -12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "At the edge of the ring, the dark stopped. It pressed against the light, the way the sea presses against a wall.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -30.0,
+   "amb": "creaks"
+  },
+  {
+   "id": "press2",
+   "parent": "press",
+   "hero0": "shade",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -40,
+     -40
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      2.8,
+      -12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "And in the dark, something smiled.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -37.401,
+   "amb": "creaks"
+  },
+  {
+   "id": "wait1",
+   "parent": "wait",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.4,
+      -13.9
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      0.4,
+      -13.0
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "It could not come in. Not while the lanterns burned.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -30.0,
+   "amb": "creaks"
+  },
+  {
+   "id": "wait2",
+   "parent": "wait",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -33
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -0.4,
+      -13.9
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      0.4,
+      -13.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "Marlo checked the oil. She did not say how much was left. She did not have to.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -34.015,
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "a ring of twelve glowing lanterns on the grass around a small stone cottage at night, darkness pressing in at the edge, a smiling black silhouette outside the ring",
+ "thumbText": "DON'T LET THEM GO OUT",
+ "label": "THE KEEPER'S ISLAND · 46",
+ "next": {
+  "part": 47,
+  "title": "The last name in the ledger",
+  "when": "TONIGHT"
+ },
+ "outro": "mabel",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

@@ -1,0 +1,794 @@
+{
+ "code": "S48",
+ "title": "What Dunn’s father saw",
+ "label": "THE KEEPER'S ISLAND · 48",
+ "DUR": 42.86,
+ "shots": [
+  {
+   "id": "office1",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "to": [
+      8.2,
+      12.5
+     ],
+     "walk": [
+      0.3,
+      1.8
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 0.0,
+   "b": 9.436,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.116,
+     "sub": "Dunn had heard the name from Wren before Gus reached the quay. He was waiting with a small black diary.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dunn",
+       2.6,
+       2.87
+      ],
+      [
+       "had",
+       2.87,
+       3.0
+      ],
+      [
+       "heard",
+       3.0,
+       3.26
+      ],
+      [
+       "the",
+       3.26,
+       3.33
+      ],
+      [
+       "name",
+       3.33,
+       3.61
+      ],
+      [
+       "from",
+       3.61,
+       3.87
+      ],
+      [
+       "Wren",
+       3.87,
+       4.35
+      ],
+      [
+       "before",
+       4.35,
+       4.64
+      ],
+      [
+       "Gus",
+       4.64,
+       4.97
+      ],
+      [
+       "reached",
+       4.97,
+       5.31
+      ],
+      [
+       "the",
+       5.31,
+       5.38
+      ],
+      [
+       "quay.",
+       5.38,
+       5.85
+      ],
+      [
+       "He",
+       6.34,
+       6.42
+      ],
+      [
+       "was",
+       6.42,
+       6.57
+      ],
+      [
+       "waiting",
+       6.57,
+       7.06
+      ],
+      [
+       "with",
+       7.06,
+       7.2
+      ],
+      [
+       "a",
+       7.2,
+       7.24
+      ],
+      [
+       "small",
+       7.24,
+       7.75
+      ],
+      [
+       "black",
+       7.75,
+       8.08
+      ],
+      [
+       "diary.",
+       8.08,
+       8.72
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diary1",
+   "parent": "diary",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     2,
+     2
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.2,
+      12.5
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 9.436,
+   "b": 17.026,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 10.056,
+     "d": 6.81,
+     "sub": "My father wrote it down. Your grandfather walked off his sunk boat without a mark on him. And without a shadow.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "My",
+       10.056,
+       10.186
+      ],
+      [
+       "father",
+       10.186,
+       10.646
+      ],
+      [
+       "wrote",
+       10.646,
+       10.946
+      ],
+      [
+       "it",
+       10.946,
+       11.076
+      ],
+      [
+       "down.",
+       11.076,
+       11.536
+      ],
+      [
+       "Your",
+       11.896,
+       12.016
+      ],
+      [
+       "grandfather",
+       12.016,
+       12.676
+      ],
+      [
+       "walked",
+       12.676,
+       13.096
+      ],
+      [
+       "off",
+       13.096,
+       13.256
+      ],
+      [
+       "his",
+       13.256,
+       13.396
+      ],
+      [
+       "sunk",
+       13.396,
+       13.736
+      ],
+      [
+       "boat",
+       13.736,
+       14.116
+      ],
+      [
+       "without",
+       14.116,
+       14.416
+      ],
+      [
+       "a",
+       14.416,
+       14.466
+      ],
+      [
+       "mark",
+       14.466,
+       14.776
+      ],
+      [
+       "on",
+       14.776,
+       14.976
+      ],
+      [
+       "him.",
+       14.976,
+       15.356
+      ],
+      [
+       "And",
+       15.696,
+       15.796
+      ],
+      [
+       "without",
+       15.796,
+       16.136
+      ],
+      [
+       "a",
+       16.136,
+       16.166
+      ],
+      [
+       "shadow.",
+       16.166,
+       16.866
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diary2",
+   "parent": "diary",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     58,
+     58
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.2,
+      12.5
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 17.026,
+   "b": 24.136,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 17.701,
+     "d": 5.715,
+     "sub": "Four years later, to the day, he walked back into the sea. My father said he was smiling.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Four",
+       17.701,
+       17.991
+      ],
+      [
+       "years",
+       17.991,
+       18.301
+      ],
+      [
+       "later,",
+       18.301,
+       18.751
+      ],
+      [
+       "to",
+       18.911,
+       19.001
+      ],
+      [
+       "the",
+       19.001,
+       19.101
+      ],
+      [
+       "day,",
+       19.101,
+       19.521
+      ],
+      [
+       "he",
+       19.701,
+       19.791
+      ],
+      [
+       "walked",
+       19.791,
+       20.151
+      ],
+      [
+       "back",
+       20.151,
+       20.491
+      ],
+      [
+       "into",
+       20.491,
+       20.651
+      ],
+      [
+       "the",
+       20.651,
+       20.751
+      ],
+      [
+       "sea.",
+       20.751,
+       21.241
+      ],
+      [
+       "My",
+       21.641,
+       21.761
+      ],
+      [
+       "father",
+       21.761,
+       22.151
+      ],
+      [
+       "said",
+       22.151,
+       22.411
+      ],
+      [
+       "he",
+       22.411,
+       22.511
+      ],
+      [
+       "was",
+       22.511,
+       22.661
+      ],
+      [
+       "smiling.",
+       22.661,
+       23.411
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -10,
+     -10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.2,
+      12.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 24.136,
+   "b": 29.117,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 24.806,
+     "d": 4.151,
+     "sub": "Four years. The price his mother paid. The smile on the cave wall.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Four",
+       24.806,
+       25.126
+      ],
+      [
+       "years.",
+       25.126,
+       25.546
+      ],
+      [
+       "The",
+       25.546,
+       25.626
+      ],
+      [
+       "price",
+       25.626,
+       25.976
+      ],
+      [
+       "his",
+       25.976,
+       26.126
+      ],
+      [
+       "mother",
+       26.126,
+       26.386
+      ],
+      [
+       "paid.",
+       26.386,
+       26.956
+      ],
+      [
+       "The",
+       27.316,
+       27.386
+      ],
+      [
+       "smile",
+       27.386,
+       27.936
+      ],
+      [
+       "on",
+       27.936,
+       28.076
+      ],
+      [
+       "the",
+       28.076,
+       28.146
+      ],
+      [
+       "cave",
+       28.146,
+       28.526
+      ],
+      [
+       "wall.",
+       28.526,
+       28.956
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.2,
+      12.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 29.117,
+   "b": 42.86,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 29.792,
+     "d": 4.168,
+     "sub": "It had never been Crane’s shadow at all. Crane had only been wearing it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       29.792,
+       29.872
+      ],
+      [
+       "had",
+       29.872,
+       29.992
+      ],
+      [
+       "never",
+       29.992,
+       30.262
+      ],
+      [
+       "been",
+       30.262,
+       30.472
+      ],
+      [
+       "Crane’s",
+       30.472,
+       30.912
+      ],
+      [
+       "shadow",
+       30.912,
+       31.412
+      ],
+      [
+       "at",
+       31.412,
+       31.482
+      ],
+      [
+       "all.",
+       31.482,
+       31.852
+      ],
+      [
+       "Crane",
+       32.252,
+       32.642
+      ],
+      [
+       "had",
+       32.642,
+       32.812
+      ],
+      [
+       "only",
+       32.812,
+       33.202
+      ],
+      [
+       "been",
+       33.202,
+       33.392
+      ],
+      [
+       "wearing",
+       33.392,
+       33.482
+      ],
+      [
+       "it.",
+       33.482,
+       33.962
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.143
+  }
+ ],
+ "hook": "Dunn’s father was harbour master in 1926. He kept a diary. Dunn kept it locked.",
+ "hookEnd": 2.3,
+ "ask": "Crane wore a stolen shadow for a hundred years. So where is his own?",
+ "askAt": 34.26,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 38.06,
+ "outro": "lamp",
+ "next": {
+  "part": 49,
+  "title": "The empty wall",
+  "when": "THIS AFTERNOON"
+ }
+}

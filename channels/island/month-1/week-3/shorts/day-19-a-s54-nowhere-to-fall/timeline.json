@@ -1,0 +1,867 @@
+{
+ "code": "S54",
+ "title": "Nowhere to fall",
+ "label": "THE KEEPER'S ISLAND · 54",
+ "DUR": 45.404,
+ "shots": [
+  {
+   "id": "island",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -50,
+     44,
+     70
+    ],
+    "to": [
+     -44,
+     38,
+     60
+    ],
+    "look": [
+     10,
+     5,
+     -12
+    ],
+    "look2": [
+     14,
+     6,
+     -16
+    ],
+    "fov": 36,
+    "band": 0.45
+   },
+   "cast": {},
+   "lamp": "on",
+   "lead": 1.0,
+   "parent": "island",
+   "a": 0.0,
+   "b": 15.49,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 8.185,
+     "sub": "At three o’clock the island looked like a birthday cake. Every window, every lantern, the tower, the ferry, all burning at once.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.74
+      ],
+      [
+       "three",
+       2.74,
+       3.0
+      ],
+      [
+       "o’clock",
+       3.0,
+       3.46
+      ],
+      [
+       "the",
+       3.46,
+       3.64
+      ],
+      [
+       "island",
+       3.64,
+       4.08
+      ],
+      [
+       "looked",
+       4.08,
+       4.3
+      ],
+      [
+       "like",
+       4.3,
+       4.46
+      ],
+      [
+       "a",
+       4.46,
+       4.51
+      ],
+      [
+       "birthday",
+       4.51,
+       5.01
+      ],
+      [
+       "cake.",
+       5.01,
+       5.46
+      ],
+      [
+       "Every",
+       5.96,
+       6.22
+      ],
+      [
+       "window,",
+       6.22,
+       6.82
+      ],
+      [
+       "every",
+       6.96,
+       7.22
+      ],
+      [
+       "lantern,",
+       7.22,
+       7.8
+      ],
+      [
+       "the",
+       7.8,
+       7.9
+      ],
+      [
+       "tower,",
+       7.9,
+       8.41
+      ],
+      [
+       "the",
+       8.41,
+       8.52
+      ],
+      [
+       "ferry,",
+       8.52,
+       9.06
+      ],
+      [
+       "all",
+       9.39,
+       9.6
+      ],
+      [
+       "burning",
+       9.6,
+       10.07
+      ],
+      [
+       "at",
+       10.07,
+       10.25
+      ],
+      [
+       "once.",
+       10.25,
+       10.78
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 11.235,
+     "d": 3.535,
+     "sub": "At the foot of the tower, Gus stood alone in the ring, and waited.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       11.235,
+       11.355
+      ],
+      [
+       "the",
+       11.355,
+       11.425
+      ],
+      [
+       "foot",
+       11.425,
+       11.635
+      ],
+      [
+       "of",
+       11.635,
+       11.735
+      ],
+      [
+       "the",
+       11.735,
+       11.815
+      ],
+      [
+       "tower,",
+       11.815,
+       12.535
+      ],
+      [
+       "Gus",
+       12.535,
+       12.785
+      ],
+      [
+       "stood",
+       12.785,
+       13.005
+      ],
+      [
+       "alone",
+       13.005,
+       13.415
+      ],
+      [
+       "in",
+       13.415,
+       13.505
+      ],
+      [
+       "the",
+       13.505,
+       13.575
+      ],
+      [
+       "ring,",
+       13.575,
+       14.085
+      ],
+      [
+       "and",
+       14.085,
+       14.215
+      ],
+      [
+       "waited.",
+       14.215,
+       14.765
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "come1",
+   "parent": "come",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      25.6,
+      -16.8
+     ],
+     "to": [
+      23.4,
+      -18.2
+     ],
+     "walk": [
+      0.5,
+      5.0
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 15.49,
+   "b": 21.714,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 16.11,
+     "d": 5.444,
+     "sub": "At three twelve, the dark came up out of the door in the rock and crossed the grass toward him.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       16.11,
+       16.27
+      ],
+      [
+       "three",
+       16.27,
+       16.6
+      ],
+      [
+       "twelve,",
+       16.6,
+       17.23
+      ],
+      [
+       "the",
+       17.57,
+       17.67
+      ],
+      [
+       "dark",
+       17.67,
+       18.08
+      ],
+      [
+       "came",
+       18.08,
+       18.38
+      ],
+      [
+       "up",
+       18.38,
+       18.52
+      ],
+      [
+       "out",
+       18.52,
+       18.62
+      ],
+      [
+       "of",
+       18.62,
+       18.71
+      ],
+      [
+       "the",
+       18.71,
+       18.79
+      ],
+      [
+       "door",
+       18.79,
+       19.19
+      ],
+      [
+       "in",
+       19.19,
+       19.31
+      ],
+      [
+       "the",
+       19.31,
+       19.38
+      ],
+      [
+       "rock",
+       19.38,
+       19.92
+      ],
+      [
+       "and",
+       19.92,
+       20.07
+      ],
+      [
+       "crossed",
+       20.07,
+       20.49
+      ],
+      [
+       "the",
+       20.49,
+       20.56
+      ],
+      [
+       "grass",
+       20.56,
+       20.96
+      ],
+      [
+       "toward",
+       20.96,
+       21.3
+      ],
+      [
+       "him.",
+       21.3,
+       21.55
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "come2",
+   "parent": "come",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     40,
+     40
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      25.6,
+      -16.8
+     ],
+     "to": [
+      23.4,
+      -18.2
+     ],
+     "walk": [
+      -5.839,
+      -1.339
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 21.714,
+   "b": 26.817,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 22.289,
+     "d": 3.808,
+     "sub": "It reached the first lantern, and its edge went thin as paper.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       22.289,
+       22.399
+      ],
+      [
+       "reached",
+       22.399,
+       22.719
+      ],
+      [
+       "the",
+       22.719,
+       22.789
+      ],
+      [
+       "first",
+       22.789,
+       23.179
+      ],
+      [
+       "lantern,",
+       23.179,
+       23.829
+      ],
+      [
+       "and",
+       24.169,
+       24.289
+      ],
+      [
+       "its",
+       24.289,
+       24.429
+      ],
+      [
+       "edge",
+       24.429,
+       24.749
+      ],
+      [
+       "went",
+       24.749,
+       24.989
+      ],
+      [
+       "thin",
+       24.989,
+       25.389
+      ],
+      [
+       "as",
+       25.389,
+       25.519
+      ],
+      [
+       "paper.",
+       25.519,
+       26.099
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turn1",
+   "parent": "turn",
+   "hero0": "shade",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     5,
+     40
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      23.4,
+      -18.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "up",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 26.817,
+   "b": 31.636,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 27.437,
+     "d": 4.039,
+     "sub": "Light from the tower. Light from below. Light from every side.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Light",
+       27.437,
+       27.727
+      ],
+      [
+       "from",
+       27.727,
+       27.927
+      ],
+      [
+       "the",
+       27.927,
+       27.997
+      ],
+      [
+       "tower.",
+       27.997,
+       28.577
+      ],
+      [
+       "Light",
+       28.827,
+       29.097
+      ],
+      [
+       "from",
+       29.097,
+       29.307
+      ],
+      [
+       "below.",
+       29.307,
+       29.787
+      ],
+      [
+       "Light",
+       30.047,
+       30.327
+      ],
+      [
+       "from",
+       30.327,
+       30.537
+      ],
+      [
+       "every",
+       30.537,
+       30.857
+      ],
+      [
+       "side.",
+       30.857,
+       31.477
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turn2",
+   "parent": "turn",
+   "hero0": "shade",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     15,
+     12
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      23.4,
+      -18.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "up",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 31.636,
+   "b": 45.404,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 32.311,
+     "d": 4.793,
+     "sub": "The shadow turned, and turned, looking for somewhere to fall. There was nowhere left.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       32.311,
+       32.381
+      ],
+      [
+       "shadow",
+       32.381,
+       32.791
+      ],
+      [
+       "turned,",
+       32.791,
+       33.341
+      ],
+      [
+       "and",
+       33.341,
+       33.491
+      ],
+      [
+       "turned,",
+       33.491,
+       34.051
+      ],
+      [
+       "looking",
+       34.051,
+       34.361
+      ],
+      [
+       "for",
+       34.361,
+       34.511
+      ],
+      [
+       "somewhere",
+       34.511,
+       34.931
+      ],
+      [
+       "to",
+       34.931,
+       35.021
+      ],
+      [
+       "fall.",
+       35.021,
+       35.511
+      ],
+      [
+       "There",
+       35.911,
+       36.001
+      ],
+      [
+       "was",
+       36.001,
+       36.161
+      ],
+      [
+       "nowhere",
+       36.161,
+       36.531
+      ],
+      [
+       "left.",
+       36.531,
+       37.101
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.768
+  }
+ ],
+ "hook": "Three twelve. The old hour. Every light on the island was already burning.",
+ "hookEnd": 2.3,
+ "ask": "A shadow with nowhere to fall. What happens to it?",
+ "askAt": 37.404,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 40.604,
+ "outro": "lamp",
+ "next": {
+  "part": 55,
+  "title": "The keeper’s cap",
+  "when": "THIS AFTERNOON"
+ }
+}

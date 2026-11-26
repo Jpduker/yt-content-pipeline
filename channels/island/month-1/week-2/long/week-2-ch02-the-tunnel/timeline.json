@@ -1,6 +1,6 @@
 {
  "code": "CH02",
- "title": "The Keeper\u2019s Island \u00b7 Chapter 2: The Tunnel",
+ "title": "The Keeper’s Island · Chapter 2: The Tunnel",
  "label": null,
  "DUR": 578.148,
  "shots": [
@@ -212,7 +212,7 @@
      "id": "p1",
      "t": 12.025,
      "d": 2.117,
-     "sub": "Previously, on the Keeper\u2019s Island.",
+     "sub": "Previously, on the Keeper’s Island.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -233,7 +233,7 @@
        13.075
       ],
       [
-       "Keeper\u2019s",
+       "Keeper’s",
        13.075,
        13.585
       ],
@@ -892,7 +892,8 @@
       -99.8
      ],
      "pose": "sit",
-     "face": "r"
+     "face": "r",
+     "hide": 0
     }
    },
    "lead": 0.8,
@@ -1001,7 +1002,8 @@
       -99.8
      ],
      "pose": "sit",
-     "face": "r"
+     "face": "r",
+     "hide": 0
     }
    },
    "lead": 0.25,
@@ -1511,7 +1513,7 @@
      "id": "s16_n1",
      "t": 68.16,
      "d": 5.104,
-     "sub": "On a stone block at the water\u2019s edge stood something Gus knew better than his own face.",
+     "sub": "On a stone block at the water’s edge stood something Gus knew better than his own face.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -1547,7 +1549,7 @@
        69.31
       ],
       [
-       "water\u2019s",
+       "water’s",
        69.31,
        69.8
       ],
@@ -1666,7 +1668,7 @@
      "id": "s16_n2",
      "t": 73.899,
      "d": 4.803,
-     "sub": "A lamp. Brass, lens, wick. A keeper\u2019s lamp, smaller and older than his own.",
+     "sub": "A lamp. Brass, lens, wick. A keeper’s lamp, smaller and older than his own.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -1702,7 +1704,7 @@
        76.099
       ],
       [
-       "keeper\u2019s",
+       "keeper’s",
        76.099,
        76.549
       ],
@@ -2095,7 +2097,7 @@
      "id": "s16_n6",
      "t": 89.439,
      "d": 6.963,
-     "sub": "And its lens was not pointed at the sky. It faced a crack in the rock, a slit that opened onto the sea\u2026",
+     "sub": "And its lens was not pointed at the sky. It faced a crack in the rock, a slit that opened onto the sea…",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -2211,7 +2213,7 @@
        95.889
       ],
       [
-       "sea\u2026",
+       "sea…",
        95.889,
        96.399
       ]
@@ -3806,7 +3808,7 @@
      "id": "s18_n3",
      "t": 160.543,
      "d": 1.533,
-     "sub": "It was his grandfather\u2019s.",
+     "sub": "It was his grandfather’s.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -3827,7 +3829,7 @@
        161.033
       ],
       [
-       "grandfather\u2019s.",
+       "grandfather’s.",
        161.033,
        162.073
       ]
@@ -3871,7 +3873,8 @@
      ],
      "pose": "lookUp",
      "face": "l",
-     "lit": 0
+     "lit": 0,
+     "hide": 0
     }
    },
    "lead": 0.8,
@@ -4266,7 +4269,7 @@
      "id": "s19_n1",
      "t": 182.569,
      "d": 5.393,
-     "sub": "Three o\u2019clock. Gus, Mabel, and Rollo, who had insisted, crouched behind the crates.",
+     "sub": "Three o’clock. Gus, Mabel, and Rollo, who had insisted, crouched behind the crates.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -4277,7 +4280,7 @@
        182.849
       ],
       [
-       "o\u2019clock.",
+       "o’clock.",
        182.849,
        183.479
       ],
@@ -5898,7 +5901,7 @@
      "id": "s20_n6",
      "t": 247.58,
      "d": 6.856,
-     "sub": "A silver locket. Inside, a tiny painted face Gus had only ever seen in his mother\u2019s photographs.",
+     "sub": "A silver locket. Inside, a tiny painted face Gus had only ever seen in his mother’s photographs.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -5979,7 +5982,7 @@
        253.19
       ],
       [
-       "mother\u2019s",
+       "mother’s",
        253.19,
        253.57
       ],
@@ -6151,7 +6154,7 @@
      "id": "s21_n1",
      "t": 258.296,
      "d": 4.872,
-     "sub": "Gus put the locket on Dunn\u2019s desk and said nothing. It worked better than shouting.",
+     "sub": "Gus put the locket on Dunn’s desk and said nothing. It worked better than shouting.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -6182,7 +6185,7 @@
        259.576
       ],
       [
-       "Dunn\u2019s",
+       "Dunn’s",
        259.576,
        259.976
       ],
@@ -6297,7 +6300,7 @@
      "id": "s21_n2",
      "t": 263.803,
      "d": 4.725,
-     "sub": "Dunn sighed, unlocked a drawer, and took out the wrecked boat\u2019s registry plate.",
+     "sub": "Dunn sighed, unlocked a drawer, and took out the wrecked boat’s registry plate.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -6353,7 +6356,7 @@
        267.243
       ],
       [
-       "boat\u2019s",
+       "boat’s",
        267.243,
        267.643
       ],
@@ -6568,7 +6571,7 @@
      "id": "s21_d2",
      "t": 274.89,
      "d": 2.16,
-     "sub": "She was called the Keeper\u2019s Daughter.",
+     "sub": "She was called the Keeper’s Daughter.",
      "dlg": "DUNN",
      "emo": null,
      "swell": null,
@@ -6594,7 +6597,7 @@
        275.84
       ],
       [
-       "Keeper\u2019s",
+       "Keeper’s",
        275.84,
        276.43
       ],
@@ -6663,7 +6666,7 @@
      "id": "s21_n3",
      "t": 278.44,
      "d": 4.002,
-     "sub": "Gus never had a sister. His mother was the keeper\u2019s only daughter.",
+     "sub": "Gus never had a sister. His mother was the keeper’s only daughter.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -6714,7 +6717,7 @@
        281.02
       ],
       [
-       "keeper\u2019s",
+       "keeper’s",
        281.02,
        281.57
       ],
@@ -9504,7 +9507,7 @@
      "id": "w2",
      "t": 406.967,
      "d": 6.162,
-     "sub": "Rollo watched the lamp. Mabel watched the sea. And just before dawn, Mabel\u2019s ears went flat.",
+     "sub": "Rollo watched the lamp. Mabel watched the sea. And just before dawn, Mabel’s ears went flat.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -9570,7 +9573,7 @@
        411.597
       ],
       [
-       "Mabel\u2019s",
+       "Mabel’s",
        411.597,
        412.087
       ],
@@ -10634,7 +10637,7 @@
      "id": "s26_n1",
      "t": 451.641,
      "d": 7.907,
-     "sub": "The storm came in at midnight. At three, through the rain, a ship\u2019s lights. A real ferry, full of passengers, coming home.",
+     "sub": "The storm came in at midnight. At three, through the rain, a ship’s lights. A real ferry, full of passengers, coming home.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -10700,7 +10703,7 @@
        455.171
       ],
       [
-       "ship\u2019s",
+       "ship’s",
        455.171,
        455.561
       ],
@@ -12364,8 +12367,8 @@
     },
     "mabel": {
      "at": [
-      13.6,
-      -45.2
+      11.6,
+      -44.6
      ],
      "pose": "sit",
      "face": "l"
@@ -12548,8 +12551,8 @@
     },
     "mabel": {
      "at": [
-      13.6,
-      -45.2
+      11.6,
+      -44.6
      ],
      "pose": "sit",
      "face": "l"
@@ -13462,9 +13465,9 @@
    },
    "cast": {},
    "title": {
-    "title": "THE KEEPER\u2019S ISLAND",
-    "tag": "Chapter III \u00b7 The Fourth Ship \u2014 next week",
-    "credit": "Original story, characters and music \u00b7 Voices: Kokoro TTS"
+    "title": "THE KEEPER’S ISLAND",
+    "tag": "Chapter III · The Fourth Ship — next week",
+    "credit": "Original story, characters and music · Voices: Kokoro TTS"
    },
    "lamp": "on",
    "min": 8.0,

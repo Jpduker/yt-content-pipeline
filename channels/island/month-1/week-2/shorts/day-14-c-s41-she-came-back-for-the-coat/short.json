@@ -411,7 +411,7 @@
  "next": {
   "part": 42,
   "title": "A shadow at dawn",
-  "when": "TONIGHT"
+  "when": "TOMORROW"
  },
  "outro": "log",
  "grammar": "beats-v1 (compile_beats.py)",

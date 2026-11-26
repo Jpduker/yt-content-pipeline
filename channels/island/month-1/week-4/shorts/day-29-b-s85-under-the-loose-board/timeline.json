@@ -1,0 +1,608 @@
+{
+ "code": "S85",
+ "title": "Under the loose board",
+ "label": "THE KEEPER'S ISLAND · 85",
+ "DUR": 36.188,
+ "shots": [
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.668,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.908,
+     "sub": "One board in the lamp room had always creaked. In thirty years Gus had never once lifted it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "One",
+       2.6,
+       2.89
+      ],
+      [
+       "board",
+       2.89,
+       3.24
+      ],
+      [
+       "in",
+       3.24,
+       3.34
+      ],
+      [
+       "the",
+       3.34,
+       3.41
+      ],
+      [
+       "lamp",
+       3.41,
+       3.8
+      ],
+      [
+       "room",
+       3.8,
+       4.07
+      ],
+      [
+       "had",
+       4.07,
+       4.19
+      ],
+      [
+       "always",
+       4.19,
+       4.69
+      ],
+      [
+       "creaked.",
+       4.69,
+       5.25
+      ],
+      [
+       "In",
+       5.68,
+       5.82
+      ],
+      [
+       "thirty",
+       5.82,
+       6.29
+      ],
+      [
+       "years",
+       6.29,
+       6.76
+      ],
+      [
+       "Gus",
+       6.76,
+       7.19
+      ],
+      [
+       "had",
+       7.19,
+       7.38
+      ],
+      [
+       "never",
+       7.38,
+       7.63
+      ],
+      [
+       "once",
+       7.63,
+       7.98
+      ],
+      [
+       "lifted",
+       7.98,
+       8.24
+      ],
+      [
+       "it.",
+       8.24,
+       8.51
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     57
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.668,
+   "b": 17.001,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.093,
+     "d": 7.188,
+     "sub": "Under it, wrapped in oilcloth, were four keeper’s logbooks. One for every year his grandfather had no shadow.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Under",
+       9.093,
+       9.423
+      ],
+      [
+       "it,",
+       9.423,
+       9.653
+      ],
+      [
+       "wrapped",
+       9.653,
+       10.043
+      ],
+      [
+       "in",
+       10.043,
+       10.153
+      ],
+      [
+       "oilcloth,",
+       10.293,
+       10.963
+      ],
+      [
+       "were",
+       11.243,
+       11.343
+      ],
+      [
+       "four",
+       11.343,
+       11.723
+      ],
+      [
+       "keeper’s",
+       11.723,
+       12.213
+      ],
+      [
+       "logbooks.",
+       12.213,
+       12.933
+      ],
+      [
+       "One",
+       13.383,
+       13.593
+      ],
+      [
+       "for",
+       13.593,
+       13.803
+      ],
+      [
+       "every",
+       13.803,
+       14.093
+      ],
+      [
+       "year",
+       14.093,
+       14.373
+      ],
+      [
+       "his",
+       14.373,
+       14.553
+      ],
+      [
+       "grandfather",
+       14.553,
+       15.253
+      ],
+      [
+       "had",
+       15.253,
+       15.433
+      ],
+      [
+       "no",
+       15.433,
+       15.643
+      ],
+      [
+       "shadow.",
+       15.643,
+       16.283
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "log",
+   "time": "day",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "Keeper’s Log · 1926",
+     "Lamp lit 4.12 pm. Wind south-west."
+    ],
+    "write": "No shadow again today.",
+    "at": [
+     0.3,
+     2.2
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "log",
+   "a": 17.001,
+   "b": 20.786,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 17.476,
+     "d": 3.15,
+     "sub": "The first entry was written the day after he signed.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       17.476,
+       17.546
+      ],
+      [
+       "first",
+       17.546,
+       18.006
+      ],
+      [
+       "entry",
+       18.006,
+       18.596
+      ],
+      [
+       "was",
+       18.596,
+       18.756
+      ],
+      [
+       "written",
+       18.756,
+       19.126
+      ],
+      [
+       "the",
+       19.126,
+       19.216
+      ],
+      [
+       "day",
+       19.216,
+       19.556
+      ],
+      [
+       "after",
+       19.556,
+       19.906
+      ],
+      [
+       "he",
+       19.906,
+       19.976
+      ],
+      [
+       "signed.",
+       19.976,
+       20.626
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read1",
+   "parent": "read",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "lamp": "on",
+   "a": 20.786,
+   "b": 36.188,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 21.706,
+     "d": 5.782,
+     "sub": "Gus read until the lamp needed lighting. Then he lit it, and went on reading by its light.",
+     "dlg": null,
+     "emo": 0.5,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       21.706,
+       21.986
+      ],
+      [
+       "read",
+       21.986,
+       22.486
+      ],
+      [
+       "until",
+       22.486,
+       22.786
+      ],
+      [
+       "the",
+       22.786,
+       22.856
+      ],
+      [
+       "lamp",
+       22.856,
+       23.276
+      ],
+      [
+       "needed",
+       23.276,
+       23.586
+      ],
+      [
+       "lighting.",
+       23.586,
+       24.126
+      ],
+      [
+       "Then",
+       24.596,
+       24.756
+      ],
+      [
+       "he",
+       24.756,
+       24.906
+      ],
+      [
+       "lit",
+       24.906,
+       25.166
+      ],
+      [
+       "it,",
+       25.166,
+       25.596
+      ],
+      [
+       "and",
+       25.596,
+       25.766
+      ],
+      [
+       "went",
+       25.766,
+       25.926
+      ],
+      [
+       "on",
+       25.926,
+       26.126
+      ],
+      [
+       "reading",
+       26.126,
+       26.566
+      ],
+      [
+       "by",
+       26.566,
+       26.776
+      ],
+      [
+       "its",
+       26.776,
+       27.006
+      ],
+      [
+       "light.",
+       27.006,
+       27.486
+      ]
+     ]
+    }
+   ],
+   "camEnd": 7.002
+  }
+ ],
+ "hook": "Under a loose board in the lamp room: four logbooks, 1926 to 1930.",
+ "hookEnd": 2.3,
+ "ask": "Four years with no shadow. What did he write about every night?",
+ "askAt": 27.788,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 31.388,
+ "outro": "mabel",
+ "next": {
+  "part": 86,
+  "title": "Goodnight, little one",
+  "when": "TONIGHT"
+ }
+}

@@ -42,7 +42,8 @@ if os.path.exists(_lv):
     for k, g in enumerate(LV['amb_below_voice_db']):
         if g < 15: rows.append(('FAIL', f'line {k + 1}: ambience only {g:.1f} dB under the voice (needs ≥ 15)'))
 _lv = json.load(open(os.path.join(D, 'out', 'levels.json'))) if os.path.exists(os.path.join(D, 'out', 'levels.json')) else {}
-if 'lufs' not in _lv: rows.append(('FAIL', 'mix is not mastered (run master.py: static gain to -14 LUFS + peak limiter)'))   # 2026-11-25: 21 Shorts slipped through unmastered
+if '_mix' in os.path.basename(os.path.normpath(D)): pass   # a chapter's chunk: the joined chapter is mastered, not its chunks
+elif 'lufs' not in _lv: rows.append(('FAIL', 'mix is not mastered (run master.py: static gain to -14 LUFS + peak limiter)'))   # 2026-11-25: 21 Shorts slipped through unmastered
 elif abs(_lv['lufs'] + 14) > .6: rows.append(('FAIL', f"mix is {_lv['lufs']} LUFS, not -14 (re-run master.py)"))
 nf = sum(r[0] == 'FAIL' for r in rows)
 print(f"{TL['code']} audio: {nf} FAIL, {len(rows) - nf} WARN | narration peak {vopk:.1f} dBFS, mix peak {pk(mix):.1f} dBFS")

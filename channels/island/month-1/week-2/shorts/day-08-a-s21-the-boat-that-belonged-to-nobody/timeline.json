@@ -1,7 +1,7 @@
 {
  "code": "S21",
  "title": "The boat that belonged to nobody",
- "label": "THE KEEPER'S ISLAND \u00b7 21",
+ "label": "THE KEEPER'S ISLAND · 21",
  "DUR": 44.582,
  "shots": [
   {
@@ -824,7 +824,7 @@
      "id": "d2",
      "t": 24.865,
      "d": 2.16,
-     "sub": "She was called the Keeper\u2019s Daughter.",
+     "sub": "She was called the Keeper’s Daughter.",
      "dlg": "DUNN",
      "emo": null,
      "swell": null,
@@ -850,7 +850,7 @@
        25.815
       ],
       [
-       "Keeper\u2019s",
+       "Keeper’s",
        25.815,
        26.405
       ],
@@ -1019,7 +1019,7 @@
      "id": "n7",
      "t": 30.335,
      "d": 2.229,
-     "sub": "His mother was the keeper\u2019s only daughter.",
+     "sub": "His mother was the keeper’s only daughter.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -1045,7 +1045,7 @@
        31.075
       ],
       [
-       "keeper\u2019s",
+       "keeper’s",
        31.075,
        31.655
       ],
@@ -1200,7 +1200,7 @@
    94.57
   ],
   "fadeIn": 0.8,
-  "credit": "Kayak \u00b7 The Grey Room / Density & Time \u00b7 YouTube Audio Library"
+  "credit": "Kayak · The Grey Room / Density & Time · YouTube Audio Library"
  },
  "tags": true,
  "outroAt": 39.782,
@@ -1208,6 +1208,6 @@
  "next": {
   "part": 22,
   "title": "Marlo saw two lights",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  }
 }

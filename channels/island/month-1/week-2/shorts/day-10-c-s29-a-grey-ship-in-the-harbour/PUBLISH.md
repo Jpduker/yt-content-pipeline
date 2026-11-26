@@ -1,6 +1,5 @@
 # S29 · A grey ship in the harbour
-**Upload:** month 1 · **day 10, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 45 s** · **File:** final\day-10-c-s29-a-grey-ship-in-the-harbour.mp4 · not made for kids
-**File:** final/2026-11-30-s29-a-grey-ship-in-the-harbour.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 10, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 41 s** · **File:** final\day-10-c-s29-a-grey-ship-in-the-harbour.mp4 · not made for kids
 
 ## Title (≤100 chars)
 A grey ship in the harbour | The Keeper's Island, part 29

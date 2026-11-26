@@ -1,7 +1,7 @@
 {
  "code": "S27",
  "title": "The keeper and the stranger",
- "label": "THE KEEPER'S ISLAND \u00b7 27",
+ "label": "THE KEEPER'S ISLAND · 27",
  "DUR": 39.75,
  "shots": [
   {
@@ -894,6 +894,6 @@
  "next": {
   "part": 28,
   "title": "The coat on the rocks",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  }
 }

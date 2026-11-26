@@ -317,7 +317,7 @@
  "next": {
   "part": 36,
   "title": "The council sides with Crane",
-  "when": "TONIGHT"
+  "when": "TOMORROW"
  },
  "outro": "log",
  "grammar": "beats-v1 (compile_beats.py)",

@@ -1,0 +1,346 @@
+{
+ "code": "S60",
+ "day": "2026-12-21",
+ "slot": 1,
+ "title": "The word that ran away",
+ "hook": "Gus held a lantern to the page. The newest word ran away.",
+ "ask": "If the words are shadow, whose shadow is writing them?",
+ "askLen": 3.4,
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Foggy - Nat Keefe.mp3",
+  "hit": [
+   19.35,
+   20.0
+  ],
+  "fadeIn": 0.8,
+  "credit": "Foggy · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "office1",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "In the harbour office, Dunn drew every curtain, and Gus set the ledger down in the dark."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "office2",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.8
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Then he lit his lantern and brought it, very slowly, toward the page.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "The newest word leaned. Then it slid away, letter by letter, into the fold of the book.",
+     "pause": 0.6
+    }
+   ],
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer."
+    ],
+    "write": "On the",
+    "erase": [
+     1.6,
+     4.2
+    ],
+    "lamp": "r",
+    "lampAt": [
+     0,
+     1.2
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "amb": "creaks"
+  },
+  {
+   "id": "dunn1",
+   "parent": "dunn",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     9,
+     9
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "That’s not ink, Gus. That’s a shadow.",
+     "dlg": "DUNN",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "dunn2",
+   "parent": "dunn",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -45,
+     -48
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "When Gus took the lantern away, the word crept back into its place, as if it had never left.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  }
+ ],
+ "thumb": "a lantern held to an open ledger in a dark harbour office, a black handwritten word sliding off the page away from the flame",
+ "thumbText": "IT RAN",
+ "outro": "lamp",
+ "label": "THE KEEPER'S ISLAND · 60",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 61,
+  "title": "Whose hand is it",
+  "when": "THIS AFTERNOON"
+ }
+}

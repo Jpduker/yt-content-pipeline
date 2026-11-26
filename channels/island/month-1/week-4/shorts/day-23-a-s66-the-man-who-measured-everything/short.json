@@ -1,0 +1,413 @@
+{
+ "code": "S66",
+ "day": "2026-12-23",
+ "slot": 1,
+ "title": "The man who measured everything",
+ "hook": "The ferry brought one passenger through the fog. He measured everything.",
+ "ask": "Nobody told him the date. So how does he know?",
+ "askLen": 3.4,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   21.12,
+   92.0
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "ferry1",
+   "parent": "ferry",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -2.6,
+      38.2
+     ],
+     "to": [
+      -3.0,
+      36.8
+     ],
+     "walk": [
+      0.4,
+      2.4
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -2.0,
+      38.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "The ferry came in through the fog at eight. One passenger stepped off. A tall man in a blue coat and a top hat."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "ferry2",
+   "parent": "ferry",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -150,
+     -150
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -2.6,
+      38.2
+     ],
+     "to": [
+      -3.0,
+      36.8
+     ],
+     "walk": [
+      -9.333,
+      -7.333
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -2.0,
+      38.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Before he said good morning, he measured the jetty with a brass-tipped rod.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "hello1",
+   "parent": "hello",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -95,
+     -95
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Fenwick. Council assessor. I am here to value the island, Mr Keeper. Every stone of it.",
+     "dlg": "FENWICK",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "hello2",
+   "parent": "hello",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -127,
+     -127
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "By the longest night, if you please.",
+     "dlg": "FENWICK",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -38,
+     -3
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "The longest night. Gus had not told him that.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -28,
+     -31
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Nobody had. Only the ledger knew.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard"
+  }
+ ],
+ "thumb": "a tall man in a steel-blue frock coat and top hat stepping off a ferry in fog, measuring the jetty with a brass-tipped rod, an old keeper watching",
+ "thumbText": "THE ASSESSOR",
+ "outro": "lamp",
+ "label": "THE KEEPER'S ISLAND · 66",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 67,
+  "title": "He never stands in the sun",
+  "when": "THIS AFTERNOON"
+ }
+}

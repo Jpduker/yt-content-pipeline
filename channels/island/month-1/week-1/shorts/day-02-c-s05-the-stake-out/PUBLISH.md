@@ -1,6 +1,5 @@
 # S05 · The stake-out
-**Upload:** month 1 · **day 2, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 50 s** · **File:** final\day-02-c-s05-the-stake-out.mp4 · not made for kids
-**File:** final/2026-11-18-s05-the-stake-out.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 2, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 45 s** · **File:** final\day-02-c-s05-the-stake-out.mp4 · not made for kids
 
 ## Title (≤100 chars)
 The stake-out | The Keeper's Island, part 5

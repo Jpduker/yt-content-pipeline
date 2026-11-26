@@ -1,0 +1,26 @@
+[
+ {
+  "id": "n1",
+  "text": "In the morning, the island\u2019s only shop had a sign on the door. Sold out. Every can of lamp oil.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Dunn checked the harbour store. Empty. The receipts were signed E. Fenwick, in a neat sloping hand.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Gus counted what they had left. Enough for the lighthouse. Or for the barge. Not both.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "Rollo sat on the last can, as if that would help. It did not.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

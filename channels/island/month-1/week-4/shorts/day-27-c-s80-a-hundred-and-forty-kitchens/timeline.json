@@ -1,0 +1,604 @@
+{
+ "code": "S80",
+ "title": "A hundred and forty kitchens",
+ "label": "THE KEEPER'S ISLAND · 80",
+ "DUR": 36.84,
+ "shots": [
+  {
+   "id": "village",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lead": 1.0,
+   "parent": "village",
+   "a": 0.0,
+   "b": 13.847,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.249,
+     "sub": "Wren went door to door with a basket. Not for oil. For candles.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Wren",
+       2.6,
+       2.86
+      ],
+      [
+       "went",
+       2.86,
+       3.13
+      ],
+      [
+       "door",
+       3.13,
+       3.39
+      ],
+      [
+       "to",
+       3.39,
+       3.49
+      ],
+      [
+       "door",
+       3.49,
+       3.83
+      ],
+      [
+       "with",
+       3.83,
+       3.97
+      ],
+      [
+       "a",
+       3.97,
+       4.01
+      ],
+      [
+       "basket.",
+       4.01,
+       4.61
+      ],
+      [
+       "Not",
+       4.98,
+       5.25
+      ],
+      [
+       "for",
+       5.25,
+       5.5
+      ],
+      [
+       "oil.",
+       5.5,
+       5.9
+      ],
+      [
+       "For",
+       5.9,
+       6.08
+      ],
+      [
+       "candles.",
+       6.08,
+       6.85
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 7.299,
+     "d": 5.828,
+     "sub": "Birthday candles. Church candles. Stubs from drawers nobody had opened in years.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Birthday",
+       7.299,
+       7.679
+      ],
+      [
+       "candles.",
+       7.679,
+       8.309
+      ],
+      [
+       "Church",
+       8.589,
+       8.949
+      ],
+      [
+       "candles.",
+       8.949,
+       9.589
+      ],
+      [
+       "Stubs",
+       9.959,
+       10.419
+      ],
+      [
+       "from",
+       10.419,
+       10.609
+      ],
+      [
+       "drawers",
+       10.609,
+       11.129
+      ],
+      [
+       "nobody",
+       11.129,
+       11.679
+      ],
+      [
+       "had",
+       11.679,
+       11.869
+      ],
+      [
+       "opened",
+       11.869,
+       12.329
+      ],
+      [
+       "in",
+       12.329,
+       12.499
+      ],
+      [
+       "years.",
+       12.499,
+       13.129
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     -11,
+     -11
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 13.847,
+   "b": 18.581,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 14.467,
+     "d": 3.954,
+     "sub": "A hundred and forty kitchens, Gus. Every one has a drawer of candles.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       14.467,
+       14.537
+      ],
+      [
+       "hundred",
+       14.537,
+       14.977
+      ],
+      [
+       "and",
+       14.977,
+       15.107
+      ],
+      [
+       "forty",
+       15.107,
+       15.397
+      ],
+      [
+       "kitchens,",
+       15.397,
+       15.947
+      ],
+      [
+       "Gus.",
+       15.947,
+       16.437
+      ],
+      [
+       "Every",
+       16.797,
+       17.057
+      ],
+      [
+       "one",
+       17.057,
+       17.207
+      ],
+      [
+       "has",
+       17.207,
+       17.387
+      ],
+      [
+       "a",
+       17.387,
+       17.427
+      ],
+      [
+       "drawer",
+       17.427,
+       17.677
+      ],
+      [
+       "of",
+       17.677,
+       17.757
+      ],
+      [
+       "candles.",
+       17.757,
+       18.417
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post2",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     45,
+     45
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 18.581,
+   "b": 23.198,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 19.206,
+     "d": 3.272,
+     "sub": "On the longest night, nobody on this island sleeps in the dark.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": true,
+     "w": [
+      [
+       "On",
+       19.206,
+       19.336
+      ],
+      [
+       "the",
+       19.336,
+       19.406
+      ],
+      [
+       "longest",
+       19.406,
+       19.826
+      ],
+      [
+       "night,",
+       19.826,
+       20.196
+      ],
+      [
+       "nobody",
+       20.196,
+       20.756
+      ],
+      [
+       "on",
+       20.756,
+       20.826
+      ],
+      [
+       "this",
+       20.826,
+       20.996
+      ],
+      [
+       "island",
+       20.996,
+       21.376
+      ],
+      [
+       "sleeps",
+       21.376,
+       21.796
+      ],
+      [
+       "in",
+       21.796,
+       21.886
+      ],
+      [
+       "the",
+       21.886,
+       21.956
+      ],
+      [
+       "dark.",
+       21.956,
+       22.476
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "a": 23.198,
+   "b": 36.84,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 24.118,
+     "d": 4.222,
+     "sub": "Gus counted the baskets. It was more light than the lamp had ever made.",
+     "dlg": null,
+     "emo": 0.6,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       24.118,
+       24.438
+      ],
+      [
+       "counted",
+       24.438,
+       24.878
+      ],
+      [
+       "the",
+       24.878,
+       24.948
+      ],
+      [
+       "baskets.",
+       24.948,
+       25.688
+      ],
+      [
+       "It",
+       26.018,
+       26.098
+      ],
+      [
+       "was",
+       26.098,
+       26.248
+      ],
+      [
+       "more",
+       26.248,
+       26.498
+      ],
+      [
+       "light",
+       26.498,
+       26.868
+      ],
+      [
+       "than",
+       26.868,
+       27.008
+      ],
+      [
+       "the",
+       27.008,
+       27.068
+      ],
+      [
+       "lamp",
+       27.068,
+       27.438
+      ],
+      [
+       "had",
+       27.438,
+       27.578
+      ],
+      [
+       "ever",
+       27.578,
+       27.808
+      ],
+      [
+       "made.",
+       27.808,
+       28.338
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.442
+  }
+ ],
+ "hook": "Fenwick bought all the oil. He forgot about a hundred and forty kitchens.",
+ "hookEnd": 2.3,
+ "ask": "Is a village of candles enough against a shadow?",
+ "askAt": 28.64,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 32.04,
+ "outro": "log",
+ "next": {
+  "part": 81,
+  "title": "Marlo’s answer",
+  "when": "TOMORROW"
+ }
+}

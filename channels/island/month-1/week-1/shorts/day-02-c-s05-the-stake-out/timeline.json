@@ -1,7 +1,7 @@
 {
  "code": "S05",
  "title": "The stake-out",
- "label": "THE KEEPER'S ISLAND \u00b7 5",
+ "label": "THE KEEPER'S ISLAND · 5",
  "DUR": 44.743,
  "shots": [
   {
@@ -994,7 +994,7 @@
  ],
  "hook": "They waited all night for 3:12. Rollo ate the sandwiches.",
  "hookEnd": 2.3,
- "ask": "Whose lantern was on the path\u2026 while Gus held his?",
+ "ask": "Whose lantern was on the path… while Gus held his?",
  "askAt": 36.743,
  "music": {
   "mood": "dusk"
@@ -1005,6 +1005,6 @@
  "next": {
   "part": 6,
   "title": "Three cables, one cut",
-  "when": "TONIGHT"
+  "when": "TOMORROW"
  }
 }

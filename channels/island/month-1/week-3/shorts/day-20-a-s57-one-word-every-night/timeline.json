@@ -1,0 +1,801 @@
+{
+ "code": "S57",
+ "title": "One word every night",
+ "label": "THE KEEPER'S ISLAND · 57",
+ "DUR": 38.922,
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -59.5,
+     -56.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "look",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      10.2,
+      15.0
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      12.8,
+      15.9
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 0.0,
+   "b": 9.757,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.997,
+     "sub": "Dunn tied Crane’s grey barge to the quay with three ropes and a padlock, and sat beside it with a lamp all night.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dunn",
+       2.6,
+       2.92
+      ],
+      [
+       "tied",
+       2.92,
+       3.35
+      ],
+      [
+       "Crane’s",
+       3.35,
+       3.86
+      ],
+      [
+       "grey",
+       3.86,
+       4.16
+      ],
+      [
+       "barge",
+       4.16,
+       4.64
+      ],
+      [
+       "to",
+       4.64,
+       4.73
+      ],
+      [
+       "the",
+       4.73,
+       4.81
+      ],
+      [
+       "quay",
+       4.81,
+       5.14
+      ],
+      [
+       "with",
+       5.14,
+       5.3
+      ],
+      [
+       "three",
+       5.3,
+       5.64
+      ],
+      [
+       "ropes",
+       5.64,
+       6.06
+      ],
+      [
+       "and",
+       6.06,
+       6.16
+      ],
+      [
+       "a",
+       6.16,
+       6.19
+      ],
+      [
+       "padlock,",
+       6.19,
+       6.97
+      ],
+      [
+       "and",
+       7.37,
+       7.51
+      ],
+      [
+       "sat",
+       7.51,
+       7.81
+      ],
+      [
+       "beside",
+       7.81,
+       8.31
+      ],
+      [
+       "it",
+       8.31,
+       8.42
+      ],
+      [
+       "with",
+       8.42,
+       8.61
+      ],
+      [
+       "a",
+       8.61,
+       8.64
+      ],
+      [
+       "lamp",
+       8.64,
+       9.06
+      ],
+      [
+       "all",
+       9.06,
+       9.27
+      ],
+      [
+       "night.",
+       9.27,
+       9.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -88,
+     -86
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "look",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      10.2,
+      15.0
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      12.8,
+      15.9
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 9.757,
+   "b": 15.615,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.182,
+     "d": 4.713,
+     "sub": "Nobody went aboard. Pip watched the deck until sunrise, and he swore to it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nobody",
+       10.182,
+       10.672
+      ],
+      [
+       "went",
+       10.672,
+       10.872
+      ],
+      [
+       "aboard.",
+       10.872,
+       11.442
+      ],
+      [
+       "Pip",
+       11.882,
+       12.112
+      ],
+      [
+       "watched",
+       12.112,
+       12.462
+      ],
+      [
+       "the",
+       12.462,
+       12.552
+      ],
+      [
+       "deck",
+       12.552,
+       12.862
+      ],
+      [
+       "until",
+       12.862,
+       13.092
+      ],
+      [
+       "sunrise,",
+       13.092,
+       13.872
+      ],
+      [
+       "and",
+       13.872,
+       13.972
+      ],
+      [
+       "he",
+       13.972,
+       14.062
+      ],
+      [
+       "swore",
+       14.062,
+       14.492
+      ],
+      [
+       "to",
+       14.492,
+       14.622
+      ],
+      [
+       "it.",
+       14.622,
+       14.892
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "day",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer."
+    ],
+    "write": "On",
+    "at": [
+     3.2,
+     4.6
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 15.615,
+   "b": 22.678,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.94,
+     "d": 5.591,
+     "sub": "In the morning Gus opened the wheelhouse. Under the old line in the ledger, one new word.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "In",
+       15.94,
+       16.04
+      ],
+      [
+       "the",
+       16.04,
+       16.1
+      ],
+      [
+       "morning",
+       16.1,
+       16.6
+      ],
+      [
+       "Gus",
+       16.6,
+       16.94
+      ],
+      [
+       "opened",
+       16.94,
+       17.32
+      ],
+      [
+       "the",
+       17.32,
+       17.38
+      ],
+      [
+       "wheelhouse.",
+       17.38,
+       18.07
+      ],
+      [
+       "Under",
+       18.5,
+       18.7
+      ],
+      [
+       "the",
+       18.7,
+       18.89
+      ],
+      [
+       "old",
+       18.89,
+       19.16
+      ],
+      [
+       "line",
+       19.16,
+       19.54
+      ],
+      [
+       "in",
+       19.54,
+       19.64
+      ],
+      [
+       "the",
+       19.64,
+       19.71
+      ],
+      [
+       "ledger,",
+       19.71,
+       20.24
+      ],
+      [
+       "one",
+       20.55,
+       20.72
+      ],
+      [
+       "new",
+       20.72,
+       20.95
+      ],
+      [
+       "word.",
+       20.95,
+       21.53
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "t": 21.981,
+     "d": 0.537,
+     "sub": "On.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On.",
+       21.981,
+       22.441
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -35.5,
+     -32.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 22.678,
+   "b": 26.752,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 23.298,
+     "d": 3.294,
+     "sub": "The ink was still wet. And the padlock was still locked.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       23.298,
+       23.448
+      ],
+      [
+       "ink",
+       23.448,
+       23.718
+      ],
+      [
+       "was",
+       23.718,
+       23.808
+      ],
+      [
+       "still",
+       23.808,
+       24.088
+      ],
+      [
+       "wet.",
+       24.088,
+       24.788
+      ],
+      [
+       "And",
+       24.788,
+       24.918
+      ],
+      [
+       "the",
+       24.918,
+       24.988
+      ],
+      [
+       "padlock",
+       24.988,
+       25.588
+      ],
+      [
+       "was",
+       25.588,
+       25.688
+      ],
+      [
+       "still",
+       25.688,
+       25.998
+      ],
+      [
+       "locked.",
+       25.998,
+       26.588
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 26.752,
+   "b": 38.922,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 27.427,
+     "d": 2.995,
+     "sub": "Gus looked at the word for a long time. On what?",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       27.427,
+       27.767
+      ],
+      [
+       "looked",
+       27.767,
+       27.987
+      ],
+      [
+       "at",
+       27.987,
+       28.057
+      ],
+      [
+       "the",
+       28.057,
+       28.127
+      ],
+      [
+       "word",
+       28.127,
+       28.487
+      ],
+      [
+       "for",
+       28.487,
+       28.697
+      ],
+      [
+       "a",
+       28.697,
+       28.747
+      ],
+      [
+       "long",
+       28.747,
+       29.057
+      ],
+      [
+       "time.",
+       29.057,
+       29.567
+      ],
+      [
+       "On",
+       29.887,
+       30.107
+      ],
+      [
+       "what?",
+       30.107,
+       30.417
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.97
+  }
+ ],
+ "hook": "Crane is gone. His ledger still writes one word every night.",
+ "hookEnd": 2.3,
+ "ask": "Nobody went aboard. So who is holding the pen?",
+ "askAt": 30.722,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 34.122,
+ "outro": "lamp",
+ "next": {
+  "part": 58,
+  "title": "The pen that writes in the dark",
+  "when": "THIS AFTERNOON"
+ }
+}

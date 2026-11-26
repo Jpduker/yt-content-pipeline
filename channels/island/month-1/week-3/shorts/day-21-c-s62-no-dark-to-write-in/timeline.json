@@ -1,0 +1,853 @@
+{
+ "code": "S62",
+ "title": "No dark to write in",
+ "label": "THE KEEPER'S ISLAND · 62",
+ "DUR": 43.728,
+ "shots": [
+  {
+   "id": "deck1",
+   "parent": "deck",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -61.5,
+     -58.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "r",
+     "lit": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "a": 0.0,
+   "b": 9.096,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.336,
+     "sub": "That night Marlo brought every lantern off the ferry. They hung them round the wheelhouse, inside and out.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       2.6,
+       2.76
+      ],
+      [
+       "night",
+       2.76,
+       3.01
+      ],
+      [
+       "Marlo",
+       3.01,
+       3.52
+      ],
+      [
+       "brought",
+       3.52,
+       3.87
+      ],
+      [
+       "every",
+       3.87,
+       4.13
+      ],
+      [
+       "lantern",
+       4.13,
+       4.6
+      ],
+      [
+       "off",
+       4.6,
+       4.79
+      ],
+      [
+       "the",
+       4.79,
+       4.88
+      ],
+      [
+       "ferry.",
+       4.88,
+       5.42
+      ],
+      [
+       "They",
+       5.87,
+       5.98
+      ],
+      [
+       "hung",
+       5.98,
+       6.24
+      ],
+      [
+       "them",
+       6.24,
+       6.43
+      ],
+      [
+       "round",
+       6.43,
+       6.61
+      ],
+      [
+       "the",
+       6.61,
+       6.67
+      ],
+      [
+       "wheelhouse,",
+       6.67,
+       7.4
+      ],
+      [
+       "inside",
+       7.67,
+       8.35
+      ],
+      [
+       "and",
+       8.35,
+       8.51
+      ],
+      [
+       "out.",
+       8.51,
+       8.94
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deck2",
+   "parent": "deck",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -38,
+     -38
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "a": 9.096,
+   "b": 13.768,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.521,
+     "d": 3.527,
+     "sub": "There was no corner of the page left for a shadow to stand in.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "There",
+       9.521,
+       9.621
+      ],
+      [
+       "was",
+       9.621,
+       9.761
+      ],
+      [
+       "no",
+       9.761,
+       9.961
+      ],
+      [
+       "corner",
+       9.961,
+       10.411
+      ],
+      [
+       "of",
+       10.411,
+       10.491
+      ],
+      [
+       "the",
+       10.491,
+       10.571
+      ],
+      [
+       "page",
+       10.571,
+       11.081
+      ],
+      [
+       "left",
+       11.191,
+       11.421
+      ],
+      [
+       "for",
+       11.421,
+       11.611
+      ],
+      [
+       "a",
+       11.611,
+       11.641
+      ],
+      [
+       "shadow",
+       11.641,
+       12.171
+      ],
+      [
+       "to",
+       12.171,
+       12.301
+      ],
+      [
+       "stand",
+       12.301,
+       12.751
+      ],
+      [
+       "in.",
+       12.751,
+       13.051
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer.",
+     "On the"
+    ],
+    "lamp": "l"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 13.768,
+   "b": 20.367,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.193,
+     "d": 6.014,
+     "sub": "At three twelve, nothing happened. The page stayed exactly as it was. Gus nearly laughed.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       14.193,
+       14.323
+      ],
+      [
+       "three",
+       14.323,
+       14.593
+      ],
+      [
+       "twelve,",
+       14.593,
+       15.083
+      ],
+      [
+       "nothing",
+       15.083,
+       15.473
+      ],
+      [
+       "happened.",
+       15.473,
+       16.003
+      ],
+      [
+       "The",
+       16.363,
+       16.443
+      ],
+      [
+       "page",
+       16.443,
+       16.903
+      ],
+      [
+       "stayed",
+       16.903,
+       17.213
+      ],
+      [
+       "exactly",
+       17.213,
+       17.823
+      ],
+      [
+       "as",
+       17.823,
+       17.973
+      ],
+      [
+       "it",
+       17.973,
+       18.033
+      ],
+      [
+       "was.",
+       18.033,
+       18.563
+      ],
+      [
+       "Gus",
+       18.873,
+       19.223
+      ],
+      [
+       "nearly",
+       19.223,
+       19.603
+      ],
+      [
+       "laughed.",
+       19.603,
+       20.203
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 20.367,
+   "b": 26.756,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.987,
+     "d": 5.049,
+     "sub": "Then Mabel was gone, up the cliff path to the lighthouse, and Gus ran after her.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       20.987,
+       21.157
+      ],
+      [
+       "Mabel",
+       21.157,
+       21.517
+      ],
+      [
+       "was",
+       21.517,
+       21.717
+      ],
+      [
+       "gone,",
+       21.717,
+       22.237
+      ],
+      [
+       "up",
+       22.487,
+       22.627
+      ],
+      [
+       "the",
+       22.627,
+       22.737
+      ],
+      [
+       "cliff",
+       22.737,
+       23.047
+      ],
+      [
+       "path",
+       23.047,
+       23.397
+      ],
+      [
+       "to",
+       23.397,
+       23.507
+      ],
+      [
+       "the",
+       23.507,
+       23.577
+      ],
+      [
+       "lighthouse,",
+       23.577,
+       24.297
+      ],
+      [
+       "and",
+       24.587,
+       24.717
+      ],
+      [
+       "Gus",
+       24.717,
+       25.037
+      ],
+      [
+       "ran",
+       25.037,
+       25.407
+      ],
+      [
+       "after",
+       25.407,
+       25.787
+      ],
+      [
+       "her.",
+       25.787,
+       26.037
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "paper": "wall",
+    "lines": [],
+    "write": "longest",
+    "at": [
+     3.0,
+     4.4
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "wall",
+   "a": 26.756,
+   "b": 34.618,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 27.081,
+     "d": 5.735,
+     "sub": "On the white wall inside the tower, beside the stairs, in thin sloping letters, a third word.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       27.081,
+       27.211
+      ],
+      [
+       "the",
+       27.211,
+       27.271
+      ],
+      [
+       "white",
+       27.271,
+       27.561
+      ],
+      [
+       "wall",
+       27.561,
+       27.991
+      ],
+      [
+       "inside",
+       27.991,
+       28.401
+      ],
+      [
+       "the",
+       28.401,
+       28.471
+      ],
+      [
+       "tower,",
+       28.471,
+       28.911
+      ],
+      [
+       "beside",
+       28.911,
+       29.311
+      ],
+      [
+       "the",
+       29.311,
+       29.371
+      ],
+      [
+       "stairs,",
+       29.371,
+       29.991
+      ],
+      [
+       "in",
+       29.991,
+       30.171
+      ],
+      [
+       "thin",
+       30.171,
+       30.551
+      ],
+      [
+       "sloping",
+       30.551,
+       31.091
+      ],
+      [
+       "letters,",
+       31.091,
+       31.571
+      ],
+      [
+       "a",
+       31.781,
+       31.831
+      ],
+      [
+       "third",
+       31.831,
+       32.261
+      ],
+      [
+       "word.",
+       32.261,
+       32.811
+      ]
+     ]
+    },
+    {
+     "id": "n6",
+     "t": 33.716,
+     "d": 0.742,
+     "sub": "Longest.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Longest.",
+       33.716,
+       34.406
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "at": [
+     21.4,
+     9.8,
+     -20.4
+    ],
+    "az": [
+     40,
+     32
+    ],
+    "d": [
+     8,
+     7.6
+    ],
+    "h": [
+     3.8,
+     3.6
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.3,
+   "tail": 1.0,
+   "parent": "tower",
+   "a": 34.618,
+   "b": 43.728,
+   "vo": [],
+   "camEnd": 1.0
+  }
+ ],
+ "hook": "No dark on the page, no word. Gus lit the wheelhouse from every side.",
+ "hookEnd": 2.3,
+ "ask": "It can’t write in the ledger. So it writes on our walls. What comes next?",
+ "askAt": 35.128,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 38.928,
+ "outro": "log",
+ "next": {
+  "part": 63,
+  "title": "On the longest night",
+  "when": "TOMORROW"
+ }
+}

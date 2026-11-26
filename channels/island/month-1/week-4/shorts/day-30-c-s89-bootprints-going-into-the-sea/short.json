@@ -1,0 +1,331 @@
+{
+ "code": "S89",
+ "day": "2026-12-30",
+ "slot": 3,
+ "title": "Bootprints going into the sea",
+ "hook": "Wet bootprints on the north rocks, walking into the sea. Gus knew the boots.",
+ "ask": "Next month, Gus follows them. Would you?",
+ "askLen": 3.2,
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Searching - Nat Keefe.mp3",
+  "hit": [
+   25.89,
+   47.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Searching · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "island",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Midwinter’s day. For the first time in a month, nothing on the island was wrong."
+    },
+    {
+     "id": "n2",
+     "text": "So, naturally, Pip found something.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 1.0,
+   "parent": "island"
+  },
+  {
+   "id": "prints1",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -41.5,
+     -38.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      10.6,
+      -44.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "On the north rocks, still wet at noon, a line of bootprints walked from the wreck straight down into the sea."
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck",
+    "prints"
+   ],
+   "printsAt": [
+    10.4,
+    0.95,
+    -45.0
+   ],
+   "printsCol": "#101418"
+  },
+  {
+   "id": "prints2",
+   "parent": "prints",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -14,
+     21
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      10.6,
+      -44.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Big boots, with old nails in the heels. Gus had a pair exactly like them. They had been his grandfather’s.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck",
+    "prints"
+   ],
+   "printsAt": [
+    10.4,
+    0.95,
+    -45.0
+   ],
+   "printsCol": "#101418"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -40,
+     -40
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "The prints only went one way.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -80,
+     -83
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "Out.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ]
+  }
+ ],
+ "thumb": "wet bootprints on black rocks leading straight down into the sea, an old keeper staring, a seagull beside him",
+ "thumbText": "FOLLOW THEM?",
+ "outro": "log",
+ "label": "THE KEEPER'S ISLAND · 89",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 90,
+  "title": "Chapter VII continues",
+  "when": "NEXT MONTH"
+ }
+}

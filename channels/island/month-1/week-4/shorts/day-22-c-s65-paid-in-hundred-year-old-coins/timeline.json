@@ -1,0 +1,685 @@
+{
+ "code": "S65",
+ "title": "Paid in hundred-year-old coins",
+ "label": "THE KEEPER'S ISLAND · 65",
+ "DUR": 34.759,
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 7.151,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.391,
+     "sub": "Marlo spread the ferry’s booking book open on a crate at the end of the jetty.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       2.6,
+       3.07
+      ],
+      [
+       "spread",
+       3.07,
+       3.42
+      ],
+      [
+       "the",
+       3.42,
+       3.49
+      ],
+      [
+       "ferry’s",
+       3.49,
+       4.02
+      ],
+      [
+       "booking",
+       4.02,
+       4.41
+      ],
+      [
+       "book",
+       4.41,
+       4.69
+      ],
+      [
+       "open",
+       4.69,
+       5.04
+      ],
+      [
+       "on",
+       5.04,
+       5.22
+      ],
+      [
+       "a",
+       5.22,
+       5.28
+      ],
+      [
+       "crate",
+       5.28,
+       5.77
+      ],
+      [
+       "at",
+       5.77,
+       5.88
+      ],
+      [
+       "the",
+       5.88,
+       6.03
+      ],
+      [
+       "end",
+       6.03,
+       6.25
+      ],
+      [
+       "of",
+       6.25,
+       6.35
+      ],
+      [
+       "the",
+       6.35,
+       6.43
+      ],
+      [
+       "jetty.",
+       6.43,
+       6.99
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -136,
+     -136
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 7.151,
+   "b": 12.293,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 7.576,
+     "d": 3.997,
+     "sub": "One passenger tomorrow. Mr E. Fenwick, council assessor. One way.",
+     "dlg": "MARLO",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "One",
+       7.576,
+       7.836
+      ],
+      [
+       "passenger",
+       7.836,
+       8.266
+      ],
+      [
+       "tomorrow.",
+       8.266,
+       8.916
+      ],
+      [
+       "Mr",
+       9.036,
+       9.286
+      ],
+      [
+       "E.",
+       9.286,
+       9.396
+      ],
+      [
+       "Fenwick,",
+       9.396,
+       9.896
+      ],
+      [
+       "council",
+       9.896,
+       10.386
+      ],
+      [
+       "assessor.",
+       10.386,
+       10.926
+      ],
+      [
+       "One",
+       10.926,
+       11.226
+      ],
+      [
+       "way.",
+       11.226,
+       11.576
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "time": "day",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "Ferry · Thursday",
+     "1 passenger",
+     "Mr E. Fenwick, Assessor"
+    ],
+    "write": "One way · paid in coin",
+    "at": [
+     0.4,
+     2.2
+    ],
+    "ink": "ink"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "book",
+   "a": 12.293,
+   "b": 17.391,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 12.718,
+     "d": 4.513,
+     "sub": "One way. Nobody books one way to this island unless they mean to stay.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "One",
+       12.718,
+       12.928
+      ],
+      [
+       "way.",
+       12.928,
+       13.338
+      ],
+      [
+       "Nobody",
+       13.738,
+       14.178
+      ],
+      [
+       "books",
+       14.178,
+       14.478
+      ],
+      [
+       "one",
+       14.478,
+       14.788
+      ],
+      [
+       "way",
+       14.788,
+       14.968
+      ],
+      [
+       "to",
+       14.968,
+       15.088
+      ],
+      [
+       "this",
+       15.088,
+       15.338
+      ],
+      [
+       "island",
+       15.338,
+       15.958
+      ],
+      [
+       "unless",
+       15.958,
+       16.298
+      ],
+      [
+       "they",
+       16.298,
+       16.418
+      ],
+      [
+       "mean",
+       16.418,
+       16.658
+      ],
+      [
+       "to",
+       16.658,
+       16.768
+      ],
+      [
+       "stay.",
+       16.768,
+       17.228
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coins1",
+   "parent": "coins",
+   "hero0": "marlo",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -156,
+     -156
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 17.391,
+   "b": 19.63,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 17.961,
+     "d": 1.509,
+     "sub": "And he paid in these.",
+     "dlg": "MARLO",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       17.961,
+       18.141
+      ],
+      [
+       "he",
+       18.141,
+       18.241
+      ],
+      [
+       "paid",
+       18.241,
+       18.631
+      ],
+      [
+       "in",
+       18.631,
+       18.831
+      ],
+      [
+       "these.",
+       18.831,
+       19.471
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coins2",
+   "parent": "coins",
+   "hero0": "marlo",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -210,
+     -213
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 19.63,
+   "b": 34.759,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 20.305,
+     "d": 5.954,
+     "sub": "Three silver coins. The king on them had been dead for a hundred years. They shone like new.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       20.305,
+       20.605
+      ],
+      [
+       "silver",
+       20.605,
+       21.035
+      ],
+      [
+       "coins.",
+       21.035,
+       21.735
+      ],
+      [
+       "The",
+       22.095,
+       22.185
+      ],
+      [
+       "king",
+       22.185,
+       22.485
+      ],
+      [
+       "on",
+       22.485,
+       22.665
+      ],
+      [
+       "them",
+       22.665,
+       22.795
+      ],
+      [
+       "had",
+       22.795,
+       22.945
+      ],
+      [
+       "been",
+       22.945,
+       23.145
+      ],
+      [
+       "dead",
+       23.145,
+       23.455
+      ],
+      [
+       "for",
+       23.455,
+       23.685
+      ],
+      [
+       "a",
+       23.685,
+       23.715
+      ],
+      [
+       "hundred",
+       23.715,
+       24.165
+      ],
+      [
+       "years.",
+       24.165,
+       24.655
+      ],
+      [
+       "They",
+       24.975,
+       25.095
+      ],
+      [
+       "shone",
+       25.095,
+       25.515
+      ],
+      [
+       "like",
+       25.515,
+       25.775
+      ],
+      [
+       "new.",
+       25.775,
+       26.255
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.929
+  }
+ ],
+ "hook": "The assessor booked a seat on Marlo’s ferry. He paid in very old coins.",
+ "hookEnd": 2.3,
+ "ask": "Who pays with brand-new coins from a hundred years ago?",
+ "askAt": 26.559,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 29.959,
+ "outro": "log",
+ "next": {
+  "part": 66,
+  "title": "The man who measured everything",
+  "when": "TOMORROW"
+ }
+}

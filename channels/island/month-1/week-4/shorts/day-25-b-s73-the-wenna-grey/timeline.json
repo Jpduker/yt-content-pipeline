@@ -1,0 +1,722 @@
+{
+ "code": "S73",
+ "title": "The Wenna Grey",
+ "label": "THE KEEPER'S ISLAND · 73",
+ "DUR": 37.688,
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.642,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.882,
+     "sub": "Marlo had read Crane’s ledger all afternoon. The old pages. The crossed-out ships.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       2.6,
+       3.07
+      ],
+      [
+       "had",
+       3.07,
+       3.26
+      ],
+      [
+       "read",
+       3.26,
+       3.52
+      ],
+      [
+       "Crane’s",
+       3.52,
+       4.01
+      ],
+      [
+       "ledger",
+       4.01,
+       4.4
+      ],
+      [
+       "all",
+       4.4,
+       4.69
+      ],
+      [
+       "afternoon.",
+       4.69,
+       5.42
+      ],
+      [
+       "The",
+       5.82,
+       5.94
+      ],
+      [
+       "old",
+       5.94,
+       6.24
+      ],
+      [
+       "pages.",
+       6.24,
+       6.96
+      ],
+      [
+       "The",
+       7.21,
+       7.3
+      ],
+      [
+       "crossed-out",
+       7.3,
+       7.93
+      ],
+      [
+       "ships.",
+       7.93,
+       8.48
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -136,
+     -136
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.642,
+   "b": 14.775,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 9.117,
+     "d": 4.938,
+     "sub": "The Wenna Grey. Nineteen fifty-two. My grandmother was the cook. She was the only one they found.",
+     "dlg": "MARLO",
+     "emo": 0.7,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       9.117,
+       9.197
+      ],
+      [
+       "Wenna",
+       9.197,
+       9.477
+      ],
+      [
+       "Grey.",
+       9.477,
+       9.857
+      ],
+      [
+       "Nineteen",
+       9.857,
+       10.287
+      ],
+      [
+       "fifty-two.",
+       10.287,
+       11.007
+      ],
+      [
+       "My",
+       11.007,
+       11.177
+      ],
+      [
+       "grandmother",
+       11.177,
+       11.737
+      ],
+      [
+       "was",
+       11.737,
+       11.907
+      ],
+      [
+       "the",
+       11.907,
+       11.987
+      ],
+      [
+       "cook.",
+       11.987,
+       12.477
+      ],
+      [
+       "She",
+       12.477,
+       12.637
+      ],
+      [
+       "was",
+       12.637,
+       12.767
+      ],
+      [
+       "the",
+       12.767,
+       12.907
+      ],
+      [
+       "only",
+       12.907,
+       13.207
+      ],
+      [
+       "one",
+       13.207,
+       13.357
+      ],
+      [
+       "they",
+       13.357,
+       13.467
+      ],
+      [
+       "found.",
+       13.467,
+       14.057
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "dusk",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Daughter",
+     "The Saltgrass · 1939"
+    ],
+    "write": "The Wenna Grey · 1952",
+    "at": [
+     0.2,
+     1.4
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 14.775,
+   "b": 18.881,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 15.25,
+     "d": 3.471,
+     "sub": "Crossed out in a neat hand, like a debt that had been paid.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Crossed",
+       15.25,
+       15.64
+      ],
+      [
+       "out",
+       15.64,
+       15.82
+      ],
+      [
+       "in",
+       15.82,
+       15.92
+      ],
+      [
+       "a",
+       15.92,
+       15.95
+      ],
+      [
+       "neat",
+       15.95,
+       16.27
+      ],
+      [
+       "hand,",
+       16.27,
+       16.78
+      ],
+      [
+       "like",
+       17.09,
+       17.26
+      ],
+      [
+       "a",
+       17.26,
+       17.32
+      ],
+      [
+       "debt",
+       17.32,
+       17.65
+      ],
+      [
+       "that",
+       17.65,
+       17.81
+      ],
+      [
+       "had",
+       17.81,
+       17.94
+      ],
+      [
+       "been",
+       17.94,
+       18.15
+      ],
+      [
+       "paid.",
+       18.15,
+       18.72
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marlo1",
+   "parent": "marlo",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -171.5,
+     -168.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "look",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 18.881,
+   "b": 24.752,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 19.501,
+     "d": 5.091,
+     "sub": "Marlo shut the ledger very gently, the way you put down something you want to throw.",
+     "dlg": null,
+     "emo": 0.6,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       19.501,
+       19.981
+      ],
+      [
+       "shut",
+       19.981,
+       20.301
+      ],
+      [
+       "the",
+       20.301,
+       20.391
+      ],
+      [
+       "ledger",
+       20.391,
+       20.831
+      ],
+      [
+       "very",
+       20.831,
+       21.181
+      ],
+      [
+       "gently,",
+       21.181,
+       21.771
+      ],
+      [
+       "the",
+       22.141,
+       22.201
+      ],
+      [
+       "way",
+       22.201,
+       22.401
+      ],
+      [
+       "you",
+       22.401,
+       22.571
+      ],
+      [
+       "put",
+       22.571,
+       22.831
+      ],
+      [
+       "down",
+       22.831,
+       23.161
+      ],
+      [
+       "something",
+       23.161,
+       23.611
+      ],
+      [
+       "you",
+       23.611,
+       23.761
+      ],
+      [
+       "want",
+       23.761,
+       23.961
+      ],
+      [
+       "to",
+       23.961,
+       24.021
+      ],
+      [
+       "throw.",
+       24.021,
+       24.591
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marlo2",
+   "parent": "marlo",
+   "hero0": "marlo",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -178,
+     -181
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      -3.2,
+      36.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 24.752,
+   "b": 37.688,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 25.427,
+     "d": 3.561,
+     "sub": "Then she asked Gus what they were going to do. Not if. What.",
+     "dlg": null,
+     "emo": 0.6,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       25.427,
+       25.567
+      ],
+      [
+       "she",
+       25.567,
+       25.767
+      ],
+      [
+       "asked",
+       25.767,
+       26.127
+      ],
+      [
+       "Gus",
+       26.127,
+       26.387
+      ],
+      [
+       "what",
+       26.387,
+       26.567
+      ],
+      [
+       "they",
+       26.567,
+       26.687
+      ],
+      [
+       "were",
+       26.687,
+       26.797
+      ],
+      [
+       "going",
+       26.797,
+       27.087
+      ],
+      [
+       "to",
+       27.087,
+       27.187
+      ],
+      [
+       "do.",
+       27.187,
+       27.797
+      ],
+      [
+       "Not",
+       27.797,
+       28.127
+      ],
+      [
+       "if.",
+       28.127,
+       28.447
+      ],
+      [
+       "What.",
+       28.627,
+       28.987
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.536
+  }
+ ],
+ "hook": "Marlo found her grandmother in Crane’s ledger. Under a ship called the Wenna Grey.",
+ "hookEnd": 2.3,
+ "ask": "Every crossed-out ship was a year for someone. How old is Fenwick?",
+ "askAt": 29.288,
+ "music": {
+  "mood": "sad"
+ },
+ "tags": true,
+ "outroAt": 32.888,
+ "outro": "mabel",
+ "next": {
+  "part": 74,
+  "title": "Assessor, 1926",
+  "when": "TONIGHT"
+ }
+}

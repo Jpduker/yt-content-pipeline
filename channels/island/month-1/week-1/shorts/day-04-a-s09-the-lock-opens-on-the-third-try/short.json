@@ -348,7 +348,7 @@
  "next": {
   "part": 10,
   "title": "One of the footprints has no shadow",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

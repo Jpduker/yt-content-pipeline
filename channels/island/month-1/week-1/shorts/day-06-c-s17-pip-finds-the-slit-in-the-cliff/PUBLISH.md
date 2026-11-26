@@ -1,6 +1,5 @@
 # S17 · Pip finds the slit in the cliff
-**Upload:** month 1 · **day 6, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 49 s** · **File:** final\day-06-c-s17-pip-finds-the-slit-in-the-cliff.mp4 · not made for kids
-**File:** final/2026-11-24-s17-pip-finds-the-slit-in-the-cliff.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 6, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 44 s** · **File:** final\day-06-c-s17-pip-finds-the-slit-in-the-cliff.mp4 · not made for kids
 
 ## Title (≤100 chars)
 Pip finds the slit in the cliff | The Keeper's Island, part 17

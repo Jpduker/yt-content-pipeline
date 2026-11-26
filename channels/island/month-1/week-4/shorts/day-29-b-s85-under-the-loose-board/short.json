@@ -1,0 +1,265 @@
+{
+ "code": "S85",
+ "day": "2026-12-29",
+ "slot": 2,
+ "title": "Under the loose board",
+ "hook": "Under a loose board in the lamp room: four logbooks, 1926 to 1930.",
+ "ask": "Four years with no shadow. What did he write about every night?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Searching - Nat Keefe.mp3",
+  "hit": [
+   17.0,
+   75.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Searching · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "One board in the lamp room had always creaked. In thirty years Gus had never once lifted it."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     57
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Under it, wrapped in oilcloth, were four keeper’s logbooks. One for every year his grandfather had no shadow.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "log",
+   "time": "day",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "The first entry was written the day after he signed.",
+     "pause": 0.6
+    }
+   ],
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "Keeper’s Log · 1926",
+     "Lamp lit 4.12 pm. Wind south-west."
+    ],
+    "write": "No shadow again today.",
+    "at": [
+     0.3,
+     2.2
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "log"
+  },
+  {
+   "id": "read1",
+   "parent": "read",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Gus read until the lamp needed lighting. Then he lit it, and went on reading by its light.",
+     "pause": 1.0,
+     "emo": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "lamp": "on",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "a loose floorboard lifted in a lighthouse lamp room, four old logbooks wrapped in oilcloth, an old keeper kneeling",
+ "thumbText": "1926–1930",
+ "outro": "mabel",
+ "label": "THE KEEPER'S ISLAND · 85",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 86,
+  "title": "Goodnight, little one",
+  "when": "TONIGHT"
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "code": "S68",
+ "title": "The price of an island",
+ "label": "THE KEEPER'S ISLAND · 68",
+ "DUR": 35.451,
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -16.5,
+     -13.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      11.2,
+      13.8
+     ],
+     "pose": "ledger",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.2,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "wren": {
+     "at": [
+      7.2,
+      13.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      5.6,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 6.508,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 3.748,
+     "sub": "At dusk the council met on the quay to hear the assessor’s number.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.73
+      ],
+      [
+       "dusk",
+       2.73,
+       3.16
+      ],
+      [
+       "the",
+       3.16,
+       3.25
+      ],
+      [
+       "council",
+       3.25,
+       3.71
+      ],
+      [
+       "met",
+       3.71,
+       3.93
+      ],
+      [
+       "on",
+       3.93,
+       4.06
+      ],
+      [
+       "the",
+       4.06,
+       4.13
+      ],
+      [
+       "quay",
+       4.13,
+       4.61
+      ],
+      [
+       "to",
+       4.93,
+       5.01
+      ],
+      [
+       "hear",
+       5.01,
+       5.24
+      ],
+      [
+       "the",
+       5.24,
+       5.4
+      ],
+      [
+       "assessor’s",
+       5.4,
+       5.94
+      ],
+      [
+       "number.",
+       5.94,
+       6.35
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     7,
+     7
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      11.2,
+      13.8
+     ],
+     "pose": "ledger",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.2,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "wren": {
+     "at": [
+      7.2,
+      13.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      5.6,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 6.508,
+   "b": 11.995,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 6.933,
+     "d": 4.342,
+     "sub": "Fenwick did not give a number. He opened his own ledger and read from it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Fenwick",
+       6.933,
+       7.413
+      ],
+      [
+       "did",
+       7.413,
+       7.583
+      ],
+      [
+       "not",
+       7.583,
+       7.843
+      ],
+      [
+       "give",
+       7.843,
+       8.023
+      ],
+      [
+       "a",
+       8.023,
+       8.073
+      ],
+      [
+       "number.",
+       8.073,
+       8.543
+      ],
+      [
+       "He",
+       8.913,
+       9.033
+      ],
+      [
+       "opened",
+       9.033,
+       9.403
+      ],
+      [
+       "his",
+       9.403,
+       9.553
+      ],
+      [
+       "own",
+       9.553,
+       9.843
+      ],
+      [
+       "ledger",
+       9.843,
+       10.353
+      ],
+      [
+       "and",
+       10.353,
+       10.583
+      ],
+      [
+       "read",
+       10.583,
+       10.883
+      ],
+      [
+       "from",
+       10.883,
+       10.993
+      ],
+      [
+       "it.",
+       10.993,
+       11.273
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read1",
+   "parent": "read",
+   "hero0": "fenwick",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     60,
+     60
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      11.2,
+      13.8
+     ],
+     "pose": "ledger",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.2,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 11.995,
+   "b": 18.498,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 12.615,
+     "d": 5.723,
+     "sub": "Pledged in 1926, by the keeper of the light. Payable to the bearer, on the longest night.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pledged",
+       12.615,
+       13.025
+      ],
+      [
+       "in",
+       13.025,
+       13.115
+      ],
+      [
+       "1926,",
+       13.115,
+       14.555
+      ],
+      [
+       "by",
+       14.555,
+       14.755
+      ],
+      [
+       "the",
+       14.755,
+       14.835
+      ],
+      [
+       "keeper",
+       14.835,
+       15.195
+      ],
+      [
+       "of",
+       15.195,
+       15.285
+      ],
+      [
+       "the",
+       15.285,
+       15.365
+      ],
+      [
+       "light.",
+       15.365,
+       15.835
+      ],
+      [
+       "Payable",
+       16.125,
+       16.565
+      ],
+      [
+       "to",
+       16.565,
+       16.655
+      ],
+      [
+       "the",
+       16.655,
+       16.745
+      ],
+      [
+       "bearer,",
+       16.745,
+       17.025
+      ],
+      [
+       "on",
+       17.025,
+       17.315
+      ],
+      [
+       "the",
+       17.315,
+       17.385
+      ],
+      [
+       "longest",
+       17.385,
+       17.855
+      ],
+      [
+       "night.",
+       17.855,
+       18.335
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read2",
+   "parent": "read",
+   "hero0": "fenwick",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     28,
+     28
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      11.2,
+      13.8
+     ],
+     "pose": "ledger",
+     "face": "l",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      9.2,
+      13.0
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 18.498,
+   "b": 21.498,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 19.123,
+     "d": 1.293,
+     "sub": "I am the bearer.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "I",
+       19.123,
+       19.253
+      ],
+      [
+       "am",
+       19.253,
+       19.563
+      ],
+      [
+       "the",
+       19.563,
+       19.643
+      ],
+      [
+       "bearer.",
+       19.643,
+       20.043
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      5.6,
+      13.0
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "a": 21.498,
+   "b": 35.451,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 22.418,
+     "d": 4.533,
+     "sub": "In 1926, the keeper of the light was Gus’s grandfather.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "In",
+       22.418,
+       22.538
+      ],
+      [
+       "1926,",
+       22.538,
+       23.978
+      ],
+      [
+       "the",
+       23.978,
+       24.428
+      ],
+      [
+       "keeper",
+       24.428,
+       24.838
+      ],
+      [
+       "of",
+       24.838,
+       24.928
+      ],
+      [
+       "the",
+       24.928,
+       24.988
+      ],
+      [
+       "light",
+       24.988,
+       25.378
+      ],
+      [
+       "was",
+       25.378,
+       25.618
+      ],
+      [
+       "Gus’s",
+       25.618,
+       26.108
+      ],
+      [
+       "grandfather.",
+       26.108,
+       26.948
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.753
+  }
+ ],
+ "hook": "Fenwick put a price on the Keeper’s Island. It was not money.",
+ "hookEnd": 2.3,
+ "ask": "Can a promise made in 1926 still be collected?",
+ "askAt": 27.251,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 30.651,
+ "outro": "log",
+ "next": {
+  "part": 69,
+  "title": "The other half of the page",
+  "when": "TOMORROW"
+ }
+}

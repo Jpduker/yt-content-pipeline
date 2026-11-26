@@ -1,7 +1,7 @@
 {
  "code": "S17",
  "title": "Pip finds the slit in the cliff",
- "label": "THE KEEPER'S ISLAND \u00b7 17",
+ "label": "THE KEEPER'S ISLAND · 17",
  "DUR": 44.195,
  "shots": [
   {
@@ -820,7 +820,7 @@
  "outro": "log",
  "next": {
   "part": 18,
-  "title": "The wreckers\u2019 light",
-  "when": "TONIGHT"
+  "title": "The wreckers’ light",
+  "when": "TOMORROW"
  }
 }

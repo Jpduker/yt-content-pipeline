@@ -1,0 +1,992 @@
+{
+ "code": "S50",
+ "title": "Mabel and the water",
+ "label": "THE KEEPER'S ISLAND \u00b7 50",
+ "DUR": 46.487,
+ "shots": [
+  {
+   "id": "pool1",
+   "parent": "pool",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -61.5,
+     -58.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -90.4,
+      -89.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -92.8,
+      -89.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 7.0,
+     "kind": "splash"
+    }
+   ],
+   "a": 0.0,
+   "b": 9.139,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.379,
+     "sub": "Gus knelt at the pool with his lantern. Under the surface, something darker than the water turned over.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       2.6,
+       2.94
+      ],
+      [
+       "knelt",
+       2.94,
+       3.3
+      ],
+      [
+       "at",
+       3.3,
+       3.4
+      ],
+      [
+       "the",
+       3.4,
+       3.48
+      ],
+      [
+       "pool",
+       3.48,
+       3.95
+      ],
+      [
+       "with",
+       3.95,
+       4.1
+      ],
+      [
+       "his",
+       4.1,
+       4.27
+      ],
+      [
+       "lantern.",
+       4.27,
+       4.91
+      ],
+      [
+       "Under",
+       5.36,
+       5.55
+      ],
+      [
+       "the",
+       5.55,
+       5.66
+      ],
+      [
+       "surface,",
+       5.66,
+       6.33
+      ],
+      [
+       "something",
+       6.62,
+       7.09
+      ],
+      [
+       "darker",
+       7.09,
+       7.56
+      ],
+      [
+       "than",
+       7.56,
+       7.69
+      ],
+      [
+       "the",
+       7.69,
+       7.75
+      ],
+      [
+       "water",
+       7.75,
+       8.18
+      ],
+      [
+       "turned",
+       8.18,
+       8.54
+      ],
+      [
+       "over.",
+       8.54,
+       8.98
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pool2",
+   "parent": "pool",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -6,
+     -6
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -90.4,
+      -89.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -92.8,
+      -89.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 9.139,
+   "b": 14.622,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.614,
+     "d": 4.288,
+     "sub": "Then a hand made of nothing but shadow closed around the light, and pulled.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       9.614,
+       9.734
+      ],
+      [
+       "a",
+       9.734,
+       9.774
+      ],
+      [
+       "hand",
+       9.774,
+       10.214
+      ],
+      [
+       "made",
+       10.214,
+       10.474
+      ],
+      [
+       "of",
+       10.474,
+       10.584
+      ],
+      [
+       "nothing",
+       10.584,
+       11.024
+      ],
+      [
+       "but",
+       11.024,
+       11.314
+      ],
+      [
+       "shadow",
+       11.314,
+       11.744
+      ],
+      [
+       "closed",
+       11.744,
+       12.194
+      ],
+      [
+       "around",
+       12.194,
+       12.474
+      ],
+      [
+       "the",
+       12.474,
+       12.534
+      ],
+      [
+       "light,",
+       12.534,
+       12.904
+      ],
+      [
+       "and",
+       13.204,
+       13.364
+      ],
+      [
+       "pulled.",
+       13.364,
+       13.904
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jump1",
+   "parent": "jump",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     60,
+     62
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "push",
+    "size": "mw",
+    "orig": {
+     "az": [
+      25,
+      27
+     ],
+     "d": [
+      7.92,
+      6.49
+     ],
+     "h": [
+      7.0,
+      7.0
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -90.6,
+      -89.6
+     ],
+     "to": [
+      -92.2,
+      -90.4
+     ],
+     "walk": [
+      3.4,
+      4.2
+     ],
+     "pose": "walk",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 4.2,
+     "kind": "splash"
+    }
+   ],
+   "a": 14.622,
+   "b": 18.598,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.242,
+     "d": 3.196,
+     "sub": "Gus went with it. Knees, then hands, then the cold.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       15.242,
+       15.502
+      ],
+      [
+       "went",
+       15.502,
+       15.712
+      ],
+      [
+       "with",
+       15.712,
+       15.892
+      ],
+      [
+       "it.",
+       15.892,
+       16.052
+      ],
+      [
+       "Knees,",
+       16.352,
+       16.792
+      ],
+      [
+       "then",
+       16.792,
+       16.942
+      ],
+      [
+       "hands,",
+       16.942,
+       17.472
+      ],
+      [
+       "then",
+       17.472,
+       17.672
+      ],
+      [
+       "the",
+       17.672,
+       17.742
+      ],
+      [
+       "cold.",
+       17.742,
+       18.432
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jump2",
+   "parent": "jump",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     11,
+     11
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -90.6,
+      -89.6
+     ],
+     "to": [
+      -92.2,
+      -90.4
+     ],
+     "walk": [
+      -0.691,
+      0.109
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 18.598,
+   "b": 24.759,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 19.173,
+     "d": 4.866,
+     "sub": "And Mabel, who sits down very fast for fish and fear, did neither. She jumped.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       19.173,
+       19.313
+      ],
+      [
+       "Mabel,",
+       19.313,
+       19.683
+      ],
+      [
+       "who",
+       19.683,
+       19.823
+      ],
+      [
+       "sits",
+       19.823,
+       20.103
+      ],
+      [
+       "down",
+       20.103,
+       20.413
+      ],
+      [
+       "very",
+       20.413,
+       20.683
+      ],
+      [
+       "fast",
+       20.683,
+       21.123
+      ],
+      [
+       "for",
+       21.123,
+       21.243
+      ],
+      [
+       "fish",
+       21.243,
+       21.573
+      ],
+      [
+       "and",
+       21.573,
+       21.683
+      ],
+      [
+       "fear,",
+       21.683,
+       22.103
+      ],
+      [
+       "did",
+       22.103,
+       22.383
+      ],
+      [
+       "neither.",
+       22.383,
+       22.813
+      ],
+      [
+       "She",
+       23.253,
+       23.433
+      ],
+      [
+       "jumped.",
+       23.433,
+       24.043
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "out1",
+   "parent": "out",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -146,
+     -111
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -94,
+      -87.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "lit": 0.4
+    },
+    "mabel": {
+     "at": [
+      -93.0,
+      -87.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "marlo": {
+     "at": [
+      -92.6,
+      -86.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 24.759,
+   "b": 32.287,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 25.379,
+     "d": 6.748,
+     "sub": "She came up with her teeth in his collar and the lantern still lit, and hauled until Marlo could grab them both.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "She",
+       25.379,
+       25.539
+      ],
+      [
+       "came",
+       25.539,
+       25.829
+      ],
+      [
+       "up",
+       25.829,
+       25.979
+      ],
+      [
+       "with",
+       25.979,
+       26.099
+      ],
+      [
+       "her",
+       26.099,
+       26.209
+      ],
+      [
+       "teeth",
+       26.209,
+       26.659
+      ],
+      [
+       "in",
+       26.659,
+       26.749
+      ],
+      [
+       "his",
+       26.749,
+       26.909
+      ],
+      [
+       "collar",
+       26.909,
+       27.449
+      ],
+      [
+       "and",
+       27.449,
+       27.699
+      ],
+      [
+       "the",
+       27.699,
+       27.759
+      ],
+      [
+       "lantern",
+       27.759,
+       28.289
+      ],
+      [
+       "still",
+       28.289,
+       28.669
+      ],
+      [
+       "lit,",
+       28.669,
+       28.999
+      ],
+      [
+       "and",
+       29.449,
+       29.599
+      ],
+      [
+       "hauled",
+       29.599,
+       29.999
+      ],
+      [
+       "until",
+       29.999,
+       30.279
+      ],
+      [
+       "Marlo",
+       30.279,
+       30.819
+      ],
+      [
+       "could",
+       30.819,
+       31.019
+      ],
+      [
+       "grab",
+       31.019,
+       31.399
+      ],
+      [
+       "them",
+       31.399,
+       31.599
+      ],
+      [
+       "both.",
+       31.599,
+       32.129
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "out2",
+   "parent": "out",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -180,
+     -183
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -94,
+      -87.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "lit": 0.4,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -93.0,
+      -87.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "marlo": {
+     "at": [
+      -92.6,
+      -86.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 32.287,
+   "b": 46.487,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 32.962,
+     "d": 4.825,
+     "sub": "But the flame it had touched had gone thin and pale, like a lamp seen through ice.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "But",
+       32.962,
+       33.062
+      ],
+      [
+       "the",
+       33.062,
+       33.132
+      ],
+      [
+       "flame",
+       33.132,
+       33.522
+      ],
+      [
+       "it",
+       33.522,
+       33.582
+      ],
+      [
+       "had",
+       33.582,
+       33.732
+      ],
+      [
+       "touched",
+       33.732,
+       34.102
+      ],
+      [
+       "had",
+       34.102,
+       34.232
+      ],
+      [
+       "gone",
+       34.232,
+       34.522
+      ],
+      [
+       "thin",
+       34.522,
+       34.942
+      ],
+      [
+       "and",
+       34.942,
+       35.092
+      ],
+      [
+       "pale,",
+       35.092,
+       35.602
+      ],
+      [
+       "like",
+       35.972,
+       36.132
+      ],
+      [
+       "a",
+       36.132,
+       36.172
+      ],
+      [
+       "lamp",
+       36.172,
+       36.572
+      ],
+      [
+       "seen",
+       36.572,
+       36.972
+      ],
+      [
+       "through",
+       36.972,
+       37.252
+      ],
+      [
+       "ice.",
+       37.252,
+       37.782
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.8
+  }
+ ],
+ "hook": "Mabel has never touched sea water. Today she jumped in.",
+ "hookEnd": 2.3,
+ "ask": "It wanted the lantern, not Gus. What does a shadow want with light?",
+ "askAt": 38.087,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 41.687,
+ "outro": "log",
+ "next": {
+  "part": 51,
+  "title": "One shadow too many",
+  "when": "TOMORROW"
+ }
+}

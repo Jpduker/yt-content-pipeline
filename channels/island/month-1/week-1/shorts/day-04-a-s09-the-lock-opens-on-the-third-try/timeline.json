@@ -1,7 +1,7 @@
 {
  "code": "S09",
  "title": "The lock opens on the third try",
- "label": "THE KEEPER'S ISLAND \u00b7 9",
+ "label": "THE KEEPER'S ISLAND · 9",
  "DUR": 37.794,
  "shots": [
   {
@@ -697,6 +697,6 @@
  "next": {
   "part": 10,
   "title": "One of the footprints has no shadow",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  }
 }

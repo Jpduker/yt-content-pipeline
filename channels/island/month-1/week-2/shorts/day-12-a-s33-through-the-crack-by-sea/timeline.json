@@ -1,7 +1,7 @@
 {
  "code": "S33",
  "title": "Through the crack by sea",
- "label": "THE KEEPER'S ISLAND \u00b7 33",
+ "label": "THE KEEPER'S ISLAND · 33",
  "DUR": 40.017,
  "shots": [
   {
@@ -523,7 +523,7 @@
      "id": "n4",
      "t": 18.845,
      "d": 4.015,
-     "sub": "The under-lamp was cold. The foghorn was cold. But the sand\u2026",
+     "sub": "The under-lamp was cold. The foghorn was cold. But the sand…",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -579,7 +579,7 @@
        22.225
       ],
       [
-       "sand\u2026",
+       "sand…",
        22.225,
        22.855
       ]
@@ -834,6 +834,6 @@
  "next": {
   "part": 34,
   "title": "The contract in the sand",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  }
 }

@@ -1,0 +1,717 @@
+{
+ "code": "S83",
+ "title": "Light from every side",
+ "label": "THE KEEPER'S ISLAND · 83",
+ "DUR": 41.049,
+ "shots": [
+  {
+   "id": "dark",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": {
+    "flicker": 0.6,
+    "len": 12,
+    "back": 1
+   },
+   "lead": 1.0,
+   "parent": "dark",
+   "a": 0.0,
+   "b": 14.717,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 3.472,
+     "sub": "At three twelve, right on time, the great lamp went dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.73
+      ],
+      [
+       "three",
+       2.73,
+       3.0
+      ],
+      [
+       "twelve,",
+       3.0,
+       3.57
+      ],
+      [
+       "right",
+       3.77,
+       3.99
+      ],
+      [
+       "on",
+       3.99,
+       4.15
+      ],
+      [
+       "time,",
+       4.15,
+       4.6
+      ],
+      [
+       "the",
+       4.6,
+       4.69
+      ],
+      [
+       "great",
+       4.69,
+       5.0
+      ],
+      [
+       "lamp",
+       5.0,
+       5.38
+      ],
+      [
+       "went",
+       5.38,
+       5.58
+      ],
+      [
+       "dark.",
+       5.58,
+       6.07
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 6.522,
+     "d": 7.475,
+     "sub": "And all across the island, in the village, on the ferry, on the cliff, a hundred and forty candles lifted at once.",
+     "dlg": null,
+     "emo": null,
+     "swell": true,
+     "w": [
+      [
+       "And",
+       6.522,
+       6.642
+      ],
+      [
+       "all",
+       6.642,
+       6.942
+      ],
+      [
+       "across",
+       6.942,
+       7.352
+      ],
+      [
+       "the",
+       7.352,
+       7.512
+      ],
+      [
+       "island,",
+       7.512,
+       8.172
+      ],
+      [
+       "in",
+       8.172,
+       8.282
+      ],
+      [
+       "the",
+       8.282,
+       8.352
+      ],
+      [
+       "village,",
+       8.352,
+       8.932
+      ],
+      [
+       "on",
+       9.122,
+       9.262
+      ],
+      [
+       "the",
+       9.262,
+       9.332
+      ],
+      [
+       "ferry,",
+       9.332,
+       9.902
+      ],
+      [
+       "on",
+       10.102,
+       10.242
+      ],
+      [
+       "the",
+       10.242,
+       10.312
+      ],
+      [
+       "cliff,",
+       10.312,
+       10.822
+      ],
+      [
+       "a",
+       11.272,
+       11.322
+      ],
+      [
+       "hundred",
+       11.322,
+       11.832
+      ],
+      [
+       "and",
+       11.832,
+       11.932
+      ],
+      [
+       "forty",
+       11.932,
+       12.322
+      ],
+      [
+       "candles",
+       12.322,
+       12.892
+      ],
+      [
+       "lifted",
+       12.892,
+       13.312
+      ],
+      [
+       "at",
+       13.312,
+       13.372
+      ],
+      [
+       "once.",
+       13.372,
+       13.992
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer.",
+     "On the longest night, F"
+    ],
+    "lamp": "r"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 14.717,
+   "b": 19.79,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.192,
+     "d": 4.438,
+     "sub": "Light from every side. The pen in the dark found no dark to write in.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Light",
+       15.192,
+       15.492
+      ],
+      [
+       "from",
+       15.492,
+       15.682
+      ],
+      [
+       "every",
+       15.682,
+       15.972
+      ],
+      [
+       "side.",
+       15.972,
+       16.562
+      ],
+      [
+       "The",
+       16.962,
+       17.042
+      ],
+      [
+       "pen",
+       17.042,
+       17.452
+      ],
+      [
+       "in",
+       17.452,
+       17.562
+      ],
+      [
+       "the",
+       17.562,
+       17.632
+      ],
+      [
+       "dark",
+       17.632,
+       18.012
+      ],
+      [
+       "found",
+       18.012,
+       18.372
+      ],
+      [
+       "no",
+       18.372,
+       18.592
+      ],
+      [
+       "dark",
+       18.592,
+       18.942
+      ],
+      [
+       "to",
+       18.942,
+       19.052
+      ],
+      [
+       "write",
+       19.052,
+       19.362
+      ],
+      [
+       "in.",
+       19.362,
+       19.632
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leave1",
+   "parent": "leave",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     48.5,
+     51.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      19.0,
+      -17.0
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": {
+      "az": 200,
+      "leave": 1.6,
+      "len": 3.0
+     },
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "a": 19.79,
+   "b": 25.725,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.41,
+     "d": 5.155,
+     "sub": "At the edge of the circle, Fenwick’s second shadow turned. It had nowhere left to fall.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       20.41,
+       20.54
+      ],
+      [
+       "the",
+       20.54,
+       20.71
+      ],
+      [
+       "edge",
+       20.71,
+       20.94
+      ],
+      [
+       "of",
+       20.94,
+       21.03
+      ],
+      [
+       "the",
+       21.03,
+       21.12
+      ],
+      [
+       "circle,",
+       21.12,
+       21.83
+      ],
+      [
+       "Fenwick’s",
+       21.83,
+       22.31
+      ],
+      [
+       "second",
+       22.31,
+       22.69
+      ],
+      [
+       "shadow",
+       22.69,
+       23.08
+      ],
+      [
+       "turned.",
+       23.08,
+       23.64
+      ],
+      [
+       "It",
+       24.03,
+       24.12
+      ],
+      [
+       "had",
+       24.12,
+       24.27
+      ],
+      [
+       "nowhere",
+       24.27,
+       24.65
+      ],
+      [
+       "left",
+       24.65,
+       24.92
+      ],
+      [
+       "to",
+       24.92,
+       25.03
+      ],
+      [
+       "fall.",
+       25.03,
+       25.56
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leave2",
+   "parent": "leave",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     42,
+     39
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      19.0,
+      -17.0
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": {
+      "az": 200,
+      "leave": 1.6,
+      "len": 3.0
+     },
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "a": 25.725,
+   "b": 41.049,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 26.4,
+     "d": 5.749,
+     "sub": "So it left him. It slid away down the cliff toward the sea, the way the first one went home.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "So",
+       26.4,
+       26.62
+      ],
+      [
+       "it",
+       26.62,
+       26.68
+      ],
+      [
+       "left",
+       26.68,
+       27.06
+      ],
+      [
+       "him.",
+       27.06,
+       27.28
+      ],
+      [
+       "It",
+       27.77,
+       27.89
+      ],
+      [
+       "slid",
+       27.89,
+       28.18
+      ],
+      [
+       "away",
+       28.18,
+       28.56
+      ],
+      [
+       "down",
+       28.56,
+       28.8
+      ],
+      [
+       "the",
+       28.8,
+       28.86
+      ],
+      [
+       "cliff",
+       28.86,
+       29.15
+      ],
+      [
+       "toward",
+       29.15,
+       29.48
+      ],
+      [
+       "the",
+       29.48,
+       29.55
+      ],
+      [
+       "sea,",
+       29.55,
+       30.02
+      ],
+      [
+       "the",
+       30.3,
+       30.37
+      ],
+      [
+       "way",
+       30.37,
+       30.62
+      ],
+      [
+       "the",
+       30.62,
+       30.71
+      ],
+      [
+       "first",
+       30.71,
+       31.14
+      ],
+      [
+       "one",
+       31.14,
+       31.34
+      ],
+      [
+       "went",
+       31.34,
+       31.57
+      ],
+      [
+       "home.",
+       31.57,
+       32.15
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.724
+  }
+ ],
+ "hook": "3:12. The lamp went dark. Then every candle on the island rose at once.",
+ "hookEnd": 2.3,
+ "ask": "He lived a hundred years on a borrowed shadow. What is left of him now?",
+ "askAt": 32.449,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 36.249,
+ "outro": "log",
+ "next": {
+  "part": 84,
+  "title": "Kept",
+  "when": "TOMORROW"
+ }
+}

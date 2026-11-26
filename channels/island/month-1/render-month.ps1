@@ -45,11 +45,11 @@ Say "start month-1 weeks $Weeks · $Fps fps · workers $Workers · ss=$SS · ANG
 
 # 4. Each week: its Shorts (day order), then its chapter: picture -> mux with its mix -> final\<folder>.mp4
 #    (out\mix.wav is already mastered in the cloud to -14 LUFS with a fixed gain; no loudnorm here, it would ride the music back up)
-function RenderOne($Dir, $Name, $Size) {
+function RenderOne($Dir, $Name, $Size, $W) {
   $vid = "$Dir\out\video.mp4"
   if (Test-Path $vid) { Remove-Item $vid -Force | Out-Null }   # never mistake an old picture for a new one
   Get-ChildItem "$Dir\out" -Directory -Filter ".video_segs-*" -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue | Out-Null
-  cmd /c "node core/render/video.mjs ""$Dir"" --fps $Fps --workers $Workers --size $Size --q ss=$SS --out ""$vid"" > ""$Dir\out\render.log"" 2>&1" | Out-Null
+  cmd /c "node core/render/video.mjs ""$Dir"" --fps $Fps --workers $W --size $Size --q ss=$SS --out ""$vid"" > ""$Dir\out\render.log"" 2>&1" | Out-Null
   return [bool](Test-Path $vid)
 }
 $stop = $false; $fails = 0
@@ -67,11 +67,11 @@ try {
         if ((-not $Force) -and (Test-Path $final) -and ((Get-Item $final).LastWriteTime -gt (Get-Item "$Dir\timeline.json").LastWriteTime)) { Say "$Name skip (done)"; continue }
         New-Item -ItemType Directory -Force "$Dir\out", "$Dir\final" | Out-Null
         $t0 = Get-Date; Say "$Name picture $Size... (progress: $Dir\out\render.log)"
-        $ok = [bool](RenderOne $Dir $Name $Size | Select-Object -Last 1)
+        $ok = [bool](RenderOne $Dir $Name $Size $Workers | Select-Object -Last 1)
         if (-not $ok) {   # a GPU hiccup usually clears: one automatic retry after a pause
           Copy-Item "$Dir\out\render.log" "$Dir\out\render-fail-1.log" -Force
-          Say "$Name render failed once (see out\render-fail-1.log): retrying in 20 s"; Start-Sleep -Seconds 20
-          $ok = [bool](RenderOne $Dir $Name $Size | Select-Object -Last 1) }
+          Say "$Name render failed once (see out\render-fail-1.log): retrying in 20 s with 1 worker (half the GPU memory)"; Start-Sleep -Seconds 20
+          $ok = [bool](RenderOne $Dir $Name $Size 1 | Select-Object -Last 1) }
         if (-not $ok) {
           Say "$Name RENDER-FAIL twice (see out\render.log)"; $fails++
           if ($fails -ge 2) { Say "two videos failed in a row: stopping everything. Restart the PC, then double-click the .bat again (finished videos are skipped)."; $stop = $true; break }

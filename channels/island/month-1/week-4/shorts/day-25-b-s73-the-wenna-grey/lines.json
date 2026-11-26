@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "Marlo had read Crane\u2019s ledger all afternoon. The old pages. The crossed-out ships.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "The Wenna Grey. Nineteen fifty-two. My grandmother was the cook. She was the only one they found.",
+  "voice": "af_nova",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Crossed out in a neat hand, like a debt that had been paid.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Marlo shut the ledger very gently, the way you put down something you want to throw.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "Then she asked Gus what they were going to do. Not if. What.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

@@ -33,6 +33,8 @@ for rnd in range(R + 1):
         n = tries.get(sh['id'], 0)
         if 'orig' not in c: c['orig'] = { 'az': list(c['az']), 'd': list(c.get('d', [8, 8])), 'h': list(c.get('h', [3, 3])) }
         o = c['orig']
+        if sh.get('solve') and not c.get('solveHigh'):   # a 'Solve it' pause: the plate sits mid-frame, so first frame the hero LOW (high camera), as solve11 does (CH03, 2026-11-26)
+            c['h'] = [7.0, 7.0]; c['lift'] = .8; c['solveHigh'] = 1; continue
         if n < len(OFFS): c['az'] = [round(a + OFFS[n], 2) for a in o['az']]
         elif n < len(OFFS) + len(MORE):
             da, dm, hm = MORE[n - len(OFFS)]

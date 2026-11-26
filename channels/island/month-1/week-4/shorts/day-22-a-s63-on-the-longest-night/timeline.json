@@ -1,0 +1,822 @@
+{
+ "code": "S63",
+ "title": "On the longest night",
+ "label": "THE KEEPER'S ISLAND · 63",
+ "DUR": 39.783,
+ "shots": [
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -26.5,
+     -23.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.794,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.034,
+     "sub": "On. The. Longest. Gus read the three words to Wren, and she finished the line without looking up.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On.",
+       2.6,
+       3.04
+      ],
+      [
+       "The.",
+       3.04,
+       3.24
+      ],
+      [
+       "Longest.",
+       3.24,
+       3.96
+      ],
+      [
+       "Gus",
+       4.42,
+       4.74
+      ],
+      [
+       "read",
+       4.74,
+       5.05
+      ],
+      [
+       "the",
+       5.05,
+       5.13
+      ],
+      [
+       "three",
+       5.13,
+       5.47
+      ],
+      [
+       "words",
+       5.47,
+       5.84
+      ],
+      [
+       "to",
+       5.84,
+       5.94
+      ],
+      [
+       "Wren,",
+       5.94,
+       6.42
+      ],
+      [
+       "and",
+       6.42,
+       6.67
+      ],
+      [
+       "she",
+       6.67,
+       6.79
+      ],
+      [
+       "finished",
+       6.79,
+       7.13
+      ],
+      [
+       "the",
+       7.13,
+       7.19
+      ],
+      [
+       "line",
+       7.19,
+       7.63
+      ],
+      [
+       "without",
+       7.63,
+       7.97
+      ],
+      [
+       "looking",
+       7.97,
+       8.31
+      ],
+      [
+       "up.",
+       8.31,
+       8.63
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post2",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     -11,
+     -11
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.794,
+   "b": 13.507,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 9.269,
+     "d": 3.518,
+     "sub": "Night. On the longest night. That’s midwinter, Gus. Nine days.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Night.",
+       9.269,
+       9.639
+      ],
+      [
+       "On",
+       9.639,
+       9.749
+      ],
+      [
+       "the",
+       9.749,
+       9.819
+      ],
+      [
+       "longest",
+       9.819,
+       10.229
+      ],
+      [
+       "night.",
+       10.229,
+       10.629
+      ],
+      [
+       "That’s",
+       10.819,
+       11.069
+      ],
+      [
+       "midwinter,",
+       11.069,
+       11.579
+      ],
+      [
+       "Gus.",
+       11.579,
+       11.919
+      ],
+      [
+       "Nine",
+       11.919,
+       12.229
+      ],
+      [
+       "days.",
+       12.229,
+       12.789
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notice1",
+   "parent": "notice",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "to": [
+      8.2,
+      12.5
+     ],
+     "walk": [
+      0.2,
+      1.6
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 13.507,
+   "b": 17.882,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 13.927,
+     "d": 3.795,
+     "sub": "At noon, Dunn pinned a council notice to the harbour office door.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       13.927,
+       14.057
+      ],
+      [
+       "noon,",
+       14.057,
+       14.717
+      ],
+      [
+       "Dunn",
+       14.717,
+       15.137
+      ],
+      [
+       "pinned",
+       15.137,
+       15.427
+      ],
+      [
+       "a",
+       15.427,
+       15.467
+      ],
+      [
+       "council",
+       15.467,
+       15.997
+      ],
+      [
+       "notice",
+       15.997,
+       16.407
+      ],
+      [
+       "to",
+       16.407,
+       16.497
+      ],
+      [
+       "the",
+       16.497,
+       16.577
+      ],
+      [
+       "harbour",
+       16.577,
+       16.957
+      ],
+      [
+       "office",
+       16.957,
+       17.337
+      ],
+      [
+       "door.",
+       17.337,
+       17.717
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notice2",
+   "parent": "notice",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -18
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "to": [
+      8.2,
+      12.5
+     ],
+     "walk": [
+      -4.04,
+      -2.64
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 17.882,
+   "b": 24.741,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 18.307,
+     "d": 5.714,
+     "sub": "An assessor was coming on the next ferry from the mainland, to put a value on the Keeper’s Island.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "An",
+       18.307,
+       18.427
+      ],
+      [
+       "assessor",
+       18.427,
+       18.987
+      ],
+      [
+       "was",
+       18.987,
+       19.217
+      ],
+      [
+       "coming",
+       19.217,
+       19.577
+      ],
+      [
+       "on",
+       19.577,
+       19.727
+      ],
+      [
+       "the",
+       19.727,
+       19.807
+      ],
+      [
+       "next",
+       19.807,
+       20.107
+      ],
+      [
+       "ferry",
+       20.107,
+       20.517
+      ],
+      [
+       "from",
+       20.517,
+       20.717
+      ],
+      [
+       "the",
+       20.717,
+       20.787
+      ],
+      [
+       "mainland,",
+       20.787,
+       21.447
+      ],
+      [
+       "to",
+       21.837,
+       21.917
+      ],
+      [
+       "put",
+       21.917,
+       22.097
+      ],
+      [
+       "a",
+       22.097,
+       22.127
+      ],
+      [
+       "value",
+       22.127,
+       22.697
+      ],
+      [
+       "on",
+       22.697,
+       22.837
+      ],
+      [
+       "the",
+       22.837,
+       22.907
+      ],
+      [
+       "Keeper’s",
+       22.907,
+       23.427
+      ],
+      [
+       "Island.",
+       23.427,
+       24.017
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -46,
+     -46
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.2,
+      12.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 24.741,
+   "b": 27.954,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 25.361,
+     "d": 2.433,
+     "sub": "Payable to the bearer, on the longest night.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Payable",
+       25.361,
+       25.761
+      ],
+      [
+       "to",
+       25.761,
+       25.881
+      ],
+      [
+       "the",
+       25.881,
+       25.961
+      ],
+      [
+       "bearer,",
+       25.961,
+       26.641
+      ],
+      [
+       "on",
+       26.641,
+       26.791
+      ],
+      [
+       "the",
+       26.791,
+       26.851
+      ],
+      [
+       "longest",
+       26.851,
+       27.351
+      ],
+      [
+       "night.",
+       27.351,
+       27.791
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -74,
+     -77
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.2,
+      12.5
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 27.954,
+   "b": 39.783,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 28.629,
+     "d": 2.654,
+     "sub": "Somebody meant to come and collect the island.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Somebody",
+       28.629,
+       29.159
+      ],
+      [
+       "meant",
+       29.159,
+       29.359
+      ],
+      [
+       "to",
+       29.359,
+       29.429
+      ],
+      [
+       "come",
+       29.429,
+       30.059
+      ],
+      [
+       "and",
+       30.059,
+       30.199
+      ],
+      [
+       "collect",
+       30.199,
+       30.519
+      ],
+      [
+       "the",
+       30.519,
+       30.699
+      ],
+      [
+       "island.",
+       30.699,
+       31.279
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.629
+  }
+ ],
+ "hook": "Three words. Old Wren knew the fourth before it was written.",
+ "hookEnd": 2.3,
+ "ask": "Nine days to midwinter. Who is coming to collect?",
+ "askAt": 31.583,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 34.983,
+ "outro": "lamp",
+ "next": {
+  "part": 64,
+  "title": "The shadow at the end of the jetty",
+  "when": "THIS AFTERNOON"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "code": "S83",
+ "day": "2026-12-28",
+ "slot": 3,
+ "title": "Light from every side",
+ "hook": "3:12. The lamp went dark. Then every candle on the island rose at once.",
+ "ask": "He lived a hundred years on a borrowed shadow. What is left of him now?",
+ "askLen": 3.8,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/mystery/Missing Persons - Jeremy Blake.mp3",
+  "hit": [
+   25.73,
+   192.1
+  ],
+  "fadeIn": 0.8,
+  "credit": "Missing Persons · Jeremy Blake · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "dark",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n1",
+     "text": "At three twelve, right on time, the great lamp went dark."
+    },
+    {
+     "id": "n2",
+     "text": "And all across the island, in the village, on the ferry, on the cliff, a hundred and forty candles lifted at once.",
+     "pause": 0.6,
+     "swell": true
+    }
+   ],
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": {
+    "flicker": 0.6,
+    "len": 12,
+    "back": 1
+   },
+   "lead": 1.0,
+   "parent": "dark",
+   "amb": "creaks"
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Light from every side. The pen in the dark found no dark to write in.",
+     "pause": 0.6
+    }
+   ],
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer.",
+     "On the longest night, F"
+    ],
+    "lamp": "r"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "amb": "creaks"
+  },
+  {
+   "id": "leave1",
+   "parent": "leave",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     48.5,
+     51.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      19.0,
+      -17.0
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": {
+      "az": 200,
+      "leave": 1.6,
+      "len": 3.0
+     },
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "At the edge of the circle, Fenwick’s second shadow turned. It had nowhere left to fall.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "leave2",
+   "parent": "leave",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     42,
+     39
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      19.0,
+      -17.0
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": {
+      "az": 200,
+      "leave": 1.6,
+      "len": 3.0
+     },
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "So it left him. It slid away down the cliff toward the sea, the way the first one went home.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "candles lifting all over a small island at night toward a dark lighthouse, a black shadow in a bowler hat sliding down the cliff to the sea",
+ "thumbText": "EVERY SIDE",
+ "outro": "log",
+ "label": "THE KEEPER'S ISLAND · 83",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 84,
+  "title": "Kept",
+  "when": "TOMORROW"
+ }
+}

@@ -1,6 +1,5 @@
 # S23 · Leading lights
-**Upload:** month 1 · **day 8, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 50 s** · **File:** final\day-08-c-s23-leading-lights.mp4 · not made for kids
-**File:** final/2026-11-27-s23-leading-lights.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 8, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 45 s** · **File:** final\day-08-c-s23-leading-lights.mp4 · not made for kids
 
 ## Title (≤100 chars)
 Leading lights | The Keeper's Island, part 23

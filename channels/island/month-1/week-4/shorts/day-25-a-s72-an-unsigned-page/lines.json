@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "Dunn spent all night with the harbour\u2019s oldest law book, the one with the brass corners.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "A pledge to the bearer must name the bearer. By the date. In the same book.",
+  "voice": "bm_george",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "Until his name is on that page, Gus, it\u2019s just ink.",
+  "voice": "bm_george",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Two words left. A name. And the shadow wrote one word a night.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Unless it never found a dark corner to write in.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

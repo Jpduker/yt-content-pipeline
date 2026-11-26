@@ -1,0 +1,736 @@
+{
+ "code": "S70",
+ "title": "Two shadows",
+ "label": "THE KEEPER'S ISLAND · 70",
+ "DUR": 38.255,
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -25.5,
+     -22.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      9.8,
+      12.6
+     ],
+     "pose": "ledger",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.6,
+      13.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "pip": {
+     "at": [
+      6,
+      20
+     ],
+     "to": [
+      9.6,
+      13.2
+     ],
+     "walk": [
+      1.0,
+      2.6
+     ],
+     "y": 3,
+     "pose": "fly",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.083,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.323,
+     "sub": "At noon Fenwick stood in the shade of the harbour office, as always, measuring the quay.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.73
+      ],
+      [
+       "noon",
+       2.73,
+       3.12
+      ],
+      [
+       "Fenwick",
+       3.12,
+       3.56
+      ],
+      [
+       "stood",
+       3.56,
+       3.83
+      ],
+      [
+       "in",
+       3.83,
+       3.93
+      ],
+      [
+       "the",
+       3.93,
+       4.0
+      ],
+      [
+       "shade",
+       4.0,
+       4.39
+      ],
+      [
+       "of",
+       4.39,
+       4.47
+      ],
+      [
+       "the",
+       4.47,
+       4.54
+      ],
+      [
+       "harbour",
+       4.54,
+       4.96
+      ],
+      [
+       "office,",
+       4.96,
+       5.48
+      ],
+      [
+       "as",
+       5.83,
+       6.0
+      ],
+      [
+       "always,",
+       6.0,
+       6.67
+      ],
+      [
+       "measuring",
+       6.86,
+       7.42
+      ],
+      [
+       "the",
+       7.42,
+       7.49
+      ],
+      [
+       "quay.",
+       7.49,
+       7.92
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -36,
+     -36
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      9.8,
+      12.6
+     ],
+     "pose": "ledger",
+     "face": "r",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      7.6,
+      13.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "pip": {
+     "at": [
+      6,
+      20
+     ],
+     "to": [
+      9.6,
+      13.2
+     ],
+     "walk": [
+      -6.998,
+      -5.398
+     ],
+     "y": 3,
+     "pose": "fly",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.083,
+   "b": 14.187,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.458,
+     "d": 5.009,
+     "sub": "Pip dropped out of the sky at him, screaming, and Fenwick stepped back without thinking.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       8.458,
+       8.668
+      ],
+      [
+       "dropped",
+       8.668,
+       9.098
+      ],
+      [
+       "out",
+       9.098,
+       9.178
+      ],
+      [
+       "of",
+       9.178,
+       9.248
+      ],
+      [
+       "the",
+       9.248,
+       9.318
+      ],
+      [
+       "sky",
+       9.318,
+       9.778
+      ],
+      [
+       "at",
+       9.778,
+       9.928
+      ],
+      [
+       "him,",
+       9.928,
+       10.178
+      ],
+      [
+       "screaming,",
+       10.568,
+       11.278
+      ],
+      [
+       "and",
+       11.278,
+       11.398
+      ],
+      [
+       "Fenwick",
+       11.398,
+       11.918
+      ],
+      [
+       "stepped",
+       11.918,
+       12.278
+      ],
+      [
+       "back",
+       12.278,
+       12.618
+      ],
+      [
+       "without",
+       12.618,
+       12.918
+      ],
+      [
+       "thinking.",
+       12.918,
+       13.468
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sun1",
+   "parent": "sun",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     6,
+     41
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 14.187,
+   "b": 18.194,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.857,
+     "d": 3.177,
+     "sub": "One step. Out of the shade. Into the full noon light.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "One",
+       14.857,
+       15.117
+      ],
+      [
+       "step.",
+       15.117,
+       15.517
+      ],
+      [
+       "Out",
+       15.517,
+       15.647
+      ],
+      [
+       "of",
+       15.647,
+       15.717
+      ],
+      [
+       "the",
+       15.717,
+       15.797
+      ],
+      [
+       "shade.",
+       15.797,
+       16.297
+      ],
+      [
+       "Into",
+       16.627,
+       16.787
+      ],
+      [
+       "the",
+       16.787,
+       16.867
+      ],
+      [
+       "full",
+       16.867,
+       17.217
+      ],
+      [
+       "noon",
+       17.217,
+       17.557
+      ],
+      [
+       "light.",
+       17.557,
+       18.037
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sun2",
+   "parent": "sun",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -40,
+     -38
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 18.194,
+   "b": 26.562,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 18.869,
+     "d": 6.973,
+     "sub": "On the stones at his feet lay two shadows. His own. And one more, pointing the wrong way, wearing a bowler hat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       18.869,
+       18.999
+      ],
+      [
+       "the",
+       18.999,
+       19.069
+      ],
+      [
+       "stones",
+       19.069,
+       19.609
+      ],
+      [
+       "at",
+       19.609,
+       19.669
+      ],
+      [
+       "his",
+       19.669,
+       19.829
+      ],
+      [
+       "feet",
+       19.829,
+       20.129
+      ],
+      [
+       "lay",
+       20.129,
+       20.279
+      ],
+      [
+       "two",
+       20.279,
+       20.519
+      ],
+      [
+       "shadows.",
+       20.519,
+       21.219
+      ],
+      [
+       "His",
+       21.579,
+       21.779
+      ],
+      [
+       "own.",
+       21.779,
+       22.219
+      ],
+      [
+       "And",
+       22.669,
+       22.819
+      ],
+      [
+       "one",
+       22.819,
+       22.969
+      ],
+      [
+       "more,",
+       22.969,
+       23.289
+      ],
+      [
+       "pointing",
+       23.289,
+       23.729
+      ],
+      [
+       "the",
+       23.729,
+       23.789
+      ],
+      [
+       "wrong",
+       23.789,
+       24.199
+      ],
+      [
+       "way,",
+       24.199,
+       24.499
+      ],
+      [
+       "wearing",
+       24.499,
+       24.959
+      ],
+      [
+       "a",
+       24.959,
+       25.019
+      ],
+      [
+       "bowler",
+       25.019,
+       25.479
+      ],
+      [
+       "hat.",
+       25.479,
+       25.839
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -74,
+     -77
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.6,
+      13.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "a": 26.562,
+   "b": 38.255,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 27.482,
+     "d": 2.073,
+     "sub": "Crane’s shadow had found its master.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Crane’s",
+       27.482,
+       27.852
+      ],
+      [
+       "shadow",
+       27.852,
+       28.372
+      ],
+      [
+       "had",
+       28.372,
+       28.482
+      ],
+      [
+       "found",
+       28.482,
+       28.812
+      ],
+      [
+       "its",
+       28.812,
+       28.942
+      ],
+      [
+       "master.",
+       28.942,
+       29.552
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.293
+  }
+ ],
+ "hook": "Gus needed Fenwick in the sun for one second. Pip gave him two.",
+ "hookEnd": 2.3,
+ "ask": "A man with two shadows. Where did he get the second one?",
+ "askAt": 29.855,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 33.455,
+ "outro": "mabel",
+ "next": {
+  "part": 71,
+  "title": "A ship for every year",
+  "when": "TONIGHT"
+ }
+}

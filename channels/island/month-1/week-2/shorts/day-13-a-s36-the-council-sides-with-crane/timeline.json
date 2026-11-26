@@ -1,7 +1,7 @@
 {
  "code": "S36",
  "title": "The council sides with Crane",
- "label": "THE KEEPER'S ISLAND \u00b7 36",
+ "label": "THE KEEPER'S ISLAND · 36",
  "DUR": 40.709,
  "shots": [
   {
@@ -796,6 +796,6 @@
  "next": {
   "part": 37,
   "title": "Mabel on the barge",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  }
 }

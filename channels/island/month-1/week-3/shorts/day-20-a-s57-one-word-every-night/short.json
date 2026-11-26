@@ -1,0 +1,382 @@
+{
+ "code": "S57",
+ "day": "2026-12-20",
+ "slot": 1,
+ "title": "One word every night",
+ "hook": "Crane is gone. His ledger still writes one word every night.",
+ "ask": "Nobody went aboard. So who is holding the pen?",
+ "askLen": 3.4,
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Foggy - Nat Keefe.mp3",
+  "hit": [
+   15.62,
+   20.0
+  ],
+  "fadeIn": 0.8,
+  "credit": "Foggy · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -59.5,
+     -56.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "look",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      10.2,
+      15.0
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      12.8,
+      15.9
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Dunn tied Crane’s grey barge to the quay with three ropes and a padlock, and sat beside it with a lamp all night."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "amb": "harbour"
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -88,
+     -86
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "look",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      10.2,
+      15.0
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      12.8,
+      15.9
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Nobody went aboard. Pip watched the deck until sunrise, and he swore to it.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "amb": "harbour"
+  },
+  {
+   "id": "page",
+   "time": "day",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "In the morning Gus opened the wheelhouse. Under the old line in the ledger, one new word.",
+     "pause": 0.3
+    },
+    {
+     "id": "n4",
+     "text": "On.",
+     "pause": 0.6
+    }
+   ],
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer."
+    ],
+    "write": "On",
+    "at": [
+     3.2,
+     4.6
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "amb": "harbour"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -35.5,
+     -32.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "The ink was still wet. And the padlock was still locked.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "amb": "harbour"
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "Gus looked at the word for a long time. On what?",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "amb": "harbour"
+  }
+ ],
+ "thumb": "an open leather ledger in a grey barge wheelhouse, one fresh wet word in black ink under an old line, a harbour master in a black peaked cap guarding with a lamp",
+ "thumbText": "ONE WORD",
+ "outro": "lamp",
+ "label": "THE KEEPER'S ISLAND · 57",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 58,
+  "title": "The pen that writes in the dark",
+  "when": "THIS AFTERNOON"
+ }
+}

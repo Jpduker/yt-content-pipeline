@@ -1,0 +1,335 @@
+{
+ "code": "S84",
+ "day": "2026-12-29",
+ "slot": 1,
+ "title": "Kept",
+ "hook": "At dawn, the man in the blue coat was very, very old.",
+ "ask": "His grandfather’s hand, written last night. Who was holding the pen?",
+ "askLen": 3.8,
+ "music": {
+  "mood": "sad",
+  "track": "yt-audio-library/sad/Kayak - The Grey Room _ Density & Time.mp3",
+  "hit": [
+   18.62,
+   19.1
+  ],
+  "fadeIn": 0.8,
+  "credit": "Kayak · The Grey Room _ Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "steps1",
+   "parent": "steps",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.4,
+      -19.0
+     ],
+     "pose": "old",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.8,
+      -20.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "When the sun came up, Fenwick was sitting at the foot of the tower. His hair had gone white in one night."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on"
+  },
+  {
+   "id": "steps2",
+   "parent": "steps",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     54,
+     54
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.4,
+      -19.0
+     ],
+     "pose": "old",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.8,
+      -20.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "A hundred and nine, Mr Keeper. I had quite forgotten.",
+     "dlg": "FENWICK",
+     "pause": 0.6,
+     "speed": 0.92
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on"
+  },
+  {
+   "id": "ferry1",
+   "parent": "ferry",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.2,
+      35.0
+     ],
+     "to": [
+      -2.8,
+      37.6
+     ],
+     "walk": [
+      0.3,
+      3.0
+     ],
+     "pose": "oldwalk",
+     "face": "l"
+    },
+    "marlo": {
+     "at": [
+      -2.2,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Marlo took him across on the first ferry. One way, as booked.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0
+  },
+  {
+   "id": "page",
+   "time": "dawn",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.8,
+      -20.2
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Up in the lamp room, under the unfinished line, someone had written one more word.",
+     "pause": 0.4
+    },
+    {
+     "id": "n4",
+     "text": "Gus knew the hand. His grandfather’s. Kept.",
+     "pause": 1.0,
+     "emo": 0.7
+    }
+   ],
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer.",
+     "On the longest night, F"
+    ],
+    "write": "Kept.",
+    "at": [
+     5.0,
+     6.2
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page"
+  },
+  {
+   "id": "tower",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "at": [
+     21.4,
+     9.8,
+     -20.4
+    ],
+    "az": [
+     40,
+     32
+    ],
+    "d": [
+     9,
+     8.6
+    ],
+    "h": [
+     4.2,
+     4.0
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [],
+   "lamp": "on",
+   "lead": 0.3,
+   "tail": 1.0,
+   "parent": "tower"
+  }
+ ],
+ "thumb": "dawn, a very old white-haired man in a blue coat and top hat sitting at the foot of a lighthouse, an open ledger with the word Kept in old brown ink",
+ "thumbText": "KEPT.",
+ "outro": "lamp",
+ "label": "THE KEEPER'S ISLAND · 84",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 85,
+  "title": "Under the loose board",
+  "when": "THIS AFTERNOON"
+ }
+}

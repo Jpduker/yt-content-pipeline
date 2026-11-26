@@ -1,7 +1,7 @@
 {
  "code": "S40",
  "title": "Twelve seconds and no lamp",
- "label": "THE KEEPER'S ISLAND \u00b7 40",
+ "label": "THE KEEPER'S ISLAND · 40",
  "DUR": 34.629,
  "shots": [
   {
@@ -616,7 +616,7 @@
    "camEnd": 5.535
   }
  ],
- "hook": "Three eleven. The ferry\u2019s lights in the rain. Gus at the cliff edge.",
+ "hook": "Three eleven. The ferry’s lights in the rain. Gus at the cliff edge.",
  "hookEnd": 2.3,
  "ask": "Twelve seconds. One lantern. Is it enough?",
  "askAt": 26.629,
@@ -629,6 +629,6 @@
  "next": {
   "part": 41,
   "title": "She came back for the coat",
-  "when": "TOMORROW"
+  "when": "TONIGHT"
  }
 }

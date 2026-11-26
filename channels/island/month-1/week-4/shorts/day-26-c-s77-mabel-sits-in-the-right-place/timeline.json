@@ -1,0 +1,692 @@
+{
+ "code": "S77",
+ "title": "Mabel sits in the right place",
+ "label": "THE KEEPER'S ISLAND · 77",
+ "DUR": 38.496,
+ "shots": [
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "mabel",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on",
+   "a": 0.0,
+   "b": 8.408,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.648,
+     "sub": "That evening Mabel would not leave the lighthouse. She sat on the top step and stared at the lamp.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       2.6,
+       2.78
+      ],
+      [
+       "evening",
+       2.78,
+       3.16
+      ],
+      [
+       "Mabel",
+       3.16,
+       3.6
+      ],
+      [
+       "would",
+       3.6,
+       3.77
+      ],
+      [
+       "not",
+       3.77,
+       4.04
+      ],
+      [
+       "leave",
+       4.04,
+       4.33
+      ],
+      [
+       "the",
+       4.33,
+       4.41
+      ],
+      [
+       "lighthouse.",
+       4.41,
+       5.21
+      ],
+      [
+       "She",
+       5.62,
+       5.76
+      ],
+      [
+       "sat",
+       5.76,
+       6.03
+      ],
+      [
+       "on",
+       6.03,
+       6.15
+      ],
+      [
+       "the",
+       6.15,
+       6.23
+      ],
+      [
+       "top",
+       6.23,
+       6.57
+      ],
+      [
+       "step",
+       6.57,
+       6.93
+      ],
+      [
+       "and",
+       6.93,
+       7.07
+      ],
+      [
+       "stared",
+       7.07,
+       7.52
+      ],
+      [
+       "at",
+       7.52,
+       7.62
+      ],
+      [
+       "the",
+       7.62,
+       7.69
+      ],
+      [
+       "lamp.",
+       7.69,
+       8.25
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "mabel",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     66,
+     101
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on",
+   "a": 8.408,
+   "b": 15.479,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.833,
+     "d": 5.926,
+     "sub": "Gus followed her look, up to the lamp room, where the light turns all night on every side at once.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       8.833,
+       9.143
+      ],
+      [
+       "followed",
+       9.143,
+       9.593
+      ],
+      [
+       "her",
+       9.593,
+       9.703
+      ],
+      [
+       "look,",
+       9.703,
+       10.133
+      ],
+      [
+       "up",
+       10.463,
+       10.593
+      ],
+      [
+       "to",
+       10.593,
+       10.713
+      ],
+      [
+       "the",
+       10.713,
+       10.783
+      ],
+      [
+       "lamp",
+       10.783,
+       11.193
+      ],
+      [
+       "room,",
+       11.193,
+       11.563
+      ],
+      [
+       "where",
+       11.823,
+       11.923
+      ],
+      [
+       "the",
+       11.923,
+       12.003
+      ],
+      [
+       "light",
+       12.003,
+       12.343
+      ],
+      [
+       "turns",
+       12.343,
+       12.763
+      ],
+      [
+       "all",
+       12.763,
+       13.053
+      ],
+      [
+       "night",
+       13.053,
+       13.333
+      ],
+      [
+       "on",
+       13.333,
+       13.433
+      ],
+      [
+       "every",
+       13.433,
+       13.743
+      ],
+      [
+       "side",
+       13.743,
+       14.123
+      ],
+      [
+       "at",
+       14.123,
+       14.193
+      ],
+      [
+       "once.",
+       14.193,
+       14.763
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "up1",
+   "parent": "up",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     50,
+     50
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "lamp": "on",
+   "a": 15.479,
+   "b": 23.551,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 16.149,
+     "d": 6.682,
+     "sub": "The brightest light on the island, with no corner for a shadow to stand in. And one can of oil would do.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       16.149,
+       16.219
+      ],
+      [
+       "brightest",
+       16.219,
+       16.789
+      ],
+      [
+       "light",
+       16.789,
+       17.089
+      ],
+      [
+       "on",
+       17.089,
+       17.259
+      ],
+      [
+       "the",
+       17.259,
+       17.389
+      ],
+      [
+       "island,",
+       17.389,
+       17.909
+      ],
+      [
+       "with",
+       18.219,
+       18.389
+      ],
+      [
+       "no",
+       18.389,
+       18.629
+      ],
+      [
+       "corner",
+       18.629,
+       19.099
+      ],
+      [
+       "for",
+       19.099,
+       19.329
+      ],
+      [
+       "a",
+       19.329,
+       19.359
+      ],
+      [
+       "shadow",
+       19.359,
+       19.829
+      ],
+      [
+       "to",
+       19.829,
+       19.939
+      ],
+      [
+       "stand",
+       19.939,
+       20.399
+      ],
+      [
+       "in.",
+       20.399,
+       20.739
+      ],
+      [
+       "And",
+       21.189,
+       21.369
+      ],
+      [
+       "one",
+       21.369,
+       21.579
+      ],
+      [
+       "can",
+       21.579,
+       21.729
+      ],
+      [
+       "of",
+       21.729,
+       21.919
+      ],
+      [
+       "oil",
+       21.919,
+       22.249
+      ],
+      [
+       "would",
+       22.249,
+       22.469
+      ],
+      [
+       "do.",
+       22.469,
+       22.829
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carry1",
+   "parent": "carry",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     19
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      20.4,
+      -18.8
+     ],
+     "to": [
+      21.4,
+      -20.2
+     ],
+     "walk": [
+      0.3,
+      2.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "lamp": "on",
+   "a": 23.551,
+   "b": 38.496,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 24.471,
+     "d": 5.525,
+     "sub": "Gus carried Crane’s ledger up the hundred and twelve steps, and laid it open beside the lamp.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       24.471,
+       24.781
+      ],
+      [
+       "carried",
+       24.781,
+       25.201
+      ],
+      [
+       "Crane’s",
+       25.201,
+       25.681
+      ],
+      [
+       "ledger",
+       25.681,
+       26.161
+      ],
+      [
+       "up",
+       26.161,
+       26.311
+      ],
+      [
+       "the",
+       26.311,
+       26.421
+      ],
+      [
+       "hundred",
+       26.421,
+       26.921
+      ],
+      [
+       "and",
+       26.921,
+       27.041
+      ],
+      [
+       "twelve",
+       27.041,
+       27.381
+      ],
+      [
+       "steps,",
+       27.381,
+       27.961
+      ],
+      [
+       "and",
+       28.241,
+       28.391
+      ],
+      [
+       "laid",
+       28.391,
+       28.621
+      ],
+      [
+       "it",
+       28.621,
+       28.711
+      ],
+      [
+       "open",
+       28.711,
+       29.161
+      ],
+      [
+       "beside",
+       29.161,
+       29.551
+      ],
+      [
+       "the",
+       29.551,
+       29.621
+      ],
+      [
+       "lamp.",
+       29.621,
+       29.941
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.745
+  }
+ ],
+ "hook": "Mabel solved it the way she solves everything. She sat in the right place.",
+ "hookEnd": 2.3,
+ "ask": "The page is in the lighthouse now. What will Fenwick do?",
+ "askAt": 30.296,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 33.696,
+ "outro": "log",
+ "next": {
+  "part": 78,
+  "title": "A knock at the lighthouse",
+  "when": "TOMORROW"
+ }
+}

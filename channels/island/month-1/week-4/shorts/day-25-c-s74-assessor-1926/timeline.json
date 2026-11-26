@@ -1,0 +1,715 @@
+{
+ "code": "S74",
+ "title": "Assessor, 1926",
+ "label": "THE KEEPER'S ISLAND · 74",
+ "DUR": 39.78,
+ "shots": [
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.41,
+    "az": [
+     -26.5,
+     -23.5
+    ],
+    "d": [
+     14.06,
+     13.78
+    ],
+    "h": [
+     6.47,
+     6.34
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      9.2
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 9.596,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.836,
+     "sub": "Wren keeps every council paper the island has ever had, in boxes nobody else is allowed to touch.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Wren",
+       2.6,
+       2.95
+      ],
+      [
+       "keeps",
+       2.95,
+       3.32
+      ],
+      [
+       "every",
+       3.32,
+       3.68
+      ],
+      [
+       "council",
+       3.68,
+       4.19
+      ],
+      [
+       "paper",
+       4.19,
+       4.62
+      ],
+      [
+       "the",
+       4.62,
+       4.79
+      ],
+      [
+       "island",
+       4.79,
+       5.26
+      ],
+      [
+       "has",
+       5.26,
+       5.45
+      ],
+      [
+       "ever",
+       5.45,
+       5.68
+      ],
+      [
+       "had,",
+       5.68,
+       6.2
+      ],
+      [
+       "in",
+       6.62,
+       6.77
+      ],
+      [
+       "boxes",
+       6.77,
+       7.39
+      ],
+      [
+       "nobody",
+       7.39,
+       7.95
+      ],
+      [
+       "else",
+       7.95,
+       8.23
+      ],
+      [
+       "is",
+       8.23,
+       8.37
+      ],
+      [
+       "allowed",
+       8.37,
+       8.73
+      ],
+      [
+       "to",
+       8.73,
+       8.83
+      ],
+      [
+       "touch.",
+       8.83,
+       9.44
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "post2",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -3,
+     -3
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      9.2
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 9.596,
+   "b": 17.984,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.021,
+     "d": 7.243,
+     "sub": "In the box for 1926, she found the assessor who valued the island the year Gus’s grandfather signed.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "In",
+       10.021,
+       10.131
+      ],
+      [
+       "the",
+       10.131,
+       10.201
+      ],
+      [
+       "box",
+       10.201,
+       10.651
+      ],
+      [
+       "for",
+       10.651,
+       10.781
+      ],
+      [
+       "1926,",
+       10.781,
+       12.281
+      ],
+      [
+       "she",
+       12.671,
+       12.791
+      ],
+      [
+       "found",
+       12.791,
+       13.111
+      ],
+      [
+       "the",
+       13.111,
+       13.221
+      ],
+      [
+       "assessor",
+       13.221,
+       13.831
+      ],
+      [
+       "who",
+       13.831,
+       14.001
+      ],
+      [
+       "valued",
+       14.001,
+       14.481
+      ],
+      [
+       "the",
+       14.481,
+       14.621
+      ],
+      [
+       "island",
+       14.621,
+       15.171
+      ],
+      [
+       "the",
+       15.171,
+       15.251
+      ],
+      [
+       "year",
+       15.251,
+       15.571
+      ],
+      [
+       "Gus’s",
+       15.571,
+       16.051
+      ],
+      [
+       "grandfather",
+       16.051,
+       16.791
+      ],
+      [
+       "signed.",
+       16.791,
+       17.251
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "register",
+   "time": "day",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "Council of the Keeper’s Island",
+     "Valuation of the light, 1926"
+    ],
+    "write": "Assessor: Mr E. Fenwick",
+    "at": [
+     0.2,
+     1.6
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "register",
+   "a": 17.984,
+   "b": 22.189,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 18.459,
+     "d": 3.57,
+     "sub": "Assessor, 1926. Mr E. Fenwick.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Assessor,",
+       18.459,
+       19.009
+      ],
+      [
+       "1926.",
+       19.009,
+       20.479
+      ],
+      [
+       "Mr",
+       20.809,
+       21.209
+      ],
+      [
+       "E.",
+       21.209,
+       21.339
+      ],
+      [
+       "Fenwick.",
+       21.339,
+       22.029
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale1",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     -4,
+     -4
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 22.189,
+   "b": 25.969,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 22.809,
+     "d": 3.0,
+     "sub": "Same name. Same rod. Same hat, I shouldn’t wonder.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Same",
+       22.809,
+       23.089
+      ],
+      [
+       "name.",
+       23.089,
+       23.419
+      ],
+      [
+       "Same",
+       23.419,
+       23.779
+      ],
+      [
+       "rod.",
+       23.779,
+       24.209
+      ],
+      [
+       "Same",
+       24.409,
+       24.719
+      ],
+      [
+       "hat,",
+       24.719,
+       25.019
+      ],
+      [
+       "I",
+       25.019,
+       25.059
+      ],
+      [
+       "shouldn’t",
+       25.059,
+       25.329
+      ],
+      [
+       "wonder.",
+       25.329,
+       25.809
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale2",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     52,
+     52
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 25.969,
+   "b": 39.78,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 26.644,
+     "d": 4.436,
+     "sub": "He was here when your grandfather sold his shadow, Gus. He’s the one who bought Crane’s.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       26.644,
+       26.754
+      ],
+      [
+       "was",
+       26.754,
+       26.894
+      ],
+      [
+       "here",
+       26.894,
+       27.094
+      ],
+      [
+       "when",
+       27.094,
+       27.194
+      ],
+      [
+       "your",
+       27.194,
+       27.304
+      ],
+      [
+       "grandfather",
+       27.304,
+       27.854
+      ],
+      [
+       "sold",
+       27.854,
+       28.164
+      ],
+      [
+       "his",
+       28.164,
+       28.274
+      ],
+      [
+       "shadow,",
+       28.274,
+       28.744
+      ],
+      [
+       "Gus.",
+       28.744,
+       29.244
+      ],
+      [
+       "He’s",
+       29.634,
+       29.774
+      ],
+      [
+       "the",
+       29.774,
+       29.854
+      ],
+      [
+       "one",
+       29.854,
+       30.044
+      ],
+      [
+       "who",
+       30.044,
+       30.184
+      ],
+      [
+       "bought",
+       30.184,
+       30.424
+      ],
+      [
+       "Crane’s.",
+       30.424,
+       31.084
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.411
+  }
+ ],
+ "hook": "Old Wren found Mr Fenwick in a council register. From 1926. Same age.",
+ "hookEnd": 2.3,
+ "ask": "Fenwick has been collecting for a hundred years. What is he afraid of?",
+ "askAt": 31.38,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 34.98,
+ "outro": "log",
+ "next": {
+  "part": 75,
+  "title": "Night one",
+  "when": "TOMORROW"
+ }
+}

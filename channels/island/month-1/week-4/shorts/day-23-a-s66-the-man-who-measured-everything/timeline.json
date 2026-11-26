@@ -1,0 +1,827 @@
+{
+ "code": "S66",
+ "title": "The man who measured everything",
+ "label": "THE KEEPER'S ISLAND · 66",
+ "DUR": 39.563,
+ "shots": [
+  {
+   "id": "ferry1",
+   "parent": "ferry",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -2.6,
+      38.2
+     ],
+     "to": [
+      -3.0,
+      36.8
+     ],
+     "walk": [
+      0.4,
+      2.4
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -2.0,
+      38.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 9.868,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 7.108,
+     "sub": "The ferry came in through the fog at eight. One passenger stepped off. A tall man in a blue coat and a top hat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       2.6,
+       2.68
+      ],
+      [
+       "ferry",
+       2.68,
+       3.09
+      ],
+      [
+       "came",
+       3.09,
+       3.4
+      ],
+      [
+       "in",
+       3.4,
+       3.54
+      ],
+      [
+       "through",
+       3.54,
+       3.72
+      ],
+      [
+       "the",
+       3.72,
+       3.79
+      ],
+      [
+       "fog",
+       3.79,
+       4.29
+      ],
+      [
+       "at",
+       4.29,
+       4.44
+      ],
+      [
+       "eight.",
+       4.44,
+       4.77
+      ],
+      [
+       "One",
+       5.22,
+       5.44
+      ],
+      [
+       "passenger",
+       5.44,
+       6.06
+      ],
+      [
+       "stepped",
+       6.06,
+       6.42
+      ],
+      [
+       "off.",
+       6.42,
+       6.79
+      ],
+      [
+       "A",
+       7.14,
+       7.22
+      ],
+      [
+       "tall",
+       7.22,
+       7.58
+      ],
+      [
+       "man",
+       7.58,
+       7.98
+      ],
+      [
+       "in",
+       7.98,
+       8.07
+      ],
+      [
+       "a",
+       8.07,
+       8.12
+      ],
+      [
+       "blue",
+       8.12,
+       8.43
+      ],
+      [
+       "coat",
+       8.43,
+       8.85
+      ],
+      [
+       "and",
+       8.85,
+       8.96
+      ],
+      [
+       "a",
+       8.96,
+       9.01
+      ],
+      [
+       "top",
+       9.01,
+       9.37
+      ],
+      [
+       "hat.",
+       9.37,
+       9.71
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ferry2",
+   "parent": "ferry",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -150,
+     -150
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -2.6,
+      38.2
+     ],
+     "to": [
+      -3.0,
+      36.8
+     ],
+     "walk": [
+      -9.333,
+      -7.333
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      -2.0,
+      38.8
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 9.868,
+   "b": 15.332,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.293,
+     "d": 4.319,
+     "sub": "Before he said good morning, he measured the jetty with a brass-tipped rod.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Before",
+       10.293,
+       10.593
+      ],
+      [
+       "he",
+       10.593,
+       10.673
+      ],
+      [
+       "said",
+       10.673,
+       10.943
+      ],
+      [
+       "good",
+       10.943,
+       11.143
+      ],
+      [
+       "morning,",
+       11.143,
+       11.663
+      ],
+      [
+       "he",
+       11.993,
+       12.103
+      ],
+      [
+       "measured",
+       12.103,
+       12.533
+      ],
+      [
+       "the",
+       12.533,
+       12.633
+      ],
+      [
+       "jetty",
+       12.633,
+       13.123
+      ],
+      [
+       "with",
+       13.123,
+       13.303
+      ],
+      [
+       "a",
+       13.303,
+       13.343
+      ],
+      [
+       "brass-tipped",
+       13.343,
+       14.043
+      ],
+      [
+       "rod.",
+       14.043,
+       14.613
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hello1",
+   "parent": "hello",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -95,
+     -95
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 15.332,
+   "b": 21.123,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 15.952,
+     "d": 5.011,
+     "sub": "Fenwick. Council assessor. I am here to value the island, Mr Keeper. Every stone of it.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Fenwick.",
+       15.952,
+       16.462
+      ],
+      [
+       "Council",
+       16.462,
+       16.912
+      ],
+      [
+       "assessor.",
+       16.912,
+       17.422
+      ],
+      [
+       "I",
+       17.772,
+       17.882
+      ],
+      [
+       "am",
+       17.882,
+       18.022
+      ],
+      [
+       "here",
+       18.022,
+       18.232
+      ],
+      [
+       "to",
+       18.232,
+       18.332
+      ],
+      [
+       "value",
+       18.332,
+       18.692
+      ],
+      [
+       "the",
+       18.692,
+       18.832
+      ],
+      [
+       "island,",
+       18.832,
+       19.192
+      ],
+      [
+       "Mr",
+       19.192,
+       19.452
+      ],
+      [
+       "Keeper.",
+       19.452,
+       19.972
+      ],
+      [
+       "Every",
+       19.972,
+       20.232
+      ],
+      [
+       "stone",
+       20.232,
+       20.602
+      ],
+      [
+       "of",
+       20.602,
+       20.712
+      ],
+      [
+       "it.",
+       20.712,
+       20.962
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hello2",
+   "parent": "hello",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -127,
+     -127
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 21.123,
+   "b": 24.548,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 21.748,
+     "d": 2.08,
+     "sub": "By the longest night, if you please.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "By",
+       21.748,
+       21.898
+      ],
+      [
+       "the",
+       21.898,
+       21.998
+      ],
+      [
+       "longest",
+       21.998,
+       22.478
+      ],
+      [
+       "night,",
+       22.478,
+       22.868
+      ],
+      [
+       "if",
+       22.868,
+       23.018
+      ],
+      [
+       "you",
+       23.018,
+       23.118
+      ],
+      [
+       "please.",
+       23.118,
+       23.828
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -38,
+     -3
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 24.548,
+   "b": 28.068,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 25.168,
+     "d": 2.74,
+     "sub": "The longest night. Gus had not told him that.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       25.168,
+       25.248
+      ],
+      [
+       "longest",
+       25.248,
+       25.778
+      ],
+      [
+       "night.",
+       25.778,
+       26.158
+      ],
+      [
+       "Gus",
+       26.418,
+       26.768
+      ],
+      [
+       "had",
+       26.768,
+       26.918
+      ],
+      [
+       "not",
+       26.918,
+       27.128
+      ],
+      [
+       "told",
+       27.128,
+       27.428
+      ],
+      [
+       "him",
+       27.428,
+       27.588
+      ],
+      [
+       "that.",
+       27.588,
+       27.908
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -28,
+     -31
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 28.068,
+   "b": 39.563,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 28.743,
+     "d": 2.32,
+     "sub": "Nobody had. Only the ledger knew.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nobody",
+       28.743,
+       29.173
+      ],
+      [
+       "had.",
+       29.173,
+       29.623
+      ],
+      [
+       "Only",
+       29.883,
+       30.203
+      ],
+      [
+       "the",
+       30.203,
+       30.293
+      ],
+      [
+       "ledger",
+       30.293,
+       30.723
+      ],
+      [
+       "knew.",
+       30.723,
+       31.063
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.295
+  }
+ ],
+ "hook": "The ferry brought one passenger through the fog. He measured everything.",
+ "hookEnd": 2.3,
+ "ask": "Nobody told him the date. So how does he know?",
+ "askAt": 31.363,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 34.763,
+ "outro": "lamp",
+ "next": {
+  "part": 67,
+  "title": "He never stands in the sun",
+  "when": "THIS AFTERNOON"
+ }
+}

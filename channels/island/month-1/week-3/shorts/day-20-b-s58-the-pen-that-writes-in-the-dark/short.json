@@ -1,0 +1,416 @@
+{
+ "code": "S58",
+ "day": "2026-12-20",
+ "slot": 2,
+ "title": "The pen that writes in the dark",
+ "hook": "Tonight Gus would sit beside the ledger himself. With Mabel, and a lamp.",
+ "ask": "The pen only writes when the lamp goes out. Why?",
+ "askLen": 3.4,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/dramatic/Body of Water - TrackTribe.mp3",
+  "hit": [
+   21.0,
+   72.1
+  ],
+  "fadeIn": 0.8,
+  "credit": "Body of Water · TrackTribe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "deck1",
+   "parent": "deck",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -61.5,
+     -58.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Midnight. Gus sat on the deck by the wheelhouse door, with the lamp turned low and the ledger in sight."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "deck2",
+   "parent": "deck",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -72,
+     -72
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.8
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Mabel sat at his feet, facing the sea, as if the trouble would come from there.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "dark1",
+   "parent": "dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -14,
+     21
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "look",
+     "face": "r",
+     "lit": 0.3,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "At three in the morning the lamp guttered. Gus had filled it himself. It went out anyway.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "dark2",
+   "parent": "dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -60,
+     -60
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "look",
+     "face": "r",
+     "lit": 0.3,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "And in the dark, close by, he heard it. A nib. Scratching. Slow and careful.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "When the lamp caught again, there was a second word on the page.",
+     "pause": 0.3
+    },
+    {
+     "id": "n6",
+     "text": "Nobody had moved. Nobody had touched the pen.",
+     "pause": 0.8
+    }
+   ],
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer."
+    ],
+    "write": "On the",
+    "at": [
+     0.4,
+     2.0
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "amb": "creaks"
+  },
+  {
+   "id": "after",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "at": [
+     14.5,
+     1.6,
+     20.26
+    ],
+    "az": [
+     -30,
+     -24
+    ],
+    "d": [
+     5.8,
+     5.4
+    ],
+    "h": [
+     2.6,
+     2.4
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "look",
+     "face": "r",
+     "hero": 1,
+     "lit": 0.8
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [],
+   "props": [
+    "barge"
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "parent": "after",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "night on a grey barge deck, an old keeper in sea-green beside a lamp that has just gone out, a grey cat staring, a pen moving on its own in the dark",
+ "thumbText": "IN THE DARK",
+ "outro": "mabel",
+ "label": "THE KEEPER'S ISLAND · 58",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 59,
+  "title": "Letters that lean away",
+  "when": "TONIGHT"
+ }
+}

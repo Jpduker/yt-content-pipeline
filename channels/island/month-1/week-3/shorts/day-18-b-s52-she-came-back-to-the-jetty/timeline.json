@@ -1,0 +1,995 @@
+{
+ "code": "S52",
+ "title": "She came back to the jetty",
+ "label": "THE KEEPER'S ISLAND · 52",
+ "DUR": 47.21,
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -2.6,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "shadow": true
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      35.2
+     ],
+     "to": [
+      -3.0,
+      36.8
+     ],
+     "walk": [
+      0.3,
+      2.6
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 9.841,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 7.081,
+     "sub": "Gus had not seen his mother since the ferry came home. At midnight she was at the end of the jetty, facing the sea.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       2.6,
+       2.91
+      ],
+      [
+       "had",
+       2.91,
+       3.07
+      ],
+      [
+       "not",
+       3.07,
+       3.32
+      ],
+      [
+       "seen",
+       3.32,
+       3.68
+      ],
+      [
+       "his",
+       3.68,
+       3.82
+      ],
+      [
+       "mother",
+       3.82,
+       4.15
+      ],
+      [
+       "since",
+       4.15,
+       4.42
+      ],
+      [
+       "the",
+       4.42,
+       4.51
+      ],
+      [
+       "ferry",
+       4.51,
+       4.95
+      ],
+      [
+       "came",
+       4.95,
+       5.28
+      ],
+      [
+       "home.",
+       5.28,
+       5.7
+      ],
+      [
+       "At",
+       6.2,
+       6.33
+      ],
+      [
+       "midnight",
+       6.33,
+       6.91
+      ],
+      [
+       "she",
+       6.91,
+       7.1
+      ],
+      [
+       "was",
+       7.1,
+       7.3
+      ],
+      [
+       "at",
+       7.3,
+       7.39
+      ],
+      [
+       "the",
+       7.39,
+       7.54
+      ],
+      [
+       "end",
+       7.54,
+       7.76
+      ],
+      [
+       "of",
+       7.76,
+       7.85
+      ],
+      [
+       "the",
+       7.85,
+       7.95
+      ],
+      [
+       "jetty,",
+       7.95,
+       8.47
+      ],
+      [
+       "facing",
+       8.67,
+       9.15
+      ],
+      [
+       "the",
+       9.15,
+       9.24
+      ],
+      [
+       "sea.",
+       9.24,
+       9.68
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -162,
+     -162
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -2.6,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "shadow": true
+    },
+    "gus": {
+     "at": [
+      -3.4,
+      35.2
+     ],
+     "to": [
+      -3.0,
+      36.8
+     ],
+     "walk": [
+      -9.356,
+      -7.056
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 9.841,
+   "b": 17.342,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.316,
+     "d": 6.306,
+     "sub": "Her shadow lay on the boards beside her, small and ordinary. She seemed to be keeping an eye on it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Her",
+       10.316,
+       10.446
+      ],
+      [
+       "shadow",
+       10.446,
+       10.916
+      ],
+      [
+       "lay",
+       10.916,
+       11.186
+      ],
+      [
+       "on",
+       11.186,
+       11.326
+      ],
+      [
+       "the",
+       11.326,
+       11.396
+      ],
+      [
+       "boards",
+       11.396,
+       11.846
+      ],
+      [
+       "beside",
+       11.846,
+       12.356
+      ],
+      [
+       "her,",
+       12.356,
+       12.546
+      ],
+      [
+       "small",
+       12.826,
+       13.476
+      ],
+      [
+       "and",
+       13.476,
+       13.596
+      ],
+      [
+       "ordinary.",
+       13.596,
+       14.386
+      ],
+      [
+       "She",
+       14.816,
+       14.946
+      ],
+      [
+       "seemed",
+       14.946,
+       15.196
+      ],
+      [
+       "to",
+       15.196,
+       15.266
+      ],
+      [
+       "be",
+       15.266,
+       15.396
+      ],
+      [
+       "keeping",
+       15.396,
+       15.806
+      ],
+      [
+       "an",
+       15.806,
+       15.936
+      ],
+      [
+       "eye",
+       15.936,
+       16.246
+      ],
+      [
+       "on",
+       16.246,
+       16.516
+      ],
+      [
+       "it.",
+       16.516,
+       16.626
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warn1",
+   "parent": "warn",
+   "hero0": "stranger",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -132,
+     -132
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -2.6,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "shadow": true
+    },
+    "gus": {
+     "at": [
+      -3.0,
+      36.8
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 17.342,
+   "b": 23.17,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 17.962,
+     "d": 5.048,
+     "sub": "It wants a keeper, Gus. It belonged to one once. It will take yours, and your light with it.",
+     "dlg": "THE STRANGER",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       17.962,
+       18.082
+      ],
+      [
+       "wants",
+       18.082,
+       18.392
+      ],
+      [
+       "a",
+       18.392,
+       18.422
+      ],
+      [
+       "keeper,",
+       18.422,
+       18.802
+      ],
+      [
+       "Gus.",
+       18.802,
+       19.252
+      ],
+      [
+       "It",
+       19.612,
+       19.752
+      ],
+      [
+       "belonged",
+       19.752,
+       20.162
+      ],
+      [
+       "to",
+       20.162,
+       20.252
+      ],
+      [
+       "one",
+       20.252,
+       20.452
+      ],
+      [
+       "once.",
+       20.452,
+       20.882
+      ],
+      [
+       "It",
+       21.042,
+       21.142
+      ],
+      [
+       "will",
+       21.142,
+       21.242
+      ],
+      [
+       "take",
+       21.242,
+       21.572
+      ],
+      [
+       "yours,",
+       21.572,
+       22.052
+      ],
+      [
+       "and",
+       22.052,
+       22.142
+      ],
+      [
+       "your",
+       22.142,
+       22.252
+      ],
+      [
+       "light",
+       22.252,
+       22.542
+      ],
+      [
+       "with",
+       22.542,
+       22.672
+      ],
+      [
+       "it.",
+       22.672,
+       23.012
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warn2",
+   "parent": "warn",
+   "hero0": "stranger",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -100,
+     -100
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      -2.6,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "shadow": true,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -3.0,
+      36.8
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 23.17,
+   "b": 28.07,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 23.845,
+     "d": 3.505,
+     "sub": "A shadow must fall away from its light. Give it nowhere to fall.",
+     "dlg": "THE STRANGER",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       23.845,
+       23.905
+      ],
+      [
+       "shadow",
+       23.905,
+       24.355
+      ],
+      [
+       "must",
+       24.355,
+       24.635
+      ],
+      [
+       "fall",
+       24.635,
+       24.835
+      ],
+      [
+       "away",
+       24.835,
+       25.125
+      ],
+      [
+       "from",
+       25.125,
+       25.295
+      ],
+      [
+       "its",
+       25.295,
+       25.465
+      ],
+      [
+       "light.",
+       25.465,
+       25.835
+      ],
+      [
+       "Give",
+       26.155,
+       26.275
+      ],
+      [
+       "it",
+       26.275,
+       26.365
+      ],
+      [
+       "nowhere",
+       26.365,
+       26.715
+      ],
+      [
+       "to",
+       26.715,
+       26.845
+      ],
+      [
+       "fall.",
+       26.845,
+       27.345
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gone1",
+   "parent": "gone",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     41,
+     76
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw",
+    "orig": {
+     "az": [
+      6,
+      41
+     ],
+     "d": [
+      7.92,
+      7.52
+     ],
+     "h": [
+      2.38,
+      2.38
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3.0,
+      36.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "events": [
+    {
+     "t": 1.2,
+     "kind": "splash"
+    }
+   ],
+   "a": 28.07,
+   "b": 33.538,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 28.74,
+     "d": 4.638,
+     "sub": "Then she stepped off the end of the jetty, and the sea closed over her like a door.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       28.74,
+       28.92
+      ],
+      [
+       "she",
+       28.92,
+       29.07
+      ],
+      [
+       "stepped",
+       29.07,
+       29.43
+      ],
+      [
+       "off",
+       29.43,
+       29.63
+      ],
+      [
+       "the",
+       29.63,
+       29.79
+      ],
+      [
+       "end",
+       29.79,
+       30.03
+      ],
+      [
+       "of",
+       30.03,
+       30.12
+      ],
+      [
+       "the",
+       30.12,
+       30.21
+      ],
+      [
+       "jetty,",
+       30.21,
+       30.79
+      ],
+      [
+       "and",
+       31.16,
+       31.28
+      ],
+      [
+       "the",
+       31.28,
+       31.34
+      ],
+      [
+       "sea",
+       31.34,
+       31.63
+      ],
+      [
+       "closed",
+       31.63,
+       32.15
+      ],
+      [
+       "over",
+       32.15,
+       32.37
+      ],
+      [
+       "her",
+       32.37,
+       32.55
+      ],
+      [
+       "like",
+       32.55,
+       32.81
+      ],
+      [
+       "a",
+       32.81,
+       32.86
+      ],
+      [
+       "door.",
+       32.86,
+       33.38
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gone2",
+   "parent": "gone",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -28,
+     -31
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -3.0,
+      36.8
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 33.538,
+   "b": 47.21,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 34.213,
+     "d": 4.097,
+     "sub": "Gus stood there while the lamp came round three times. Nowhere to fall.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       34.213,
+       34.443
+      ],
+      [
+       "stood",
+       34.443,
+       34.783
+      ],
+      [
+       "there",
+       34.783,
+       34.933
+      ],
+      [
+       "while",
+       34.933,
+       35.123
+      ],
+      [
+       "the",
+       35.123,
+       35.183
+      ],
+      [
+       "lamp",
+       35.183,
+       35.553
+      ],
+      [
+       "came",
+       35.553,
+       35.803
+      ],
+      [
+       "round",
+       35.803,
+       36.083
+      ],
+      [
+       "three",
+       36.083,
+       36.333
+      ],
+      [
+       "times.",
+       36.333,
+       36.973
+      ],
+      [
+       "Nowhere",
+       37.323,
+       37.753
+      ],
+      [
+       "to",
+       37.753,
+       37.843
+      ],
+      [
+       "fall.",
+       37.843,
+       38.313
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.072
+  }
+ ],
+ "hook": "At midnight, the woman in the yellow coat came back. She had one thing to say.",
+ "hookEnd": 2.3,
+ "ask": "A shadow has to fall away from a light. How do you give it nowhere to fall?",
+ "askAt": 38.61,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 42.41,
+ "outro": "mabel",
+ "next": {
+  "part": 53,
+  "title": "Light from every side",
+  "when": "TONIGHT"
+ }
+}

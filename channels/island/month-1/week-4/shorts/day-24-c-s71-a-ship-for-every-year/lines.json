@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "Fenwick brushed down his blue coat as if gulls attacked him every day.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "Yes, two. A man of my age needs a spare.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "On the longest night the light is mine, Mr Keeper. And a light kept dark is worth a ship a year.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "A ship for every year. The same bargain that took his mother.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Fenwick had not come to value the island. He had come to wreck it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

@@ -256,6 +256,43 @@ function drawCrane(P, E, p) {
 }
 const CRANE = { idle0: {}, idle1: { bob: 1 }, blink: { blink: 1 }, offer: { arm: 'offer' }, offer1: { arm: 'offer', bob: 1 }, w0: { step: 0 }, w1: { step: 1, bob: -1 }, w2: { step: 2 }, w3: { step: 3, bob: -1 } };
 
+// —— Mr Fenwick, the council assessor (Chapter V, 2026-11-26) —— steel-blue frock coat (signature #3d5a80, no other set uses blue),
+// tall black top hat (Crane wears a bowler), gold pince-nez, grey moustache, ordinary ruddy face, a brass-tipped measuring rod.
+// p: { step, bob, blink, arm: 'rod'|'ledger', old } — old = after his second shadow leaves him (white hair, grey face, stooped)
+const FC = { coat: ramp(['#1c2a3e', '#2c4262', '#3d5a80', '#6a88ae'], .22), hat: ramp(['#060608', '#121218', '#22222a'], .22), rod: ramp(['#5a3a1e', '#8a5e30', '#e0b050'], .22) };
+function drawFenwick(P, E, p) {
+  const by = (p.bob || 0) + (p.old ? 2 : 0), st = p.step ?? -1;
+  const legs = st < 0 ? [[13, 0], [18, 0]] : [[[11, 0], [20, -1]], [[14, -1], [17, 0]], [[20, -1], [11, 0]], [[17, 0], [14, -1]]][st];
+  legs.forEach(([lx, ly], i) => { for (let y = 33; y < 46 + ly; y++) for (let x = lx; x < lx + 4; x++) P.set(x, y, hex(i ? '#2a2a30' : '#3a3a42'));
+    for (let y = 46 + ly; y < 49 + ly; y++) for (let x = lx - 1; x < lx + 5; x++) P.set(x, y, FC.hat(.5, x, y)); });
+  const top = 15 + by;
+  P.poly([[11, top], [22, top], [24, 38], [9, 38]], (x, y) => { const s = (x - 9) / 15; let v = .8 - s * .45; if (s > .46 && s < .52) v -= .3; return FC.coat(v, x, y); });   // frock coat to the knee
+  for (let y = top + 3; y < top + 16; y += 4) P.set(16, y, hex('#e0b050'));   // brass buttons
+  P.rect(14, top, 5, 2, hex('#f2ecd8'));   // white collar
+  const hx = 16, hy = 9 + by;
+  P.ellipse(hx + 1, hy, 4.6, 5.4, (x, y, dx, dy) => p.old ? C.skin(.5 - dy * .1, x, y) : C.skin(.72 - dx * .12 - dy * .12, x, y));
+  if (p.old) { P.rect(hx - 4, hy - 4, 2, 6, hex('#e8e8ec')); P.rect(hx + 5, hy - 4, 2, 6, hex('#e8e8ec')); }   // white hair at the temples
+  const hh = p.old ? 0 : 1;   // the old man's hat sits lower
+  P.rect(hx - 5, hy - 4, 12, 1, FC.hat(.4, 0, 0)); P.rect(hx - 3, hy - 12 + hh, 8, 8 - hh, FC.hat(.6, 0, 0)); P.rect(hx - 3, hy - 6, 8, 1, hex('#5a1a22'));   // top hat + band
+  if (!p.blink) { P.set(hx + 1, hy - 1, INK); P.set(hx + 4, hy - 1, INK); }
+  P.set(hx, hy - 1, hex('#e0b050')); P.set(hx + 2, hy - 1, hex('#e0b050')); P.set(hx + 3, hy - 1, hex('#e0b050')); P.set(hx + 5, hy - 1, hex('#e0b050'));   // pince-nez
+  P.rect(hx + 1, hy + 2, 4, 1, hex(p.old ? '#d8d8dc' : '#6a6a70'));   // moustache
+  if ((p.arm || 'rod') === 'rod') { P.rect(22, top + 3, 2, 9, FC.coat(.6, 0, 0)); for (let y = top + 2; y < 49; y++) P.set(25, y, FC.rod(.6 + (y % 6 === 0 ? .3 : 0), 0, y)); P.rect(24, 48, 3, 1, FC.rod(.95, 0, 0)); }
+  else { P.rect(22, top + 3, 2, 5, FC.coat(.6, 0, 0)); P.rect(23, top + 7, 7, 6, hex('#4a2a18')); P.rect(24, top + 8, 5, 4, hex('#f2ecd8')); }   // an open ledger
+}
+const FENWICK = { idle0: {}, idle1: { bob: 1 }, blink: { blink: 1 }, ledger: { arm: 'ledger' }, ledger1: { arm: 'ledger', bob: 1 }, w0: { step: 0 }, w1: { step: 1, bob: -1 }, w2: { step: 2 }, w3: { step: 3, bob: -1 },
+  old0: { old: 1 }, old1: { old: 1, bob: 1 }, ow0: { old: 1, step: 0 }, ow1: { old: 1, step: 1 }, ow2: { old: 1, step: 2 }, ow3: { old: 1, step: 3 } };
+// his SECOND shadow (Crane's, bought long ago): a flat silhouette in a bowler hat that lies on the ground pointing the wrong way.
+// world.js lays it at Fenwick's feet when his cast spec has `twin` (an angle in degrees, the direction it points).
+export function makeTwinShadow() {
+  const P1 = new PX(34, 50); drawCrane(P1, new PX(34, 50), { arm: 'cane' });
+  for (let y = 0; y < 50; y++) for (let x = 0; x < 34; x++) if (P1.get(x, y)) P1.set(x, y, [6, 8, 12]);
+  const tex = texOf(hd(P1.done()));
+  const g = new THREE.PlaneGeometry(34 * SPX * 1.1, 50 * SPX * 1.1).translate(0, 50 * SPX * .55, 0).rotateX(-Math.PI / 2);   // feet at the origin, stretched like a low-sun shadow
+  const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: .75, depthWrite: false, alphaTest: .05 }));
+  const root = new THREE.Group(); root.add(m); root.visible = false; return root;
+}
+
 // —— The Shade (Chapter 4): the shadow Crane left on the cave wall, walking on its own. Crane's outline in near-black, a pale glowing smile.
 // p.cap: the outline changes — a keeper's peaked cap instead of the bowler (the shadow's first owner). Casts no shadow of its own.
 function drawShade(P, E, p) {
@@ -340,7 +377,8 @@ export const makeRollo = () => simple(ROLLO, drawRollo, 28, 20, 'rollo', { blob:
 export const makeMarlo = () => simple(MARLO, drawMarlo, 34, 50, 'marlo', { blob: .38 });
 export const makeCrane = () => simple(CRANE, drawCrane, 34, 50, 'crane', { blob: .36 });
 export const makeShade = () => { const c = simple(SHADE, drawShade, 34, 50, 'shade', { shadow: false, em: true }); c.mesh.castShadow = false; return c; };
-export const MAKERS = { shade: makeShade, crane: makeCrane, marlo: makeMarlo, gus: makeGus, mabel: makeMabel, dunn: makeDunn, wren: makeWren, stranger: makeStranger, pip: makePip, rollo: makeRollo };
+export const makeFenwick = () => simple(FENWICK, drawFenwick, 34, 50, 'fenwick', { blob: .38 });
+export const MAKERS = { fenwick: makeFenwick, shade: makeShade, crane: makeCrane, marlo: makeMarlo, gus: makeGus, mabel: makeMabel, dunn: makeDunn, wren: makeWren, stranger: makeStranger, pip: makePip, rollo: makeRollo };
 // Pose → frame name per character (walk cycles step at ~8.5 fps; idles alternate at ~1.4 Hz)
 export function poseFrame(who, pose, t, seed = 0) {
   const w = ['w0', 'w1', 'w2', 'w3'][Math.floor(t * 8.5 + seed) % 4], i2 = Math.floor(t * 1.4 + seed) % 2, bl = Math.floor(t * 8 + seed) % 29 === 0;
@@ -348,6 +386,7 @@ export function poseFrame(who, pose, t, seed = 0) {
   if (who === 'mabel') return { walk: ['w0', 'w1', 'w2', 'w3'][Math.floor(t * 11 + seed) % 4], sit: bl ? 'sitBlink' : (Math.floor(t * .9 + seed) % 2 ? 'sit1' : 'sit0'), idle: bl ? 'standBlink' : 'stand' }[pose] || 'sit0';
   if (who === 'dunn') return { walk: w, idle: bl ? 'blink' : (i2 ? 'idle1' : 'idle0'), point: i2 ? 'point1' : 'point' }[pose] || 'idle0';
   if (who === 'shade') return { walk: w, idle: bl ? 'blink' : (i2 ? 'idle1' : 'idle0'), cap: i2 ? 'cap1' : 'cap0' }[pose] || 'idle0';
+  if (who === 'fenwick') return { walk: w, idle: bl ? 'blink' : (i2 ? 'idle1' : 'idle0'), ledger: i2 ? 'ledger1' : 'ledger', old: i2 ? 'old1' : 'old0', oldwalk: 'o' + w }[pose] || 'idle0';
   if (who === 'crane') return { walk: w, idle: bl ? 'blink' : (i2 ? 'idle1' : 'idle0'), offer: i2 ? 'offer1' : 'offer' }[pose] || 'idle0';
   if (who === 'marlo') return { walk: w, idle: bl ? 'blink' : (i2 ? 'idle1' : 'idle0'), wave: i2 ? 'wave1' : 'wave' }[pose] || 'idle0';
   if (who === 'wren') return { idle: bl ? 'blink' : (i2 ? 'idle1' : 'idle0'), open: i2 ? 'open1' : 'open' }[pose] || 'idle0';

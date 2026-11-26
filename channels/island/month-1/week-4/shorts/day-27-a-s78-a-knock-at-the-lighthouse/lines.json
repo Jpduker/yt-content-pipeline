@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "Fenwick stood below the tower with his hat in his hands, just outside the ring of the lamp.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "Keep your page, Mr Keeper. Keep it lit. Six nights is a long time to stay awake.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "My shadow is very patient. And yours is not even your own.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Then he walked away down the cliff path. Only one shadow went with him.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "The other was somewhere on the island. On its own.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

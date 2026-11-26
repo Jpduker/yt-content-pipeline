@@ -1,0 +1,38 @@
+[
+ {
+  "id": "n1",
+  "text": "At dusk Gus walked out to the north rocks. His mother was there, watching the tide come in.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "He told her about the words that ran from the light.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "A sold shadow does its master\u2019s work, Gus. Wherever its master is.",
+  "voice": "bf_isabella",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "That is Crane\u2019s own shadow writing. For whoever bought it.",
+  "voice": "bf_isabella",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Payable to the bearer.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "The ledger had never been writing for Crane at all.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

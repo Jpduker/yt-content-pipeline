@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "Wren went door to door with a basket. Not for oil. For candles.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Birthday candles. Church candles. Stubs from drawers nobody had opened in years.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "A hundred and forty kitchens, Gus. Every one has a drawer of candles.",
+  "voice": "bf_emma",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "On the longest night, nobody on this island sleeps in the dark.",
+  "voice": "bf_emma",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Gus counted the baskets. It was more light than the lamp had ever made.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

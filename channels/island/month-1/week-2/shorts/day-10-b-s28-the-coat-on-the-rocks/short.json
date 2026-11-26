@@ -182,8 +182,8 @@
     },
     "mabel": {
      "at": [
-      13.6,
-      -45.2
+      11.6,
+      -44.6
      ],
      "pose": "sit",
      "face": "l"
@@ -247,8 +247,8 @@
     },
     "mabel": {
      "at": [
-      13.6,
-      -45.2
+      11.6,
+      -44.6
      ],
      "pose": "sit",
      "face": "l"
@@ -320,7 +320,7 @@
  "next": {
   "part": 29,
   "title": "A grey ship in the harbour",
-  "when": "TOMORROW"
+  "when": "TONIGHT"
  },
  "outro": "mabel",
  "grammar": "beats-v1 (compile_beats.py)",

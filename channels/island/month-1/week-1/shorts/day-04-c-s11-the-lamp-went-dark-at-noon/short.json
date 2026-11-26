@@ -353,7 +353,7 @@
  "next": {
   "part": 12,
   "title": "Dunn’s logbook",
-  "when": "TONIGHT"
+  "when": "TOMORROW"
  },
  "outro": "log",
  "grammar": "beats-v1 (compile_beats.py)",

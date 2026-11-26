@@ -1,0 +1,664 @@
+{
+ "code": "S87",
+ "title": "He went to settle his account",
+ "label": "THE KEEPER'S ISLAND · 87",
+ "DUR": 36.798,
+ "shots": [
+  {
+   "id": "office1",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.477,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.717,
+     "sub": "Dunn brought out his father’s diary, open at a page he had marked with an old ferry ticket.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dunn",
+       2.6,
+       3.01
+      ],
+      [
+       "brought",
+       3.01,
+       3.26
+      ],
+      [
+       "out",
+       3.26,
+       3.4
+      ],
+      [
+       "his",
+       3.4,
+       3.56
+      ],
+      [
+       "father’s",
+       3.56,
+       4.05
+      ],
+      [
+       "diary,",
+       4.05,
+       4.67
+      ],
+      [
+       "open",
+       5.08,
+       5.46
+      ],
+      [
+       "at",
+       5.46,
+       5.58
+      ],
+      [
+       "a",
+       5.58,
+       5.62
+      ],
+      [
+       "page",
+       5.62,
+       6.19
+      ],
+      [
+       "he",
+       6.19,
+       6.3
+      ],
+      [
+       "had",
+       6.3,
+       6.4
+      ],
+      [
+       "marked",
+       6.4,
+       6.83
+      ],
+      [
+       "with",
+       6.83,
+       6.98
+      ],
+      [
+       "an",
+       6.98,
+       7.06
+      ],
+      [
+       "old",
+       7.06,
+       7.4
+      ],
+      [
+       "ferry",
+       7.4,
+       7.85
+      ],
+      [
+       "ticket.",
+       7.85,
+       8.32
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office2",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     24,
+     24
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.477,
+   "b": 16.9,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 8.902,
+     "d": 7.278,
+     "sub": "Midwinter, 1930. The keeper walked into the sea at dawn. No shadow. Nobody saw him come up.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Midwinter,",
+       8.902,
+       9.582
+      ],
+      [
+       "1930.",
+       9.582,
+       11.012
+      ],
+      [
+       "The",
+       11.342,
+       11.412
+      ],
+      [
+       "keeper",
+       11.412,
+       11.762
+      ],
+      [
+       "walked",
+       11.762,
+       12.202
+      ],
+      [
+       "into",
+       12.202,
+       12.362
+      ],
+      [
+       "the",
+       12.362,
+       12.452
+      ],
+      [
+       "sea",
+       12.452,
+       12.752
+      ],
+      [
+       "at",
+       12.752,
+       12.912
+      ],
+      [
+       "dawn.",
+       12.912,
+       13.412
+      ],
+      [
+       "No",
+       13.592,
+       13.772
+      ],
+      [
+       "shadow.",
+       13.772,
+       14.362
+      ],
+      [
+       "Nobody",
+       14.682,
+       15.102
+      ],
+      [
+       "saw",
+       15.102,
+       15.352
+      ],
+      [
+       "him",
+       15.352,
+       15.532
+      ],
+      [
+       "come",
+       15.532,
+       15.782
+      ],
+      [
+       "up.",
+       15.782,
+       16.182
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diary1",
+   "parent": "diary",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     65,
+     65
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 16.9,
+   "b": 22.294,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 17.77,
+     "d": 3.804,
+     "sub": "My father wrote one more line. He went to settle his account.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "My",
+       17.77,
+       17.91
+      ],
+      [
+       "father",
+       17.91,
+       18.37
+      ],
+      [
+       "wrote",
+       18.37,
+       18.65
+      ],
+      [
+       "one",
+       18.65,
+       18.89
+      ],
+      [
+       "more",
+       18.89,
+       19.14
+      ],
+      [
+       "line.",
+       19.14,
+       19.68
+      ],
+      [
+       "He",
+       19.96,
+       20.04
+      ],
+      [
+       "went",
+       20.04,
+       20.23
+      ],
+      [
+       "to",
+       20.23,
+       20.3
+      ],
+      [
+       "settle",
+       20.3,
+       20.71
+      ],
+      [
+       "his",
+       20.71,
+       20.9
+      ],
+      [
+       "account.",
+       20.9,
+       21.57
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -64,
+     -62
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 22.294,
+   "b": 24.171,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 22.914,
+     "d": 1.097,
+     "sub": "Settle it with whom?",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Settle",
+       22.914,
+       23.274
+      ],
+      [
+       "it",
+       23.274,
+       23.334
+      ],
+      [
+       "with",
+       23.334,
+       23.474
+      ],
+      [
+       "whom?",
+       23.474,
+       24.014
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -74,
+     -77
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 24.171,
+   "b": 36.798,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 24.846,
+     "d": 3.052,
+     "sub": "And whose hand had written Kept, a hundred years later?",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       24.846,
+       24.976
+      ],
+      [
+       "whose",
+       24.976,
+       25.156
+      ],
+      [
+       "hand",
+       25.156,
+       25.486
+      ],
+      [
+       "had",
+       25.486,
+       25.616
+      ],
+      [
+       "written",
+       25.616,
+       25.936
+      ],
+      [
+       "Kept,",
+       25.936,
+       26.376
+      ],
+      [
+       "a",
+       26.656,
+       26.696
+      ],
+      [
+       "hundred",
+       26.696,
+       27.186
+      ],
+      [
+       "years",
+       27.186,
+       27.486
+      ],
+      [
+       "later?",
+       27.486,
+       27.896
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.027
+  }
+ ],
+ "hook": "Dunn’s father’s diary had one more page about Gus’s grandfather. The last one.",
+ "hookEnd": 2.3,
+ "ask": "If his grandfather never came up from the sea, who did he settle with?",
+ "askAt": 28.198,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 31.998,
+ "outro": "lamp",
+ "next": {
+  "part": 88,
+  "title": "What the tide writes",
+  "when": "THIS AFTERNOON"
+ }
+}

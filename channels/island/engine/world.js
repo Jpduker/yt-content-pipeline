@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import { PX, ramp, hex, h2, fbm, texOf, cobbles, rock, woodPlanks, ground, billboard, glow, blob, mulberry } from '/styles/hd-2d/demo/px.js';
 import { mats, mat, mesh, box, house, crate, barrel, ridge } from '/styles/hd-2d/demo/kit.js';
 import { sky, stars, sea, particles, rain, beamCard, flick } from '/styles/hd-2d/demo/fx.js';
-import { MAKERS, poseFrame } from './cast.js';
+import { MAKERS, poseFrame, makeTwinShadow } from './cast.js';
 import { clamp, seg, ss, lerp, track } from '/core/lib.js';
 
 export const SEA_Y = -1.3;
@@ -248,6 +248,7 @@ export function buildWorld(aspect) {
 
   // —— Cast ——
   const cast = {}; for (const k in MAKERS) { cast[k] = MAKERS[k](); cast[k].root.visible = false; scene.add(cast[k].root); }
+  const twin = makeTwinShadow(); scene.add(twin);   // Fenwick's second shadow (Chapter V)
   const lanternL = new THREE.PointLight('#ffb050', 0, 10, 2); lanternL.castShadow = true; lanternL.shadow.mapSize.set(1024, 1024); lanternL.shadow.bias = -.004; lanternL.shadow.camera.near = .05; scene.add(lanternL);
   const lanternG = glow('#ffc070', 1.1, 1.2); scene.add(lanternG);
   const fill = new THREE.PointLight('#9fb2e8', 1.6, 7, 2); scene.add(fill);
@@ -265,6 +266,7 @@ export function buildWorld(aspect) {
     const w0 = spec.walk ? spec.walk[0] : 0, w1 = spec.walk ? spec.walk[1] : dur;
     const k = spec.to ? clamp((lt - w0) / Math.max(.01, w1 - w0)) : 0;
     let x = lerp(at[0], to[0], k), z = lerp(at[1], to[1], k), y = spec.y != null ? spec.y : groundY(x, z) + (spec.dy || 0);
+    if (spec.y == null && SMALL.has(who)) for (const q of SEATS) if (x > q.x0 && x < q.x1 && z > q.z0 - .5 && z <= q.z0 - .05) { z = (q.z0 + q.z1) / 2; y = q.top; }   // just behind the wall = invisible behind it (S46): up on top instead
     if (spec.y == null) for (const q of SEATS) if (x > q.x0 && x < q.x1 && z > q.z0 - .25 && z < q.z1 + .25) {
       if (SMALL.has(who)) { if (z > q.z0 - .05 && z < q.z1 + .05) y = q.top; } else z = z < (q.z0 + q.z1) / 2 ? q.z0 - .3 : q.z1 + .3; }
     const walking = spec.to && lt > w0 && lt < w1;
@@ -330,13 +332,15 @@ export function buildWorld(aspect) {
     gulls.forEach((g, i) => { const vis = TM.prac < .5; g.visible = vis; if (vis) { const a = t * .25 + i * 2.1; g.position.set(-6 + Math.cos(a) * (14 + i * 3), 12 + i * 1.5 + Math.sin(t * 1.3 + i) * .4, 2 + Math.sin(a) * (10 + i * 2)); g.rotation.y = Math.atan2(cam.position.x - g.position.x, cam.position.z - g.position.z); } });
 
     // —— Cast blocking ——
-    const B = {}; let hero = null; carried.visible = false;
+    const B = {}; let hero = null; carried.visible = false; twin.visible = false;
     for (const k in cast) cast[k].root.visible = false;
     for (const k in (shot.cast || {})) {
       const c = cast[k]; if (!c) continue; const b = block(shot.cast[k], lt, dur, k); B[k] = b;
       c.root.visible = !b.hidden; c.root.position.set(b.x, b.y, b.z); c.frame(poseFrame(k, b.pose, t, k.length)); c.root.scale.set(b.sx, b.sy, b.sx);
       if (shot.cast[k].carry) { carried.visible = !b.hidden; carried.position.set(b.x + (b.flip ? .32 : -.32), b.y + .05, b.z); } c.mesh.castShadow = shot.cast[k].shadow ?? (k !== 'stranger' && k !== 'shade');
       if (!hero || shot.cast[k].hero) hero = k;
+      if (k === 'fenwick' && shot.cast[k].twin != null && !b.hidden) {   // his second shadow (placed after the camera, below)
+        const tw = shot.cast[k].twin, f = typeof tw === 'object' ? tw : { az: tw }; twin.visible = true; twin.userData = { b, f, k2: f.leave != null ? ss(clamp((lt - f.leave) / (f.len || 2.5))) : 0 }; }   // `leave` (seconds into the shot): it slides away across the ground and fades
     }
     // framing rule (2026-11-18 audit): close-ups ('dive') aim at the FACE, so the face sits mid-frame, clear of the Shorts top bar and the captions
     const EYE = { rollo: .2, mabel: .32, pip: .3 }, FACE = { rollo: .22, mabel: .4, pip: .32 }, aimY = k => shot.cast[k].eye ?? (shot.cam.type === 'dive' ? (FACE[k] ?? 1.3) : (EYE[k] ?? .8));
@@ -372,6 +376,11 @@ export function buildWorld(aspect) {
     if (C.hand) { const a = C.hand; pos.x += a * (Math.sin(t * 1.9) * .6 + Math.sin(t * 4.3 + 1) * .25); pos.y += a * (Math.sin(t * 2.6 + 2) * .4 + Math.sin(t * 5.1) * .15); look.x += a * Math.sin(t * 1.3 + .5) * .3; }   // controlled handheld: slow, small, never a shake
     cam.position.copy(pos); cam.fov = fov; cam.aspect = aspect; cam.updateProjectionMatrix(); cam.lookAt(look);
     for (const k in B) cast[k].face(cam, B[k].flip);   // after the camera, so the first frame of a cut is right
+    if (twin.visible) {   // Fenwick's second shadow lies flat at his feet; `az` is relative to the camera (0 = straight away from it, 180 = toward it; 145/215 = toward the lower left/right, where the
+      // tilt-shift band keeps it sharp; 2026-11-26 still: pointing at the camera it fell into the blur and the bowler hat could not be read)
+      const { b, f, k2 } = twin.userData, base = Math.atan2(cam.position.x - b.x, cam.position.z - b.z); twin.rotation.y = base + (f.az ?? 90) * Math.PI / 180;
+      twin.visible = k2 < 1; twin.position.set(b.x + Math.sin(twin.rotation.y) * k2 * 6, b.y + .02, b.z + Math.cos(twin.rotation.y) * k2 * 6);
+      twin.children[0].material.opacity = .75 * (1 - k2); }
     tufts.forEach((b, i) => { b.rotation.y = Math.atan2(cam.position.x - b.position.x, cam.position.z - b.position.z); b.rotation.z = Math.sin(t * 1.7 + i) * .06; });
 
     // —— The lamp ——

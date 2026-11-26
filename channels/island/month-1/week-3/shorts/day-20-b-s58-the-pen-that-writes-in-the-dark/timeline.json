@@ -1,0 +1,896 @@
+{
+ "code": "S58",
+ "title": "The pen that writes in the dark",
+ "label": "THE KEEPER'S ISLAND · 58",
+ "DUR": 43.681,
+ "shots": [
+  {
+   "id": "deck1",
+   "parent": "deck",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -61.5,
+     -58.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 0.0,
+   "b": 8.932,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.172,
+     "sub": "Midnight. Gus sat on the deck by the wheelhouse door, with the lamp turned low and the ledger in sight.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Midnight.",
+       2.6,
+       3.17
+      ],
+      [
+       "Gus",
+       3.53,
+       3.79
+      ],
+      [
+       "sat",
+       3.79,
+       4.06
+      ],
+      [
+       "on",
+       4.06,
+       4.19
+      ],
+      [
+       "the",
+       4.19,
+       4.26
+      ],
+      [
+       "deck",
+       4.26,
+       4.59
+      ],
+      [
+       "by",
+       4.59,
+       4.75
+      ],
+      [
+       "the",
+       4.75,
+       4.83
+      ],
+      [
+       "wheelhouse",
+       4.83,
+       5.44
+      ],
+      [
+       "door,",
+       5.44,
+       5.86
+      ],
+      [
+       "with",
+       6.19,
+       6.3
+      ],
+      [
+       "the",
+       6.3,
+       6.37
+      ],
+      [
+       "lamp",
+       6.37,
+       6.78
+      ],
+      [
+       "turned",
+       6.78,
+       7.14
+      ],
+      [
+       "low",
+       7.14,
+       7.61
+      ],
+      [
+       "and",
+       7.61,
+       7.71
+      ],
+      [
+       "the",
+       7.71,
+       7.77
+      ],
+      [
+       "ledger",
+       7.77,
+       8.24
+      ],
+      [
+       "in",
+       8.24,
+       8.36
+      ],
+      [
+       "sight.",
+       8.36,
+       8.77
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deck2",
+   "parent": "deck",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -72,
+     -72
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.8
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 8.932,
+   "b": 14.846,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.357,
+     "d": 4.769,
+     "sub": "Mabel sat at his feet, facing the sea, as if the trouble would come from there.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel",
+       9.357,
+       9.737
+      ],
+      [
+       "sat",
+       9.737,
+       10.067
+      ],
+      [
+       "at",
+       10.067,
+       10.157
+      ],
+      [
+       "his",
+       10.157,
+       10.327
+      ],
+      [
+       "feet,",
+       10.327,
+       10.727
+      ],
+      [
+       "facing",
+       10.877,
+       11.397
+      ],
+      [
+       "the",
+       11.397,
+       11.497
+      ],
+      [
+       "sea,",
+       11.497,
+       11.987
+      ],
+      [
+       "as",
+       12.287,
+       12.457
+      ],
+      [
+       "if",
+       12.457,
+       12.577
+      ],
+      [
+       "the",
+       12.577,
+       12.687
+      ],
+      [
+       "trouble",
+       12.687,
+       13.127
+      ],
+      [
+       "would",
+       13.127,
+       13.297
+      ],
+      [
+       "come",
+       13.297,
+       13.557
+      ],
+      [
+       "from",
+       13.557,
+       13.797
+      ],
+      [
+       "there.",
+       13.797,
+       14.127
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dark1",
+   "parent": "dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -14,
+     21
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "look",
+     "face": "r",
+     "lit": 0.3,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "a": 14.846,
+   "b": 20.997,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.466,
+     "d": 5.371,
+     "sub": "At three in the morning the lamp guttered. Gus had filled it himself. It went out anyway.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       15.466,
+       15.606
+      ],
+      [
+       "three",
+       15.606,
+       15.896
+      ],
+      [
+       "in",
+       15.896,
+       15.986
+      ],
+      [
+       "the",
+       15.986,
+       16.056
+      ],
+      [
+       "morning",
+       16.056,
+       16.456
+      ],
+      [
+       "the",
+       16.456,
+       16.526
+      ],
+      [
+       "lamp",
+       16.526,
+       16.886
+      ],
+      [
+       "guttered.",
+       16.886,
+       17.396
+      ],
+      [
+       "Gus",
+       17.766,
+       18.106
+      ],
+      [
+       "had",
+       18.106,
+       18.266
+      ],
+      [
+       "filled",
+       18.266,
+       18.626
+      ],
+      [
+       "it",
+       18.626,
+       18.706
+      ],
+      [
+       "himself.",
+       18.706,
+       19.416
+      ],
+      [
+       "It",
+       19.706,
+       19.806
+      ],
+      [
+       "went",
+       19.806,
+       20.006
+      ],
+      [
+       "out",
+       20.006,
+       20.266
+      ],
+      [
+       "anyway.",
+       20.266,
+       20.836
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dark2",
+   "parent": "dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -60,
+     -60
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "look",
+     "face": "r",
+     "lit": 0.3,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "a": 20.997,
+   "b": 27.057,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 21.622,
+     "d": 4.715,
+     "sub": "And in the dark, close by, he heard it. A nib. Scratching. Slow and careful.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       21.622,
+       21.742
+      ],
+      [
+       "in",
+       21.742,
+       21.832
+      ],
+      [
+       "the",
+       21.832,
+       21.902
+      ],
+      [
+       "dark,",
+       21.902,
+       22.292
+      ],
+      [
+       "close",
+       22.292,
+       22.572
+      ],
+      [
+       "by,",
+       22.572,
+       22.912
+      ],
+      [
+       "he",
+       22.912,
+       23.012
+      ],
+      [
+       "heard",
+       23.012,
+       23.282
+      ],
+      [
+       "it.",
+       23.282,
+       23.452
+      ],
+      [
+       "A",
+       23.872,
+       23.932
+      ],
+      [
+       "nib.",
+       23.932,
+       24.332
+      ],
+      [
+       "Scratching.",
+       24.332,
+       25.112
+      ],
+      [
+       "Slow",
+       25.112,
+       25.652
+      ],
+      [
+       "and",
+       25.652,
+       25.762
+      ],
+      [
+       "careful.",
+       25.762,
+       26.332
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer."
+    ],
+    "write": "On the",
+    "at": [
+     0.4,
+     2.0
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 27.057,
+   "b": 34.971,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 27.382,
+     "d": 3.543,
+     "sub": "When the lamp caught again, there was a second word on the page.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "When",
+       27.382,
+       27.502
+      ],
+      [
+       "the",
+       27.502,
+       27.562
+      ],
+      [
+       "lamp",
+       27.562,
+       27.932
+      ],
+      [
+       "caught",
+       27.932,
+       28.172
+      ],
+      [
+       "again,",
+       28.172,
+       28.592
+      ],
+      [
+       "there",
+       28.592,
+       29.012
+      ],
+      [
+       "was",
+       29.012,
+       29.152
+      ],
+      [
+       "a",
+       29.152,
+       29.192
+      ],
+      [
+       "second",
+       29.192,
+       29.622
+      ],
+      [
+       "word",
+       29.622,
+       30.012
+      ],
+      [
+       "on",
+       30.012,
+       30.142
+      ],
+      [
+       "the",
+       30.142,
+       30.212
+      ],
+      [
+       "page.",
+       30.212,
+       30.922
+      ]
+     ]
+    },
+    {
+     "id": "n6",
+     "t": 31.775,
+     "d": 3.036,
+     "sub": "Nobody had moved. Nobody had touched the pen.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nobody",
+       31.775,
+       32.235
+      ],
+      [
+       "had",
+       32.235,
+       32.425
+      ],
+      [
+       "moved.",
+       32.425,
+       33.005
+      ],
+      [
+       "Nobody",
+       33.285,
+       33.765
+      ],
+      [
+       "had",
+       33.765,
+       33.965
+      ],
+      [
+       "touched",
+       33.965,
+       34.275
+      ],
+      [
+       "the",
+       34.275,
+       34.355
+      ],
+      [
+       "pen.",
+       34.355,
+       34.815
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "at": [
+     14.5,
+     1.6,
+     20.26
+    ],
+    "az": [
+     -30,
+     -24
+    ],
+    "d": [
+     5.8,
+     5.4
+    ],
+    "h": [
+     2.6,
+     2.4
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "look",
+     "face": "r",
+     "hero": 1,
+     "lit": 0.8
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "props": [
+    "barge"
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "parent": "after",
+   "a": 34.971,
+   "b": 43.681,
+   "vo": [],
+   "camEnd": 1.0
+  }
+ ],
+ "hook": "Tonight Gus would sit beside the ledger himself. With Mabel, and a lamp.",
+ "hookEnd": 2.3,
+ "ask": "The pen only writes when the lamp goes out. Why?",
+ "askAt": 35.481,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 38.881,
+ "outro": "mabel",
+ "next": {
+  "part": 59,
+  "title": "Letters that lean away",
+  "when": "TONIGHT"
+ }
+}

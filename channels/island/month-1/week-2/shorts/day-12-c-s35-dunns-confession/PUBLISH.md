@@ -1,6 +1,5 @@
 # S35 · Dunn’s confession
-**Upload:** month 1 · **day 12, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 48 s** · **File:** final\day-12-c-s35-dunns-confession.mp4 · not made for kids
-**File:** final/2026-12-03-s35-dunns-confession.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 12, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 43 s** · **File:** final\day-12-c-s35-dunns-confession.mp4 · not made for kids
 
 ## Title (≤100 chars)
 Dunn’s confession | The Keeper's Island, part 35

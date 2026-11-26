@@ -48,7 +48,7 @@ function castScreen() {
 }
 // the cast's screen boxes at another time (used once per name card to choose its side, so the card never jumps sides mid-way)
 let LAST = null;
-window.__screenAt = t2 => { S.update(t2, shotAt(t2), camera, post, renderer); const r = castScreen(); if (LAST) S.update(LAST.t, LAST.shot, camera, post, renderer); camera.updateMatrixWorld(); return r; };
+window.__screenAt = t2 => { S.update(t2, shotAt(t2), camera, post, renderer); const r = castScreen(); if (LAST) S.update(LAST.t, LAST.shot, camera, post, renderer); camera.updateMatrixWorld(); S.scene.updateMatrixWorld(); return r; };   // restore EVERYTHING (2026-11-26: character matrices stayed at the probed time, so the audit measured the wrong moment)
 window.render = t => {
   const shot = shotAt(t); LAST = { t, shot };
   post.vig.uniforms.fade.value = 1; post.bloom.strength = .55; post.bloom.radius = .75; post.bloom.threshold = .85;

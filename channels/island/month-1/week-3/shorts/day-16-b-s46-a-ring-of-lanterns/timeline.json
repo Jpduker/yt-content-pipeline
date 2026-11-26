@@ -1,0 +1,951 @@
+{
+ "code": "S46",
+ "title": "A ring of lanterns",
+ "label": "THE KEEPER'S ISLAND · 46",
+ "DUR": 43.559,
+ "shots": [
+  {
+   "id": "ring1",
+   "parent": "ring",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      0.4,
+      -13.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.4,
+      -13.9
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -30.0,
+   "a": 0.0,
+   "b": 9.231,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.471,
+     "sub": "Marlo had watched the lights die from the jetty, and run the whole cliff path with every lantern off the ferry.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       2.6,
+       3.09
+      ],
+      [
+       "had",
+       3.09,
+       3.25
+      ],
+      [
+       "watched",
+       3.25,
+       3.7
+      ],
+      [
+       "the",
+       3.7,
+       3.78
+      ],
+      [
+       "lights",
+       3.78,
+       4.16
+      ],
+      [
+       "die",
+       4.16,
+       4.5
+      ],
+      [
+       "from",
+       4.5,
+       4.71
+      ],
+      [
+       "the",
+       4.71,
+       4.79
+      ],
+      [
+       "jetty,",
+       4.79,
+       5.36
+      ],
+      [
+       "and",
+       5.76,
+       5.92
+      ],
+      [
+       "run",
+       5.92,
+       6.08
+      ],
+      [
+       "the",
+       6.08,
+       6.14
+      ],
+      [
+       "whole",
+       6.14,
+       6.48
+      ],
+      [
+       "cliff",
+       6.48,
+       6.78
+      ],
+      [
+       "path",
+       6.78,
+       7.23
+      ],
+      [
+       "with",
+       7.23,
+       7.44
+      ],
+      [
+       "every",
+       7.44,
+       7.71
+      ],
+      [
+       "lantern",
+       7.71,
+       8.27
+      ],
+      [
+       "off",
+       8.27,
+       8.47
+      ],
+      [
+       "the",
+       8.47,
+       8.56
+      ],
+      [
+       "ferry.",
+       8.56,
+       9.07
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ring2",
+   "parent": "ring",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     18,
+     18
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      0.4,
+      -13.0
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -0.4,
+      -13.9
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -39.046,
+   "a": 9.231,
+   "b": 14.621,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.706,
+     "d": 4.195,
+     "sub": "Twelve lanterns, in a ring around the cottage, an arm’s length apart.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Twelve",
+       9.706,
+       10.006
+      ],
+      [
+       "lanterns,",
+       10.006,
+       10.816
+      ],
+      [
+       "in",
+       10.816,
+       10.956
+      ],
+      [
+       "a",
+       10.956,
+       10.986
+      ],
+      [
+       "ring",
+       10.986,
+       11.386
+      ],
+      [
+       "around",
+       11.386,
+       11.656
+      ],
+      [
+       "the",
+       11.656,
+       11.716
+      ],
+      [
+       "cottage,",
+       11.716,
+       12.306
+      ],
+      [
+       "an",
+       12.516,
+       12.636
+      ],
+      [
+       "arm’s",
+       12.636,
+       13.146
+      ],
+      [
+       "length",
+       13.146,
+       13.466
+      ],
+      [
+       "apart.",
+       13.466,
+       13.886
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "press1",
+   "parent": "press",
+   "hero0": "shade",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     38,
+     73
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      2.8,
+      -12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -30.0,
+   "a": 14.621,
+   "b": 21.907,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.241,
+     "d": 6.506,
+     "sub": "At the edge of the ring, the dark stopped. It pressed against the light, the way the sea presses against a wall.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       15.241,
+       15.361
+      ],
+      [
+       "the",
+       15.361,
+       15.551
+      ],
+      [
+       "edge",
+       15.551,
+       15.791
+      ],
+      [
+       "of",
+       15.791,
+       15.881
+      ],
+      [
+       "the",
+       15.881,
+       15.961
+      ],
+      [
+       "ring,",
+       15.961,
+       16.421
+      ],
+      [
+       "the",
+       16.421,
+       16.521
+      ],
+      [
+       "dark",
+       16.521,
+       16.921
+      ],
+      [
+       "stopped.",
+       16.921,
+       17.511
+      ],
+      [
+       "It",
+       17.931,
+       18.061
+      ],
+      [
+       "pressed",
+       18.061,
+       18.401
+      ],
+      [
+       "against",
+       18.401,
+       18.731
+      ],
+      [
+       "the",
+       18.731,
+       18.801
+      ],
+      [
+       "light,",
+       18.801,
+       19.501
+      ],
+      [
+       "the",
+       19.501,
+       19.591
+      ],
+      [
+       "way",
+       19.591,
+       19.841
+      ],
+      [
+       "the",
+       19.841,
+       19.941
+      ],
+      [
+       "sea",
+       19.941,
+       20.281
+      ],
+      [
+       "presses",
+       20.281,
+       20.771
+      ],
+      [
+       "against",
+       20.771,
+       21.121
+      ],
+      [
+       "a",
+       21.121,
+       21.161
+      ],
+      [
+       "wall.",
+       21.161,
+       21.751
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "press2",
+   "parent": "press",
+   "hero0": "shade",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -40,
+     -40
+    ],
+    "d": [
+     7.92,
+     6.73
+    ],
+    "h": [
+     2.38,
+     2.14
+    ],
+    "ease": "in",
+    "move": "creep",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      2.8,
+      -12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -37.401,
+   "a": 21.907,
+   "b": 25.155,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 22.582,
+     "d": 1.853,
+     "sub": "And in the dark, something smiled.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       22.582,
+       22.702
+      ],
+      [
+       "in",
+       22.702,
+       22.792
+      ],
+      [
+       "the",
+       22.792,
+       22.862
+      ],
+      [
+       "dark,",
+       22.862,
+       23.322
+      ],
+      [
+       "something",
+       23.322,
+       23.692
+      ],
+      [
+       "smiled.",
+       23.692,
+       24.432
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wait1",
+   "parent": "wait",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.4,
+      -13.9
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      0.4,
+      -13.0
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -30.0,
+   "a": 25.155,
+   "b": 29.055,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 25.825,
+     "d": 3.07,
+     "sub": "It could not come in. Not while the lanterns burned.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       25.825,
+       25.945
+      ],
+      [
+       "could",
+       25.945,
+       26.115
+      ],
+      [
+       "not",
+       26.115,
+       26.345
+      ],
+      [
+       "come",
+       26.345,
+       26.645
+      ],
+      [
+       "in.",
+       26.645,
+       26.935
+      ],
+      [
+       "Not",
+       27.245,
+       27.465
+      ],
+      [
+       "while",
+       27.465,
+       27.615
+      ],
+      [
+       "the",
+       27.615,
+       27.675
+      ],
+      [
+       "lanterns",
+       27.675,
+       28.255
+      ],
+      [
+       "burned.",
+       28.255,
+       28.895
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wait2",
+   "parent": "wait",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -33
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      -0.4,
+      -13.9
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      0.4,
+      -13.0
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    -1,
+    4.3,
+    -14,
+    3.6
+   ],
+   "lightsOut": -34.015,
+   "a": 29.055,
+   "b": 43.559,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 29.73,
+     "d": 5.129,
+     "sub": "Marlo checked the oil. She did not say how much was left. She did not have to.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       29.73,
+       30.2
+      ],
+      [
+       "checked",
+       30.2,
+       30.49
+      ],
+      [
+       "the",
+       30.49,
+       30.65
+      ],
+      [
+       "oil.",
+       30.65,
+       31.1
+      ],
+      [
+       "She",
+       31.41,
+       31.54
+      ],
+      [
+       "did",
+       31.54,
+       31.67
+      ],
+      [
+       "not",
+       31.67,
+       31.92
+      ],
+      [
+       "say",
+       31.92,
+       32.2
+      ],
+      [
+       "how",
+       32.2,
+       32.4
+      ],
+      [
+       "much",
+       32.4,
+       32.7
+      ],
+      [
+       "was",
+       32.7,
+       32.89
+      ],
+      [
+       "left.",
+       32.89,
+       33.34
+      ],
+      [
+       "She",
+       33.55,
+       33.72
+      ],
+      [
+       "did",
+       33.72,
+       33.89
+      ],
+      [
+       "not",
+       33.89,
+       34.16
+      ],
+      [
+       "have",
+       34.16,
+       34.5
+      ],
+      [
+       "to.",
+       34.5,
+       34.86
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.104
+  }
+ ],
+ "hook": "It could not cross the light. So Gus built a wall of it.",
+ "hookEnd": 2.3,
+ "ask": "Twelve lanterns burn until four. Sunrise is at eight. Then what?",
+ "askAt": 35.159,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 38.759,
+ "outro": "mabel",
+ "next": {
+  "part": 47,
+  "title": "The last name in the ledger",
+  "when": "TONIGHT"
+ }
+}

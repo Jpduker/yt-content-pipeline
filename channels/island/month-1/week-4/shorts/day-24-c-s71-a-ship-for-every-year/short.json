@@ -1,0 +1,336 @@
+{
+ "code": "S71",
+ "day": "2026-12-24",
+ "slot": 3,
+ "title": "A ship for every year",
+ "hook": "Fenwick didn’t hide his second shadow. He smiled at it.",
+ "ask": "Eight days left. How do you stop a man the law says is right?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/mystery/Missing Persons - Jeremy Blake.mp3",
+  "hit": [
+   17.37,
+   63.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Missing Persons · Jeremy Blake · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -21.5,
+     -18.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Fenwick brushed down his blue coat as if gulls attacked him every day."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -6,
+     -6
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Yes, two. A man of my age needs a spare.",
+     "dlg": "FENWICK",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  },
+  {
+   "id": "deal1",
+   "parent": "deal",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     23,
+     23
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "On the longest night the light is mine, Mr Keeper. And a light kept dark is worth a ship a year.",
+     "dlg": "FENWICK",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "amb": "harbour"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -8,
+     27
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "A ship for every year. The same bargain that took his mother.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Fenwick had not come to value the island. He had come to wreck it.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  }
+ ],
+ "thumb": "a smiling tall man in a blue coat and top hat facing an old keeper on a sunny quay, two shadows at his feet",
+ "thumbText": "A SHIP A YEAR",
+ "outro": "log",
+ "label": "THE KEEPER'S ISLAND · 71",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 72,
+  "title": "An unsigned page",
+  "when": "TOMORROW"
+ }
+}

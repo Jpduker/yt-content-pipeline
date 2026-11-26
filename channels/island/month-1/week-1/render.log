@@ -1,0 +1,27 @@
+21:35 checking headless Chrome for playwright-core (downloads once, ~100 MB)
+21:35 start month-1 week 1 · 30 fps · workers 2 · ss=1 · ANGLE=d3d11
+21:35 day-01-a-s00-welcome-to-the-keepers-island picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-a-s00-welcome-to-the-keepers-island\out\render.log)
+21:36 day-01-a-s00-welcome-to-the-keepers-island RENDER-FAIL (see out\render.log) - run the .bat again
+21:36 day-01-b-s01-every-night-at-3-12-this-lighthouse-goes picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-b-s01-every-night-at-3-12-this-lighthouse-goes\out\render.log)
+21:36 day-01-b-s01-every-night-at-3-12-this-lighthouse-goes RENDER-FAIL (see out\render.log) - run the .bat again
+21:36 two failures in a row: stopping
+21:36 week-1-ch01-twelve-seconds-of-dark picture 1920x1080... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\long\week-1-ch01-twelve-seconds-of-dark\out\render.log)
+21:36 week-1-ch01-twelve-seconds-of-dark RENDER-FAIL (see out\render.log) - run the .bat again
+21:36 two failures in a row: stopping
+21:36 WEEK 1 DONE
+21:36 checking headless Chrome for playwright-core (downloads once, ~100 MB)
+21:36 start month-1 week 1 · 30 fps · workers 2 · ss=1 · ANGLE=d3d11
+21:36 day-01-a-s00-welcome-to-the-keepers-island picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-a-s00-welcome-to-the-keepers-island\out\render.log)
+21:36 day-01-a-s00-welcome-to-the-keepers-island RENDER-FAIL (see out\render.log) - run the .bat again
+21:36 day-01-b-s01-every-night-at-3-12-this-lighthouse-goes picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-b-s01-every-night-at-3-12-this-lighthouse-goes\out\render.log)
+21:36 day-01-b-s01-every-night-at-3-12-this-lighthouse-goes RENDER-FAIL (see out\render.log) - run the .bat again
+21:36 two failures in a row: stopping
+21:36 week-1-ch01-twelve-seconds-of-dark picture 1920x1080... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\long\week-1-ch01-twelve-seconds-of-dark\out\render.log)
+21:37 week-1-ch01-twelve-seconds-of-dark RENDER-FAIL (see out\render.log) - run the .bat again
+21:37 two failures in a row: stopping
+21:37 WEEK 1 DONE
+22:09 checking headless Chrome for playwright-core (downloads once, ~100 MB)
+22:09 start month-1 week 1 · 30 fps · workers 2 · ss=1 · ANGLE=d3d11
+22:09 day-01-a-s00-welcome-to-the-keepers-island picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-a-s00-welcome-to-the-keepers-island\out\render.log)
+22:10 day-01-a-s00-welcome-to-the-keepers-island RENDER-FAIL (see out\render.log) - run the .bat again
+22:10 day-01-b-s01-every-night-at-3-12-this-lighthouse-goes picture 1080x1920... (progress: C:\Users\Vivek Sai\Downloads\YouTube\channels\island\month-1\week-1\shorts\day-01-b-s01-every-night-at-3-12-this-lighthouse-goes\out\render.log)

@@ -1,0 +1,684 @@
+{
+ "code": "S69",
+ "title": "The other half of the page",
+ "label": "THE KEEPER'S ISLAND · 69",
+ "DUR": 38.827,
+ "shots": [
+  {
+   "id": "cottage1",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 9.348,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.588,
+     "sub": "That night Gus laid two ledgers side by side. Crane’s, and the wreckers’ ledger from Wren’s drawer.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       2.6,
+       2.75
+      ],
+      [
+       "night",
+       2.75,
+       3.02
+      ],
+      [
+       "Gus",
+       3.02,
+       3.39
+      ],
+      [
+       "laid",
+       3.39,
+       3.67
+      ],
+      [
+       "two",
+       3.67,
+       3.9
+      ],
+      [
+       "ledgers",
+       3.9,
+       4.3
+      ],
+      [
+       "side",
+       4.3,
+       4.72
+      ],
+      [
+       "by",
+       4.72,
+       4.88
+      ],
+      [
+       "side.",
+       4.88,
+       5.43
+      ],
+      [
+       "Crane’s,",
+       5.9,
+       6.58
+      ],
+      [
+       "and",
+       6.86,
+       6.99
+      ],
+      [
+       "the",
+       6.99,
+       7.05
+      ],
+      [
+       "wreckers’",
+       7.05,
+       7.57
+      ],
+      [
+       "ledger",
+       7.57,
+       7.97
+      ],
+      [
+       "from",
+       7.97,
+       8.26
+      ],
+      [
+       "Wren’s",
+       8.26,
+       8.62
+      ],
+      [
+       "drawer.",
+       8.62,
+       9.19
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cottage2",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -5,
+     -3
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 9.348,
+   "b": 15.671,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.773,
+     "d": 5.178,
+     "sub": "Both had a line for 1926. Both in his grandfather’s hand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Both",
+       9.773,
+       10.183
+      ],
+      [
+       "had",
+       10.183,
+       10.313
+      ],
+      [
+       "a",
+       10.313,
+       10.343
+      ],
+      [
+       "line",
+       10.343,
+       10.783
+      ],
+      [
+       "for",
+       10.783,
+       10.923
+      ],
+      [
+       "1926.",
+       10.923,
+       12.503
+      ],
+      [
+       "Both",
+       12.873,
+       13.383
+      ],
+      [
+       "in",
+       13.383,
+       13.503
+      ],
+      [
+       "his",
+       13.503,
+       13.643
+      ],
+      [
+       "grandfather’s",
+       13.643,
+       14.413
+      ],
+      [
+       "hand.",
+       14.413,
+       14.953
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "1926."
+    ],
+    "write": "To S. Crane: my shadow, for four years. And after, the light.",
+    "at": [
+     0.3,
+     3.6
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 15.671,
+   "b": 20.023,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 16.146,
+     "d": 3.717,
+     "sub": "To S. Crane. My shadow, for four years. And after, the light.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "To",
+       16.146,
+       16.296
+      ],
+      [
+       "S.",
+       16.296,
+       16.536
+      ],
+      [
+       "Crane.",
+       16.536,
+       17.216
+      ],
+      [
+       "My",
+       17.216,
+       17.356
+      ],
+      [
+       "shadow,",
+       17.356,
+       17.746
+      ],
+      [
+       "for",
+       17.746,
+       17.886
+      ],
+      [
+       "four",
+       17.886,
+       18.226
+      ],
+      [
+       "years.",
+       18.226,
+       18.666
+      ],
+      [
+       "And",
+       18.806,
+       18.946
+      ],
+      [
+       "after,",
+       18.946,
+       19.366
+      ],
+      [
+       "the",
+       19.366,
+       19.466
+      ],
+      [
+       "light.",
+       19.466,
+       19.866
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     18.5,
+     21.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 20.023,
+   "b": 25.062,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.643,
+     "d": 4.259,
+     "sub": "Not the island. The light. Whoever holds that page owns the lamp.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Not",
+       20.643,
+       20.853
+      ],
+      [
+       "the",
+       20.853,
+       21.013
+      ],
+      [
+       "island.",
+       21.013,
+       21.533
+      ],
+      [
+       "The",
+       21.533,
+       21.673
+      ],
+      [
+       "light.",
+       21.673,
+       22.183
+      ],
+      [
+       "Whoever",
+       22.543,
+       22.853
+      ],
+      [
+       "holds",
+       22.853,
+       23.253
+      ],
+      [
+       "that",
+       23.253,
+       23.453
+      ],
+      [
+       "page",
+       23.453,
+       23.933
+      ],
+      [
+       "owns",
+       23.933,
+       24.273
+      ],
+      [
+       "the",
+       24.273,
+       24.353
+      ],
+      [
+       "lamp.",
+       24.353,
+       24.903
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     12,
+     9
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 25.062,
+   "b": 38.827,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 25.737,
+     "d": 4.39,
+     "sub": "And a lamp that belongs to someone else can be put out whenever he likes.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       25.737,
+       25.857
+      ],
+      [
+       "a",
+       25.857,
+       25.887
+      ],
+      [
+       "lamp",
+       25.887,
+       26.327
+      ],
+      [
+       "that",
+       26.327,
+       26.497
+      ],
+      [
+       "belongs",
+       26.497,
+       26.987
+      ],
+      [
+       "to",
+       26.987,
+       27.097
+      ],
+      [
+       "someone",
+       27.097,
+       27.517
+      ],
+      [
+       "else",
+       27.517,
+       27.967
+      ],
+      [
+       "can",
+       28.277,
+       28.417
+      ],
+      [
+       "be",
+       28.417,
+       28.517
+      ],
+      [
+       "put",
+       28.517,
+       28.747
+      ],
+      [
+       "out",
+       28.747,
+       28.957
+      ],
+      [
+       "whenever",
+       28.957,
+       29.407
+      ],
+      [
+       "he",
+       29.407,
+       29.537
+      ],
+      [
+       "likes.",
+       29.537,
+       30.127
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.365
+  }
+ ],
+ "hook": "The wreckers’ ledger had the other half of the 1926 entry.",
+ "hookEnd": 2.3,
+ "ask": "If Fenwick owns the light, what happens to the ships at 3:12?",
+ "askAt": 30.427,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 34.027,
+ "outro": "lamp",
+ "next": {
+  "part": 70,
+  "title": "Two shadows",
+  "when": "THIS AFTERNOON"
+ }
+}

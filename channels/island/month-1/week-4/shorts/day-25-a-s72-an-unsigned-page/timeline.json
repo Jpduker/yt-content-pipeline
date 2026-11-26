@@ -1,0 +1,689 @@
+{
+ "code": "S72",
+ "title": "An unsigned page",
+ "label": "THE KEEPER'S ISLAND · 72",
+ "DUR": 35.964,
+ "shots": [
+  {
+   "id": "office1",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.054,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.294,
+     "sub": "Dunn spent all night with the harbour’s oldest law book, the one with the brass corners.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Dunn",
+       2.6,
+       2.86
+      ],
+      [
+       "spent",
+       2.86,
+       3.17
+      ],
+      [
+       "all",
+       3.17,
+       3.49
+      ],
+      [
+       "night",
+       3.49,
+       3.8
+      ],
+      [
+       "with",
+       3.8,
+       3.95
+      ],
+      [
+       "the",
+       3.95,
+       4.04
+      ],
+      [
+       "harbour’s",
+       4.04,
+       4.57
+      ],
+      [
+       "oldest",
+       4.57,
+       5.08
+      ],
+      [
+       "law",
+       5.08,
+       5.31
+      ],
+      [
+       "book,",
+       5.31,
+       5.74
+      ],
+      [
+       "the",
+       6.09,
+       6.16
+      ],
+      [
+       "one",
+       6.16,
+       6.44
+      ],
+      [
+       "with",
+       6.44,
+       6.56
+      ],
+      [
+       "the",
+       6.56,
+       6.64
+      ],
+      [
+       "brass",
+       6.64,
+       7.1
+      ],
+      [
+       "corners.",
+       7.1,
+       7.89
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office2",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     24,
+     24
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.054,
+   "b": 13.729,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 8.479,
+     "d": 4.53,
+     "sub": "A pledge to the bearer must name the bearer. By the date. In the same book.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       8.479,
+       8.559
+      ],
+      [
+       "pledge",
+       8.559,
+       8.919
+      ],
+      [
+       "to",
+       8.919,
+       9.009
+      ],
+      [
+       "the",
+       9.009,
+       9.089
+      ],
+      [
+       "bearer",
+       9.089,
+       9.449
+      ],
+      [
+       "must",
+       9.449,
+       9.769
+      ],
+      [
+       "name",
+       9.769,
+       10.049
+      ],
+      [
+       "the",
+       10.049,
+       10.129
+      ],
+      [
+       "bearer.",
+       10.129,
+       10.569
+      ],
+      [
+       "By",
+       10.879,
+       10.999
+      ],
+      [
+       "the",
+       10.999,
+       11.119
+      ],
+      [
+       "date.",
+       11.119,
+       11.659
+      ],
+      [
+       "In",
+       11.919,
+       12.039
+      ],
+      [
+       "the",
+       12.039,
+       12.119
+      ],
+      [
+       "same",
+       12.119,
+       12.529
+      ],
+      [
+       "book.",
+       12.529,
+       13.009
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rule1",
+   "parent": "rule",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     65,
+     65
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 13.729,
+   "b": 18.993,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 14.599,
+     "d": 3.674,
+     "sub": "Until his name is on that page, Gus, it’s just ink.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Until",
+       14.599,
+       14.929
+      ],
+      [
+       "his",
+       14.929,
+       15.079
+      ],
+      [
+       "name",
+       15.079,
+       15.409
+      ],
+      [
+       "is",
+       15.409,
+       15.549
+      ],
+      [
+       "on",
+       15.549,
+       15.719
+      ],
+      [
+       "that",
+       15.719,
+       15.909
+      ],
+      [
+       "page,",
+       15.909,
+       16.489
+      ],
+      [
+       "Gus,",
+       16.629,
+       17.069
+      ],
+      [
+       "it’s",
+       17.319,
+       17.479
+      ],
+      [
+       "just",
+       17.479,
+       17.799
+      ],
+      [
+       "ink.",
+       17.799,
+       18.269
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -10,
+     -10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 18.993,
+   "b": 23.951,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 19.613,
+     "d": 4.178,
+     "sub": "Two words left. A name. And the shadow wrote one word a night.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Two",
+       19.613,
+       19.833
+      ],
+      [
+       "words",
+       19.833,
+       20.193
+      ],
+      [
+       "left.",
+       20.193,
+       20.653
+      ],
+      [
+       "A",
+       20.943,
+       21.013
+      ],
+      [
+       "name.",
+       21.013,
+       21.573
+      ],
+      [
+       "And",
+       21.823,
+       21.933
+      ],
+      [
+       "the",
+       21.933,
+       21.993
+      ],
+      [
+       "shadow",
+       21.993,
+       22.433
+      ],
+      [
+       "wrote",
+       22.433,
+       22.713
+      ],
+      [
+       "one",
+       22.713,
+       22.973
+      ],
+      [
+       "word",
+       22.973,
+       23.253
+      ],
+      [
+       "a",
+       23.253,
+       23.303
+      ],
+      [
+       "night.",
+       23.303,
+       23.793
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 23.951,
+   "b": 35.964,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 24.626,
+     "d": 2.638,
+     "sub": "Unless it never found a dark corner to write in.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Unless",
+       24.626,
+       24.996
+      ],
+      [
+       "it",
+       24.996,
+       25.096
+      ],
+      [
+       "never",
+       25.096,
+       25.396
+      ],
+      [
+       "found",
+       25.396,
+       25.756
+      ],
+      [
+       "a",
+       25.756,
+       25.796
+      ],
+      [
+       "dark",
+       25.796,
+       26.226
+      ],
+      [
+       "corner",
+       26.226,
+       26.616
+      ],
+      [
+       "to",
+       26.616,
+       26.716
+      ],
+      [
+       "write",
+       26.716,
+       27.036
+      ],
+      [
+       "in.",
+       27.036,
+       27.266
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.613
+  }
+ ],
+ "hook": "Dunn found the rule in a book older than the harbour.",
+ "hookEnd": 2.3,
+ "ask": "Two words, six nights. Can they keep every shadow off one page?",
+ "askAt": 27.564,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 31.164,
+ "outro": "lamp",
+ "next": {
+  "part": 73,
+  "title": "The Wenna Grey",
+  "when": "THIS AFTERNOON"
+ }
+}

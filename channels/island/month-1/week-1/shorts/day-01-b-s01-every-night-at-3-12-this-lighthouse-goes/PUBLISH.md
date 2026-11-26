@@ -1,6 +1,5 @@
 # S01 · Every night at 3:12, this lighthouse goes dark
-**Upload:** month 1 · **day 1, slot b** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 44 s** · **File:** final\day-01-b-s01-every-night-at-3-12-this-lighthouse-goes.mp4 · not made for kids
-**File:** final/2026-11-16-s01-every-night-at-312-this-lighthouse-goes.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 1, slot b** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 39 s** · **File:** final\day-01-b-s01-every-night-at-3-12-this-lighthouse-goes.mp4 · not made for kids
 
 ## Title (≤100 chars)
 Every night at 3:12, this lighthouse goes dark | The Keeper's Island, part 1

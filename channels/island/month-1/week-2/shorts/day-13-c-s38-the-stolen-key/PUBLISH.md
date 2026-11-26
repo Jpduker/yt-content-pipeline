@@ -1,6 +1,5 @@
 # S38 · The stolen key
-**Upload:** month 1 · **day 13, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 41 s** · **File:** final\day-13-c-s38-the-stolen-key.mp4 · not made for kids
-**File:** final/2026-12-04-s38-the-stolen-key.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 13, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 36 s** · **File:** final\day-13-c-s38-the-stolen-key.mp4 · not made for kids
 
 ## Title (≤100 chars)
 The stolen key | The Keeper's Island, part 38

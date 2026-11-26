@@ -1,0 +1,292 @@
+{
+ "code": "S88",
+ "day": "2026-12-30",
+ "slot": 2,
+ "title": "What the tide writes",
+ "hook": "His mother was waiting on the north rocks. She already knew about the word.",
+ "ask": "A light on the water, where no boat is. Who is out there?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "dusk",
+  "track": "yt-audio-library/mystery/Foggy - Nat Keefe.mp3",
+  "hit": [
+   18.94,
+   75.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Foggy · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "rocks1",
+   "parent": "rocks",
+   "hero0": "stranger",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -41.5,
+     -38.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Gus showed her the word. Kept. She touched the page the way you touch a sleeping child’s hair.",
+     "emo": 0.6
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "tide1",
+   "parent": "tide",
+   "hero0": "stranger",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -21,
+     -21
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "What the tide writes, the tide unwrites, Gus. He has been writing to you for a long time.",
+     "dlg": "THE STRANGER",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "tide2",
+   "parent": "tide",
+   "hero0": "stranger",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     35,
+     35
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "He kept the light. Now the sea wants to know if you will.",
+     "dlg": "THE STRANGER",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ]
+  },
+  {
+   "id": "light1",
+   "parent": "light",
+   "hero0": "gus",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -48,
+     -51
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Out on the water, beyond the wreck, a single light came on. Low on the waves. Where no boat was.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "props": [
+    "wreck"
+   ],
+   "farlight": {
+    "from": [
+     19.5,
+     1.1,
+     -51.0
+    ],
+    "to": [
+     18.6,
+     1.1,
+     -52.2
+    ]
+   }
+  }
+ ],
+ "thumb": "dawn on black rocks, a woman in a yellow hooded coat seen from behind and an old keeper, a single light glowing low on the waves beyond a wreck",
+ "thumbText": "WHO IS OUT THERE?",
+ "outro": "mabel",
+ "label": "THE KEEPER'S ISLAND · 88",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 89,
+  "title": "Bootprints going into the sea",
+  "when": "TONIGHT"
+ }
+}

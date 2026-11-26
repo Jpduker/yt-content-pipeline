@@ -1,0 +1,850 @@
+{
+ "code": "S45",
+ "title": "The lights went out one by one",
+ "label": "THE KEEPER'S ISLAND · 45",
+ "DUR": 45.626,
+ "shots": [
+  {
+   "id": "village",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -34,
+     26,
+     40
+    ],
+    "to": [
+     -30,
+     23,
+     34
+    ],
+    "look": [
+     0,
+     2,
+     4
+    ],
+    "look2": [
+     0,
+     3,
+     -6
+    ],
+    "fov": 34,
+    "band": 0.5
+   },
+   "cast": {},
+   "lightsOut": 2.0,
+   "lead": 1.0,
+   "parent": "village",
+   "a": 0.0,
+   "b": 16.238,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.697,
+     "sub": "At midnight the window of the post office went dark. Then the harbour office. Then the lamp by the jetty.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.73
+      ],
+      [
+       "midnight",
+       2.73,
+       3.28
+      ],
+      [
+       "the",
+       3.28,
+       3.37
+      ],
+      [
+       "window",
+       3.37,
+       3.8
+      ],
+      [
+       "of",
+       3.8,
+       3.87
+      ],
+      [
+       "the",
+       3.87,
+       3.94
+      ],
+      [
+       "post",
+       3.94,
+       4.37
+      ],
+      [
+       "office",
+       4.37,
+       4.77
+      ],
+      [
+       "went",
+       4.77,
+       5.04
+      ],
+      [
+       "dark.",
+       5.04,
+       5.52
+      ],
+      [
+       "Then",
+       5.9,
+       6.16
+      ],
+      [
+       "the",
+       6.16,
+       6.24
+      ],
+      [
+       "harbour",
+       6.24,
+       6.72
+      ],
+      [
+       "office.",
+       6.72,
+       7.31
+      ],
+      [
+       "Then",
+       7.61,
+       7.89
+      ],
+      [
+       "the",
+       7.89,
+       7.96
+      ],
+      [
+       "lamp",
+       7.96,
+       8.39
+      ],
+      [
+       "by",
+       8.39,
+       8.59
+      ],
+      [
+       "the",
+       8.59,
+       8.72
+      ],
+      [
+       "jetty.",
+       8.72,
+       9.29
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 9.747,
+     "d": 5.771,
+     "sub": "Not blown out. Swallowed. As if something had walked past each one and taken the light with it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Not",
+       9.747,
+       10.017
+      ],
+      [
+       "blown",
+       10.017,
+       10.427
+      ],
+      [
+       "out.",
+       10.427,
+       10.747
+      ],
+      [
+       "Swallowed.",
+       11.067,
+       11.857
+      ],
+      [
+       "As",
+       12.247,
+       12.427
+      ],
+      [
+       "if",
+       12.427,
+       12.507
+      ],
+      [
+       "something",
+       12.507,
+       12.947
+      ],
+      [
+       "had",
+       12.947,
+       13.057
+      ],
+      [
+       "walked",
+       13.057,
+       13.437
+      ],
+      [
+       "past",
+       13.437,
+       13.857
+      ],
+      [
+       "each",
+       13.857,
+       14.077
+      ],
+      [
+       "one",
+       14.077,
+       14.267
+      ],
+      [
+       "and",
+       14.267,
+       14.397
+      ],
+      [
+       "taken",
+       14.397,
+       14.747
+      ],
+      [
+       "the",
+       14.747,
+       14.807
+      ],
+      [
+       "light",
+       14.807,
+       15.107
+      ],
+      [
+       "with",
+       15.107,
+       15.307
+      ],
+      [
+       "it.",
+       15.307,
+       15.517
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "step1",
+   "parent": "step",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r"
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "lightsOut": -30.0,
+   "a": 16.238,
+   "b": 22.766,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 16.658,
+     "d": 5.948,
+     "sub": "From the cottage step, Gus watched the dark come up the cliff path. Lamp by lamp. Toward him.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "From",
+       16.658,
+       16.848
+      ],
+      [
+       "the",
+       16.848,
+       16.918
+      ],
+      [
+       "cottage",
+       16.918,
+       17.378
+      ],
+      [
+       "step,",
+       17.378,
+       17.748
+      ],
+      [
+       "Gus",
+       17.748,
+       18.178
+      ],
+      [
+       "watched",
+       18.178,
+       18.598
+      ],
+      [
+       "the",
+       18.598,
+       18.668
+      ],
+      [
+       "dark",
+       18.668,
+       19.048
+      ],
+      [
+       "come",
+       19.048,
+       19.248
+      ],
+      [
+       "up",
+       19.248,
+       19.358
+      ],
+      [
+       "the",
+       19.358,
+       19.448
+      ],
+      [
+       "cliff",
+       19.448,
+       19.708
+      ],
+      [
+       "path.",
+       19.708,
+       20.268
+      ],
+      [
+       "Lamp",
+       20.658,
+       20.988
+      ],
+      [
+       "by",
+       20.988,
+       21.238
+      ],
+      [
+       "lamp.",
+       21.238,
+       21.678
+      ],
+      [
+       "Toward",
+       21.678,
+       22.258
+      ],
+      [
+       "him.",
+       22.258,
+       22.608
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "step2",
+   "parent": "step",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -5,
+     -3
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "r",
+     "hero": 1
+    },
+    "rollo": {
+     "at": [
+      -2.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "lightsOut": -36.643,
+   "a": 22.766,
+   "b": 26.168,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 23.341,
+     "d": 2.107,
+     "sub": "Mabel’s tail went thick as a rope.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel’s",
+       23.341,
+       23.801
+      ],
+      [
+       "tail",
+       23.801,
+       24.121
+      ],
+      [
+       "went",
+       24.121,
+       24.351
+      ],
+      [
+       "thick",
+       24.351,
+       24.721
+      ],
+      [
+       "as",
+       24.721,
+       24.861
+      ],
+      [
+       "a",
+       24.861,
+       24.911
+      ],
+      [
+       "rope.",
+       24.911,
+       25.451
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edge1",
+   "parent": "edge",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -34,
+     -34
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "r",
+     "lit": 0.7,
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      0.5,
+      -12.7
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "lightsOut": -29.999999999999996,
+   "a": 26.168,
+   "b": 32.352,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 26.788,
+     "d": 5.404,
+     "sub": "Then his own flame leaned away from the path, the way a candle leans from a cold door.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       26.788,
+       26.928
+      ],
+      [
+       "his",
+       26.928,
+       27.118
+      ],
+      [
+       "own",
+       27.118,
+       27.358
+      ],
+      [
+       "flame",
+       27.358,
+       27.888
+      ],
+      [
+       "leaned",
+       27.888,
+       28.238
+      ],
+      [
+       "away",
+       28.238,
+       28.528
+      ],
+      [
+       "from",
+       28.528,
+       28.738
+      ],
+      [
+       "the",
+       28.738,
+       28.808
+      ],
+      [
+       "path,",
+       28.808,
+       29.338
+      ],
+      [
+       "the",
+       29.738,
+       29.808
+      ],
+      [
+       "way",
+       29.808,
+       30.058
+      ],
+      [
+       "a",
+       30.058,
+       30.098
+      ],
+      [
+       "candle",
+       30.098,
+       30.648
+      ],
+      [
+       "leans",
+       30.648,
+       31.118
+      ],
+      [
+       "from",
+       31.118,
+       31.268
+      ],
+      [
+       "a",
+       31.268,
+       31.318
+      ],
+      [
+       "cold",
+       31.318,
+       31.788
+      ],
+      [
+       "door.",
+       31.788,
+       32.188
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edge2",
+   "parent": "edge",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     2,
+     -1
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "up",
+     "face": "r",
+     "lit": 0.7,
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      0.5,
+      -12.7
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "lightsOut": -36.299,
+   "a": 32.352,
+   "b": 45.626,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 33.027,
+     "d": 3.899,
+     "sub": "Just beyond the light, something was standing. Waiting for it to go out.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Just",
+       33.027,
+       33.317
+      ],
+      [
+       "beyond",
+       33.317,
+       33.677
+      ],
+      [
+       "the",
+       33.677,
+       33.737
+      ],
+      [
+       "light,",
+       33.737,
+       34.107
+      ],
+      [
+       "something",
+       34.107,
+       34.517
+      ],
+      [
+       "was",
+       34.517,
+       34.627
+      ],
+      [
+       "standing.",
+       34.627,
+       35.227
+      ],
+      [
+       "Waiting",
+       35.577,
+       35.917
+      ],
+      [
+       "for",
+       35.917,
+       36.167
+      ],
+      [
+       "it",
+       36.167,
+       36.247
+      ],
+      [
+       "to",
+       36.247,
+       36.357
+      ],
+      [
+       "go",
+       36.357,
+       36.597
+      ],
+      [
+       "out.",
+       36.597,
+       36.927
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.874
+  }
+ ],
+ "hook": "Tuesday night, the lights of the village went out. One by one. Coming closer.",
+ "hookEnd": 2.3,
+ "ask": "It is waiting at the edge of your light. What do you do?",
+ "askAt": 37.226,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 40.826,
+ "outro": "lamp",
+ "next": {
+  "part": 46,
+  "title": "A ring of lanterns",
+  "when": "THIS AFTERNOON"
+ }
+}

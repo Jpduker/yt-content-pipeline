@@ -1,0 +1,585 @@
+{
+ "code": "S86",
+ "title": "Goodnight, little one",
+ "label": "THE KEEPER'S ISLAND · 86",
+ "DUR": 35.757,
+ "shots": [
+  {
+   "id": "cottage1",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 0.0,
+   "b": 9.151,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.831,
+     "sub": "In 1928 the logs changed. Less about the weather. More about the nights.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "In",
+       2.6,
+       2.71
+      ],
+      [
+       "1928",
+       2.71,
+       4.03
+      ],
+      [
+       "the",
+       4.03,
+       4.13
+      ],
+      [
+       "logs",
+       4.13,
+       4.6
+      ],
+      [
+       "changed.",
+       4.6,
+       5.26
+      ],
+      [
+       "Less",
+       5.67,
+       5.93
+      ],
+      [
+       "about",
+       5.93,
+       6.18
+      ],
+      [
+       "the",
+       6.18,
+       6.25
+      ],
+      [
+       "weather.",
+       6.25,
+       6.76
+      ],
+      [
+       "More",
+       7.05,
+       7.4
+      ],
+      [
+       "about",
+       7.4,
+       7.68
+      ],
+      [
+       "the",
+       7.68,
+       7.77
+      ],
+      [
+       "nights.",
+       7.77,
+       8.43
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "log",
+   "time": "dusk",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "1928 · Fog. Lamp lit early."
+    ],
+    "write": "Goodnight, little one. The light is on.",
+    "at": [
+     2.0,
+     4.6
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "log",
+   "a": 9.151,
+   "b": 14.703,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.726,
+     "d": 4.817,
+     "sub": "And every entry ended the same way. Goodnight, little one. The light is on.",
+     "dlg": null,
+     "emo": 0.7,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       9.726,
+       9.856
+      ],
+      [
+       "every",
+       9.856,
+       10.196
+      ],
+      [
+       "entry",
+       10.196,
+       10.666
+      ],
+      [
+       "ended",
+       10.666,
+       10.916
+      ],
+      [
+       "the",
+       10.916,
+       10.986
+      ],
+      [
+       "same",
+       10.986,
+       11.356
+      ],
+      [
+       "way.",
+       11.356,
+       11.646
+      ],
+      [
+       "Goodnight,",
+       12.016,
+       12.566
+      ],
+      [
+       "little",
+       12.566,
+       12.836
+      ],
+      [
+       "one.",
+       12.836,
+       13.206
+      ],
+      [
+       "The",
+       13.516,
+       13.576
+      ],
+      [
+       "light",
+       13.576,
+       13.966
+      ],
+      [
+       "is",
+       13.966,
+       14.136
+      ],
+      [
+       "on.",
+       14.136,
+       14.546
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lap1",
+   "parent": "lap",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     18.5,
+     21.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.6,
+      -13.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 14.703,
+   "b": 22.058,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.373,
+     "d": 6.525,
+     "sub": "Gus’s mother was born in 1928. He had never once thought of her as somebody’s little one.",
+     "dlg": null,
+     "emo": 0.7,
+     "swell": null,
+     "w": [
+      [
+       "Gus’s",
+       15.373,
+       15.753
+      ],
+      [
+       "mother",
+       15.753,
+       16.093
+      ],
+      [
+       "was",
+       16.093,
+       16.333
+      ],
+      [
+       "born",
+       16.333,
+       16.823
+      ],
+      [
+       "in",
+       16.823,
+       16.953
+      ],
+      [
+       "1928.",
+       16.953,
+       18.623
+      ],
+      [
+       "He",
+       19.073,
+       19.163
+      ],
+      [
+       "had",
+       19.163,
+       19.273
+      ],
+      [
+       "never",
+       19.273,
+       19.513
+      ],
+      [
+       "once",
+       19.513,
+       19.893
+      ],
+      [
+       "thought",
+       19.893,
+       20.133
+      ],
+      [
+       "of",
+       20.133,
+       20.233
+      ],
+      [
+       "her",
+       20.233,
+       20.513
+      ],
+      [
+       "as",
+       20.513,
+       20.663
+      ],
+      [
+       "somebody’s",
+       20.663,
+       21.373
+      ],
+      [
+       "little",
+       21.373,
+       21.493
+      ],
+      [
+       "one.",
+       21.493,
+       21.893
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lap2",
+   "parent": "lap",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     12,
+     9
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8
+    },
+    "mabel": {
+     "at": [
+      -0.6,
+      -13.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 22.058,
+   "b": 35.757,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 22.733,
+     "d": 4.324,
+     "sub": "Mabel climbed up beside him and leaned on his arm, which she never does.",
+     "dlg": null,
+     "emo": 0.6,
+     "swell": null,
+     "w": [
+      [
+       "Mabel",
+       22.733,
+       23.133
+      ],
+      [
+       "climbed",
+       23.133,
+       23.573
+      ],
+      [
+       "up",
+       23.573,
+       23.723
+      ],
+      [
+       "beside",
+       23.723,
+       24.193
+      ],
+      [
+       "him",
+       24.193,
+       24.403
+      ],
+      [
+       "and",
+       24.403,
+       24.533
+      ],
+      [
+       "leaned",
+       24.533,
+       24.943
+      ],
+      [
+       "on",
+       24.943,
+       25.053
+      ],
+      [
+       "his",
+       25.053,
+       25.203
+      ],
+      [
+       "arm,",
+       25.203,
+       25.643
+      ],
+      [
+       "which",
+       25.853,
+       26.113
+      ],
+      [
+       "she",
+       26.113,
+       26.223
+      ],
+      [
+       "never",
+       26.223,
+       26.483
+      ],
+      [
+       "does.",
+       26.483,
+       27.053
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.299
+  }
+ ],
+ "hook": "Every entry in the 1928 log ended the same way.",
+ "hookEnd": 2.3,
+ "ask": "Why did a man who sold his shadow keep the light on for her?",
+ "askAt": 27.357,
+ "music": {
+  "mood": "sad"
+ },
+ "tags": true,
+ "outroAt": 30.957,
+ "outro": "log",
+ "next": {
+  "part": 87,
+  "title": "He went to settle his account",
+  "when": "TOMORROW"
+ }
+}

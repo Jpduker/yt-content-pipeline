@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "Marlo was bolting the ferry\u2019s searchlight to the jetty when Fenwick walked out of the dark.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "The Wenna Grey gave me a year, Miss Marlo. I could give it back.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "Keep it. She\u2019d want you to choke on it.",
+  "voice": "af_nova",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Marlo swung the searchlight round until it hit him full in the face.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Both his shadows ran behind him, as far as they could go.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

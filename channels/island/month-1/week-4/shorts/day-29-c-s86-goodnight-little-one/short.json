@@ -1,0 +1,277 @@
+{
+ "code": "S86",
+ "day": "2026-12-29",
+ "slot": 3,
+ "title": "Goodnight, little one",
+ "hook": "Every entry in the 1928 log ended the same way.",
+ "ask": "Why did a man who sold his shadow keep the light on for her?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "sad",
+  "track": "yt-audio-library/sad/Kayak - The Grey Room _ Density & Time.mp3",
+  "hit": [
+   22.06,
+   46.7
+  ],
+  "fadeIn": 0.8,
+  "credit": "Kayak · The Grey Room _ Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "cottage1",
+   "parent": "cottage",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     23.5,
+     26.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      0.4,
+      -13.3
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "In 1928 the logs changed. Less about the weather. More about the nights."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "amb": "creaks"
+  },
+  {
+   "id": "log",
+   "time": "dusk",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "And every entry ended the same way. Goodnight, little one. The light is on.",
+     "pause": 0.8,
+     "emo": 0.7
+    }
+   ],
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "1928 · Fog. Lamp lit early."
+    ],
+    "write": "Goodnight, little one. The light is on.",
+    "at": [
+     2.0,
+     4.6
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "log",
+   "amb": "creaks"
+  },
+  {
+   "id": "lap1",
+   "parent": "lap",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     18.5,
+     21.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -0.6,
+      -13.4
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Gus’s mother was born in 1928. He had never once thought of her as somebody’s little one.",
+     "pause": 0.5,
+     "emo": 0.7
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "lap2",
+   "parent": "lap",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     12,
+     9
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8
+    },
+    "mabel": {
+     "at": [
+      -0.6,
+      -13.4
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Mabel climbed up beside him and leaned on his arm, which she never does.",
+     "pause": 1.0,
+     "emo": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "an old logbook page by lamp light reading Goodnight little one, the light is on, an old keeper with a grey cat leaning on his arm",
+ "thumbText": "LITTLE ONE",
+ "outro": "log",
+ "label": "THE KEEPER'S ISLAND · 86",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 87,
+  "title": "He went to settle his account",
+  "when": "TOMORROW"
+ }
+}

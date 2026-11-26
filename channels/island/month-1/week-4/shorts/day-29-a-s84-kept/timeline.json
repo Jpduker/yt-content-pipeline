@@ -1,0 +1,695 @@
+{
+ "code": "S84",
+ "title": "Kept",
+ "label": "THE KEEPER'S ISLAND · 84",
+ "DUR": 37.119,
+ "shots": [
+  {
+   "id": "steps1",
+   "parent": "steps",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.4,
+      -19.0
+     ],
+     "pose": "old",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.8,
+      -20.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on",
+   "a": 0.0,
+   "b": 8.74,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.98,
+     "sub": "When the sun came up, Fenwick was sitting at the foot of the tower. His hair had gone white in one night.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "When",
+       2.6,
+       2.71
+      ],
+      [
+       "the",
+       2.71,
+       2.79
+      ],
+      [
+       "sun",
+       2.79,
+       3.12
+      ],
+      [
+       "came",
+       3.12,
+       3.42
+      ],
+      [
+       "up,",
+       3.42,
+       3.92
+      ],
+      [
+       "Fenwick",
+       3.92,
+       4.42
+      ],
+      [
+       "was",
+       4.42,
+       4.53
+      ],
+      [
+       "sitting",
+       4.53,
+       4.95
+      ],
+      [
+       "at",
+       4.95,
+       5.04
+      ],
+      [
+       "the",
+       5.04,
+       5.11
+      ],
+      [
+       "foot",
+       5.11,
+       5.39
+      ],
+      [
+       "of",
+       5.39,
+       5.48
+      ],
+      [
+       "the",
+       5.48,
+       5.56
+      ],
+      [
+       "tower.",
+       5.56,
+       6.18
+      ],
+      [
+       "His",
+       6.6,
+       6.76
+      ],
+      [
+       "hair",
+       6.76,
+       7.03
+      ],
+      [
+       "had",
+       7.03,
+       7.18
+      ],
+      [
+       "gone",
+       7.18,
+       7.47
+      ],
+      [
+       "white",
+       7.47,
+       7.88
+      ],
+      [
+       "in",
+       7.88,
+       8.0
+      ],
+      [
+       "one",
+       8.0,
+       8.27
+      ],
+      [
+       "night.",
+       8.27,
+       8.57
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps2",
+   "parent": "steps",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     54,
+     54
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.4,
+      -19.0
+     ],
+     "pose": "old",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.8,
+      -20.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on",
+   "a": 8.74,
+   "b": 13.191,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 9.215,
+     "d": 3.256,
+     "sub": "A hundred and nine, Mr Keeper. I had quite forgotten.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       9.215,
+       9.305
+      ],
+      [
+       "hundred",
+       9.305,
+       9.735
+      ],
+      [
+       "and",
+       9.735,
+       9.865
+      ],
+      [
+       "nine,",
+       9.865,
+       10.195
+      ],
+      [
+       "Mr",
+       10.195,
+       10.475
+      ],
+      [
+       "Keeper.",
+       10.475,
+       10.945
+      ],
+      [
+       "I",
+       11.135,
+       11.245
+      ],
+      [
+       "had",
+       11.245,
+       11.375
+      ],
+      [
+       "quite",
+       11.375,
+       11.675
+      ],
+      [
+       "forgotten.",
+       11.675,
+       12.475
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ferry1",
+   "parent": "ferry",
+   "hero0": "fenwick",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.2,
+      35.0
+     ],
+     "to": [
+      -2.8,
+      37.6
+     ],
+     "walk": [
+      0.3,
+      3.0
+     ],
+     "pose": "oldwalk",
+     "face": "l"
+    },
+    "marlo": {
+     "at": [
+      -2.2,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 13.191,
+   "b": 18.617,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 13.911,
+     "d": 3.986,
+     "sub": "Marlo took him across on the first ferry. One way, as booked.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       13.911,
+       14.341
+      ],
+      [
+       "took",
+       14.341,
+       14.571
+      ],
+      [
+       "him",
+       14.571,
+       14.671
+      ],
+      [
+       "across",
+       14.671,
+       15.091
+      ],
+      [
+       "on",
+       15.091,
+       15.191
+      ],
+      [
+       "the",
+       15.191,
+       15.251
+      ],
+      [
+       "first",
+       15.251,
+       15.621
+      ],
+      [
+       "ferry.",
+       15.621,
+       16.111
+      ],
+      [
+       "One",
+       16.521,
+       16.761
+      ],
+      [
+       "way,",
+       16.761,
+       17.101
+      ],
+      [
+       "as",
+       17.101,
+       17.341
+      ],
+      [
+       "booked.",
+       17.341,
+       17.901
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "dawn",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.8,
+      -20.2
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer.",
+     "On the longest night, F"
+    ],
+    "write": "Kept.",
+    "at": [
+     5.0,
+     6.2
+    ],
+    "ink": "old"
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 18.617,
+   "b": 28.009,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 18.992,
+     "d": 5.158,
+     "sub": "Up in the lamp room, under the unfinished line, someone had written one more word.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Up",
+       18.992,
+       19.162
+      ],
+      [
+       "in",
+       19.162,
+       19.262
+      ],
+      [
+       "the",
+       19.262,
+       19.332
+      ],
+      [
+       "lamp",
+       19.332,
+       19.752
+      ],
+      [
+       "room,",
+       19.752,
+       20.102
+      ],
+      [
+       "under",
+       20.352,
+       20.532
+      ],
+      [
+       "the",
+       20.532,
+       20.712
+      ],
+      [
+       "unfinished",
+       20.712,
+       21.342
+      ],
+      [
+       "line,",
+       21.342,
+       21.812
+      ],
+      [
+       "someone",
+       22.172,
+       22.572
+      ],
+      [
+       "had",
+       22.572,
+       22.752
+      ],
+      [
+       "written",
+       22.752,
+       23.012
+      ],
+      [
+       "one",
+       23.012,
+       23.302
+      ],
+      [
+       "more",
+       23.302,
+       23.562
+      ],
+      [
+       "word.",
+       23.562,
+       24.152
+      ]
+     ]
+    },
+    {
+     "id": "n4",
+     "t": 25.1,
+     "d": 2.749,
+     "sub": "Gus knew the hand. His grandfather’s. Kept.",
+     "dlg": null,
+     "emo": 0.7,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       25.1,
+       25.41
+      ],
+      [
+       "knew",
+       25.41,
+       25.54
+      ],
+      [
+       "the",
+       25.54,
+       25.62
+      ],
+      [
+       "hand.",
+       25.62,
+       26.38
+      ],
+      [
+       "His",
+       26.38,
+       26.53
+      ],
+      [
+       "grandfather’s.",
+       26.53,
+       27.38
+      ],
+      [
+       "Kept.",
+       27.38,
+       27.85
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "time": "dawn",
+   "cam": {
+    "type": "stage",
+    "at": [
+     21.4,
+     9.8,
+     -20.4
+    ],
+    "az": [
+     40,
+     32
+    ],
+    "d": [
+     9,
+     8.6
+    ],
+    "h": [
+     4.2,
+     4.0
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lamp": "on",
+   "lead": 0.3,
+   "tail": 1.0,
+   "parent": "tower",
+   "a": 28.009,
+   "b": 37.119,
+   "vo": [],
+   "camEnd": 1.0
+  }
+ ],
+ "hook": "At dawn, the man in the blue coat was very, very old.",
+ "hookEnd": 2.3,
+ "ask": "His grandfather’s hand, written last night. Who was holding the pen?",
+ "askAt": 28.519,
+ "music": {
+  "mood": "sad"
+ },
+ "tags": true,
+ "outroAt": 32.319,
+ "outro": "lamp",
+ "next": {
+  "part": 85,
+  "title": "Under the loose board",
+  "when": "THIS AFTERNOON"
+ }
+}

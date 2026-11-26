@@ -1,0 +1,692 @@
+{
+ "code": "S81",
+ "title": "Marlo’s answer",
+ "label": "THE KEEPER'S ISLAND · 81",
+ "DUR": 34.557,
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "fenwick": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "to": [
+      -3.0,
+      36.4
+     ],
+     "walk": [
+      0.6,
+      2.4
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.183,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.423,
+     "sub": "Marlo was bolting the ferry’s searchlight to the jetty when Fenwick walked out of the dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       2.6,
+       3.07
+      ],
+      [
+       "was",
+       3.07,
+       3.28
+      ],
+      [
+       "bolting",
+       3.28,
+       3.81
+      ],
+      [
+       "the",
+       3.81,
+       3.88
+      ],
+      [
+       "ferry’s",
+       3.88,
+       4.35
+      ],
+      [
+       "searchlight",
+       4.35,
+       5.0
+      ],
+      [
+       "to",
+       5.0,
+       5.1
+      ],
+      [
+       "the",
+       5.1,
+       5.21
+      ],
+      [
+       "jetty",
+       5.21,
+       5.81
+      ],
+      [
+       "when",
+       6.2,
+       6.34
+      ],
+      [
+       "Fenwick",
+       6.34,
+       6.83
+      ],
+      [
+       "walked",
+       6.83,
+       7.22
+      ],
+      [
+       "out",
+       7.22,
+       7.33
+      ],
+      [
+       "of",
+       7.33,
+       7.39
+      ],
+      [
+       "the",
+       7.39,
+       7.47
+      ],
+      [
+       "dark.",
+       7.47,
+       8.02
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -136,
+     -136
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "fenwick": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "to": [
+      -3.0,
+      36.4
+     ],
+     "walk": [
+      -7.448,
+      -5.648
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.183,
+   "b": 12.852,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 8.608,
+     "d": 3.524,
+     "sub": "The Wenna Grey gave me a year, Miss Marlo. I could give it back.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       8.608,
+       8.698
+      ],
+      [
+       "Wenna",
+       8.698,
+       9.018
+      ],
+      [
+       "Grey",
+       9.018,
+       9.318
+      ],
+      [
+       "gave",
+       9.318,
+       9.588
+      ],
+      [
+       "me",
+       9.588,
+       9.718
+      ],
+      [
+       "a",
+       9.718,
+       9.748
+      ],
+      [
+       "year,",
+       9.748,
+       10.078
+      ],
+      [
+       "Miss",
+       10.078,
+       10.288
+      ],
+      [
+       "Marlo.",
+       10.288,
+       10.858
+      ],
+      [
+       "I",
+       11.038,
+       11.148
+      ],
+      [
+       "could",
+       11.148,
+       11.338
+      ],
+      [
+       "give",
+       11.338,
+       11.508
+      ],
+      [
+       "it",
+       11.508,
+       11.608
+      ],
+      [
+       "back.",
+       11.608,
+       12.128
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no1",
+   "parent": "no",
+   "hero0": "marlo",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -100,
+     -100
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 200
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 12.852,
+   "b": 16.472,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 13.722,
+     "d": 2.03,
+     "sub": "Keep it. She’d want you to choke on it.",
+     "dlg": "MARLO",
+     "emo": 0.8,
+     "swell": null,
+     "w": [
+      [
+       "Keep",
+       13.722,
+       14.012
+      ],
+      [
+       "it.",
+       14.012,
+       14.312
+      ],
+      [
+       "She’d",
+       14.312,
+       14.492
+      ],
+      [
+       "want",
+       14.492,
+       14.702
+      ],
+      [
+       "you",
+       14.702,
+       14.772
+      ],
+      [
+       "to",
+       14.772,
+       14.852
+      ],
+      [
+       "choke",
+       14.852,
+       15.222
+      ],
+      [
+       "on",
+       15.222,
+       15.432
+      ],
+      [
+       "it.",
+       15.432,
+       15.752
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light1",
+   "parent": "light",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -50,
+     -48
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 200,
+     "lit": 1,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 16.472,
+   "b": 21.412,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 17.092,
+     "d": 4.16,
+     "sub": "Marlo swung the searchlight round until it hit him full in the face.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Marlo",
+       17.092,
+       17.562
+      ],
+      [
+       "swung",
+       17.562,
+       18.012
+      ],
+      [
+       "the",
+       18.012,
+       18.092
+      ],
+      [
+       "searchlight",
+       18.092,
+       18.682
+      ],
+      [
+       "round",
+       18.682,
+       19.182
+      ],
+      [
+       "until",
+       19.492,
+       19.732
+      ],
+      [
+       "it",
+       19.732,
+       19.812
+      ],
+      [
+       "hit",
+       19.812,
+       19.982
+      ],
+      [
+       "him",
+       19.982,
+       20.122
+      ],
+      [
+       "full",
+       20.122,
+       20.462
+      ],
+      [
+       "in",
+       20.462,
+       20.542
+      ],
+      [
+       "the",
+       20.542,
+       20.612
+      ],
+      [
+       "face.",
+       20.612,
+       21.252
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light2",
+   "parent": "light",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -60,
+     -63
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 200,
+     "lit": 1,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 21.412,
+   "b": 34.557,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 22.087,
+     "d": 3.77,
+     "sub": "Both his shadows ran behind him, as far as they could go.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Both",
+       22.087,
+       22.417
+      ],
+      [
+       "his",
+       22.417,
+       22.517
+      ],
+      [
+       "shadows",
+       22.517,
+       23.067
+      ],
+      [
+       "ran",
+       23.067,
+       23.397
+      ],
+      [
+       "behind",
+       23.397,
+       23.887
+      ],
+      [
+       "him,",
+       23.887,
+       24.137
+      ],
+      [
+       "as",
+       24.437,
+       24.597
+      ],
+      [
+       "far",
+       24.597,
+       24.917
+      ],
+      [
+       "as",
+       24.917,
+       25.057
+      ],
+      [
+       "they",
+       25.057,
+       25.187
+      ],
+      [
+       "could",
+       25.187,
+       25.397
+      ],
+      [
+       "go.",
+       25.397,
+       25.857
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.745
+  }
+ ],
+ "hook": "Fenwick made Marlo an offer. Her grandmother’s last year, given back.",
+ "hookEnd": 2.3,
+ "ask": "A shadow runs from the light. What if there’s nowhere left to run?",
+ "askAt": 26.157,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 29.757,
+ "outro": "lamp",
+ "next": {
+  "part": 82,
+  "title": "The longest night",
+  "when": "THIS AFTERNOON"
+ }
+}

@@ -1,7 +1,7 @@
 {
  "code": "S10",
  "title": "One of the footprints has no shadow",
- "label": "THE KEEPER'S ISLAND \u00b7 10",
+ "label": "THE KEEPER'S ISLAND · 10",
  "DUR": 41.156,
  "shots": [
   {
@@ -55,12 +55,12 @@
     },
     "mabel": {
      "at": [
-      -103.4,
-      -98.2
+      -101.6,
+      -96.6
      ],
      "to": [
-      -102.0,
-      -97.4
+      -100.6,
+      -96.0
      ],
      "walk": [
       0.8,
@@ -229,12 +229,12 @@
     },
     "mabel": {
      "at": [
-      -103.4,
-      -98.2
+      -101.6,
+      -96.6
      ],
      "to": [
-      -102.0,
-      -97.4
+      -100.6,
+      -96.0
      ],
      "walk": [
       -7.355,
@@ -636,8 +636,8 @@
     },
     "mabel": {
      "at": [
-      -102.2,
-      -97.3
+      -100.4,
+      -96.0
      ],
      "pose": "sit",
      "face": "r"
@@ -660,13 +660,13 @@
      "id": "n5",
      "t": 23.044,
      "d": 2.374,
-     "sub": "Mabel\u2019s fur stood up along her whole back.",
+     "sub": "Mabel’s fur stood up along her whole back.",
      "dlg": null,
      "emo": null,
      "swell": null,
      "w": [
       [
-       "Mabel\u2019s",
+       "Mabel’s",
        23.044,
        23.504
       ],
@@ -758,8 +758,8 @@
     },
     "mabel": {
      "at": [
-      -102.2,
-      -97.3
+      -100.4,
+      -96.0
      ],
      "pose": "sit",
      "face": "r"
@@ -777,7 +777,7 @@
      "id": "n6",
      "t": 26.253,
      "d": 6.203,
-     "sub": "And then Gus\u2019s lantern went out. Not the lamp. His lantern. In his hand. Without a breath of wind.",
+     "sub": "And then Gus’s lantern went out. Not the lamp. His lantern. In his hand. Without a breath of wind.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -793,7 +793,7 @@
        26.543
       ],
       [
-       "Gus\u2019s",
+       "Gus’s",
        26.543,
        26.993
       ],
@@ -896,6 +896,6 @@
  "next": {
   "part": 11,
   "title": "The lamp went dark at noon",
-  "when": "TOMORROW"
+  "when": "TONIGHT"
  }
 }

@@ -1,0 +1,358 @@
+{
+ "code": "S51",
+ "day": "2026-12-11",
+ "slot": 1,
+ "title": "One shadow too many",
+ "hook": "Pip counted every shadow on the island at noon. There was one too many.",
+ "ask": "Two shadows. Which one is really his?",
+ "music": {
+  "mood": "day",
+  "track": "yt-audio-library/calm/Floating Lanterns - The Mini Vandals.mp3",
+  "hit": [
+   22.57,
+   32.0
+  ],
+  "fadeIn": 0.8,
+  "credit": "Floating Lanterns · The Mini Vandals · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "fly",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "az": [
+     -35,
+     -25
+    ],
+    "d": [
+     9,
+     8
+    ],
+    "h": [
+     2.4,
+     2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      -4,
+      6
+     ],
+     "to": [
+      4,
+      -8
+     ],
+     "pose": "fly",
+     "y": 8,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Pip had a theory. Gulls usually do. At noon he would count every person on the island, and every shadow."
+    },
+    {
+     "id": "n2",
+     "text": "Two hundred and six people. Two hundred and seven shadows.",
+     "pause": 0.6
+    }
+   ],
+   "lead": 1.0,
+   "parent": "fly",
+   "amb": "harbour"
+  },
+  {
+   "id": "path1",
+   "parent": "path",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.6,
+    "d": 14,
+    "lead": 2.4,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      0.4,
+      7.5
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      2.0,
+      -11.7
+     ],
+     "to": [
+      11.2,
+      -13.3
+     ],
+     "walk": [
+      0.4,
+      7.5
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "He found the extra one on the cliff path. It was walking beside Gus, step for step, close enough to hold his hand.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "path2",
+   "parent": "path",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -28
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      -7.786,
+      -0.686
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      2.0,
+      -11.7
+     ],
+     "to": [
+      11.2,
+      -13.3
+     ],
+     "walk": [
+      -7.786,
+      -0.686
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Gus had two shadows now. One of them wore a hat.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "report1",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     8,
+     8
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Pip told Gus. Gus did not turn around.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "report2",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -23
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n6",
+     "text": "He said he had felt it since the pool. Cold, on his left side, like standing too close to the sea.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard"
+  }
+ ],
+ "thumb": "noon on a green cliff path, an old keeper in a sea-green coat walking with two shadows on the grass, one of them wearing a bowler hat, a seagull staring from above",
+ "thumbText": "ONE TOO MANY",
+ "label": "THE KEEPER'S ISLAND · 51",
+ "next": {
+  "part": 52,
+  "title": "She came back to the jetty",
+  "when": "THIS AFTERNOON"
+ },
+ "outro": "lamp",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": []
+}

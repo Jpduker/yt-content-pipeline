@@ -1,7 +1,7 @@
 {
  "code": "S04",
  "title": "Pip saw someone on the rocks",
- "label": "THE KEEPER'S ISLAND \u00b7 4",
+ "label": "THE KEEPER'S ISLAND · 4",
  "DUR": 39.896,
  "shots": [
   {
@@ -565,7 +565,7 @@
      "id": "n5",
      "t": 25.731,
      "d": 3.044,
-     "sub": "By the time Gus looked up\u2026 the rocks were empty.",
+     "sub": "By the time Gus looked up… the rocks were empty.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -596,7 +596,7 @@
        26.941
       ],
       [
-       "up\u2026",
+       "up…",
        26.941,
        27.291
       ],
@@ -725,9 +725,9 @@
    "camEnd": 2.961
   }
  ],
- "hook": "Pip sees everything from up there. This time, he wished he hadn\u2019t.",
+ "hook": "Pip sees everything from up there. This time, he wished he hadn’t.",
  "hookEnd": 2.3,
- "ask": "Would you tell the keeper what you saw\u2026 if nobody believed you?",
+ "ask": "Would you tell the keeper what you saw… if nobody believed you?",
  "askAt": 31.896,
  "music": {
   "mood": "day"
@@ -738,6 +738,6 @@
  "next": {
   "part": 5,
   "title": "The stake-out",
-  "when": "TOMORROW"
+  "when": "TONIGHT"
  }
 }

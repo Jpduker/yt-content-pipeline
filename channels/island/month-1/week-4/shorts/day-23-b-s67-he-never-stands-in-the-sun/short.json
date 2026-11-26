@@ -1,0 +1,349 @@
+{
+ "code": "S67",
+ "day": "2026-12-23",
+ "slot": 2,
+ "title": "He never stands in the sun",
+ "hook": "Fenwick measured the whole island. He never once stepped into the sun.",
+ "ask": "Why would a man never stand in the sun?",
+ "askLen": 3.2,
+ "music": {
+  "mood": "day",
+  "track": "yt-audio-library/calm/Ghibli Station - The Mini Vandals.mp3",
+  "hit": [
+   23.1,
+   87.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Ghibli Station · The Mini Vandals · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.2,
+      -21.2
+     ],
+     "pose": "ledger",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -19.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "All day Fenwick walked the island with his rod and his ledger, writing numbers."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     57
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.2,
+      -21.2
+     ],
+     "pose": "ledger",
+     "face": "r",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -19.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "At the lighthouse he measured the door, the steps and the tower. Mabel did not take her eyes off him.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "shade1",
+   "parent": "shade",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     84,
+     84
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.2,
+      -21.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      21.6,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Gus noticed it at noon. Fenwick always stood in shade. Under the tower. Under a wall. Under his own hat.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8
+  },
+  {
+   "id": "shade2",
+   "parent": "shade",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     12
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.2,
+      -21.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      21.6,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Mabel noticed something else. She hissed at the ground beside his feet. There was nothing there.",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     42,
+     39
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -19.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Or nothing Gus could see.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0
+  }
+ ],
+ "thumb": "a tall man in a blue frock coat standing in the shade of a white lighthouse at noon, a grey cat hissing at the empty ground beside his feet",
+ "thumbText": "NO SUN",
+ "outro": "mabel",
+ "label": "THE KEEPER'S ISLAND · 67",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 68,
+  "title": "The price of an island",
+  "when": "TONIGHT"
+ }
+}

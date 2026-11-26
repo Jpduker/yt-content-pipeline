@@ -330,7 +330,7 @@
  "next": {
   "part": 19,
   "title": "Waiting in the dark harbour",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

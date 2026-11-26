@@ -1,0 +1,260 @@
+{
+ "code": "S80",
+ "day": "2026-12-27",
+ "slot": 3,
+ "title": "A hundred and forty kitchens",
+ "hook": "Fenwick bought all the oil. He forgot about a hundred and forty kitchens.",
+ "ask": "Is a village of candles enough against a shadow?",
+ "askLen": 3.4,
+ "music": {
+  "mood": "day",
+  "track": "yt-audio-library/mystery/Tiptoe - Nat Keefe.mp3",
+  "hit": [
+   23.2,
+   48.6
+  ],
+  "fadeIn": 0.8,
+  "credit": "Tiptoe · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "village",
+   "time": "day",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Wren went door to door with a basket. Not for oil. For candles."
+    },
+    {
+     "id": "n2",
+     "text": "Birthday candles. Church candles. Stubs from drawers nobody had opened in years.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 1.0,
+   "parent": "village"
+  },
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     -11,
+     -11
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "A hundred and forty kitchens, Gus. Every one has a drawer of candles.",
+     "dlg": "WREN",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "post2",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     45,
+     45
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "On the longest night, nobody on this island sleeps in the dark.",
+     "dlg": "WREN",
+     "pause": 0.9,
+     "swell": true
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Gus counted the baskets. It was more light than the lamp had ever made.",
+     "pause": 1.0,
+     "emo": 0.6
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "amb": "harbour"
+  }
+ ],
+ "thumb": "an old woman in a violet shawl with baskets full of candles of every size, a cosy post office, an old keeper smiling",
+ "thumbText": "140 KITCHENS",
+ "outro": "log",
+ "label": "THE KEEPER'S ISLAND · 80",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 81,
+  "title": "Marlo’s answer",
+  "when": "TOMORROW"
+ }
+}

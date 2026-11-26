@@ -1,0 +1,968 @@
+{
+ "code": "S55",
+ "title": "The keeper\u2019s cap",
+ "label": "THE KEEPER'S ISLAND \u00b7 55",
+ "DUR": 46.898,
+ "shots": [
+  {
+   "id": "shape1",
+   "parent": "shape",
+   "hero0": "shade",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     53.5,
+     56.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      22.6,
+      -18.6
+     ],
+     "pose": "cap",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "look",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 0.0,
+   "b": 6.684,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 3.924,
+     "sub": "In the middle of all that light, the bowler hat came apart like smoke.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "In",
+       2.6,
+       2.7
+      ],
+      [
+       "the",
+       2.7,
+       2.77
+      ],
+      [
+       "middle",
+       2.77,
+       3.03
+      ],
+      [
+       "of",
+       3.03,
+       3.13
+      ],
+      [
+       "all",
+       3.13,
+       3.34
+      ],
+      [
+       "that",
+       3.34,
+       3.55
+      ],
+      [
+       "light,",
+       3.55,
+       3.89
+      ],
+      [
+       "the",
+       4.2,
+       4.29
+      ],
+      [
+       "bowler",
+       4.29,
+       4.72
+      ],
+      [
+       "hat",
+       4.72,
+       5.01
+      ],
+      [
+       "came",
+       5.01,
+       5.22
+      ],
+      [
+       "apart",
+       5.22,
+       5.68
+      ],
+      [
+       "like",
+       5.68,
+       5.91
+      ],
+      [
+       "smoke.",
+       5.91,
+       6.52
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shape2",
+   "parent": "shape",
+   "hero0": "shade",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     37,
+     72
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      22.6,
+      -18.6
+     ],
+     "pose": "cap",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 6.684,
+   "b": 13.739,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 7.259,
+     "d": 5.76,
+     "sub": "What was left wore a flat cap with a peak. A keeper\u2019s cap. The one hanging by Gus\u2019s door.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "What",
+       7.259,
+       7.409
+      ],
+      [
+       "was",
+       7.409,
+       7.539
+      ],
+      [
+       "left",
+       7.539,
+       7.819
+      ],
+      [
+       "wore",
+       7.819,
+       8.089
+      ],
+      [
+       "a",
+       8.089,
+       8.119
+      ],
+      [
+       "flat",
+       8.119,
+       8.479
+      ],
+      [
+       "cap",
+       8.479,
+       8.829
+      ],
+      [
+       "with",
+       8.829,
+       8.949
+      ],
+      [
+       "a",
+       8.949,
+       8.989
+      ],
+      [
+       "peak.",
+       8.989,
+       9.469
+      ],
+      [
+       "A",
+       9.809,
+       9.879
+      ],
+      [
+       "keeper\u2019s",
+       9.879,
+       10.349
+      ],
+      [
+       "cap.",
+       10.349,
+       11.089
+      ],
+      [
+       "The",
+       11.089,
+       11.179
+      ],
+      [
+       "one",
+       11.179,
+       11.389
+      ],
+      [
+       "hanging",
+       11.389,
+       11.879
+      ],
+      [
+       "by",
+       11.879,
+       12.039
+      ],
+      [
+       "Gus\u2019s",
+       12.039,
+       12.519
+      ],
+      [
+       "door.",
+       12.519,
+       13.019
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "name1",
+   "parent": "name",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     84,
+     84
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      22.6,
+      -18.6
+     ],
+     "pose": "cap",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 13.739,
+   "b": 16.714,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.409,
+     "d": 2.145,
+     "sub": "Gus said the only word he could think of.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       14.409,
+       14.639
+      ],
+      [
+       "said",
+       14.639,
+       14.879
+      ],
+      [
+       "the",
+       14.879,
+       14.999
+      ],
+      [
+       "only",
+       14.999,
+       15.379
+      ],
+      [
+       "word",
+       15.379,
+       15.769
+      ],
+      [
+       "he",
+       15.769,
+       15.889
+      ],
+      [
+       "could",
+       15.889,
+       16.049
+      ],
+      [
+       "think",
+       16.049,
+       16.339
+      ],
+      [
+       "of.",
+       16.339,
+       16.549
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "name2",
+   "parent": "name",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     100,
+     100
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      22.6,
+      -18.6
+     ],
+     "pose": "cap",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 16.714,
+   "b": 18.378,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 17.389,
+     "d": 0.829,
+     "sub": "Grandad.",
+     "dlg": "GUS",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Grandad.",
+       17.389,
+       18.129
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "name3",
+   "parent": "name",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     0,
+     2
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "fwd",
+     "face": "r",
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      22.6,
+      -18.6
+     ],
+     "pose": "cap",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    21.2,
+    9.2,
+    -19.4,
+    3.2
+   ],
+   "lamp": "on",
+   "a": 18.378,
+   "b": 24.159,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 18.953,
+     "d": 4.486,
+     "sub": "The shadow knelt, the way a tired man kneels, and the smile went out of it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       18.953,
+       19.023
+      ],
+      [
+       "shadow",
+       19.023,
+       19.453
+      ],
+      [
+       "knelt,",
+       19.453,
+       20.163
+      ],
+      [
+       "the",
+       20.163,
+       20.243
+      ],
+      [
+       "way",
+       20.243,
+       20.463
+      ],
+      [
+       "a",
+       20.463,
+       20.533
+      ],
+      [
+       "tired",
+       20.533,
+       21.053
+      ],
+      [
+       "man",
+       21.053,
+       21.443
+      ],
+      [
+       "kneels,",
+       21.443,
+       22.023
+      ],
+      [
+       "and",
+       22.023,
+       22.153
+      ],
+      [
+       "the",
+       22.153,
+       22.213
+      ],
+      [
+       "smile",
+       22.213,
+       22.763
+      ],
+      [
+       "went",
+       22.763,
+       22.973
+      ],
+      [
+       "out",
+       22.973,
+       23.293
+      ],
+      [
+       "of",
+       23.293,
+       23.363
+      ],
+      [
+       "it.",
+       23.363,
+       23.443
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -30,
+     24,
+     30
+    ],
+    "to": [
+     -26,
+     20,
+     22
+    ],
+    "look": [
+     16,
+     4,
+     -20
+    ],
+    "look2": [
+     14,
+     3,
+     -24
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lamp": "on",
+   "lead": 0.6,
+   "tail": 1.0,
+   "parent": "home",
+   "a": 24.159,
+   "b": 46.898,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 24.779,
+     "d": 6.537,
+     "sub": "Then it slid down the steps, under the door in the rock, and away toward the sea. Not hunting. Going home.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       24.779,
+       24.899
+      ],
+      [
+       "it",
+       24.899,
+       24.999
+      ],
+      [
+       "slid",
+       24.999,
+       25.349
+      ],
+      [
+       "down",
+       25.349,
+       25.599
+      ],
+      [
+       "the",
+       25.599,
+       25.669
+      ],
+      [
+       "steps,",
+       25.669,
+       26.199
+      ],
+      [
+       "under",
+       26.199,
+       26.499
+      ],
+      [
+       "the",
+       26.499,
+       26.619
+      ],
+      [
+       "door",
+       26.619,
+       27.029
+      ],
+      [
+       "in",
+       27.029,
+       27.119
+      ],
+      [
+       "the",
+       27.119,
+       27.189
+      ],
+      [
+       "rock,",
+       27.189,
+       27.679
+      ],
+      [
+       "and",
+       27.679,
+       27.829
+      ],
+      [
+       "away",
+       27.829,
+       28.149
+      ],
+      [
+       "toward",
+       28.149,
+       28.469
+      ],
+      [
+       "the",
+       28.469,
+       28.549
+      ],
+      [
+       "sea.",
+       28.549,
+       29.039
+      ],
+      [
+       "Not",
+       29.559,
+       29.769
+      ],
+      [
+       "hunting.",
+       29.769,
+       30.369
+      ],
+      [
+       "Going",
+       30.479,
+       30.799
+      ],
+      [
+       "home.",
+       30.799,
+       31.319
+      ]
+     ]
+    },
+    {
+     "id": "n6",
+     "t": 32.266,
+     "d": 5.732,
+     "sub": "At four the lanterns burned out one by one, and there was nothing left in the dark to wait for them.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       32.266,
+       32.386
+      ],
+      [
+       "four",
+       32.386,
+       32.866
+      ],
+      [
+       "the",
+       32.866,
+       32.996
+      ],
+      [
+       "lanterns",
+       32.996,
+       33.656
+      ],
+      [
+       "burned",
+       33.656,
+       34.126
+      ],
+      [
+       "out",
+       34.126,
+       34.396
+      ],
+      [
+       "one",
+       34.396,
+       34.596
+      ],
+      [
+       "by",
+       34.596,
+       34.796
+      ],
+      [
+       "one,",
+       34.796,
+       35.136
+      ],
+      [
+       "and",
+       35.536,
+       35.656
+      ],
+      [
+       "there",
+       35.656,
+       35.746
+      ],
+      [
+       "was",
+       35.746,
+       35.926
+      ],
+      [
+       "nothing",
+       35.926,
+       36.316
+      ],
+      [
+       "left",
+       36.316,
+       36.656
+      ],
+      [
+       "in",
+       36.656,
+       36.736
+      ],
+      [
+       "the",
+       36.736,
+       36.806
+      ],
+      [
+       "dark",
+       36.806,
+       37.216
+      ],
+      [
+       "to",
+       37.216,
+       37.336
+      ],
+      [
+       "wait",
+       37.336,
+       37.606
+      ],
+      [
+       "for",
+       37.606,
+       37.766
+      ],
+      [
+       "them.",
+       37.766,
+       37.986
+      ]
+     ]
+    }
+   ],
+   "camEnd": 14.139
+  }
+ ],
+ "hook": "Cornered in the light, the shadow changed shape. Gus knew that shape.",
+ "hookEnd": 2.3,
+ "ask": "It was his grandfather all along. So who did Crane\u2019s own shadow go to?",
+ "askAt": 38.298,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 42.098,
+ "outro": "mabel",
+ "next": {
+  "part": 56,
+  "title": "Still writing",
+  "when": "TONIGHT"
+ }
+}

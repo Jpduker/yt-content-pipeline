@@ -1,7 +1,7 @@
 {
  "code": "S12",
- "title": "Dunn\u2019s logbook",
- "label": "THE KEEPER'S ISLAND \u00b7 12",
+ "title": "Dunn’s logbook",
+ "label": "THE KEEPER'S ISLAND · 12",
  "DUR": 37.817,
  "shots": [
   {
@@ -73,7 +73,7 @@
      "id": "n1",
      "t": 2.6,
      "d": 5.143,
-     "sub": "A lamp that fails in daylight is nobody\u2019s carelessness. Even Dunn could see that.",
+     "sub": "A lamp that fails in daylight is nobody’s carelessness. Even Dunn could see that.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -114,7 +114,7 @@
        4.56
       ],
       [
-       "nobody\u2019s",
+       "nobody’s",
        4.56,
        5.16
       ],
@@ -793,7 +793,7 @@
    "camEnd": 2.548
   }
  ],
- "hook": "Dunn\u2019s logbook goes back sixty years. The lamp has failed before. Once.",
+ "hook": "Dunn’s logbook goes back sixty years. The lamp has failed before. Once.",
  "hookEnd": 2.3,
  "ask": "Twelve seconds, the night Gus was born. Coincidence?",
  "askAt": 29.817,
@@ -806,6 +806,6 @@
  "next": {
   "part": 13,
   "title": "The horn comes from under the island",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  }
 }

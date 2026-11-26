@@ -1,5 +1,5 @@
 # S00 · Welcome to the Keeper's Island (Short, 9:16, 38 s)
-**Upload:** month 1 · **day 1, slot a** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 48 s** · **File:** final\day-01-a-s00-welcome-to-the-keepers-island.mp4 · not made for kids
+**Upload:** month 1 · **day 1, slot a** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 43 s** · **File:** final\day-01-a-s00-welcome-to-the-keepers-island.mp4 · not made for kids
 
 ## Title
 Meet the Island Where the Lighthouse Goes Dark 🏝️ #shorts

@@ -1,6 +1,5 @@
 # S14 · Three days are up
-**Upload:** month 1 · **day 5, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 41 s** · **File:** final\day-05-c-s14-three-days-are-up.mp4 · not made for kids
-**File:** final/2026-11-22-s14-three-days-are-up.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 5, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 36 s** · **File:** final\day-05-c-s14-three-days-are-up.mp4 · not made for kids
 
 ## Title (≤100 chars)
 Three days are up | The Keeper's Island, part 14

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "They lit the wheelhouse from every side again, and sat down beside the page to wait.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "At midnight Fenwick strolled down the quay in his blue coat, and stopped just outside the light.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "Good evening. Do carry on. I can wait.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "At three twelve, the page stayed clean.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "But all night, at the edge of the lanterns, his second shadow lay on the stones. Pointing at the barge.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

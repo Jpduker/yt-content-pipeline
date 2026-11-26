@@ -1,0 +1,739 @@
+{
+ "code": "S82",
+ "title": "The longest night",
+ "label": "THE KEEPER'S ISLAND · 82",
+ "DUR": 40.514,
+ "shots": [
+  {
+   "id": "island",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "lead": 1.0,
+   "parent": "island",
+   "a": 0.0,
+   "b": 15.431,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 7.797,
+     "sub": "At dusk on the longest night, the island lit itself. Every window. Every doorstep. A ring of candles round the tower.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.74
+      ],
+      [
+       "dusk",
+       2.74,
+       3.16
+      ],
+      [
+       "on",
+       3.16,
+       3.28
+      ],
+      [
+       "the",
+       3.28,
+       3.34
+      ],
+      [
+       "longest",
+       3.34,
+       3.92
+      ],
+      [
+       "night,",
+       3.92,
+       4.16
+      ],
+      [
+       "the",
+       4.16,
+       4.33
+      ],
+      [
+       "island",
+       4.33,
+       4.75
+      ],
+      [
+       "lit",
+       4.75,
+       4.91
+      ],
+      [
+       "itself.",
+       4.91,
+       5.55
+      ],
+      [
+       "Every",
+       5.99,
+       6.25
+      ],
+      [
+       "window.",
+       6.25,
+       6.85
+      ],
+      [
+       "Every",
+       7.16,
+       7.42
+      ],
+      [
+       "doorstep.",
+       7.42,
+       8.14
+      ],
+      [
+       "A",
+       8.46,
+       8.52
+      ],
+      [
+       "ring",
+       8.52,
+       8.81
+      ],
+      [
+       "of",
+       8.81,
+       8.92
+      ],
+      [
+       "candles",
+       8.92,
+       9.54
+      ],
+      [
+       "round",
+       9.54,
+       9.78
+      ],
+      [
+       "the",
+       9.78,
+       9.85
+      ],
+      [
+       "tower.",
+       9.85,
+       10.4
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 10.847,
+     "d": 3.864,
+     "sub": "From the sea, Marlo said later, it looked like a second sky.",
+     "dlg": null,
+     "emo": null,
+     "swell": true,
+     "w": [
+      [
+       "From",
+       10.847,
+       11.067
+      ],
+      [
+       "the",
+       11.067,
+       11.157
+      ],
+      [
+       "sea,",
+       11.157,
+       11.567
+      ],
+      [
+       "Marlo",
+       11.567,
+       12.067
+      ],
+      [
+       "said",
+       12.067,
+       12.337
+      ],
+      [
+       "later,",
+       12.337,
+       12.777
+      ],
+      [
+       "it",
+       13.097,
+       13.207
+      ],
+      [
+       "looked",
+       13.207,
+       13.477
+      ],
+      [
+       "like",
+       13.477,
+       13.657
+      ],
+      [
+       "a",
+       13.657,
+       13.697
+      ],
+      [
+       "second",
+       13.697,
+       14.117
+      ],
+      [
+       "sky.",
+       14.117,
+       14.707
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edge1",
+   "parent": "edge",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     73.5,
+     76.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      38.5,
+      41.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      18.6,
+      -16.4
+     ],
+     "to": [
+      19.0,
+      -17.0
+     ],
+     "walk": [
+      0.3,
+      1.8
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "a": 15.431,
+   "b": 20.664,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.851,
+     "d": 4.653,
+     "sub": "At midnight, Fenwick came up the cliff path and stopped at the edge of the candles.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       15.851,
+       15.971
+      ],
+      [
+       "midnight,",
+       15.971,
+       16.641
+      ],
+      [
+       "Fenwick",
+       16.641,
+       17.121
+      ],
+      [
+       "came",
+       17.121,
+       17.371
+      ],
+      [
+       "up",
+       17.371,
+       17.491
+      ],
+      [
+       "the",
+       17.491,
+       17.571
+      ],
+      [
+       "cliff",
+       17.571,
+       17.841
+      ],
+      [
+       "path",
+       17.841,
+       18.351
+      ],
+      [
+       "and",
+       18.561,
+       18.691
+      ],
+      [
+       "stopped",
+       18.691,
+       19.131
+      ],
+      [
+       "at",
+       19.131,
+       19.211
+      ],
+      [
+       "the",
+       19.211,
+       19.381
+      ],
+      [
+       "edge",
+       19.381,
+       19.611
+      ],
+      [
+       "of",
+       19.611,
+       19.681
+      ],
+      [
+       "the",
+       19.681,
+       19.751
+      ],
+      [
+       "candles.",
+       19.751,
+       20.501
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edge2",
+   "parent": "edge",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     54,
+     54
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      18.6,
+      -16.4
+     ],
+     "to": [
+      19.0,
+      -17.0
+     ],
+     "walk": [
+      -4.748,
+      -3.248
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "a": 20.664,
+   "b": 26.473,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 21.139,
+     "d": 4.614,
+     "sub": "Three hours, Mr Keeper. Then your lamp sleeps for twelve seconds. It always does.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Three",
+       21.139,
+       21.429
+      ],
+      [
+       "hours,",
+       21.429,
+       21.839
+      ],
+      [
+       "Mr",
+       21.839,
+       22.109
+      ],
+      [
+       "Keeper.",
+       22.109,
+       22.509
+      ],
+      [
+       "Then",
+       22.809,
+       22.939
+      ],
+      [
+       "your",
+       22.939,
+       23.059
+      ],
+      [
+       "lamp",
+       23.059,
+       23.369
+      ],
+      [
+       "sleeps",
+       23.369,
+       23.749
+      ],
+      [
+       "for",
+       23.749,
+       23.859
+      ],
+      [
+       "twelve",
+       23.859,
+       24.179
+      ],
+      [
+       "seconds.",
+       24.179,
+       24.709
+      ],
+      [
+       "It",
+       24.709,
+       24.859
+      ],
+      [
+       "always",
+       24.859,
+       25.269
+      ],
+      [
+       "does.",
+       25.269,
+       25.749
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     0,
+     -3
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 1,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "a": 26.473,
+   "b": 40.514,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 27.393,
+     "d": 4.221,
+     "sub": "Gus didn’t answer. He had already decided what to do at three twelve.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       27.393,
+       27.753
+      ],
+      [
+       "didn’t",
+       27.753,
+       28.043
+      ],
+      [
+       "answer.",
+       28.043,
+       28.633
+      ],
+      [
+       "He",
+       28.983,
+       29.063
+      ],
+      [
+       "had",
+       29.063,
+       29.153
+      ],
+      [
+       "already",
+       29.153,
+       29.513
+      ],
+      [
+       "decided",
+       29.513,
+       30.103
+      ],
+      [
+       "what",
+       30.103,
+       30.313
+      ],
+      [
+       "to",
+       30.313,
+       30.413
+      ],
+      [
+       "do",
+       30.413,
+       30.723
+      ],
+      [
+       "at",
+       30.723,
+       30.813
+      ],
+      [
+       "three",
+       30.813,
+       31.083
+      ],
+      [
+       "twelve.",
+       31.083,
+       31.603
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.441
+  }
+ ],
+ "hook": "The longest night. Every window on the island was lit.",
+ "hookEnd": 2.3,
+ "ask": "Three hours to 3:12. What would you do with twelve seconds of dark?",
+ "askAt": 31.914,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 35.714,
+ "outro": "mabel",
+ "next": {
+  "part": 83,
+  "title": "Light from every side",
+  "when": "TONIGHT"
+ }
+}

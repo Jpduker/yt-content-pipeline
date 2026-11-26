@@ -1,7 +1,7 @@
 {
  "code": "S22",
  "title": "Marlo saw two lights",
- "label": "THE KEEPER'S ISLAND \u00b7 22",
+ "label": "THE KEEPER'S ISLAND · 22",
  "DUR": 38.818,
  "shots": [
   {
@@ -682,6 +682,6 @@
  "next": {
   "part": 23,
   "title": "Leading lights",
-  "when": "TOMORROW"
+  "when": "TONIGHT"
  }
 }

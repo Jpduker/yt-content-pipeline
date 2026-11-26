@@ -351,7 +351,7 @@
  "next": {
   "part": 31,
   "title": "Pip spies on the barge",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

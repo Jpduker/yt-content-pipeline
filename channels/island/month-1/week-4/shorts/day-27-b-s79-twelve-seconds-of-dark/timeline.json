@@ -1,0 +1,588 @@
+{
+ "code": "S79",
+ "title": "Twelve seconds of dark",
+ "label": "THE KEEPER'S ISLAND · 79",
+ "DUR": 33.947,
+ "shots": [
+  {
+   "id": "lamp",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lamp": {
+    "flicker": 1.2,
+    "len": 12,
+    "back": 1
+   },
+   "lead": 1.0,
+   "parent": "lamp",
+   "a": 0.0,
+   "b": 12.564,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.207,
+     "sub": "At three twelve the great lamp shuddered and went out, the way it had not done since the summer.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.74
+      ],
+      [
+       "three",
+       2.74,
+       3.05
+      ],
+      [
+       "twelve",
+       3.05,
+       3.62
+      ],
+      [
+       "the",
+       3.62,
+       3.7
+      ],
+      [
+       "great",
+       3.7,
+       4.02
+      ],
+      [
+       "lamp",
+       4.02,
+       4.37
+      ],
+      [
+       "shuddered",
+       4.37,
+       4.86
+      ],
+      [
+       "and",
+       4.86,
+       4.97
+      ],
+      [
+       "went",
+       4.97,
+       5.15
+      ],
+      [
+       "out,",
+       5.15,
+       5.45
+      ],
+      [
+       "the",
+       5.84,
+       5.91
+      ],
+      [
+       "way",
+       5.91,
+       6.17
+      ],
+      [
+       "it",
+       6.17,
+       6.24
+      ],
+      [
+       "had",
+       6.24,
+       6.36
+      ],
+      [
+       "not",
+       6.36,
+       6.65
+      ],
+      [
+       "done",
+       6.65,
+       7.0
+      ],
+      [
+       "since",
+       7.0,
+       7.28
+      ],
+      [
+       "the",
+       7.28,
+       7.37
+      ],
+      [
+       "summer.",
+       7.37,
+       7.81
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 8.257,
+     "d": 3.587,
+     "sub": "Twelve seconds of dark. The old trouble, back for one night.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Twelve",
+       8.257,
+       8.587
+      ],
+      [
+       "seconds",
+       8.587,
+       9.007
+      ],
+      [
+       "of",
+       9.007,
+       9.097
+      ],
+      [
+       "dark.",
+       9.097,
+       9.617
+      ],
+      [
+       "The",
+       9.927,
+       10.077
+      ],
+      [
+       "old",
+       10.077,
+       10.337
+      ],
+      [
+       "trouble,",
+       10.337,
+       10.807
+      ],
+      [
+       "back",
+       10.807,
+       11.067
+      ],
+      [
+       "for",
+       11.067,
+       11.207
+      ],
+      [
+       "one",
+       11.207,
+       11.487
+      ],
+      [
+       "night.",
+       11.487,
+       11.847
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stairs1",
+   "parent": "stairs",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "r",
+     "lit": 0.6,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "lamp": "off",
+   "a": 12.564,
+   "b": 19.819,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 13.384,
+     "d": 5.715,
+     "sub": "And in the dark, Gus heard it climbing. Not footsteps. A sound like pages being turned.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       13.384,
+       13.514
+      ],
+      [
+       "in",
+       13.514,
+       13.604
+      ],
+      [
+       "the",
+       13.604,
+       13.684
+      ],
+      [
+       "dark,",
+       13.684,
+       14.124
+      ],
+      [
+       "Gus",
+       14.124,
+       14.414
+      ],
+      [
+       "heard",
+       14.414,
+       14.654
+      ],
+      [
+       "it",
+       14.654,
+       14.724
+      ],
+      [
+       "climbing.",
+       14.724,
+       15.284
+      ],
+      [
+       "Not",
+       15.644,
+       15.884
+      ],
+      [
+       "footsteps.",
+       15.884,
+       16.634
+      ],
+      [
+       "A",
+       16.974,
+       17.034
+      ],
+      [
+       "sound",
+       17.034,
+       17.484
+      ],
+      [
+       "like",
+       17.484,
+       17.654
+      ],
+      [
+       "pages",
+       17.654,
+       18.234
+      ],
+      [
+       "being",
+       18.234,
+       18.514
+      ],
+      [
+       "turned.",
+       18.514,
+       19.094
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer.",
+     "On the longest night,"
+    ],
+    "write": "F",
+    "at": [
+     2.6,
+     3.0
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 19.819,
+   "b": 25.237,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 20.144,
+     "d": 3.5,
+     "sub": "When the light came back, there was one new letter on the page.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "When",
+       20.144,
+       20.254
+      ],
+      [
+       "the",
+       20.254,
+       20.314
+      ],
+      [
+       "light",
+       20.314,
+       20.614
+      ],
+      [
+       "came",
+       20.614,
+       20.914
+      ],
+      [
+       "back,",
+       20.914,
+       21.594
+      ],
+      [
+       "there",
+       21.594,
+       21.734
+      ],
+      [
+       "was",
+       21.734,
+       21.934
+      ],
+      [
+       "one",
+       21.934,
+       22.194
+      ],
+      [
+       "new",
+       22.194,
+       22.414
+      ],
+      [
+       "letter",
+       22.414,
+       22.774
+      ],
+      [
+       "on",
+       22.774,
+       22.884
+      ],
+      [
+       "the",
+       22.884,
+       22.944
+      ],
+      [
+       "page.",
+       22.944,
+       23.644
+      ]
+     ]
+    },
+    {
+     "id": "n5",
+     "t": 24.544,
+     "d": 0.533,
+     "sub": "F.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "F.",
+       24.544,
+       24.994
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "at": [
+     21.4,
+     9.8,
+     -20.4
+    ],
+    "az": [
+     40,
+     48
+    ],
+    "d": [
+     4.76,
+     4.42
+    ],
+    "h": [
+     3.0,
+     2.75
+    ],
+    "orig": {
+     "az": [
+      40,
+      48
+     ],
+     "d": [
+      5.6,
+      5.2
+     ],
+     "h": [
+      2.4,
+      2.2
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1,
+     "lit": 0.8
+    }
+   },
+   "lamp": "on",
+   "lead": 0.3,
+   "tail": 1.0,
+   "parent": "gus",
+   "a": 25.237,
+   "b": 33.947,
+   "vo": [],
+   "camEnd": 1.0
+  }
+ ],
+ "hook": "At 3:12 the great lamp went dark. Something was on the stairs.",
+ "hookEnd": 2.3,
+ "ask": "How do you keep a lamp from ever going dark?",
+ "askAt": 25.747,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 29.147,
+ "outro": "mabel",
+ "next": {
+  "part": 80,
+  "title": "A hundred and forty kitchens",
+  "when": "TONIGHT"
+ }
+}

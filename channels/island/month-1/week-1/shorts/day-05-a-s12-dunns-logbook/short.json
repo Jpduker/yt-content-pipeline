@@ -426,7 +426,7 @@
  "next": {
   "part": 13,
   "title": "The horn comes from under the island",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

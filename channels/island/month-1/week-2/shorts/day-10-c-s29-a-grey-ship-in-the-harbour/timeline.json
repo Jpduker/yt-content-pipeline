@@ -1,7 +1,7 @@
 {
  "code": "S29",
  "title": "A grey ship in the harbour",
- "label": "THE KEEPER'S ISLAND \u00b7 29",
+ "label": "THE KEEPER'S ISLAND · 29",
  "DUR": 40.569,
  "shots": [
   {
@@ -848,6 +848,6 @@
  "next": {
   "part": 30,
   "title": "The man in the pale suit",
-  "when": "TONIGHT"
+  "when": "TOMORROW"
  }
 }

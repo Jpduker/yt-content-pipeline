@@ -1,7 +1,7 @@
 {
  "code": "S03",
  "title": "The lamp-room clock is twelve seconds slow",
- "label": "THE KEEPER'S ISLAND \u00b7 3",
+ "label": "THE KEEPER'S ISLAND · 3",
  "DUR": 43.784,
  "shots": [
   {
@@ -768,7 +768,7 @@
      "id": "n6",
      "t": 28.941,
      "d": 4.124,
-     "sub": "Too big for a gull. Far too big. Those were a diver\u2019s fins.",
+     "sub": "Too big for a gull. Far too big. Those were a diver’s fins.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -829,7 +829,7 @@
        31.901
       ],
       [
-       "diver\u2019s",
+       "diver’s",
        31.901,
        32.441
       ],
@@ -960,7 +960,7 @@
  ],
  "hook": "The lamp-room clock was twelve seconds slow. Nobody had touched it.",
  "hookEnd": 2.3,
- "ask": "Who climbs a lighthouse\u2026 from the sea?",
+ "ask": "Who climbs a lighthouse… from the sea?",
  "askAt": 35.784,
  "music": {
   "mood": "mystery"
@@ -971,6 +971,6 @@
  "next": {
   "part": 4,
   "title": "Pip saw someone on the rocks",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  }
 }

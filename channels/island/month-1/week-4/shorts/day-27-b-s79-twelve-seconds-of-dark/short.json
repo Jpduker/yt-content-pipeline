@@ -1,0 +1,261 @@
+{
+ "code": "S79",
+ "day": "2026-12-27",
+ "slot": 2,
+ "title": "Twelve seconds of dark",
+ "hook": "At 3:12 the great lamp went dark. Something was on the stairs.",
+ "ask": "How do you keep a lamp from ever going dark?",
+ "askLen": 3.4,
+ "music": {
+  "mood": "dread",
+  "track": "yt-audio-library/dramatic/Body of Water - TrackTribe.mp3",
+  "hit": [
+   19.82,
+   271.6
+  ],
+  "fadeIn": 0.8,
+  "credit": "Body of Water · TrackTribe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "lamp",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n1",
+     "text": "At three twelve the great lamp shuddered and went out, the way it had not done since the summer."
+    },
+    {
+     "id": "n2",
+     "text": "Twelve seconds of dark. The old trouble, back for one night.",
+     "pause": 0.6
+    }
+   ],
+   "lamp": {
+    "flicker": 1.2,
+    "len": 12,
+    "back": 1
+   },
+   "lead": 1.0,
+   "parent": "lamp",
+   "amb": "creaks"
+  },
+  {
+   "id": "stairs1",
+   "parent": "stairs",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "r",
+     "lit": 0.6,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "And in the dark, Gus heard it climbing. Not footsteps. A sound like pages being turned.",
+     "pause": 0.8
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "lamp": "off",
+   "amb": "creaks"
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "When the light came back, there was one new letter on the page.",
+     "pause": 0.3
+    },
+    {
+     "id": "n5",
+     "text": "F.",
+     "pause": 0.9
+    }
+   ],
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer.",
+     "On the longest night,"
+    ],
+    "write": "F",
+    "at": [
+     2.6,
+     3.0
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "amb": "creaks"
+  },
+  {
+   "id": "gus",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "at": [
+     21.4,
+     9.8,
+     -20.4
+    ],
+    "az": [
+     40,
+     48
+    ],
+    "d": [
+     4.76,
+     4.42
+    ],
+    "h": [
+     3.0,
+     2.75
+    ],
+    "orig": {
+     "az": [
+      40,
+      48
+     ],
+     "d": [
+      5.6,
+      5.2
+     ],
+     "h": [
+      2.4,
+      2.2
+     ]
+    }
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "up",
+     "face": "r",
+     "hero": 1,
+     "lit": 0.8
+    }
+   },
+   "lines": [],
+   "lamp": "on",
+   "lead": 0.3,
+   "tail": 1.0,
+   "parent": "gus",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "a dark lighthouse stairwell at night, something black climbing the spiral stairs, an old keeper holding a lantern at the bottom",
+ "thumbText": "12 SECONDS",
+ "outro": "mabel",
+ "label": "THE KEEPER'S ISLAND · 79",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 80,
+  "title": "A hundred and forty kitchens",
+  "when": "TONIGHT"
+ }
+}

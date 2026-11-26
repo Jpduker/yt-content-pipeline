@@ -1,7 +1,7 @@
 {
  "code": "S34",
  "title": "The contract in the sand",
- "label": "THE KEEPER'S ISLAND \u00b7 34",
+ "label": "THE KEEPER'S ISLAND · 34",
  "DUR": 42.26,
  "shots": [
   {
@@ -64,7 +64,7 @@
      "id": "n1",
      "t": 2.6,
      "d": 7.704,
-     "sub": "Rollo had come along in Gus\u2019s coat pocket, uninvited. He found the paper wedged under a crate, and tried to eat it.",
+     "sub": "Rollo had come along in Gus’s coat pocket, uninvited. He found the paper wedged under a crate, and tried to eat it.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -95,7 +95,7 @@
        4.12
       ],
       [
-       "Gus\u2019s",
+       "Gus’s",
        4.12,
        4.55
       ],
@@ -815,7 +815,7 @@
  "outro": "mabel",
  "next": {
   "part": 35,
-  "title": "Dunn\u2019s confession",
-  "when": "TOMORROW"
+  "title": "Dunn’s confession",
+  "when": "TONIGHT"
  }
 }

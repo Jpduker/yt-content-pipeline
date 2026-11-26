@@ -1,0 +1,894 @@
+{
+ "code": "S43",
+ "title": "A shadow nobody owned",
+ "label": "THE KEEPER'S ISLAND \u00b7 43",
+ "DUR": 43.581,
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -25.5,
+     -22.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.6,
+      13.0
+     ],
+     "to": [
+      8.8,
+      13.3
+     ],
+     "walk": [
+      0.3,
+      2.2
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      6.2,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      8.0,
+      13.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.13,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.37,
+     "sub": "Monday. The quay was busy for the first time since the storm. Parcels, nets, gossip.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Monday.",
+       2.6,
+       3.24
+      ],
+      [
+       "The",
+       3.24,
+       3.35
+      ],
+      [
+       "quay",
+       3.35,
+       3.63
+      ],
+      [
+       "was",
+       3.63,
+       3.82
+      ],
+      [
+       "busy",
+       3.82,
+       4.19
+      ],
+      [
+       "for",
+       4.19,
+       4.32
+      ],
+      [
+       "the",
+       4.32,
+       4.39
+      ],
+      [
+       "first",
+       4.39,
+       4.72
+      ],
+      [
+       "time",
+       4.72,
+       5.01
+      ],
+      [
+       "since",
+       5.01,
+       5.25
+      ],
+      [
+       "the",
+       5.25,
+       5.34
+      ],
+      [
+       "storm.",
+       5.34,
+       5.94
+      ],
+      [
+       "Parcels,",
+       6.35,
+       6.99
+      ],
+      [
+       "nets,",
+       6.99,
+       7.39
+      ],
+      [
+       "gossip.",
+       7.39,
+       7.97
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -7
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.6,
+      13.0
+     ],
+     "to": [
+      8.8,
+      13.3
+     ],
+     "walk": [
+      -7.645,
+      -5.745
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "dunn": {
+     "at": [
+      6.2,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "marlo": {
+     "at": [
+      5.2,
+      13.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      8.0,
+      13.8
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.13,
+   "b": 13.53,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.605,
+     "d": 4.205,
+     "sub": "Gus counted people out of habit. Seven. Then he counted shadows.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       8.605,
+       8.945
+      ],
+      [
+       "counted",
+       8.945,
+       9.345
+      ],
+      [
+       "people",
+       9.345,
+       9.715
+      ],
+      [
+       "out",
+       9.715,
+       9.775
+      ],
+      [
+       "of",
+       9.775,
+       9.865
+      ],
+      [
+       "habit.",
+       9.865,
+       10.495
+      ],
+      [
+       "Seven.",
+       10.495,
+       11.025
+      ],
+      [
+       "Then",
+       11.335,
+       11.535
+      ],
+      [
+       "he",
+       11.535,
+       11.655
+      ],
+      [
+       "counted",
+       11.655,
+       12.075
+      ],
+      [
+       "shadows.",
+       12.075,
+       12.805
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shade1",
+   "parent": "shade",
+   "hero0": "shade",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     39,
+     39
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      11.0,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.8,
+      13.3
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 13.53,
+   "b": 16.962,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 14.2,
+     "d": 2.602,
+     "sub": "Eight. The eighth had nobody standing over it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Eight.",
+       14.2,
+       14.67
+      ],
+      [
+       "The",
+       14.67,
+       14.86
+      ],
+      [
+       "eighth",
+       14.86,
+       15.19
+      ],
+      [
+       "had",
+       15.19,
+       15.37
+      ],
+      [
+       "nobody",
+       15.37,
+       15.84
+      ],
+      [
+       "standing",
+       15.84,
+       16.31
+      ],
+      [
+       "over",
+       16.31,
+       16.66
+      ],
+      [
+       "it.",
+       16.66,
+       16.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shade2",
+   "parent": "shade",
+   "hero0": "shade",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -35,
+     -33
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      11.0,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.8,
+      13.3
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 16.962,
+   "b": 23.959,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 17.587,
+     "d": 5.652,
+     "sub": "It stood on its own at the empty berth where the barge had been. Upright. Wearing a bowler hat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       17.587,
+       17.707
+      ],
+      [
+       "stood",
+       17.707,
+       17.977
+      ],
+      [
+       "on",
+       17.977,
+       18.107
+      ],
+      [
+       "its",
+       18.107,
+       18.277
+      ],
+      [
+       "own",
+       18.277,
+       18.557
+      ],
+      [
+       "at",
+       18.557,
+       18.627
+      ],
+      [
+       "the",
+       18.627,
+       18.797
+      ],
+      [
+       "empty",
+       18.797,
+       19.127
+      ],
+      [
+       "berth",
+       19.127,
+       19.557
+      ],
+      [
+       "where",
+       19.557,
+       19.677
+      ],
+      [
+       "the",
+       19.677,
+       19.747
+      ],
+      [
+       "barge",
+       19.747,
+       20.237
+      ],
+      [
+       "had",
+       20.237,
+       20.397
+      ],
+      [
+       "been.",
+       20.397,
+       20.697
+      ],
+      [
+       "Upright.",
+       21.107,
+       21.567
+      ],
+      [
+       "Wearing",
+       21.967,
+       22.337
+      ],
+      [
+       "a",
+       22.337,
+       22.397
+      ],
+      [
+       "bowler",
+       22.397,
+       22.877
+      ],
+      [
+       "hat.",
+       22.877,
+       23.237
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -72,
+     -70
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.8,
+      13.3
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 23.959,
+   "b": 28.322,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 24.579,
+     "d": 3.583,
+     "sub": "Nobody else on the quay saw it. Or nobody else would say.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nobody",
+       24.579,
+       25.059
+      ],
+      [
+       "else",
+       25.059,
+       25.349
+      ],
+      [
+       "on",
+       25.349,
+       25.489
+      ],
+      [
+       "the",
+       25.489,
+       25.559
+      ],
+      [
+       "quay",
+       25.559,
+       25.839
+      ],
+      [
+       "saw",
+       25.839,
+       26.259
+      ],
+      [
+       "it.",
+       26.259,
+       26.349
+      ],
+      [
+       "Or",
+       26.699,
+       26.859
+      ],
+      [
+       "nobody",
+       26.859,
+       27.359
+      ],
+      [
+       "else",
+       27.359,
+       27.579
+      ],
+      [
+       "would",
+       27.579,
+       27.749
+      ],
+      [
+       "say.",
+       27.749,
+       28.149
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.8,
+      13.3
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 28.322,
+   "b": 43.581,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 28.997,
+     "d": 5.884,
+     "sub": "When Gus looked again, the berth was empty, and the noon sun shone straight through where it had stood.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "When",
+       28.997,
+       29.157
+      ],
+      [
+       "Gus",
+       29.157,
+       29.417
+      ],
+      [
+       "looked",
+       29.417,
+       29.637
+      ],
+      [
+       "again,",
+       29.637,
+       30.357
+      ],
+      [
+       "the",
+       30.357,
+       30.487
+      ],
+      [
+       "berth",
+       30.487,
+       30.877
+      ],
+      [
+       "was",
+       30.877,
+       31.087
+      ],
+      [
+       "empty,",
+       31.087,
+       31.567
+      ],
+      [
+       "and",
+       31.947,
+       32.067
+      ],
+      [
+       "the",
+       32.067,
+       32.127
+      ],
+      [
+       "noon",
+       32.127,
+       32.447
+      ],
+      [
+       "sun",
+       32.447,
+       32.777
+      ],
+      [
+       "shone",
+       32.777,
+       33.177
+      ],
+      [
+       "straight",
+       33.177,
+       33.607
+      ],
+      [
+       "through",
+       33.607,
+       33.887
+      ],
+      [
+       "where",
+       33.887,
+       34.127
+      ],
+      [
+       "it",
+       34.127,
+       34.187
+      ],
+      [
+       "had",
+       34.187,
+       34.307
+      ],
+      [
+       "stood.",
+       34.307,
+       34.877
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.859
+  }
+ ],
+ "hook": "Noon on the quay. Seven people. Eight shadows.",
+ "hookEnd": 2.3,
+ "ask": "A shadow with no owner. Where does it go when the sun goes down?",
+ "askAt": 35.181,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 38.781,
+ "outro": "mabel",
+ "next": {
+  "part": 44,
+  "title": "The end of Wren\u2019s story",
+  "when": "TONIGHT"
+ }
+}

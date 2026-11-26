@@ -1,0 +1,961 @@
+{
+ "code": "S47",
+ "title": "The last name in the ledger",
+ "label": "THE KEEPER'S ISLAND · 47",
+ "DUR": 48.145,
+ "shots": [
+  {
+   "id": "garden1",
+   "parent": "garden",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.41,
+    "az": [
+     -26.5,
+     -23.5
+    ],
+    "d": [
+     14.06,
+     13.78
+    ],
+    "h": [
+     6.47,
+     6.34
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      9.2
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 9.63,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.87,
+     "sub": "The lanterns held until a quarter to four. Then the dark went back into the rock, as if it had somewhere to be.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       2.6,
+       2.68
+      ],
+      [
+       "lanterns",
+       2.68,
+       3.34
+      ],
+      [
+       "held",
+       3.34,
+       3.78
+      ],
+      [
+       "until",
+       3.78,
+       4.07
+      ],
+      [
+       "a",
+       4.07,
+       4.1
+      ],
+      [
+       "quarter",
+       4.1,
+       4.46
+      ],
+      [
+       "to",
+       4.46,
+       4.56
+      ],
+      [
+       "four.",
+       4.56,
+       5.14
+      ],
+      [
+       "Then",
+       5.65,
+       5.88
+      ],
+      [
+       "the",
+       5.88,
+       5.97
+      ],
+      [
+       "dark",
+       5.97,
+       6.42
+      ],
+      [
+       "went",
+       6.42,
+       6.6
+      ],
+      [
+       "back",
+       6.6,
+       6.88
+      ],
+      [
+       "into",
+       6.88,
+       7.04
+      ],
+      [
+       "the",
+       7.04,
+       7.14
+      ],
+      [
+       "rock,",
+       7.14,
+       7.67
+      ],
+      [
+       "as",
+       7.93,
+       8.11
+      ],
+      [
+       "if",
+       8.11,
+       8.22
+      ],
+      [
+       "it",
+       8.22,
+       8.29
+      ],
+      [
+       "had",
+       8.29,
+       8.53
+      ],
+      [
+       "somewhere",
+       8.53,
+       8.98
+      ],
+      [
+       "to",
+       8.98,
+       9.1
+      ],
+      [
+       "be.",
+       9.1,
+       9.47
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garden2",
+   "parent": "garden",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     1,
+     36
+    ],
+    "d": [
+     7.5,
+     7.13
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      -3.6,
+      9.2
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 9.63,
+   "b": 14.794,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.105,
+     "d": 3.969,
+     "sub": "At noon, Wren opened the wreckers’ ledger at the very last page.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       10.105,
+       10.235
+      ],
+      [
+       "noon,",
+       10.235,
+       10.935
+      ],
+      [
+       "Wren",
+       10.935,
+       11.185
+      ],
+      [
+       "opened",
+       11.185,
+       11.635
+      ],
+      [
+       "the",
+       11.635,
+       11.695
+      ],
+      [
+       "wreckers’",
+       11.695,
+       12.125
+      ],
+      [
+       "ledger",
+       12.125,
+       12.575
+      ],
+      [
+       "at",
+       12.575,
+       12.655
+      ],
+      [
+       "the",
+       12.655,
+       12.735
+      ],
+      [
+       "very",
+       12.735,
+       13.095
+      ],
+      [
+       "last",
+       13.095,
+       13.435
+      ],
+      [
+       "page.",
+       13.435,
+       14.075
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truth1",
+   "parent": "truth",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     -21,
+     -21
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 14.794,
+   "b": 20.406,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 15.414,
+     "d": 4.832,
+     "sub": "Nineteen twenty-six. Sold, one shadow, to S. Crane, for four years of life at sea.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Nineteen",
+       15.414,
+       15.824
+      ],
+      [
+       "twenty-six.",
+       15.824,
+       16.594
+      ],
+      [
+       "Sold,",
+       16.954,
+       17.314
+      ],
+      [
+       "one",
+       17.314,
+       17.534
+      ],
+      [
+       "shadow,",
+       17.534,
+       17.914
+      ],
+      [
+       "to",
+       17.914,
+       18.064
+      ],
+      [
+       "S.",
+       18.064,
+       18.264
+      ],
+      [
+       "Crane,",
+       18.264,
+       18.734
+      ],
+      [
+       "for",
+       18.734,
+       18.864
+      ],
+      [
+       "four",
+       18.864,
+       19.124
+      ],
+      [
+       "years",
+       19.124,
+       19.374
+      ],
+      [
+       "of",
+       19.374,
+       19.444
+      ],
+      [
+       "life",
+       19.444,
+       19.724
+      ],
+      [
+       "at",
+       19.724,
+       19.814
+      ],
+      [
+       "sea.",
+       19.814,
+       20.244
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truth2",
+   "parent": "truth",
+   "hero0": "wren",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     35,
+     35
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      8.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 20.406,
+   "b": 25.127,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 21.081,
+     "d": 3.326,
+     "sub": "Signed by the last of the wreckers. Your grandfather, Gus.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Signed",
+       21.081,
+       21.451
+      ],
+      [
+       "by",
+       21.451,
+       21.601
+      ],
+      [
+       "the",
+       21.601,
+       21.681
+      ],
+      [
+       "last",
+       21.681,
+       22.021
+      ],
+      [
+       "of",
+       22.021,
+       22.081
+      ],
+      [
+       "the",
+       22.081,
+       22.171
+      ],
+      [
+       "wreckers.",
+       22.171,
+       22.751
+      ],
+      [
+       "Your",
+       23.031,
+       23.171
+      ],
+      [
+       "grandfather,",
+       23.171,
+       23.851
+      ],
+      [
+       "Gus.",
+       23.851,
+       24.411
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -10,
+     -10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 25.127,
+   "b": 31.13,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 25.747,
+     "d": 5.223,
+     "sub": "Gus had his grandfather’s watch. His grandfather’s cap. His grandfather’s name.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       25.747,
+       26.067
+      ],
+      [
+       "had",
+       26.067,
+       26.257
+      ],
+      [
+       "his",
+       26.257,
+       26.407
+      ],
+      [
+       "grandfather’s",
+       26.407,
+       27.187
+      ],
+      [
+       "watch.",
+       27.187,
+       27.767
+      ],
+      [
+       "His",
+       28.077,
+       28.237
+      ],
+      [
+       "grandfather’s",
+       28.237,
+       29.027
+      ],
+      [
+       "cap.",
+       29.027,
+       29.447
+      ],
+      [
+       "His",
+       29.707,
+       29.867
+      ],
+      [
+       "grandfather’s",
+       29.867,
+       30.627
+      ],
+      [
+       "name.",
+       30.627,
+       30.957
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -52,
+     -17
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "a": 31.13,
+   "b": 34.747,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 31.605,
+     "d": 2.982,
+     "sub": "He had never once asked what his grandfather had been.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       31.605,
+       31.675
+      ],
+      [
+       "had",
+       31.675,
+       31.795
+      ],
+      [
+       "never",
+       31.795,
+       32.035
+      ],
+      [
+       "once",
+       32.035,
+       32.405
+      ],
+      [
+       "asked",
+       32.405,
+       33.055
+      ],
+      [
+       "what",
+       33.055,
+       33.265
+      ],
+      [
+       "his",
+       33.265,
+       33.405
+      ],
+      [
+       "grandfather",
+       33.405,
+       34.105
+      ],
+      [
+       "had",
+       34.105,
+       34.285
+      ],
+      [
+       "been.",
+       34.285,
+       34.585
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus3",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.6,
+      8.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 34.747,
+   "b": 48.145,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 35.422,
+     "d": 3.823,
+     "sub": "Now his grandfather’s shadow had come home, looking for family.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Now",
+       35.422,
+       35.752
+      ],
+      [
+       "his",
+       35.752,
+       35.952
+      ],
+      [
+       "grandfather’s",
+       35.952,
+       36.612
+      ],
+      [
+       "shadow",
+       36.612,
+       37.082
+      ],
+      [
+       "had",
+       37.082,
+       37.192
+      ],
+      [
+       "come",
+       37.192,
+       37.452
+      ],
+      [
+       "home,",
+       37.452,
+       37.902
+      ],
+      [
+       "looking",
+       38.222,
+       38.512
+      ],
+      [
+       "for",
+       38.512,
+       38.652
+      ],
+      [
+       "family.",
+       38.652,
+       39.242
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.798
+  }
+ ],
+ "hook": "In daylight, Wren said the name. Gus had to sit down.",
+ "hookEnd": 2.3,
+ "ask": "If a shadow comes home to the family, who is left in the family but Gus?",
+ "askAt": 39.545,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 43.345,
+ "outro": "log",
+ "next": {
+  "part": 48,
+  "title": "What Dunn’s father saw",
+  "when": "TOMORROW"
+ }
+}

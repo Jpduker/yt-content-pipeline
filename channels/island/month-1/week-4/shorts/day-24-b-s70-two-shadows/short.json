@@ -1,0 +1,357 @@
+{
+ "code": "S70",
+ "day": "2026-12-24",
+ "slot": 2,
+ "title": "Two shadows",
+ "hook": "Gus needed Fenwick in the sun for one second. Pip gave him two.",
+ "ask": "A man with two shadows. Where did he get the second one?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "dread",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   26.56,
+   38.5
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -25.5,
+     -22.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      9.8,
+      12.6
+     ],
+     "pose": "ledger",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.6,
+      13.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "pip": {
+     "at": [
+      6,
+      20
+     ],
+     "to": [
+      9.6,
+      13.2
+     ],
+     "walk": [
+      1.0,
+      2.6
+     ],
+     "y": 3,
+     "pose": "fly",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "At noon Fenwick stood in the shade of the harbour office, as always, measuring the quay."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -36,
+     -36
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      9.8,
+      12.6
+     ],
+     "pose": "ledger",
+     "face": "r",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      7.6,
+      13.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "pip": {
+     "at": [
+      6,
+      20
+     ],
+     "to": [
+      9.6,
+      13.2
+     ],
+     "walk": [
+      -6.998,
+      -5.398
+     ],
+     "y": 3,
+     "pose": "fly",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Pip dropped out of the sky at him, screaming, and Fenwick stepped back without thinking.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard"
+  },
+  {
+   "id": "sun1",
+   "parent": "sun",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     6,
+     41
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "One step. Out of the shade. Into the full noon light.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "harbour"
+  },
+  {
+   "id": "sun2",
+   "parent": "sun",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -40,
+     -38
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "On the stones at his feet lay two shadows. His own. And one more, pointing the wrong way, wearing a bowler hat.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "harbour"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -74,
+     -77
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.6,
+      13.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n5",
+     "text": "Crane’s shadow had found its master.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "amb": "harbour"
+  }
+ ],
+ "thumb": "noon on a stone quay, a tall man in a blue coat and top hat with TWO shadows on the stones, the second one wearing a bowler hat and pointing the wrong way",
+ "thumbText": "TWO SHADOWS",
+ "outro": "mabel",
+ "label": "THE KEEPER'S ISLAND · 70",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 71,
+  "title": "A ship for every year",
+  "when": "TONIGHT"
+ }
+}

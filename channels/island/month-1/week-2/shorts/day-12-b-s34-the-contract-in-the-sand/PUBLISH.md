@@ -1,6 +1,5 @@
 # S34 · The contract in the sand
-**Upload:** month 1 · **day 12, slot b** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 47 s** · **File:** final\day-12-b-s34-the-contract-in-the-sand.mp4 · not made for kids
-**File:** final/2026-12-02-s34-the-contract-in-the-sand.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 12, slot b** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 42 s** · **File:** final\day-12-b-s34-the-contract-in-the-sand.mp4 · not made for kids
 
 ## Title (≤100 chars)
 The contract in the sand | The Keeper's Island, part 34
@@ -21,7 +20,7 @@ Channel: Tiny Worlds, Big Secrets · series: The Keeper's Island.
 the keeper's island, lighthouse mystery, pixel art story, animated short story, mystery shorts, storytime animation, cozy mystery, serial story, lighthouse keeper, riddle story, pixel art animation, diorama, island mystery, cliffhanger, chapter 3 part 6
 
 ## Pinned comment (post right after upload)
-The debt was never owed to the sea. So who is Silas Crane collecting for?  — Part 35 tomorrow. All clues are already on screen.
+The debt was never owed to the sea. So who is Silas Crane collecting for?  — Part 35 tonight. All clues are already on screen.
 
 ## Thumbnail (Gemini prompt — Shorts mostly show frame 1, but set it anyway)
 Vertical 9:16 illustration, pixel-art characters standing like paper cut-outs inside a lit, fogged 3D miniature diorama seen from a high three-quarter angle with a tilt-shift blur band, heavy vignette, strong bloom on every lamp. Scene: in a glowing sea cave, a tiny mouse holding a torn salt-stained paper contract, an old keeper reading it by lantern. Palette: cold blue night (or pale daylight where stated) against warm amber practicals; the old keeper wears a sea-green oilskin coat, mustard scarf, navy wool cap, white beard. No text, no logos, no game references. Leave the top 20 % and bottom 25 % uncluttered.

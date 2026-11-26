@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "When the sun came up, Fenwick was sitting at the foot of the tower. His hair had gone white in one night.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "A hundred and nine, Mr Keeper. I had quite forgotten.",
+  "voice": "bm_daniel",
+  "speed": 0.92
+ },
+ {
+  "id": "n2",
+  "text": "Marlo took him across on the first ferry. One way, as booked.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Up in the lamp room, under the unfinished line, someone had written one more word.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "Gus knew the hand. His grandfather\u2019s. Kept.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

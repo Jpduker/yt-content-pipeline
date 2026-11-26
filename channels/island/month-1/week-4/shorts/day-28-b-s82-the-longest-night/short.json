@@ -1,0 +1,333 @@
+{
+ "code": "S82",
+ "day": "2026-12-28",
+ "slot": 2,
+ "title": "The longest night",
+ "hook": "The longest night. Every window on the island was lit.",
+ "ask": "Three hours to 3:12. What would you do with twelve seconds of dark?",
+ "askLen": 3.8,
+ "music": {
+  "mood": "mystery",
+  "track": "yt-audio-library/mystery/Wandering - Nat Keefe.mp3",
+  "hit": [
+   26.47,
+   51.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Wandering · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "island",
+   "time": "night",
+   "cam": {
+    "type": "map",
+    "from": [
+     -40,
+     34,
+     52
+    ],
+    "to": [
+     -32,
+     28,
+     42
+    ],
+    "look": [
+     16,
+     6,
+     -30
+    ],
+    "look2": [
+     12,
+     6,
+     -14
+    ],
+    "fov": 34,
+    "band": 0.45
+   },
+   "cast": {},
+   "lines": [
+    {
+     "id": "n1",
+     "text": "At dusk on the longest night, the island lit itself. Every window. Every doorstep. A ring of candles round the tower."
+    },
+    {
+     "id": "n2",
+     "text": "From the sea, Marlo said later, it looked like a second sky.",
+     "pause": 0.6,
+     "swell": true
+    }
+   ],
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "lead": 1.0,
+   "parent": "island",
+   "amb": "creaks"
+  },
+  {
+   "id": "edge1",
+   "parent": "edge",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     73.5,
+     76.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      38.5,
+      41.5
+     ],
+     "d": [
+      14.84,
+      14.55
+     ],
+     "h": [
+      6.83,
+      6.69
+     ]
+    }
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      18.6,
+      -16.4
+     ],
+     "to": [
+      19.0,
+      -17.0
+     ],
+     "walk": [
+      0.3,
+      1.8
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "At midnight, Fenwick came up the cliff path and stopped at the edge of the candles."
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "edge2",
+   "parent": "edge",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     54,
+     54
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      18.6,
+      -16.4
+     ],
+     "to": [
+      19.0,
+      -17.0
+     ],
+     "walk": [
+      -4.748,
+      -3.248
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Three hours, Mr Keeper. Then your lamp sleeps for twelve seconds. It always does.",
+     "dlg": "FENWICK",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     0,
+     -3
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 1,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Gus didn’t answer. He had already decided what to do at three twelve.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "ringAt": [
+    21.4,
+    9.3,
+    -20.4,
+    4.2
+   ],
+   "lamp": "on",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "a tiny island at night with every window lit and a ring of candles around a white lighthouse, stars above, reflections in the sea",
+ "thumbText": "THE LONGEST NIGHT",
+ "outro": "mabel",
+ "label": "THE KEEPER'S ISLAND · 82",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 83,
+  "title": "Light from every side",
+  "when": "TONIGHT"
+ }
+}

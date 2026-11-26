@@ -1,7 +1,7 @@
 {
  "code": "S06",
  "title": "Three cables, one cut",
- "label": "THE KEEPER'S ISLAND \u00b7 6",
+ "label": "THE KEEPER'S ISLAND · 6",
  "DUR": 43.455,
  "shots": [
   {
@@ -499,7 +499,7 @@
      "id": "n4",
      "t": 20.701,
      "d": 5.406,
-     "sub": "The window was open. The stairs were\u2026 painted. Dunn had painted them that very morning.",
+     "sub": "The window was open. The stairs were… painted. Dunn had painted them that very morning.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -535,7 +535,7 @@
        22.901
       ],
       [
-       "were\u2026",
+       "were…",
        22.901,
        23.011
       ],
@@ -780,6 +780,6 @@
  "next": {
   "part": 7,
   "title": "The door in the rock",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  }
 }

@@ -1,7 +1,7 @@
 {
  "code": "S24",
  "title": "The second key",
- "label": "THE KEEPER'S ISLAND \u00b7 24",
+ "label": "THE KEEPER'S ISLAND · 24",
  "DUR": 41.755,
  "shots": [
   {
@@ -813,7 +813,7 @@
    "camEnd": 3.984
   }
  ],
- "hook": "The under-lamp has a lock. Only a keeper\u2019s key fits it.",
+ "hook": "The under-lamp has a lock. Only a keeper’s key fits it.",
  "hookEnd": 2.3,
  "ask": "Sixty years in a safe, and gone the week the wrecks began. Who took it?",
  "askAt": 33.155,
@@ -825,7 +825,7 @@
  "outro": "lamp",
  "next": {
   "part": 25,
-  "title": "Wren\u2019s promise",
-  "when": "TOMORROW"
+  "title": "Wren’s promise",
+  "when": "THIS AFTERNOON"
  }
 }

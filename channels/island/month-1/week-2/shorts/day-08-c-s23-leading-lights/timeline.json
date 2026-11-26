@@ -1,7 +1,7 @@
 {
  "code": "S23",
  "title": "Leading lights",
- "label": "THE KEEPER'S ISLAND \u00b7 23",
+ "label": "THE KEEPER'S ISLAND · 23",
  "DUR": 45.407,
  "shots": [
   {
@@ -701,6 +701,6 @@
  "next": {
   "part": 24,
   "title": "The second key",
-  "when": "TONIGHT"
+  "when": "TOMORROW"
  }
 }

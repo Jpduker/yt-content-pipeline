@@ -327,7 +327,7 @@
  "next": {
   "part": 7,
   "title": "The door in the rock",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

@@ -1,0 +1,347 @@
+{
+ "code": "S81",
+ "day": "2026-12-28",
+ "slot": 1,
+ "title": "Marlo’s answer",
+ "hook": "Fenwick made Marlo an offer. Her grandmother’s last year, given back.",
+ "ask": "A shadow runs from the light. What if there’s nowhere left to run?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   21.41,
+   107.8
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -151.5,
+     -148.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "fenwick": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "to": [
+      -3.0,
+      36.4
+     ],
+     "walk": [
+      0.6,
+      2.4
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Marlo was bolting the ferry’s searchlight to the jetty when Fenwick walked out of the dark."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "marlo",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -136,
+     -136
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "fenwick": {
+     "at": [
+      -3.4,
+      34.8
+     ],
+     "to": [
+      -3.0,
+      36.4
+     ],
+     "walk": [
+      -7.448,
+      -5.648
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "The Wenna Grey gave me a year, Miss Marlo. I could give it back.",
+     "dlg": "FENWICK",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  },
+  {
+   "id": "no1",
+   "parent": "no",
+   "hero0": "marlo",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -100,
+     -100
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -2.4,
+      37.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 200
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "Keep it. She’d want you to choke on it.",
+     "dlg": "MARLO",
+     "pause": 0.9,
+     "emo": 0.8
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "amb": "creaks"
+  },
+  {
+   "id": "light1",
+   "parent": "light",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -50,
+     -48
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 200,
+     "lit": 1,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Marlo swung the searchlight round until it hit him full in the face.",
+     "pause": 0.4
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "amb": "creaks"
+  },
+  {
+   "id": "light2",
+   "parent": "light",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -60,
+     -63
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      -3.0,
+      36.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 200,
+     "lit": 1,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "Both his shadows ran behind him, as far as they could go.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "night on a jetty, a young woman in an orange cap swinging a bright searchlight into the face of a tall man in a top hat, two shadows thrown behind him",
+ "thumbText": "KEEP IT",
+ "outro": "lamp",
+ "label": "THE KEEPER'S ISLAND · 81",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 82,
+  "title": "The longest night",
+  "when": "THIS AFTERNOON"
+ }
+}

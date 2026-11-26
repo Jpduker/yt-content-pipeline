@@ -1,0 +1,778 @@
+{
+ "code": "S75",
+ "title": "Night one",
+ "label": "THE KEEPER'S ISLAND · 75",
+ "DUR": 37.152,
+ "shots": [
+  {
+   "id": "deck1",
+   "parent": "deck",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -61.5,
+     -58.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "a": 0.0,
+   "b": 8.415,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.85,
+     "d": 4.845,
+     "sub": "They lit the wheelhouse from every side again, and sat down beside the page to wait.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "They",
+       2.85,
+       2.98
+      ],
+      [
+       "lit",
+       2.98,
+       3.23
+      ],
+      [
+       "the",
+       3.23,
+       3.31
+      ],
+      [
+       "wheelhouse",
+       3.31,
+       3.95
+      ],
+      [
+       "from",
+       3.95,
+       4.16
+      ],
+      [
+       "every",
+       4.16,
+       4.46
+      ],
+      [
+       "side",
+       4.46,
+       4.83
+      ],
+      [
+       "again,",
+       4.83,
+       5.25
+      ],
+      [
+       "and",
+       5.59,
+       5.72
+      ],
+      [
+       "sat",
+       5.72,
+       5.98
+      ],
+      [
+       "down",
+       5.98,
+       6.32
+      ],
+      [
+       "beside",
+       6.32,
+       6.68
+      ],
+      [
+       "the",
+       6.68,
+       6.75
+      ],
+      [
+       "page",
+       6.75,
+       7.23
+      ],
+      [
+       "to",
+       7.23,
+       7.32
+      ],
+      [
+       "wait.",
+       7.32,
+       7.69
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wait1",
+   "parent": "wait",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -3.5,
+     -0.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.2,
+      14.6
+     ],
+     "to": [
+      11.0,
+      15.2
+     ],
+     "walk": [
+      0.3,
+      2.2
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "a": 8.415,
+   "b": 14.758,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 9.085,
+     "d": 5.513,
+     "sub": "At midnight Fenwick strolled down the quay in his blue coat, and stopped just outside the light.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       9.085,
+       9.215
+      ],
+      [
+       "midnight",
+       9.215,
+       9.695
+      ],
+      [
+       "Fenwick",
+       9.695,
+       10.155
+      ],
+      [
+       "strolled",
+       10.155,
+       10.655
+      ],
+      [
+       "down",
+       10.655,
+       10.905
+      ],
+      [
+       "the",
+       10.905,
+       10.965
+      ],
+      [
+       "quay",
+       10.965,
+       11.365
+      ],
+      [
+       "in",
+       11.365,
+       11.465
+      ],
+      [
+       "his",
+       11.465,
+       11.605
+      ],
+      [
+       "blue",
+       11.605,
+       11.915
+      ],
+      [
+       "coat,",
+       11.915,
+       12.335
+      ],
+      [
+       "and",
+       12.735,
+       12.865
+      ],
+      [
+       "stopped",
+       12.865,
+       13.275
+      ],
+      [
+       "just",
+       13.275,
+       13.655
+      ],
+      [
+       "outside",
+       13.655,
+       14.165
+      ],
+      [
+       "the",
+       14.165,
+       14.235
+      ],
+      [
+       "light.",
+       14.235,
+       14.595
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wait2",
+   "parent": "wait",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -44,
+     -44
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.2,
+      14.6
+     ],
+     "to": [
+      11.0,
+      15.2
+     ],
+     "walk": [
+      -5.858,
+      -3.958
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "a": 14.758,
+   "b": 17.708,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 15.233,
+     "d": 2.315,
+     "sub": "Good evening. Do carry on. I can wait.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Good",
+       15.233,
+       15.413
+      ],
+      [
+       "evening.",
+       15.413,
+       15.873
+      ],
+      [
+       "Do",
+       15.873,
+       16.043
+      ],
+      [
+       "carry",
+       16.043,
+       16.383
+      ],
+      [
+       "on.",
+       16.383,
+       16.693
+      ],
+      [
+       "I",
+       16.693,
+       16.813
+      ],
+      [
+       "can",
+       16.813,
+       16.993
+      ],
+      [
+       "wait.",
+       16.993,
+       17.543
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wait3",
+   "parent": "wait",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -88,
+     -86
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.2,
+      14.6
+     ],
+     "to": [
+      11.0,
+      15.2
+     ],
+     "walk": [
+      -8.673,
+      -6.773
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "a": 17.708,
+   "b": 21.022,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 18.133,
+     "d": 2.169,
+     "sub": "At three twelve, the page stayed clean.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       18.133,
+       18.263
+      ],
+      [
+       "three",
+       18.263,
+       18.533
+      ],
+      [
+       "twelve,",
+       18.533,
+       18.983
+      ],
+      [
+       "the",
+       18.983,
+       19.053
+      ],
+      [
+       "page",
+       19.053,
+       19.423
+      ],
+      [
+       "stayed",
+       19.423,
+       19.743
+      ],
+      [
+       "clean.",
+       19.743,
+       20.303
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twin1",
+   "parent": "twin",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -58,
+     -61
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "props": [
+    "barge"
+   ],
+   "a": 21.022,
+   "b": 37.152,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 21.942,
+     "d": 6.31,
+     "sub": "But all night, at the edge of the lanterns, his second shadow lay on the stones. Pointing at the barge.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "But",
+       21.942,
+       22.052
+      ],
+      [
+       "all",
+       22.052,
+       22.252
+      ],
+      [
+       "night,",
+       22.252,
+       22.602
+      ],
+      [
+       "at",
+       22.602,
+       22.692
+      ],
+      [
+       "the",
+       22.692,
+       22.862
+      ],
+      [
+       "edge",
+       22.862,
+       23.082
+      ],
+      [
+       "of",
+       23.082,
+       23.162
+      ],
+      [
+       "the",
+       23.162,
+       23.232
+      ],
+      [
+       "lanterns,",
+       23.232,
+       23.942
+      ],
+      [
+       "his",
+       24.242,
+       24.382
+      ],
+      [
+       "second",
+       24.382,
+       24.792
+      ],
+      [
+       "shadow",
+       24.792,
+       25.202
+      ],
+      [
+       "lay",
+       25.202,
+       25.482
+      ],
+      [
+       "on",
+       25.482,
+       25.652
+      ],
+      [
+       "the",
+       25.652,
+       25.722
+      ],
+      [
+       "stones.",
+       25.722,
+       26.492
+      ],
+      [
+       "Pointing",
+       26.872,
+       27.352
+      ],
+      [
+       "at",
+       27.352,
+       27.442
+      ],
+      [
+       "the",
+       27.442,
+       27.502
+      ],
+      [
+       "barge.",
+       27.502,
+       28.252
+      ]
+     ]
+    }
+   ],
+   "camEnd": 7.53
+  }
+ ],
+ "hook": "Night one. Lanterns on every side of one page. Fenwick watched from the quay.",
+ "hookEnd": 2.3,
+ "ask": "He can wait. Can they keep the lanterns burning for six more nights?",
+ "askAt": 28.552,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 32.352,
+ "outro": "lamp",
+ "next": {
+  "part": 76,
+  "title": "Sold out of oil",
+  "when": "THIS AFTERNOON"
+ }
+}

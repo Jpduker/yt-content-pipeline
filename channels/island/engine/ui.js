@@ -11,11 +11,12 @@ const ss = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 // shot.tags = [{ name, role, t?, big? }] overrides for that shot; cast entry tag: false skips one; timeline.tags === false turns it off.
 const ROLES = { gus: ['GUS', 'the lighthouse keeper'], mabel: ['MABEL', 'his cat · the real detective'], pip: ['PIP', 'a gull who sees everything'], rollo: ['ROLLO', 'a very hungry mouse'],
   wren: ['OLD WREN', 'the postmistress · keeper of old tales'], dunn: ['DUNN', 'the harbour master'], marlo: ['MARLO', 'the ferry pilot'],
-  crane: ['SILAS CRANE', 'a salvage merchant'], stranger: ['THE STRANGER', 'who is she?'] };
+  crane: ['SILAS CRANE', 'a salvage merchant'], fenwick: ['MR FENWICK', 'the council assessor'], stranger: ['THE STRANGER', 'who is she?'] };
 let TAGS = [];
 function buildTags() {
   TAGS = []; if (TL.tags === false) return; const seen = new Set();
   TL.shots.forEach((s, i) => {
+    if (s.insert) return;   // an insert is a full-frame close-up: no name cards over it (2026-11-26, S83: GUS card on the ledger page)
     const t0 = s.a + (i === 0 && TL.hook ? Math.max(.6, (TL.hookEnd || 0) + .2) : .7);
     if (s.tags) { s.tags.forEach((g, j) => TAGS.push({ t: s.a + (g.t ?? (.7 + j * 1.2)), d: Math.min(g.d || 3.4, s.b - s.a - (g.t ?? (.7 + j * 1.2)) - .5), name: g.name, role: g.role, big: g.big, slot: j })); (s.tagsSeen || []).forEach(k => seen.add(k)); return; }
     let j = 0; for (const k in (s.cast || {})) { if (!ROLES[k] || seen.has(k) || s.cast[k].tag === false) continue; seen.add(k); const tt = t0 + j * 1.1, end = s.cam && s.cam.punch ? Math.min(s.b, s.a + s.cam.punch.t - .05) : s.b, dd = Math.min(3.2 + Math.max(0, 2.2 - j * 1.1), end - tt - .5); if (dd > 1.0) { TAGS.push({ t: tt, d: dd, name: ROLES[k][0], role: ROLES[k][1], slot: j, who: k }); j++; } else seen.delete(k); }   // a name card never outlives its shot (else it sits over the next one) }
@@ -63,6 +64,11 @@ function decideTag(v) {
     const bad = obs.reduce((m, [o, wt]) => Math.max(m, hit(r, o) ? wt : 0), 0) + (Math.abs(r.x - r.x0) > v.bw * .5 || Math.abs(r.y - r.y0) > 40 ? 1 : 0);
     if (!b1 || bad < b1.bad) b1 = { dir, bad }; if (!bad) break; }
   v.side = b1.dir; v.skip = b1.bad >= 2;   // every place would cover someone or another card: better no card than a card over them
+  // ...and for as long as it stays up (2026-11-26, S51: Gus walked into his own card): if a body moves under it later, end it before then
+  if (!v.skip) for (let ts = tc + .25; ts < v.t + v.d + .5; ts += .25) {   // fully faded by the last clear sample
+    const S2 = (window.__screenAt && window.__screenAt(ts)) || SCR, c2 = S2[v.who]; if (!c2) break;
+    const r2 = tagRect(v, c2, v.side), over = Object.values(S2).some(o => hit(r2, { x: o.x0 * W, y: o.y0 * H, w: (o.x1 - o.x0) * W, h: (o.y1 - o.y0) * H }));
+    if (over) { v.d = Math.max(.9, ts - .75 - v.t); break; } }
 }
 let FR = [], FRt = -1;   // cards drawn in the current frame
 function nameTag(t, v) {
@@ -243,6 +249,40 @@ function insertShot(t, s) {
     g.fillStyle = '#5a3a10'; g.fillText('THE KEEPER’S', cx, cy - k * 1.7); g.fillText('DAUGHTER', cx, cy + k * 1.9); g.restore();
     const sh = ss(seg(lt, .5, 1.8)); g.globalCompositeOperation = 'lighter'; g.globalAlpha = a * .28 * Math.sin(sh * Math.PI); g.fillStyle = '#fff4d8';
     g.beginPath(); g.ellipse(ox + PW * k * (.1 + sh), cy, k * 1.6, PH * k * .7, -.4, 0, Math.PI * 2); g.fill();
+  }
+  if (s.insert === 'ledger') {   // Crane's barge ledger, open on the desk (Chapter V, 2026-11-26). s.ledger = { lines: [old lines], write: 'new line', at: [t0, t1] (shot seconds), ink: 'shadow'|'old'|'ink' }
+    const L = s.ledger || {}, one = portrait, PW = Math.round(W * (one ? .8 : .5)), PH = Math.round(PW * (one ? 1.0 : .68)), ox = cx - PW / 2, oy = cy - PH / 2;   // 9:16: one tall page, 16:9: the open spread
+    if (L.paper === 'wall') {   // the lighthouse's whitewashed wall by the stairs (S62): rough plaster, no ruling, no book
+      for (let y = 0; y < H; y += k) for (let x = 0; x < W; x += k) { const n = Math.sin(x * .021 + y * .013) + Math.sin(x * .07 - y * .05) * .5; g.fillStyle = n > .8 ? '#d8d4c8' : n > -.4 ? '#cdc8ba' : '#bfb9a9'; g.fillRect(x, y, k, k); }
+    } else {
+    g.fillStyle = '#1a120c'; g.fillRect(ox - k, oy - k, PW + 2 * k, PH + 2 * k);   // leather binding
+    if (one) { const gp = g.createLinearGradient(ox, 0, ox + PW, 0); gp.addColorStop(0, '#bfae8a'); gp.addColorStop(.12, '#e6d8b8'); gp.addColorStop(1, '#efe4c8'); g.fillStyle = gp; g.fillRect(ox, oy, PW, PH); }
+    else for (const side of [0, 1]) { const x0 = ox + side * PW / 2;
+      const gp = g.createLinearGradient(x0, 0, x0 + PW / 2, 0); gp.addColorStop(side ? 0 : 1, '#bfae8a'); gp.addColorStop(side ? .15 : .85, '#e6d8b8'); gp.addColorStop(side ? 1 : 0, '#efe4c8');
+      g.fillStyle = gp; g.fillRect(x0, oy, PW / 2, PH); }
+    g.fillStyle = 'rgba(120,90,60,.35)'; for (let y = oy + PH * (one ? .14 : .18); y < oy + PH * .94; y += PH * (one ? .085 : .12)) { if (one) g.fillRect(ox + PW * .07, y, PW * .86, 2); else { g.fillRect(ox + PW * .04, y, PW * .42, 2); g.fillRect(ox + PW * .54, y, PW * .42, 2); } }   // ruled lines
+    if (!one) { g.fillStyle = 'rgba(0,0,0,.35)'; g.fillRect(cx - 2, oy, 4, PH); }   // the spine
+    }
+    const fs = Math.round(one ? PH * .058 : PH * .082), LH = PH * (one ? .085 : .12), Y0 = oy + PH * (one ? .13 : .17); g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.font = `italic 600 ${fs}px "Cormorant Garamond", serif`;
+    if (L.paper === 'wall') {   // big shadow letters on the plaster, centred
+      const n = Math.floor((L.write || '').length * ss(seg(lt, ...(L.at || [.6, d - .8])))), part = (L.write || '').slice(0, n), fw = Math.round(W * (portrait ? .13 : .08));
+      g.font = `italic 600 ${fw}px "Cormorant Garamond", serif`; g.textAlign = 'center'; g.save(); g.shadowColor = 'rgba(150,120,200,.6)'; g.shadowBlur = fw * .3; g.fillStyle = '#050508';
+      const full = (L.write || ''), x0 = cx - g.measureText(full).width / 2; g.textAlign = 'left'; g.fillText(part, x0, cy); g.restore(); if (part) txt('insert', full, cx, cy, fw);
+    } else {
+    let ly = Y0, col = 0; const CW = PW * (one ? .84 : .41), X0 = one ? .08 : .05;
+    const wrap = tx => { const out = []; let cur = ''; for (const w of tx.split(' ')) { const t2 = cur ? cur + ' ' + w : w; if (cur && g.measureText(t2).width > CW) { out.push(cur); cur = w; } else cur = t2; } if (cur) out.push(cur); return out; };
+    const put = (tx, c) => { const x = ox + PW * (col ? .55 : X0); g.fillStyle = c; g.fillText(tx, x, ly); if (tx) txt('insert', tx, x + g.measureText(tx).width / 2, ly, fs); const at = [x + g.measureText(tx).width, ly];
+      ly += LH; if (ly > oy + PH * .93 && !one) { ly = Y0; col = 1; } return at; };
+    for (const l of (L.lines || [])) for (const row of wrap(l)) put(row, 'rgba(60,40,28,.75)');
+    if (L.write) { const [w0, w1] = L.at || [.6, d - .8], e = L.erase ? 1 - ss(seg(lt, L.erase[0], L.erase[1])) : 1;   // erase: the newest word runs from the light, letter by letter
+      let n = Math.floor(L.write.length * (L.erase ? e : ss(seg(lt, w0, w1)))); const full = n >= L.write.length;
+      const c = L.ink === 'old' ? '#5a3418' : L.ink === 'ink' ? '#1a1430' : '#050508', glow = L.ink !== 'old' && L.ink !== 'ink';   // shadow-ink: black with a faint cold glow
+      let nib = null;
+      for (const row of wrap(L.write)) { if (n <= 0) break; const part = row.slice(0, n); n -= row.length + 1;
+        if (glow) { g.save(); g.shadowColor = 'rgba(150,120,200,.55)'; g.shadowBlur = fs * .5; nib = put(part, c); g.restore(); } else nib = put(part, c); }
+      if (!L.erase && !full && nib) { g.fillStyle = '#c8a050'; g.fillRect(nib[0] + 2, nib[1] - fs * .9, Math.max(2, k * .3), fs * .9); }   // the nib, still moving
+    }
+    }
   }
   g.restore();
   const vg = g.createRadialGradient(cx, cy, W * .25, cx, cy, W * .8); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, `rgba(0,0,0,${.6 * a})`); g.fillStyle = vg; g.fillRect(0, 0, W, H);

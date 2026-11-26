@@ -1,0 +1,757 @@
+{
+ "code": "S67",
+ "title": "He never stands in the sun",
+ "label": "THE KEEPER'S ISLAND · 67",
+ "DUR": 40.463,
+ "shots": [
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.2,
+      -21.2
+     ],
+     "pose": "ledger",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -19.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 7.622,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.862,
+     "sub": "All day Fenwick walked the island with his rod and his ledger, writing numbers.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "All",
+       2.6,
+       2.85
+      ],
+      [
+       "day",
+       2.85,
+       3.05
+      ],
+      [
+       "Fenwick",
+       3.05,
+       3.56
+      ],
+      [
+       "walked",
+       3.56,
+       3.87
+      ],
+      [
+       "the",
+       3.87,
+       4.03
+      ],
+      [
+       "island",
+       4.03,
+       4.47
+      ],
+      [
+       "with",
+       4.47,
+       4.58
+      ],
+      [
+       "his",
+       4.58,
+       4.73
+      ],
+      [
+       "rod",
+       4.73,
+       5.22
+      ],
+      [
+       "and",
+       5.22,
+       5.33
+      ],
+      [
+       "his",
+       5.33,
+       5.49
+      ],
+      [
+       "ledger,",
+       5.49,
+       6.02
+      ],
+      [
+       "writing",
+       6.4,
+       6.81
+      ],
+      [
+       "numbers.",
+       6.81,
+       7.46
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     57
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.2,
+      -21.2
+     ],
+     "pose": "ledger",
+     "face": "r",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -19.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 7.622,
+   "b": 15.236,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.047,
+     "d": 6.469,
+     "sub": "At the lighthouse he measured the door, the steps and the tower. Mabel did not take her eyes off him.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       8.047,
+       8.177
+      ],
+      [
+       "the",
+       8.177,
+       8.257
+      ],
+      [
+       "lighthouse",
+       8.257,
+       8.927
+      ],
+      [
+       "he",
+       8.927,
+       9.037
+      ],
+      [
+       "measured",
+       9.037,
+       9.457
+      ],
+      [
+       "the",
+       9.457,
+       9.547
+      ],
+      [
+       "door,",
+       9.547,
+       10.087
+      ],
+      [
+       "the",
+       10.317,
+       10.397
+      ],
+      [
+       "steps",
+       10.397,
+       11.007
+      ],
+      [
+       "and",
+       11.007,
+       11.167
+      ],
+      [
+       "the",
+       11.167,
+       11.237
+      ],
+      [
+       "tower.",
+       11.237,
+       11.857
+      ],
+      [
+       "Mabel",
+       12.347,
+       12.747
+      ],
+      [
+       "did",
+       12.747,
+       12.927
+      ],
+      [
+       "not",
+       12.927,
+       13.227
+      ],
+      [
+       "take",
+       13.227,
+       13.477
+      ],
+      [
+       "her",
+       13.477,
+       13.667
+      ],
+      [
+       "eyes",
+       13.667,
+       14.017
+      ],
+      [
+       "off",
+       14.017,
+       14.277
+      ],
+      [
+       "him.",
+       14.277,
+       14.517
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shade1",
+   "parent": "shade",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     84,
+     84
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.2,
+      -21.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      21.6,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 15.236,
+   "b": 23.103,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.856,
+     "d": 7.087,
+     "sub": "Gus noticed it at noon. Fenwick always stood in shade. Under the tower. Under a wall. Under his own hat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       15.856,
+       16.196
+      ],
+      [
+       "noticed",
+       16.196,
+       16.606
+      ],
+      [
+       "it",
+       16.606,
+       16.696
+      ],
+      [
+       "at",
+       16.696,
+       16.786
+      ],
+      [
+       "noon.",
+       16.786,
+       17.316
+      ],
+      [
+       "Fenwick",
+       17.716,
+       18.156
+      ],
+      [
+       "always",
+       18.156,
+       18.606
+      ],
+      [
+       "stood",
+       18.606,
+       18.886
+      ],
+      [
+       "in",
+       18.886,
+       18.996
+      ],
+      [
+       "shade.",
+       18.996,
+       19.586
+      ],
+      [
+       "Under",
+       19.866,
+       20.056
+      ],
+      [
+       "the",
+       20.056,
+       20.166
+      ],
+      [
+       "tower.",
+       20.166,
+       20.766
+      ],
+      [
+       "Under",
+       21.006,
+       21.276
+      ],
+      [
+       "a",
+       21.276,
+       21.306
+      ],
+      [
+       "wall.",
+       21.306,
+       21.906
+      ],
+      [
+       "Under",
+       21.906,
+       22.156
+      ],
+      [
+       "his",
+       22.156,
+       22.306
+      ],
+      [
+       "own",
+       22.306,
+       22.566
+      ],
+      [
+       "hat.",
+       22.566,
+       22.946
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shade2",
+   "parent": "shade",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     12
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.2,
+      -21.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "mabel": {
+     "at": [
+      21.6,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 23.103,
+   "b": 29.767,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 23.728,
+     "d": 5.319,
+     "sub": "Mabel noticed something else. She hissed at the ground beside his feet. There was nothing there.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Mabel",
+       23.728,
+       24.128
+      ],
+      [
+       "noticed",
+       24.128,
+       24.528
+      ],
+      [
+       "something",
+       24.528,
+       24.938
+      ],
+      [
+       "else.",
+       24.938,
+       25.358
+      ],
+      [
+       "She",
+       25.678,
+       25.828
+      ],
+      [
+       "hissed",
+       25.828,
+       26.158
+      ],
+      [
+       "at",
+       26.158,
+       26.238
+      ],
+      [
+       "the",
+       26.238,
+       26.298
+      ],
+      [
+       "ground",
+       26.298,
+       26.678
+      ],
+      [
+       "beside",
+       26.678,
+       27.038
+      ],
+      [
+       "his",
+       27.038,
+       27.198
+      ],
+      [
+       "feet.",
+       27.198,
+       27.608
+      ],
+      [
+       "There",
+       27.918,
+       28.008
+      ],
+      [
+       "was",
+       28.008,
+       28.168
+      ],
+      [
+       "nothing",
+       28.168,
+       28.608
+      ],
+      [
+       "there.",
+       28.608,
+       29.048
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     42,
+     39
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.4,
+      -19.8
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "a": 29.767,
+   "b": 40.463,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 30.687,
+     "d": 1.476,
+     "sub": "Or nothing Gus could see.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Or",
+       30.687,
+       30.827
+      ],
+      [
+       "nothing",
+       30.827,
+       31.307
+      ],
+      [
+       "Gus",
+       31.307,
+       31.597
+      ],
+      [
+       "could",
+       31.597,
+       31.787
+      ],
+      [
+       "see.",
+       31.787,
+       32.157
+      ]
+     ]
+    }
+   ],
+   "camEnd": 2.696
+  }
+ ],
+ "hook": "Fenwick measured the whole island. He never once stepped into the sun.",
+ "hookEnd": 2.3,
+ "ask": "Why would a man never stand in the sun?",
+ "askAt": 32.463,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 35.663,
+ "outro": "mabel",
+ "next": {
+  "part": 68,
+  "title": "The price of an island",
+  "when": "TONIGHT"
+ }
+}

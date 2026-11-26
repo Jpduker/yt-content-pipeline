@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "Gus carried the ledger to Old Wren, who has read every hand on this island for sixty years.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Mabel jumped onto the table first, and put her nose right down on the page.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Every letter leaned the same way. Away from the window. Away from the light.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "Ink doesn\u2019t run from the light, Gus.",
+  "voice": "bf_emma",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "Shadows do.",
+  "voice": "bf_emma",
+  "speed": 1.0
+ }
+]

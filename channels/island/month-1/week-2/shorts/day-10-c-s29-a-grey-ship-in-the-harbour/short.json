@@ -398,7 +398,7 @@
  "next": {
   "part": 30,
   "title": "The man in the pale suit",
-  "when": "TONIGHT"
+  "when": "TOMORROW"
  },
  "outro": "log",
  "grammar": "beats-v1 (compile_beats.py)",

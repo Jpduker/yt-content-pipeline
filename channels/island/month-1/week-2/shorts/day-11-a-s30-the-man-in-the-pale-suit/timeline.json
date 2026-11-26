@@ -1,7 +1,7 @@
 {
  "code": "S30",
  "title": "The man in the pale suit",
- "label": "THE KEEPER'S ISLAND \u00b7 30",
+ "label": "THE KEEPER'S ISLAND · 30",
  "DUR": 36.03,
  "shots": [
   {
@@ -394,7 +394,7 @@
      "id": "d2",
      "t": 14.479,
      "d": 3.694,
-     "sub": "Sell me the salvage rights, keeper, and I will forget your mother\u2019s debt.",
+     "sub": "Sell me the salvage rights, keeper, and I will forget your mother’s debt.",
      "dlg": "CRANE",
      "emo": null,
      "swell": null,
@@ -455,7 +455,7 @@
        17.239
       ],
       [
-       "mother\u2019s",
+       "mother’s",
        17.239,
        17.619
       ],
@@ -523,7 +523,7 @@
      "id": "n2",
      "t": 19.513,
      "d": 5.098,
-     "sub": "Nobody on the island knew about the debt. Nobody but Gus, a cat, a mouse\u2026",
+     "sub": "Nobody on the island knew about the debt. Nobody but Gus, a cat, a mouse…",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -599,7 +599,7 @@
        23.963
       ],
       [
-       "mouse\u2026",
+       "mouse…",
        23.963,
        24.613
       ]
@@ -726,7 +726,7 @@
  ],
  "hook": "Silas Crane made Gus an offer. He already knew the answer.",
  "hookEnd": 2.3,
- "ask": "\"Your mother\u2019s debt.\" Who told him?",
+ "ask": "\"Your mother’s debt.\" Who told him?",
  "askAt": 28.03,
  "music": {
   "mood": "tense"
@@ -737,6 +737,6 @@
  "next": {
   "part": 31,
   "title": "Pip spies on the barge",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  }
 }

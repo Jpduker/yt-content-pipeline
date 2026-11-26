@@ -1,7 +1,7 @@
 {
  "code": "S35",
- "title": "Dunn\u2019s confession",
- "label": "THE KEEPER'S ISLAND \u00b7 35",
+ "title": "Dunn’s confession",
+ "label": "THE KEEPER'S ISLAND · 35",
  "DUR": 42.781,
  "shots": [
   {
@@ -65,7 +65,7 @@
      "id": "n1",
      "t": 2.6,
      "d": 6.204,
-     "sub": "Gus put the contract on Dunn\u2019s desk, next to the locket. Dunn looked at the signature and sat down.",
+     "sub": "Gus put the contract on Dunn’s desk, next to the locket. Dunn looked at the signature and sat down.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -96,7 +96,7 @@
        4.0
       ],
       [
-       "Dunn\u2019s",
+       "Dunn’s",
        4.0,
        4.4
       ],
@@ -409,7 +409,7 @@
      "id": "d2",
      "t": 17.363,
      "d": 4.937,
-     "sub": "He wrote to me last week. Saturday, he said. Don\u2019t stand in the way of Saturday.",
+     "sub": "He wrote to me last week. Saturday, he said. Don’t stand in the way of Saturday.",
      "dlg": "DUNN",
      "emo": null,
      "swell": null,
@@ -460,7 +460,7 @@
        20.203
       ],
       [
-       "Don\u2019t",
+       "Don’t",
        20.453,
        20.613
       ],
@@ -550,7 +550,7 @@
      "id": "n2",
      "t": 23.64,
      "d": 7.384,
-     "sub": "Saturday, one boat leaves the island. The winter ferry, full, carrying everyone\u2019s Christmas home from the mainland.",
+     "sub": "Saturday, one boat leaves the island. The winter ferry, full, carrying everyone’s Christmas home from the mainland.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -611,7 +611,7 @@
        28.61
       ],
       [
-       "everyone\u2019s",
+       "everyone’s",
        28.61,
        29.23
       ],
@@ -696,13 +696,13 @@
      "id": "n3",
      "t": 31.859,
      "d": 2.622,
-     "sub": "Marlo\u2019s ferry. Her name is the Lantern.",
+     "sub": "Marlo’s ferry. Her name is the Lantern.",
      "dlg": null,
      "emo": null,
      "swell": null,
      "w": [
       [
-       "Marlo\u2019s",
+       "Marlo’s",
        31.859,
        32.389
       ],
@@ -742,7 +742,7 @@
    "camEnd": 3.597
   }
  ],
- "hook": "Dunn hid the boat\u2019s name for a reason. Today he told it.",
+ "hook": "Dunn hid the boat’s name for a reason. Today he told it.",
  "hookEnd": 2.3,
  "ask": "Which ship is the fourth? Look at who is sailing this weekend.",
  "askAt": 34.781,
@@ -755,6 +755,6 @@
  "next": {
   "part": 36,
   "title": "The council sides with Crane",
-  "when": "TONIGHT"
+  "when": "TOMORROW"
  }
 }

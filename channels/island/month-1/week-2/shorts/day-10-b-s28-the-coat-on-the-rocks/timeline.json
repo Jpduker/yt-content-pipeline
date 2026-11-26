@@ -1,7 +1,7 @@
 {
  "code": "S28",
  "title": "The coat on the rocks",
- "label": "THE KEEPER'S ISLAND \u00b7 28",
+ "label": "THE KEEPER'S ISLAND · 28",
  "DUR": 45.168,
  "shots": [
   {
@@ -321,8 +321,8 @@
     },
     "mabel": {
      "at": [
-      13.6,
-      -45.2
+      11.6,
+      -44.6
      ],
      "pose": "sit",
      "face": "l"
@@ -504,8 +504,8 @@
     },
     "mabel": {
      "at": [
-      13.6,
-      -45.2
+      11.6,
+      -44.6
      ],
      "pose": "sit",
      "face": "l"
@@ -809,6 +809,6 @@
  "next": {
   "part": 29,
   "title": "A grey ship in the harbour",
-  "when": "TOMORROW"
+  "when": "TONIGHT"
  }
 }

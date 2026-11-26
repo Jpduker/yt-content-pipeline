@@ -223,11 +223,12 @@
     },
     "mabel": {
      "at": [
-      -102,
-      -99.8
+      -100.6,
+      -98.4
      ],
      "pose": "sit",
-     "face": "r"
+     "face": "r",
+     "hide": 0
     }
    },
    "lines": [
@@ -292,11 +293,12 @@
     },
     "mabel": {
      "at": [
-      -102,
-      -99.8
+      -100.6,
+      -98.4
      ],
      "pose": "sit",
-     "face": "r"
+     "face": "r",
+     "hide": 0
     }
    },
    "lines": [
@@ -440,7 +442,7 @@
  "next": {
   "part": 16,
   "title": "A second lamp under the first",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

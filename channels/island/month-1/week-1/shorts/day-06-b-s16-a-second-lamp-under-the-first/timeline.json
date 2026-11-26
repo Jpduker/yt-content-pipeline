@@ -1,7 +1,7 @@
 {
  "code": "S16",
  "title": "A second lamp under the first",
- "label": "THE KEEPER'S ISLAND \u00b7 16",
+ "label": "THE KEEPER'S ISLAND · 16",
  "DUR": 41.475,
  "shots": [
   {
@@ -64,7 +64,7 @@
      "id": "n1",
      "t": 2.6,
      "d": 5.104,
-     "sub": "On a stone block at the water\u2019s edge stood something Gus knew better than his own face.",
+     "sub": "On a stone block at the water’s edge stood something Gus knew better than his own face.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -100,7 +100,7 @@
        3.75
       ],
       [
-       "water\u2019s",
+       "water’s",
        3.75,
        4.24
       ],
@@ -218,7 +218,7 @@
      "id": "n2",
      "t": 8.339,
      "d": 4.803,
-     "sub": "A lamp. Brass, lens, wick. A keeper\u2019s lamp, smaller and older than his own.",
+     "sub": "A lamp. Brass, lens, wick. A keeper’s lamp, smaller and older than his own.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -254,7 +254,7 @@
        10.539
       ],
       [
-       "keeper\u2019s",
+       "keeper’s",
        10.539,
        10.989
       ],
@@ -643,7 +643,7 @@
      "id": "n6",
      "t": 23.879,
      "d": 6.963,
-     "sub": "And its lens was not pointed at the sky. It faced a crack in the rock, a slit that opened onto the sea\u2026",
+     "sub": "And its lens was not pointed at the sky. It faced a crack in the rock, a slit that opened onto the sea…",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -759,7 +759,7 @@
        30.329
       ],
       [
-       "sea\u2026",
+       "sea…",
        30.329,
        30.839
       ]
@@ -858,7 +858,7 @@
  ],
  "hook": "Someone built a lighthouse under the lighthouse.",
  "hookEnd": 2.3,
- "ask": "Why would anyone need a second lamp\u2026 pointed at the rocks?",
+ "ask": "Why would anyone need a second lamp… pointed at the rocks?",
  "askAt": 33.475,
  "music": {
   "mood": "mystery"
@@ -869,6 +869,6 @@
  "next": {
   "part": 17,
   "title": "Pip finds the slit in the cliff",
-  "when": "TOMORROW"
+  "when": "TONIGHT"
  }
 }

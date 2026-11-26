@@ -1,0 +1,389 @@
+{
+ "code": "S78",
+ "day": "2026-12-27",
+ "slot": 1,
+ "title": "A knock at the lighthouse",
+ "hook": "At midnight someone knocked on the lighthouse door. Politely. Three times.",
+ "ask": "Only one shadow left with him. Where did the other one go?",
+ "askLen": 3.6,
+ "music": {
+  "mood": "dread",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   19.2,
+   81.7
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "knock1",
+   "parent": "knock",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "Fenwick stood below the tower with his hat in his hands, just outside the ring of the lamp."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on",
+   "events": [
+    {
+     "t": 0.4,
+     "kind": "thump"
+    },
+    {
+     "t": 0.78,
+     "kind": "thump"
+    },
+    {
+     "t": 1.16,
+     "kind": "thump"
+    }
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "knock2",
+   "parent": "knock",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     54,
+     54
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Keep your page, Mr Keeper. Keep it lit. Six nights is a long time to stay awake.",
+     "dlg": "FENWICK",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "patient1",
+   "parent": "patient",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     110,
+     110
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "d2",
+     "text": "My shadow is very patient. And yours is not even your own.",
+     "dlg": "FENWICK",
+     "pause": 0.9
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "gone1",
+   "parent": "gone",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     119,
+     119
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw",
+    "orig": {
+     "az": [
+      84,
+      84
+     ],
+     "d": [
+      7.92,
+      7.92
+     ],
+     "h": [
+      2.38,
+      2.38
+     ]
+    }
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "to": [
+      16.4,
+      -13.2
+     ],
+     "walk": [
+      0.4,
+      3.0
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Then he walked away down the cliff path. Only one shadow went with him.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "gone2",
+   "parent": "gone",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     52,
+     49
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "to": [
+      16.4,
+      -13.2
+     ],
+     "walk": [
+      -4.599,
+      -1.999
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "The other was somewhere on the island. On its own.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "night, a tall man in a top hat knocking politely on a lighthouse door, only one shadow behind him",
+ "thumbText": "KNOCK KNOCK",
+ "outro": "lamp",
+ "label": "THE KEEPER'S ISLAND · 78",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 79,
+  "title": "Twelve seconds of dark",
+  "when": "THIS AFTERNOON"
+ }
+}

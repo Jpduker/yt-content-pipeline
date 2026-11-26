@@ -1,6 +1,6 @@
 {
  "code": "CH01",
- "title": "The Keeper\u2019s Island \u00b7 Chapter 1: Twelve Seconds of Dark",
+ "title": "The Keeper’s Island · Chapter 1: Twelve Seconds of Dark",
  "label": null,
  "DUR": 556.376,
  "shots": [
@@ -389,7 +389,7 @@
      "id": "s01_n3",
      "t": 21.778,
      "d": 2.049,
-     "sub": "Tonight, at twelve minutes past three\u2026",
+     "sub": "Tonight, at twelve minutes past three…",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -420,7 +420,7 @@
        23.338
       ],
       [
-       "three\u2026",
+       "three…",
        23.338,
        23.828
       ]
@@ -2000,7 +2000,7 @@
      "id": "s02_d2",
      "t": 80.181,
      "d": 3.923,
-     "sub": "Three days. Prove it wasn\u2019t you, or the council takes the key.",
+     "sub": "Three days. Prove it wasn’t you, or the council takes the key.",
      "dlg": "DUNN",
      "emo": null,
      "swell": null,
@@ -2026,7 +2026,7 @@
        81.491
       ],
       [
-       "wasn\u2019t",
+       "wasn’t",
        81.491,
        81.861
       ],
@@ -3091,7 +3091,7 @@
      "id": "s03_n6",
      "t": 121.496,
      "d": 4.124,
-     "sub": "Too big for a gull. Far too big. Those were a diver\u2019s fins.",
+     "sub": "Too big for a gull. Far too big. Those were a diver’s fins.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -3152,7 +3152,7 @@
        124.456
       ],
       [
-       "diver\u2019s",
+       "diver’s",
        124.456,
        124.996
       ],
@@ -3845,7 +3845,7 @@
      "id": "s04_n5",
      "t": 152.67,
      "d": 3.044,
-     "sub": "By the time Gus looked up\u2026 the rocks were empty.",
+     "sub": "By the time Gus looked up… the rocks were empty.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -3876,7 +3876,7 @@
        153.88
       ],
       [
-       "up\u2026",
+       "up…",
        153.88,
        154.23
       ],
@@ -5790,7 +5790,7 @@
      "id": "s06_n4",
      "t": 234.239,
      "d": 5.406,
-     "sub": "The window was open. The stairs were\u2026 painted. Dunn had painted them that very morning.",
+     "sub": "The window was open. The stairs were… painted. Dunn had painted them that very morning.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -5826,7 +5826,7 @@
        236.439
       ],
       [
-       "were\u2026",
+       "were…",
        236.439,
        236.549
       ],
@@ -7253,7 +7253,7 @@
      "id": "s08_n1",
      "t": 295.51,
      "d": 6.066,
-     "sub": "Old Wren keeps the post office, the island\u2019s letters, and every story nobody wants told.",
+     "sub": "Old Wren keeps the post office, the island’s letters, and every story nobody wants told.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -7294,7 +7294,7 @@
        297.88
       ],
       [
-       "island\u2019s",
+       "island’s",
        297.88,
        298.33
       ],
@@ -9467,12 +9467,12 @@
     },
     "mabel": {
      "at": [
-      -103.4,
-      -98.2
+      -101.6,
+      -96.6
      ],
      "to": [
-      -102.0,
-      -97.4
+      -100.6,
+      -96.0
      ],
      "walk": [
       0.8,
@@ -9642,12 +9642,12 @@
     },
     "mabel": {
      "at": [
-      -103.4,
-      -98.2
+      -101.6,
+      -96.6
      ],
      "to": [
-      -102.0,
-      -97.4
+      -100.6,
+      -96.0
      ],
      "walk": [
       -5.455,
@@ -10052,8 +10052,8 @@
     },
     "mabel": {
      "at": [
-      -102.2,
-      -97.3
+      -100.4,
+      -96.0
      ],
      "pose": "sit",
      "face": "r"
@@ -10077,13 +10077,13 @@
      "id": "s10_n5",
      "t": 400.04,
      "d": 2.374,
-     "sub": "Mabel\u2019s fur stood up along her whole back.",
+     "sub": "Mabel’s fur stood up along her whole back.",
      "dlg": null,
      "emo": null,
      "swell": null,
      "w": [
       [
-       "Mabel\u2019s",
+       "Mabel’s",
        400.04,
        400.5
       ],
@@ -10176,8 +10176,8 @@
     },
     "mabel": {
      "at": [
-      -102.2,
-      -97.3
+      -100.4,
+      -96.0
      ],
      "pose": "sit",
      "face": "r"
@@ -10196,7 +10196,7 @@
      "id": "s10_n6",
      "t": 403.249,
      "d": 6.203,
-     "sub": "And then Gus\u2019s lantern went out. Not the lamp. His lantern. In his hand. Without a breath of wind.",
+     "sub": "And then Gus’s lantern went out. Not the lamp. His lantern. In his hand. Without a breath of wind.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -10212,7 +10212,7 @@
        403.539
       ],
       [
-       "Gus\u2019s",
+       "Gus’s",
        403.539,
        403.989
       ],
@@ -10486,13 +10486,13 @@
      "id": "r2",
      "t": 415.465,
      "d": 5.148,
-     "sub": "Gus\u2019s lantern had oil, and it was hot. So in that tunnel, something took the third.",
+     "sub": "Gus’s lantern had oil, and it was hot. So in that tunnel, something took the third.",
      "dlg": null,
      "emo": null,
      "swell": null,
      "w": [
       [
-       "Gus\u2019s",
+       "Gus’s",
        415.465,
        415.895
       ],
@@ -10970,7 +10970,7 @@
      "id": "s11_n3",
      "t": 438.727,
      "d": 4.046,
-     "sub": "Then, at twelve o\u2019clock exactly, in full sun\u2026 the lamp went out.",
+     "sub": "Then, at twelve o’clock exactly, in full sun… the lamp went out.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -10991,7 +10991,7 @@
        439.377
       ],
       [
-       "o\u2019clock",
+       "o’clock",
        439.377,
        439.737
       ],
@@ -11011,7 +11011,7 @@
        441.077
       ],
       [
-       "sun\u2026",
+       "sun…",
        441.077,
        441.537
       ],
@@ -11396,7 +11396,7 @@
      "id": "s12_n1",
      "t": 457.071,
      "d": 5.143,
-     "sub": "A lamp that fails in daylight is nobody\u2019s carelessness. Even Dunn could see that.",
+     "sub": "A lamp that fails in daylight is nobody’s carelessness. Even Dunn could see that.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -11437,7 +11437,7 @@
        459.031
       ],
       [
-       "nobody\u2019s",
+       "nobody’s",
        459.031,
        459.631
       ],
@@ -12848,7 +12848,7 @@
      "id": "s14_n1",
      "t": 511.106,
      "d": 5.435,
-     "sub": "At dawn on the fourth day, Gus walked down to the quay and put the lamp key in Dunn\u2019s hand.",
+     "sub": "At dawn on the fourth day, Gus walked down to the quay and put the lamp key in Dunn’s hand.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -12944,7 +12944,7 @@
        515.696
       ],
       [
-       "Dunn\u2019s",
+       "Dunn’s",
        515.696,
        515.996
       ],
@@ -13773,9 +13773,9 @@
    },
    "cast": {},
    "title": {
-    "title": "THE KEEPER\u2019S ISLAND",
-    "tag": "Chapter II \u00b7 The Tunnel \u2014 next week",
-    "credit": "Original story, characters and music \u00b7 Voices: Kokoro TTS"
+    "title": "THE KEEPER’S ISLAND",
+    "tag": "Chapter II · The Tunnel — next week",
+    "credit": "Original story, characters and music · Voices: Kokoro TTS"
    },
    "lamp": "off",
    "min": 8.0,

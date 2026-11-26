@@ -1,0 +1,738 @@
+{
+ "code": "S60",
+ "title": "The word that ran away",
+ "label": "THE KEEPER'S ISLAND · 60",
+ "DUR": 37.77,
+ "shots": [
+  {
+   "id": "office1",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     8.5,
+     11.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 8.239,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.479,
+     "sub": "In the harbour office, Dunn drew every curtain, and Gus set the ledger down in the dark.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "In",
+       2.6,
+       2.7
+      ],
+      [
+       "the",
+       2.7,
+       2.77
+      ],
+      [
+       "harbour",
+       2.77,
+       3.19
+      ],
+      [
+       "office,",
+       3.19,
+       3.78
+      ],
+      [
+       "Dunn",
+       4.04,
+       4.39
+      ],
+      [
+       "drew",
+       4.39,
+       4.7
+      ],
+      [
+       "every",
+       4.7,
+       4.98
+      ],
+      [
+       "curtain,",
+       4.98,
+       5.53
+      ],
+      [
+       "and",
+       5.83,
+       6.02
+      ],
+      [
+       "Gus",
+       6.02,
+       6.34
+      ],
+      [
+       "set",
+       6.34,
+       6.54
+      ],
+      [
+       "the",
+       6.54,
+       6.64
+      ],
+      [
+       "ledger",
+       6.64,
+       7.02
+      ],
+      [
+       "down",
+       7.02,
+       7.41
+      ],
+      [
+       "in",
+       7.41,
+       7.5
+      ],
+      [
+       "the",
+       7.5,
+       7.57
+      ],
+      [
+       "dark.",
+       7.57,
+       8.08
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office2",
+   "parent": "office",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     10,
+     10
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0.8
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 8.239,
+   "b": 13.504,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.664,
+     "d": 4.12,
+     "sub": "Then he lit his lantern and brought it, very slowly, toward the page.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       8.664,
+       8.794
+      ],
+      [
+       "he",
+       8.794,
+       8.884
+      ],
+      [
+       "lit",
+       8.884,
+       9.074
+      ],
+      [
+       "his",
+       9.074,
+       9.224
+      ],
+      [
+       "lantern",
+       9.224,
+       9.714
+      ],
+      [
+       "and",
+       9.714,
+       9.874
+      ],
+      [
+       "brought",
+       9.874,
+       10.194
+      ],
+      [
+       "it,",
+       10.194,
+       10.614
+      ],
+      [
+       "very",
+       10.614,
+       10.914
+      ],
+      [
+       "slowly,",
+       10.914,
+       11.624
+      ],
+      [
+       "toward",
+       11.754,
+       12.034
+      ],
+      [
+       "the",
+       12.034,
+       12.094
+      ],
+      [
+       "page.",
+       12.094,
+       12.784
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "time": "night",
+   "cam": {
+    "type": "dive",
+    "az": [
+     0,
+     4
+    ],
+    "d": [
+     3,
+     2.8
+    ],
+    "h": [
+     1.6,
+     1.5
+    ]
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "idle",
+     "hero": 1
+    }
+   },
+   "insert": "ledger",
+   "ledger": {
+    "lines": [
+     "The Keeper’s Island.",
+     "Payable to the bearer."
+    ],
+    "write": "On the",
+    "erase": [
+     1.6,
+     4.2
+    ],
+    "lamp": "r",
+    "lampAt": [
+     0,
+     1.2
+    ]
+   },
+   "min": 0.8,
+   "cut": "hard",
+   "lead": 0.25,
+   "tail": 0.2,
+   "parent": "page",
+   "a": 13.504,
+   "b": 19.346,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 13.979,
+     "d": 5.207,
+     "sub": "The newest word leaned. Then it slid away, letter by letter, into the fold of the book.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       13.979,
+       14.059
+      ],
+      [
+       "newest",
+       14.059,
+       14.509
+      ],
+      [
+       "word",
+       14.509,
+       14.809
+      ],
+      [
+       "leaned.",
+       14.809,
+       15.349
+      ],
+      [
+       "Then",
+       15.799,
+       15.959
+      ],
+      [
+       "it",
+       15.959,
+       16.079
+      ],
+      [
+       "slid",
+       16.079,
+       16.379
+      ],
+      [
+       "away,",
+       16.379,
+       16.799
+      ],
+      [
+       "letter",
+       16.799,
+       17.039
+      ],
+      [
+       "by",
+       17.039,
+       17.269
+      ],
+      [
+       "letter,",
+       17.269,
+       17.639
+      ],
+      [
+       "into",
+       17.819,
+       18.009
+      ],
+      [
+       "the",
+       18.009,
+       18.089
+      ],
+      [
+       "fold",
+       18.089,
+       18.519
+      ],
+      [
+       "of",
+       18.519,
+       18.629
+      ],
+      [
+       "the",
+       18.629,
+       18.699
+      ],
+      [
+       "book.",
+       18.699,
+       19.189
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunn1",
+   "parent": "dunn",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     9,
+     9
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "lit": 0,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 19.346,
+   "b": 22.722,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 19.966,
+     "d": 2.596,
+     "sub": "That’s not ink, Gus. That’s a shadow.",
+     "dlg": "DUNN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That’s",
+       19.966,
+       20.206
+      ],
+      [
+       "not",
+       20.206,
+       20.516
+      ],
+      [
+       "ink,",
+       20.516,
+       20.796
+      ],
+      [
+       "Gus.",
+       20.796,
+       21.316
+      ],
+      [
+       "That’s",
+       21.496,
+       21.736
+      ],
+      [
+       "a",
+       21.736,
+       21.796
+      ],
+      [
+       "shadow.",
+       21.796,
+       22.566
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunn2",
+   "parent": "dunn",
+   "hero0": "dunn",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -45,
+     -48
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "dunn": {
+     "at": [
+      9.6,
+      12.2
+     ],
+     "pose": "point",
+     "face": "l",
+     "lit": 0
+    },
+    "gus": {
+     "at": [
+      7.4,
+      12.6
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0.8,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 22.722,
+   "b": 37.77,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 23.397,
+     "d": 5.873,
+     "sub": "When Gus took the lantern away, the word crept back into its place, as if it had never left.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "When",
+       23.397,
+       23.597
+      ],
+      [
+       "Gus",
+       23.597,
+       23.877
+      ],
+      [
+       "took",
+       23.877,
+       24.107
+      ],
+      [
+       "the",
+       24.107,
+       24.187
+      ],
+      [
+       "lantern",
+       24.187,
+       24.647
+      ],
+      [
+       "away,",
+       24.647,
+       25.157
+      ],
+      [
+       "the",
+       25.507,
+       25.597
+      ],
+      [
+       "word",
+       25.597,
+       25.997
+      ],
+      [
+       "crept",
+       25.997,
+       26.317
+      ],
+      [
+       "back",
+       26.317,
+       26.657
+      ],
+      [
+       "into",
+       26.657,
+       26.937
+      ],
+      [
+       "its",
+       26.937,
+       27.087
+      ],
+      [
+       "place,",
+       27.087,
+       27.597
+      ],
+      [
+       "as",
+       27.867,
+       28.067
+      ],
+      [
+       "if",
+       28.067,
+       28.207
+      ],
+      [
+       "it",
+       28.207,
+       28.277
+      ],
+      [
+       "had",
+       28.277,
+       28.407
+      ],
+      [
+       "never",
+       28.407,
+       28.687
+      ],
+      [
+       "left.",
+       28.687,
+       29.267
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.848
+  }
+ ],
+ "hook": "Gus held a lantern to the page. The newest word ran away.",
+ "hookEnd": 2.3,
+ "ask": "If the words are shadow, whose shadow is writing them?",
+ "askAt": 29.57,
+ "music": {
+  "mood": "mystery"
+ },
+ "tags": true,
+ "outroAt": 32.97,
+ "outro": "lamp",
+ "next": {
+  "part": 61,
+  "title": "Whose hand is it",
+  "when": "THIS AFTERNOON"
+ }
+}

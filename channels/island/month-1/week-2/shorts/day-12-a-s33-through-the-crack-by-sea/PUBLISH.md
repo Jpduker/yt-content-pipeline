@@ -1,6 +1,5 @@
 # S33 · Through the crack by sea
-**Upload:** month 1 · **day 12, slot a** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 45 s** · **File:** final\day-12-a-s33-through-the-crack-by-sea.mp4 · not made for kids
-**File:** final/2026-12-02-s33-through-the-crack-by-sea.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 12, slot a** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 40 s** · **File:** final\day-12-a-s33-through-the-crack-by-sea.mp4 · not made for kids
 
 ## Title (≤100 chars)
 Through the crack by sea | The Keeper's Island, part 33
@@ -21,7 +20,7 @@ Channel: Tiny Worlds, Big Secrets · series: The Keeper's Island.
 the keeper's island, lighthouse mystery, pixel art story, animated short story, mystery shorts, storytime animation, cozy mystery, serial story, lighthouse keeper, riddle story, pixel art animation, diorama, island mystery, cliffhanger, chapter 3 part 5
 
 ## Pinned comment (post right after upload)
-Fresh fin-prints, after the stranger was gone. Who else swims into that cave?  — Part 34 tomorrow. All clues are already on screen.
+Fresh fin-prints, after the stranger was gone. Who else swims into that cave?  — Part 34 this afternoon. All clues are already on screen.
 
 ## Thumbnail (Gemini prompt — Shorts mostly show frame 1, but set it anyway)
 Vertical 9:16 illustration, pixel-art characters standing like paper cut-outs inside a lit, fogged 3D miniature diorama seen from a high three-quarter angle with a tilt-shift blur band, heavy vignette, strong bloom on every lamp. Scene: a small rowing boat slipping through a narrow crack in a sea cliff into a glowing green cave, a ferry pilot in an orange knit cap at the oars. Palette: cold blue night (or pale daylight where stated) against warm amber practicals; the old keeper wears a sea-green oilskin coat, mustard scarf, navy wool cap, white beard. No text, no logos, no game references. Leave the top 20 % and bottom 25 % uncluttered.

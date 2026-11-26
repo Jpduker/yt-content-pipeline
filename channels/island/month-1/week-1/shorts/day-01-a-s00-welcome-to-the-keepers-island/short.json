@@ -330,7 +330,7 @@
  "next": {
   "part": 1,
   "title": "Every night at 3:12, this lighthouse goes dark",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

@@ -1,0 +1,763 @@
+{
+ "code": "S61",
+ "title": "Whose hand is it",
+ "label": "THE KEEPER'S ISLAND · 61",
+ "DUR": 35.901,
+ "shots": [
+  {
+   "id": "rocks1",
+   "parent": "rocks",
+   "hero0": "stranger",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -41.5,
+     -38.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "a": 0.0,
+   "b": 8.388,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.628,
+     "sub": "At dusk Gus walked out to the north rocks. His mother was there, watching the tide come in.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.73
+      ],
+      [
+       "dusk",
+       2.73,
+       3.17
+      ],
+      [
+       "Gus",
+       3.17,
+       3.48
+      ],
+      [
+       "walked",
+       3.48,
+       3.88
+      ],
+      [
+       "out",
+       3.88,
+       4.03
+      ],
+      [
+       "to",
+       4.03,
+       4.12
+      ],
+      [
+       "the",
+       4.12,
+       4.2
+      ],
+      [
+       "north",
+       4.2,
+       4.49
+      ],
+      [
+       "rocks.",
+       4.49,
+       5.03
+      ],
+      [
+       "His",
+       5.42,
+       5.58
+      ],
+      [
+       "mother",
+       5.58,
+       5.84
+      ],
+      [
+       "was",
+       5.84,
+       6.1
+      ],
+      [
+       "there,",
+       6.1,
+       6.43
+      ],
+      [
+       "watching",
+       6.72,
+       7.2
+      ],
+      [
+       "the",
+       7.2,
+       7.28
+      ],
+      [
+       "tide",
+       7.28,
+       7.72
+      ],
+      [
+       "come",
+       7.72,
+       7.99
+      ],
+      [
+       "in.",
+       7.99,
+       8.23
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rocks2",
+   "parent": "rocks",
+   "hero0": "stranger",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -58,
+     -23
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "a": 8.388,
+   "b": 12.282,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 8.813,
+     "d": 2.749,
+     "sub": "He told her about the words that ran from the light.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       8.813,
+       8.913
+      ],
+      [
+       "told",
+       8.913,
+       9.253
+      ],
+      [
+       "her",
+       9.253,
+       9.533
+      ],
+      [
+       "about",
+       9.533,
+       9.783
+      ],
+      [
+       "the",
+       9.783,
+       9.853
+      ],
+      [
+       "words",
+       9.853,
+       10.383
+      ],
+      [
+       "that",
+       10.383,
+       10.533
+      ],
+      [
+       "ran",
+       10.533,
+       10.933
+      ],
+      [
+       "from",
+       10.933,
+       11.143
+      ],
+      [
+       "the",
+       11.143,
+       11.203
+      ],
+      [
+       "light.",
+       11.203,
+       11.563
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk1",
+   "parent": "talk",
+   "hero0": "stranger",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     11,
+     11
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "a": 12.282,
+   "b": 17.23,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 12.902,
+     "d": 4.168,
+     "sub": "A sold shadow does its master’s work, Gus. Wherever its master is.",
+     "dlg": "THE STRANGER",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       12.902,
+       12.962
+      ],
+      [
+       "sold",
+       12.962,
+       13.352
+      ],
+      [
+       "shadow",
+       13.352,
+       13.742
+      ],
+      [
+       "does",
+       13.742,
+       13.942
+      ],
+      [
+       "its",
+       13.942,
+       14.102
+      ],
+      [
+       "master’s",
+       14.102,
+       14.622
+      ],
+      [
+       "work,",
+       14.622,
+       14.932
+      ],
+      [
+       "Gus.",
+       14.932,
+       15.352
+      ],
+      [
+       "Wherever",
+       15.702,
+       16.062
+      ],
+      [
+       "its",
+       16.062,
+       16.232
+      ],
+      [
+       "master",
+       16.232,
+       16.682
+      ],
+      [
+       "is.",
+       16.682,
+       17.072
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk2",
+   "parent": "talk",
+   "hero0": "stranger",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     35,
+     35
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "stranger": {
+     "at": [
+      10.0,
+      -44.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "a": 17.23,
+   "b": 21.929,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 17.855,
+     "d": 3.354,
+     "sub": "That is Crane’s own shadow writing. For whoever bought it.",
+     "dlg": "THE STRANGER",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "That",
+       17.855,
+       18.065
+      ],
+      [
+       "is",
+       18.065,
+       18.195
+      ],
+      [
+       "Crane’s",
+       18.195,
+       18.645
+      ],
+      [
+       "own",
+       18.645,
+       18.875
+      ],
+      [
+       "shadow",
+       18.875,
+       19.305
+      ],
+      [
+       "writing.",
+       19.305,
+       19.755
+      ],
+      [
+       "For",
+       20.065,
+       20.175
+      ],
+      [
+       "whoever",
+       20.175,
+       20.495
+      ],
+      [
+       "bought",
+       20.495,
+       20.875
+      ],
+      [
+       "it.",
+       20.875,
+       21.205
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     6,
+     6
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "wreck"
+   ],
+   "a": 21.929,
+   "b": 23.895,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 22.549,
+     "d": 1.186,
+     "sub": "Payable to the bearer.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Payable",
+       22.549,
+       22.979
+      ],
+      [
+       "to",
+       22.979,
+       23.099
+      ],
+      [
+       "the",
+       23.099,
+       23.179
+      ],
+      [
+       "bearer.",
+       23.179,
+       23.739
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -48,
+     -51
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      11.8,
+      -43.6
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "wreck"
+   ],
+   "a": 23.895,
+   "b": 35.901,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 24.57,
+     "d": 2.831,
+     "sub": "The ledger had never been writing for Crane at all.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       24.57,
+       24.65
+      ],
+      [
+       "ledger",
+       24.65,
+       25.27
+      ],
+      [
+       "had",
+       25.27,
+       25.43
+      ],
+      [
+       "never",
+       25.43,
+       25.73
+      ],
+      [
+       "been",
+       25.73,
+       25.92
+      ],
+      [
+       "writing",
+       25.92,
+       26.35
+      ],
+      [
+       "for",
+       26.35,
+       26.5
+      ],
+      [
+       "Crane",
+       26.5,
+       26.94
+      ],
+      [
+       "at",
+       26.94,
+       27.05
+      ],
+      [
+       "all.",
+       27.05,
+       27.4
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.806
+  }
+ ],
+ "hook": "Gus asked the one person who once lost her shadow, and got it back.",
+ "hookEnd": 2.3,
+ "ask": "Someone bought Crane’s shadow. Is he already on the island?",
+ "askAt": 27.701,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 31.101,
+ "outro": "mabel",
+ "next": {
+  "part": 62,
+  "title": "No dark to write in",
+  "when": "TONIGHT"
+ }
+}

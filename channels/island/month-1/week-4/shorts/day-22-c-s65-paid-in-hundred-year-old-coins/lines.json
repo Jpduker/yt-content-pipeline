@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "Marlo spread the ferry\u2019s booking book open on a crate at the end of the jetty.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "One passenger tomorrow. Mr E. Fenwick, council assessor. One way.",
+  "voice": "af_nova",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "One way. Nobody books one way to this island unless they mean to stay.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "And he paid in these.",
+  "voice": "af_nova",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "Three silver coins. The king on them had been dead for a hundred years. They shone like new.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

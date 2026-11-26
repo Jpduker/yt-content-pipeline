@@ -1,0 +1,712 @@
+{
+ "code": "S71",
+ "title": "A ship for every year",
+ "label": "THE KEEPER'S ISLAND · 71",
+ "DUR": 34.992,
+ "shots": [
+  {
+   "id": "quay1",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -21.5,
+     -18.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 6.999,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 4.239,
+     "sub": "Fenwick brushed down his blue coat as if gulls attacked him every day.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Fenwick",
+       2.6,
+       3.05
+      ],
+      [
+       "brushed",
+       3.05,
+       3.41
+      ],
+      [
+       "down",
+       3.41,
+       3.69
+      ],
+      [
+       "his",
+       3.69,
+       3.83
+      ],
+      [
+       "blue",
+       3.83,
+       4.11
+      ],
+      [
+       "coat",
+       4.11,
+       4.83
+      ],
+      [
+       "as",
+       4.83,
+       5.03
+      ],
+      [
+       "if",
+       5.03,
+       5.15
+      ],
+      [
+       "gulls",
+       5.15,
+       5.58
+      ],
+      [
+       "attacked",
+       5.58,
+       6.05
+      ],
+      [
+       "him",
+       6.05,
+       6.19
+      ],
+      [
+       "every",
+       6.19,
+       6.48
+      ],
+      [
+       "day.",
+       6.48,
+       6.84
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quay2",
+   "parent": "quay",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -6,
+     -6
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 6.999,
+   "b": 10.627,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 7.424,
+     "d": 2.483,
+     "sub": "Yes, two. A man of my age needs a spare.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Yes,",
+       7.424,
+       7.674
+      ],
+      [
+       "two.",
+       7.674,
+       8.054
+      ],
+      [
+       "A",
+       8.054,
+       8.104
+      ],
+      [
+       "man",
+       8.104,
+       8.354
+      ],
+      [
+       "of",
+       8.354,
+       8.434
+      ],
+      [
+       "my",
+       8.434,
+       8.584
+      ],
+      [
+       "age",
+       8.584,
+       8.994
+      ],
+      [
+       "needs",
+       8.994,
+       9.224
+      ],
+      [
+       "a",
+       9.224,
+       9.254
+      ],
+      [
+       "spare.",
+       9.254,
+       9.904
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deal1",
+   "parent": "deal",
+   "hero0": "fenwick",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     23,
+     23
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.4,
+      13.8
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 0,
+     "twin": 145,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 10.627,
+   "b": 17.374,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 11.497,
+     "d": 5.157,
+     "sub": "On the longest night the light is mine, Mr Keeper. And a light kept dark is worth a ship a year.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       11.497,
+       11.627
+      ],
+      [
+       "the",
+       11.627,
+       11.697
+      ],
+      [
+       "longest",
+       11.697,
+       12.157
+      ],
+      [
+       "night",
+       12.157,
+       12.367
+      ],
+      [
+       "the",
+       12.367,
+       12.467
+      ],
+      [
+       "light",
+       12.467,
+       12.767
+      ],
+      [
+       "is",
+       12.767,
+       12.897
+      ],
+      [
+       "mine,",
+       12.897,
+       13.277
+      ],
+      [
+       "Mr",
+       13.277,
+       13.587
+      ],
+      [
+       "Keeper.",
+       13.587,
+       13.967
+      ],
+      [
+       "And",
+       14.297,
+       14.397
+      ],
+      [
+       "a",
+       14.397,
+       14.447
+      ],
+      [
+       "light",
+       14.447,
+       14.697
+      ],
+      [
+       "kept",
+       14.697,
+       15.007
+      ],
+      [
+       "dark",
+       15.007,
+       15.397
+      ],
+      [
+       "is",
+       15.397,
+       15.517
+      ],
+      [
+       "worth",
+       15.517,
+       15.787
+      ],
+      [
+       "a",
+       15.787,
+       15.817
+      ],
+      [
+       "ship",
+       15.817,
+       16.117
+      ],
+      [
+       "a",
+       16.117,
+       16.157
+      ],
+      [
+       "year.",
+       16.157,
+       16.657
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus1",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -8,
+     27
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 17.374,
+   "b": 21.751,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 17.994,
+     "d": 3.597,
+     "sub": "A ship for every year. The same bargain that took his mother.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       17.994,
+       18.054
+      ],
+      [
+       "ship",
+       18.054,
+       18.364
+      ],
+      [
+       "for",
+       18.364,
+       18.584
+      ],
+      [
+       "every",
+       18.584,
+       18.874
+      ],
+      [
+       "year.",
+       18.874,
+       19.334
+      ],
+      [
+       "The",
+       19.664,
+       19.734
+      ],
+      [
+       "same",
+       19.734,
+       20.174
+      ],
+      [
+       "bargain",
+       20.174,
+       20.694
+      ],
+      [
+       "that",
+       20.694,
+       20.834
+      ],
+      [
+       "took",
+       20.834,
+       21.014
+      ],
+      [
+       "his",
+       21.014,
+       21.144
+      ],
+      [
+       "mother.",
+       21.144,
+       21.594
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gus2",
+   "parent": "gus",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -42,
+     -45
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      8.4,
+      13.2
+     ],
+     "pose": "look",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 21.751,
+   "b": 34.992,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 22.426,
+     "d": 3.866,
+     "sub": "Fenwick had not come to value the island. He had come to wreck it.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Fenwick",
+       22.426,
+       22.916
+      ],
+      [
+       "had",
+       22.916,
+       23.086
+      ],
+      [
+       "not",
+       23.086,
+       23.356
+      ],
+      [
+       "come",
+       23.356,
+       23.626
+      ],
+      [
+       "to",
+       23.626,
+       23.726
+      ],
+      [
+       "value",
+       23.726,
+       24.156
+      ],
+      [
+       "the",
+       24.156,
+       24.306
+      ],
+      [
+       "island.",
+       24.306,
+       24.876
+      ],
+      [
+       "He",
+       25.256,
+       25.346
+      ],
+      [
+       "had",
+       25.346,
+       25.456
+      ],
+      [
+       "come",
+       25.456,
+       25.716
+      ],
+      [
+       "to",
+       25.716,
+       25.816
+      ],
+      [
+       "wreck",
+       25.816,
+       26.116
+      ],
+      [
+       "it.",
+       26.116,
+       26.296
+      ]
+     ]
+    }
+   ],
+   "camEnd": 4.841
+  }
+ ],
+ "hook": "Fenwick didn’t hide his second shadow. He smiled at it.",
+ "hookEnd": 2.3,
+ "ask": "Eight days left. How do you stop a man the law says is right?",
+ "askAt": 26.592,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 30.192,
+ "outro": "log",
+ "next": {
+  "part": 72,
+  "title": "An unsigned page",
+  "when": "TOMORROW"
+ }
+}

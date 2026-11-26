@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "At dusk on the longest night, the island lit itself. Every window. Every doorstep. A ring of candles round the tower.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "From the sea, Marlo said later, it looked like a second sky.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "At midnight, Fenwick came up the cliff path and stopped at the edge of the candles.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "Three hours, Mr Keeper. Then your lamp sleeps for twelve seconds. It always does.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "Gus didn\u2019t answer. He had already decided what to do at three twelve.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

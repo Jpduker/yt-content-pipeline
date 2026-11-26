@@ -1,0 +1,412 @@
+{
+ "code": "S75",
+ "day": "2026-12-26",
+ "slot": 1,
+ "title": "Night one",
+ "hook": "Night one. Lanterns on every side of one page. Fenwick watched from the quay.",
+ "ask": "He can wait. Can they keep the lanterns burning for six more nights?",
+ "askLen": 3.8,
+ "music": {
+  "mood": "tense",
+  "track": "yt-audio-library/sad/Curse Of Old - Density & Time.mp3",
+  "hit": [
+   21.02,
+   108.6
+  ],
+  "fadeIn": 0.8,
+  "credit": "Curse Of Old · Density & Time · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "deck1",
+   "parent": "deck",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -61.5,
+     -58.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      14.5,
+      20.26
+     ],
+     "y": 0.8,
+     "pose": "idle",
+     "face": "r",
+     "lit": 1,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "mabel": {
+     "at": [
+      15.43,
+      19.61
+     ],
+     "y": 0.8,
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "They lit the wheelhouse from every side again, and sat down beside the page to wait.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "wait1",
+   "parent": "wait",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -3.5,
+     -0.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.2,
+      14.6
+     ],
+     "to": [
+      11.0,
+      15.2
+     ],
+     "walk": [
+      0.3,
+      2.2
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "At midnight Fenwick strolled down the quay in his blue coat, and stopped just outside the light.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "wait2",
+   "parent": "wait",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -44,
+     -44
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.2,
+      14.6
+     ],
+     "to": [
+      11.0,
+      15.2
+     ],
+     "walk": [
+      -5.858,
+      -3.958
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Good evening. Do carry on. I can wait.",
+     "dlg": "FENWICK",
+     "pause": 0.6
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.2,
+   "min": 0.8,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "wait3",
+   "parent": "wait",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -88,
+     -86
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      10.2,
+      14.6
+     ],
+     "to": [
+      11.0,
+      15.2
+     ],
+     "walk": [
+      -8.673,
+      -6.773
+     ],
+     "pose": "walk",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "marlo": {
+     "at": [
+      12.2,
+      15.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "At three twelve, the page stayed clean.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "barge"
+   ],
+   "ringAt": [
+    15,
+    0.9,
+    19.6,
+    2.6
+   ],
+   "amb": "creaks"
+  },
+  {
+   "id": "twin1",
+   "parent": "twin",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -58,
+     -61
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      11.0,
+      15.2
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "But all night, at the edge of the lanterns, his second shadow lay on the stones. Pointing at the barge.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "props": [
+    "barge"
+   ],
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "a grey barge lit by a ring of lanterns at night, a tall man in a top hat standing just outside the light, his second shadow pointing at the barge",
+ "thumbText": "I CAN WAIT",
+ "outro": "lamp",
+ "label": "THE KEEPER'S ISLAND · 75",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 76,
+  "title": "Sold out of oil",
+  "when": "THIS AFTERNOON"
+ }
+}

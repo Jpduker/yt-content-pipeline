@@ -1,0 +1,796 @@
+{
+ "code": "S49",
+ "title": "The empty wall",
+ "label": "THE KEEPER'S ISLAND \u00b7 49",
+ "DUR": 40.833,
+ "shots": [
+  {
+   "id": "row1",
+   "parent": "row",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -173.5,
+     -170.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -92.6,
+      -86.6
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -94,
+      -87.4
+     ],
+     "pose": "up",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 0.0,
+   "b": 9.672,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.912,
+     "sub": "Thursday, low tide. Marlo rowed them in through the crack, oars shipped, the cave glowing green around them.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Thursday,",
+       2.6,
+       3.21
+      ],
+      [
+       "low",
+       3.21,
+       3.49
+      ],
+      [
+       "tide.",
+       3.49,
+       4.08
+      ],
+      [
+       "Marlo",
+       4.54,
+       4.94
+      ],
+      [
+       "rowed",
+       4.94,
+       5.23
+      ],
+      [
+       "them",
+       5.23,
+       5.39
+      ],
+      [
+       "in",
+       5.39,
+       5.59
+      ],
+      [
+       "through",
+       5.59,
+       5.77
+      ],
+      [
+       "the",
+       5.77,
+       5.85
+      ],
+      [
+       "crack,",
+       5.85,
+       6.37
+      ],
+      [
+       "oars",
+       6.37,
+       6.82
+      ],
+      [
+       "shipped,",
+       6.82,
+       7.57
+      ],
+      [
+       "the",
+       7.57,
+       7.67
+      ],
+      [
+       "cave",
+       7.67,
+       8.08
+      ],
+      [
+       "glowing",
+       8.08,
+       8.51
+      ],
+      [
+       "green",
+       8.51,
+       8.88
+      ],
+      [
+       "around",
+       8.88,
+       9.26
+      ],
+      [
+       "them.",
+       9.26,
+       9.51
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "row2",
+   "parent": "row",
+   "hero0": "gus",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -222,
+     -187
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "marlo": {
+     "at": [
+      -92.6,
+      -86.6
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      -94,
+      -87.4
+     ],
+     "pose": "up",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 9.672,
+   "b": 14.488,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.147,
+     "d": 3.621,
+     "sub": "On the wall where the smile had been, there was only wet rock.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "On",
+       10.147,
+       10.307
+      ],
+      [
+       "the",
+       10.307,
+       10.367
+      ],
+      [
+       "wall",
+       10.367,
+       10.767
+      ],
+      [
+       "where",
+       10.767,
+       10.897
+      ],
+      [
+       "the",
+       10.897,
+       10.977
+      ],
+      [
+       "smile",
+       10.977,
+       11.467
+      ],
+      [
+       "had",
+       11.467,
+       11.687
+      ],
+      [
+       "been,",
+       11.687,
+       11.967
+      ],
+      [
+       "there",
+       12.297,
+       12.407
+      ],
+      [
+       "was",
+       12.407,
+       12.567
+      ],
+      [
+       "only",
+       12.567,
+       12.927
+      ],
+      [
+       "wet",
+       12.927,
+       13.207
+      ],
+      [
+       "rock.",
+       13.207,
+       13.767
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wall1",
+   "parent": "wall",
+   "hero0": "rollo",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     -63.5,
+     -60.5
+    ],
+    "d": [
+     7.92,
+     7.76
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "mw"
+   },
+   "cast": {
+    "rollo": {
+     "at": [
+      -89.4,
+      -92.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -90.6,
+      -93.6
+     ],
+     "pose": "look",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 14.488,
+   "b": 18.785,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.208,
+     "d": 2.857,
+     "sub": "Rollo found the only thing it had left behind.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Rollo",
+       15.208,
+       15.628
+      ],
+      [
+       "found",
+       15.628,
+       15.988
+      ],
+      [
+       "the",
+       15.988,
+       16.098
+      ],
+      [
+       "only",
+       16.098,
+       16.498
+      ],
+      [
+       "thing",
+       16.498,
+       16.858
+      ],
+      [
+       "it",
+       16.858,
+       16.928
+      ],
+      [
+       "had",
+       16.928,
+       17.048
+      ],
+      [
+       "left",
+       17.048,
+       17.368
+      ],
+      [
+       "behind.",
+       17.368,
+       18.068
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trail1",
+   "parent": "trail",
+   "hero0": "rollo",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     77,
+     77
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -94.4,
+    0.45,
+    -91.2
+   ],
+   "printsCol": "#101418",
+   "a": 18.785,
+   "b": 27.323,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 19.455,
+     "d": 7.708,
+     "sub": "A dent in the sand, the shape of a bowler hat. And a long dark stain, as if something had been dragged toward the water.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "A",
+       19.455,
+       19.535
+      ],
+      [
+       "dent",
+       19.535,
+       19.935
+      ],
+      [
+       "in",
+       19.935,
+       20.055
+      ],
+      [
+       "the",
+       20.055,
+       20.135
+      ],
+      [
+       "sand,",
+       20.135,
+       20.735
+      ],
+      [
+       "the",
+       20.735,
+       20.895
+      ],
+      [
+       "shape",
+       20.895,
+       21.305
+      ],
+      [
+       "of",
+       21.305,
+       21.435
+      ],
+      [
+       "a",
+       21.435,
+       21.475
+      ],
+      [
+       "bowler",
+       21.475,
+       21.955
+      ],
+      [
+       "hat.",
+       21.955,
+       22.355
+      ],
+      [
+       "And",
+       22.885,
+       23.005
+      ],
+      [
+       "a",
+       23.005,
+       23.035
+      ],
+      [
+       "long",
+       23.035,
+       23.575
+      ],
+      [
+       "dark",
+       23.575,
+       23.915
+      ],
+      [
+       "stain,",
+       23.915,
+       24.525
+      ],
+      [
+       "as",
+       24.775,
+       24.935
+      ],
+      [
+       "if",
+       24.935,
+       25.025
+      ],
+      [
+       "something",
+       25.025,
+       25.435
+      ],
+      [
+       "had",
+       25.435,
+       25.575
+      ],
+      [
+       "been",
+       25.575,
+       25.745
+      ],
+      [
+       "dragged",
+       25.745,
+       26.235
+      ],
+      [
+       "toward",
+       26.235,
+       26.555
+      ],
+      [
+       "the",
+       26.555,
+       26.615
+      ],
+      [
+       "water.",
+       26.615,
+       27.165
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trail2",
+   "parent": "trail",
+   "hero0": "rollo",
+   "time": "cave",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.8,
+    "az": [
+     47,
+     44
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     7.0,
+     7.0
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "rollo": {
+     "at": [
+      -93.0,
+      -91.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -91.8,
+      -90.6
+     ],
+     "pose": "fwd",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "props": [
+    "prints"
+   ],
+   "printsAt": [
+    -94.4,
+    0.45,
+    -91.2
+   ],
+   "printsCol": "#101418",
+   "a": 27.323,
+   "b": 40.833,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 27.998,
+     "d": 4.535,
+     "sub": "Toward the deep pool at the back of the cave. The one Mabel will not go near.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Toward",
+       27.998,
+       28.318
+      ],
+      [
+       "the",
+       28.318,
+       28.388
+      ],
+      [
+       "deep",
+       28.388,
+       28.698
+      ],
+      [
+       "pool",
+       28.698,
+       29.158
+      ],
+      [
+       "at",
+       29.158,
+       29.228
+      ],
+      [
+       "the",
+       29.228,
+       29.308
+      ],
+      [
+       "back",
+       29.308,
+       29.588
+      ],
+      [
+       "of",
+       29.588,
+       29.678
+      ],
+      [
+       "the",
+       29.678,
+       29.748
+      ],
+      [
+       "cave.",
+       29.748,
+       30.318
+      ],
+      [
+       "The",
+       30.728,
+       30.828
+      ],
+      [
+       "one",
+       30.828,
+       31.028
+      ],
+      [
+       "Mabel",
+       31.028,
+       31.448
+      ],
+      [
+       "will",
+       31.448,
+       31.618
+      ],
+      [
+       "not",
+       31.618,
+       31.888
+      ],
+      [
+       "go",
+       31.888,
+       32.138
+      ],
+      [
+       "near.",
+       32.138,
+       32.528
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.51
+  }
+ ],
+ "hook": "Gus went back into the cave. The wall was empty. It had left its hat.",
+ "hookEnd": 2.3,
+ "ask": "Why would a shadow hide under water?",
+ "askAt": 32.833,
+ "music": {
+  "mood": "tense"
+ },
+ "tags": true,
+ "outroAt": 36.033,
+ "outro": "mabel",
+ "next": {
+  "part": 50,
+  "title": "Mabel and the water",
+  "when": "TONIGHT"
+ }
+}

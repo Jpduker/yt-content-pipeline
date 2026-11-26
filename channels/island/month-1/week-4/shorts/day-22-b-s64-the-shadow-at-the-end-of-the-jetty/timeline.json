@@ -1,0 +1,807 @@
+{
+ "code": "S64",
+ "title": "The shadow at the end of the jetty",
+ "label": "THE KEEPER'S ISLAND · 64",
+ "DUR": 42.005,
+ "shots": [
+  {
+   "id": "fly1",
+   "parent": "fly",
+   "hero0": "pip",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 0.7,
+    "az": [
+     143.5,
+     146.5
+    ],
+    "d": [
+     7.03,
+     6.89
+    ],
+    "h": [
+     3.23,
+     3.17
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide",
+    "orig": {
+     "az": [
+      -36.5,
+      -33.5
+     ],
+     "d": [
+      7.03,
+      6.89
+     ],
+     "h": [
+      3.23,
+      3.17
+     ]
+    }
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      10,
+      22
+     ],
+     "to": [
+      -1,
+      30
+     ],
+     "y": 8,
+     "pose": "fly",
+     "face": "l",
+     "walk": [
+      0.0,
+      10.014
+     ],
+     "hero": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "props": [
+    "barge"
+   ],
+   "a": 0.0,
+   "b": 10.014,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.694,
+     "sub": "At dusk Pip saw something slip off the grey barge onto the water. Dark. Upright. Wearing a bowler hat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "At",
+       2.6,
+       2.74
+      ],
+      [
+       "dusk",
+       2.74,
+       3.13
+      ],
+      [
+       "Pip",
+       3.13,
+       3.37
+      ],
+      [
+       "saw",
+       3.37,
+       3.55
+      ],
+      [
+       "something",
+       3.55,
+       3.89
+      ],
+      [
+       "slip",
+       3.89,
+       4.21
+      ],
+      [
+       "off",
+       4.21,
+       4.4
+      ],
+      [
+       "the",
+       4.4,
+       4.5
+      ],
+      [
+       "grey",
+       4.5,
+       4.76
+      ],
+      [
+       "barge",
+       4.76,
+       5.22
+      ],
+      [
+       "onto",
+       5.22,
+       5.41
+      ],
+      [
+       "the",
+       5.41,
+       5.47
+      ],
+      [
+       "water.",
+       5.47,
+       6.0
+      ],
+      [
+       "Dark.",
+       6.43,
+       6.96
+      ],
+      [
+       "Upright.",
+       7.19,
+       7.68
+      ],
+      [
+       "Wearing",
+       7.92,
+       8.39
+      ],
+      [
+       "a",
+       8.39,
+       8.44
+      ],
+      [
+       "bowler",
+       8.44,
+       8.91
+      ],
+      [
+       "hat.",
+       8.91,
+       9.29
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty1",
+   "parent": "jetty",
+   "hero0": "shade",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -127.5,
+     -124.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      -2.6,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 10.014,
+   "b": 15.906,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 10.434,
+     "d": 5.312,
+     "sub": "It slid the whole length of the jetty and stopped at the very end, where the ferry ties up.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       10.434,
+       10.564
+      ],
+      [
+       "slid",
+       10.564,
+       10.904
+      ],
+      [
+       "the",
+       10.904,
+       10.984
+      ],
+      [
+       "whole",
+       10.984,
+       11.374
+      ],
+      [
+       "length",
+       11.374,
+       11.674
+      ],
+      [
+       "of",
+       11.674,
+       11.764
+      ],
+      [
+       "the",
+       11.764,
+       11.854
+      ],
+      [
+       "jetty",
+       11.854,
+       12.384
+      ],
+      [
+       "and",
+       12.384,
+       12.504
+      ],
+      [
+       "stopped",
+       12.504,
+       12.924
+      ],
+      [
+       "at",
+       12.924,
+       12.994
+      ],
+      [
+       "the",
+       12.994,
+       13.074
+      ],
+      [
+       "very",
+       13.074,
+       13.484
+      ],
+      [
+       "end,",
+       13.484,
+       13.934
+      ],
+      [
+       "where",
+       14.314,
+       14.424
+      ],
+      [
+       "the",
+       14.424,
+       14.494
+      ],
+      [
+       "ferry",
+       14.494,
+       14.964
+      ],
+      [
+       "ties",
+       14.964,
+       15.414
+      ],
+      [
+       "up.",
+       15.414,
+       15.744
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jetty2",
+   "parent": "jetty",
+   "hero0": "shade",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -162,
+     -162
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "shade": {
+     "at": [
+      -2.6,
+      38.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 15.906,
+   "b": 21.363,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 16.481,
+     "d": 4.162,
+     "sub": "It stood there facing the mainland, the way a dog waits by a door.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "It",
+       16.481,
+       16.591
+      ],
+      [
+       "stood",
+       16.591,
+       16.881
+      ],
+      [
+       "there",
+       16.881,
+       17.031
+      ],
+      [
+       "facing",
+       17.031,
+       17.521
+      ],
+      [
+       "the",
+       17.521,
+       17.581
+      ],
+      [
+       "mainland,",
+       17.581,
+       18.231
+      ],
+      [
+       "the",
+       18.561,
+       18.631
+      ],
+      [
+       "way",
+       18.631,
+       18.871
+      ],
+      [
+       "a",
+       18.871,
+       18.941
+      ],
+      [
+       "dog",
+       18.941,
+       19.471
+      ],
+      [
+       "waits",
+       19.471,
+       19.801
+      ],
+      [
+       "by",
+       19.801,
+       20.041
+      ],
+      [
+       "a",
+       20.041,
+       20.111
+      ],
+      [
+       "door.",
+       20.111,
+       20.641
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report1",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     18.5,
+     21.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 21.363,
+   "b": 28.133,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 21.983,
+     "d": 5.99,
+     "sub": "Pip told Gus the only way a gull can: by screaming at the cottage window until he came out.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       21.983,
+       22.183
+      ],
+      [
+       "told",
+       22.183,
+       22.493
+      ],
+      [
+       "Gus",
+       22.493,
+       22.863
+      ],
+      [
+       "the",
+       22.863,
+       23.003
+      ],
+      [
+       "only",
+       23.003,
+       23.413
+      ],
+      [
+       "way",
+       23.413,
+       23.773
+      ],
+      [
+       "a",
+       23.773,
+       23.883
+      ],
+      [
+       "gull",
+       23.883,
+       24.203
+      ],
+      [
+       "can:",
+       24.203,
+       24.743
+      ],
+      [
+       "by",
+       25.173,
+       25.323
+      ],
+      [
+       "screaming",
+       25.323,
+       25.973
+      ],
+      [
+       "at",
+       25.973,
+       26.043
+      ],
+      [
+       "the",
+       26.043,
+       26.113
+      ],
+      [
+       "cottage",
+       26.113,
+       26.593
+      ],
+      [
+       "window",
+       26.593,
+       27.093
+      ],
+      [
+       "until",
+       27.093,
+       27.303
+      ],
+      [
+       "he",
+       27.303,
+       27.383
+      ],
+      [
+       "came",
+       27.383,
+       27.703
+      ],
+      [
+       "out.",
+       27.703,
+       27.973
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report2",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     12,
+     9
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 28.133,
+   "b": 42.005,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 28.808,
+     "d": 4.897,
+     "sub": "Gus understood. It wasn’t running away. It was waiting for its master’s boat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       28.808,
+       29.138
+      ],
+      [
+       "understood.",
+       29.138,
+       29.948
+      ],
+      [
+       "It",
+       30.258,
+       30.348
+      ],
+      [
+       "wasn’t",
+       30.348,
+       30.718
+      ],
+      [
+       "running",
+       30.718,
+       30.978
+      ],
+      [
+       "away.",
+       30.978,
+       31.478
+      ],
+      [
+       "It",
+       31.838,
+       31.928
+      ],
+      [
+       "was",
+       31.928,
+       32.058
+      ],
+      [
+       "waiting",
+       32.058,
+       32.448
+      ],
+      [
+       "for",
+       32.448,
+       32.628
+      ],
+      [
+       "its",
+       32.628,
+       32.778
+      ],
+      [
+       "master’s",
+       32.778,
+       33.358
+      ],
+      [
+       "boat.",
+       33.358,
+       33.708
+      ]
+     ]
+    }
+   ],
+   "camEnd": 5.872
+  }
+ ],
+ "hook": "Pip saw it slip off the barge. A shadow in a bowler hat.",
+ "hookEnd": 2.3,
+ "ask": "It is waiting for a boat. Whose boat?",
+ "askAt": 34.005,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 37.205,
+ "outro": "mabel",
+ "next": {
+  "part": 65,
+  "title": "Paid in hundred-year-old coins",
+  "when": "TONIGHT"
+ }
+}

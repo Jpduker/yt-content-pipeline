@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "At dusk Pip saw something slip off the grey barge onto the water. Dark. Upright. Wearing a bowler hat.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "It slid the whole length of the jetty and stopped at the very end, where the ferry ties up.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "It stood there facing the mainland, the way a dog waits by a door.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "Pip told Gus the only way a gull can: by screaming at the cottage window until he came out.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n5",
+  "text": "Gus understood. It wasn\u2019t running away. It was waiting for its master\u2019s boat.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

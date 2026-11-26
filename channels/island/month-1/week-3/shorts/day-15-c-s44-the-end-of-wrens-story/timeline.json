@@ -1,0 +1,778 @@
+{
+ "code": "S44",
+ "title": "The end of Wren\u2019s story",
+ "label": "THE KEEPER'S ISLAND \u00b7 44",
+ "DUR": 38.813,
+ "shots": [
+  {
+   "id": "post1",
+   "parent": "post",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.41,
+    "az": [
+     28.5,
+     31.5
+    ],
+    "d": [
+     14.06,
+     13.78
+    ],
+    "h": [
+     6.47,
+     6.34
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.9,
+   "min": 3.0,
+   "a": 0.0,
+   "b": 9.756,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.436,
+     "sub": "The post office smelled of candle wax and other people\u2019s letters. Wren was waiting, as if she had heard.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       2.6,
+       2.67
+      ],
+      [
+       "post",
+       2.67,
+       3.04
+      ],
+      [
+       "office",
+       3.04,
+       3.43
+      ],
+      [
+       "smelled",
+       3.43,
+       3.82
+      ],
+      [
+       "of",
+       3.82,
+       3.91
+      ],
+      [
+       "candle",
+       3.91,
+       4.36
+      ],
+      [
+       "wax",
+       4.36,
+       4.79
+      ],
+      [
+       "and",
+       4.79,
+       4.9
+      ],
+      [
+       "other",
+       4.9,
+       5.14
+      ],
+      [
+       "people\u2019s",
+       5.14,
+       5.58
+      ],
+      [
+       "letters.",
+       5.58,
+       6.12
+      ],
+      [
+       "Wren",
+       6.61,
+       6.96
+      ],
+      [
+       "was",
+       6.96,
+       7.12
+      ],
+      [
+       "waiting,",
+       7.12,
+       7.64
+      ],
+      [
+       "as",
+       7.9,
+       8.1
+      ],
+      [
+       "if",
+       8.1,
+       8.19
+      ],
+      [
+       "she",
+       8.19,
+       8.38
+      ],
+      [
+       "had",
+       8.38,
+       8.47
+      ],
+      [
+       "heard.",
+       8.47,
+       9.04
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale1",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     32,
+     32
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 9.756,
+   "b": 14.913,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 10.376,
+     "d": 4.377,
+     "sub": "The man who sold his shadow sold it to a buyer in a pale suit. Your Mr Crane.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       10.376,
+       10.446
+      ],
+      [
+       "man",
+       10.446,
+       10.696
+      ],
+      [
+       "who",
+       10.696,
+       10.806
+      ],
+      [
+       "sold",
+       10.806,
+       11.106
+      ],
+      [
+       "his",
+       11.106,
+       11.206
+      ],
+      [
+       "shadow",
+       11.206,
+       11.586
+      ],
+      [
+       "sold",
+       11.586,
+       11.936
+      ],
+      [
+       "it",
+       11.936,
+       12.036
+      ],
+      [
+       "to",
+       12.036,
+       12.136
+      ],
+      [
+       "a",
+       12.136,
+       12.196
+      ],
+      [
+       "buyer",
+       12.196,
+       12.586
+      ],
+      [
+       "in",
+       12.586,
+       12.676
+      ],
+      [
+       "a",
+       12.676,
+       12.726
+      ],
+      [
+       "pale",
+       12.726,
+       13.026
+      ],
+      [
+       "suit.",
+       13.026,
+       13.436
+      ],
+      [
+       "Your",
+       13.826,
+       13.966
+      ],
+      [
+       "Mr",
+       13.966,
+       14.206
+      ],
+      [
+       "Crane.",
+       14.206,
+       14.756
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tale2",
+   "parent": "tale",
+   "hero0": "wren",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.2,
+    "az": [
+     88,
+     88
+    ],
+    "d": [
+     7.5,
+     7.5
+    ],
+    "h": [
+     2.25,
+     2.25
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "wren": {
+     "at": [
+      -6.9,
+      7.4
+     ],
+     "pose": "open",
+     "face": "r",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 14.913,
+   "b": 21.704,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 15.538,
+     "d": 5.446,
+     "sub": "And a shadow without its master does one thing, Gus. It goes home. To the family that sold it.",
+     "dlg": "WREN",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "And",
+       15.538,
+       15.658
+      ],
+      [
+       "a",
+       15.658,
+       15.688
+      ],
+      [
+       "shadow",
+       15.688,
+       16.078
+      ],
+      [
+       "without",
+       16.078,
+       16.378
+      ],
+      [
+       "its",
+       16.378,
+       16.528
+      ],
+      [
+       "master",
+       16.528,
+       16.958
+      ],
+      [
+       "does",
+       16.958,
+       17.158
+      ],
+      [
+       "one",
+       17.158,
+       17.388
+      ],
+      [
+       "thing,",
+       17.388,
+       17.638
+      ],
+      [
+       "Gus.",
+       17.638,
+       18.108
+      ],
+      [
+       "It",
+       18.388,
+       18.518
+      ],
+      [
+       "goes",
+       18.518,
+       18.818
+      ],
+      [
+       "home.",
+       18.818,
+       19.198
+      ],
+      [
+       "To",
+       19.538,
+       19.638
+      ],
+      [
+       "the",
+       19.638,
+       19.708
+      ],
+      [
+       "family",
+       19.708,
+       20.148
+      ],
+      [
+       "that",
+       20.148,
+       20.318
+      ],
+      [
+       "sold",
+       20.318,
+       20.668
+      ],
+      [
+       "it.",
+       20.668,
+       20.988
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dark1",
+   "parent": "dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     -71.5,
+     -68.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 21.704,
+   "b": 24.25,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 22.424,
+     "d": 1.666,
+     "sub": "Gus asked her the man\u2019s name.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       22.424,
+       22.774
+      ],
+      [
+       "asked",
+       22.774,
+       23.174
+      ],
+      [
+       "her",
+       23.174,
+       23.264
+      ],
+      [
+       "the",
+       23.264,
+       23.354
+      ],
+      [
+       "man\u2019s",
+       23.354,
+       23.744
+      ],
+      [
+       "name.",
+       23.744,
+       24.084
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dark2",
+   "parent": "dark",
+   "hero0": "gus",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -78,
+     -81
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -4.4,
+      8.2
+     ],
+     "pose": "look",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -3.2,
+      8.6
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 24.25,
+   "b": 38.813,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 24.925,
+     "d": 5.188,
+     "sub": "Wren blew out the candle instead. Some names, she said, you only say in daylight.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Wren",
+       24.925,
+       25.275
+      ],
+      [
+       "blew",
+       25.275,
+       25.515
+      ],
+      [
+       "out",
+       25.515,
+       25.645
+      ],
+      [
+       "the",
+       25.645,
+       25.715
+      ],
+      [
+       "candle",
+       25.715,
+       26.225
+      ],
+      [
+       "instead.",
+       26.225,
+       26.805
+      ],
+      [
+       "Some",
+       27.225,
+       27.525
+      ],
+      [
+       "names,",
+       27.525,
+       27.935
+      ],
+      [
+       "she",
+       27.935,
+       28.105
+      ],
+      [
+       "said,",
+       28.105,
+       28.765
+      ],
+      [
+       "you",
+       28.765,
+       28.915
+      ],
+      [
+       "only",
+       28.915,
+       29.155
+      ],
+      [
+       "say",
+       29.155,
+       29.435
+      ],
+      [
+       "in",
+       29.435,
+       29.595
+      ],
+      [
+       "daylight.",
+       29.595,
+       30.115
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.163
+  }
+ ],
+ "hook": "Old Wren told Gus the end of the story. The part she always skipped.",
+ "hookEnd": 2.3,
+ "ask": "Whose family sold the shadow? And why won\u2019t Wren say the name?",
+ "askAt": 30.413,
+ "music": {
+  "mood": "dusk"
+ },
+ "tags": true,
+ "outroAt": 34.013,
+ "outro": "log",
+ "next": {
+  "part": 45,
+  "title": "The lights went out one by one",
+  "when": "TOMORROW"
+ }
+}

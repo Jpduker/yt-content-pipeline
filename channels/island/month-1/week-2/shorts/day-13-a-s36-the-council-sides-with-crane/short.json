@@ -375,7 +375,7 @@
  "next": {
   "part": 37,
   "title": "Mabel on the barge",
-  "when": "TOMORROW"
+  "when": "THIS AFTERNOON"
  },
  "outro": "lamp",
  "grammar": "beats-v1 (compile_beats.py)",

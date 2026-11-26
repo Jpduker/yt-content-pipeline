@@ -1,0 +1,862 @@
+{
+ "code": "S51",
+ "title": "One shadow too many",
+ "label": "THE KEEPER'S ISLAND · 51",
+ "DUR": 45.433,
+ "shots": [
+  {
+   "id": "fly",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "az": [
+     -35,
+     -25
+    ],
+    "d": [
+     9,
+     8
+    ],
+    "h": [
+     2.4,
+     2
+    ]
+   },
+   "cast": {
+    "pip": {
+     "at": [
+      -4,
+      6
+     ],
+     "to": [
+      4,
+      -8
+     ],
+     "pose": "fly",
+     "y": 8,
+     "hero": 1,
+     "fly": 1
+    }
+   },
+   "lead": 1.0,
+   "parent": "fly",
+   "a": 0.0,
+   "b": 14.495,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 6.974,
+     "sub": "Pip had a theory. Gulls usually do. At noon he would count every person on the island, and every shadow.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       2.6,
+       2.81
+      ],
+      [
+       "had",
+       2.81,
+       2.98
+      ],
+      [
+       "a",
+       2.98,
+       3.02
+      ],
+      [
+       "theory.",
+       3.02,
+       3.66
+      ],
+      [
+       "Gulls",
+       4.05,
+       4.44
+      ],
+      [
+       "usually",
+       4.44,
+       4.91
+      ],
+      [
+       "do.",
+       4.91,
+       5.36
+      ],
+      [
+       "At",
+       5.72,
+       5.88
+      ],
+      [
+       "noon",
+       5.88,
+       6.35
+      ],
+      [
+       "he",
+       6.35,
+       6.47
+      ],
+      [
+       "would",
+       6.47,
+       6.61
+      ],
+      [
+       "count",
+       6.61,
+       7.04
+      ],
+      [
+       "every",
+       7.04,
+       7.3
+      ],
+      [
+       "person",
+       7.3,
+       7.77
+      ],
+      [
+       "on",
+       7.77,
+       7.95
+      ],
+      [
+       "the",
+       7.95,
+       8.08
+      ],
+      [
+       "island,",
+       8.08,
+       8.58
+      ],
+      [
+       "and",
+       8.58,
+       8.72
+      ],
+      [
+       "every",
+       8.72,
+       8.98
+      ],
+      [
+       "shadow.",
+       8.98,
+       9.57
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "t": 10.024,
+     "d": 3.751,
+     "sub": "Two hundred and six people. Two hundred and seven shadows.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Two",
+       10.024,
+       10.244
+      ],
+      [
+       "hundred",
+       10.244,
+       10.674
+      ],
+      [
+       "and",
+       10.674,
+       10.814
+      ],
+      [
+       "six",
+       10.814,
+       11.094
+      ],
+      [
+       "people.",
+       11.094,
+       11.674
+      ],
+      [
+       "Two",
+       11.914,
+       12.144
+      ],
+      [
+       "hundred",
+       12.144,
+       12.544
+      ],
+      [
+       "and",
+       12.544,
+       12.664
+      ],
+      [
+       "seven",
+       12.664,
+       13.014
+      ],
+      [
+       "shadows.",
+       13.014,
+       13.774
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "path1",
+   "parent": "path",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "track",
+    "side": "south",
+    "h": 5.6,
+    "d": 14,
+    "lead": 2.4,
+    "move": "truck",
+    "size": "wide"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      0.4,
+      7.5
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      2.0,
+      -11.7
+     ],
+     "to": [
+      11.2,
+      -13.3
+     ],
+     "walk": [
+      0.4,
+      7.5
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 14.495,
+   "b": 22.566,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 15.115,
+     "d": 7.291,
+     "sub": "He found the extra one on the cliff path. It was walking beside Gus, step for step, close enough to hold his hand.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       15.115,
+       15.195
+      ],
+      [
+       "found",
+       15.195,
+       15.525
+      ],
+      [
+       "the",
+       15.525,
+       15.655
+      ],
+      [
+       "extra",
+       15.655,
+       16.015
+      ],
+      [
+       "one",
+       16.015,
+       16.295
+      ],
+      [
+       "on",
+       16.295,
+       16.425
+      ],
+      [
+       "the",
+       16.425,
+       16.495
+      ],
+      [
+       "cliff",
+       16.495,
+       16.775
+      ],
+      [
+       "path.",
+       16.775,
+       17.325
+      ],
+      [
+       "It",
+       17.715,
+       17.835
+      ],
+      [
+       "was",
+       17.835,
+       17.955
+      ],
+      [
+       "walking",
+       17.955,
+       18.435
+      ],
+      [
+       "beside",
+       18.435,
+       18.835
+      ],
+      [
+       "Gus,",
+       18.835,
+       19.345
+      ],
+      [
+       "step",
+       19.595,
+       19.915
+      ],
+      [
+       "for",
+       19.915,
+       20.065
+      ],
+      [
+       "step,",
+       20.065,
+       20.685
+      ],
+      [
+       "close",
+       20.685,
+       20.995
+      ],
+      [
+       "enough",
+       20.995,
+       21.255
+      ],
+      [
+       "to",
+       21.255,
+       21.385
+      ],
+      [
+       "hold",
+       21.385,
+       21.725
+      ],
+      [
+       "his",
+       21.725,
+       21.865
+      ],
+      [
+       "hand.",
+       21.865,
+       22.405
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "path2",
+   "parent": "path",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -30,
+     -28
+    ],
+    "d": [
+     7.92,
+     6.49
+    ],
+    "h": [
+     2.38,
+     1.95
+    ],
+    "move": "push",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      3,
+      -11
+     ],
+     "to": [
+      12.2,
+      -12.6
+     ],
+     "walk": [
+      -7.786,
+      -0.686
+     ],
+     "pose": "walk",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "shade": {
+     "at": [
+      2.0,
+      -11.7
+     ],
+     "to": [
+      11.2,
+      -13.3
+     ],
+     "walk": [
+      -7.786,
+      -0.686
+     ],
+     "pose": "walk",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 22.566,
+   "b": 26.875,
+   "vo": [
+    {
+     "id": "n4",
+     "t": 23.141,
+     "d": 3.014,
+     "sub": "Gus had two shadows now. One of them wore a hat.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Gus",
+       23.141,
+       23.481
+      ],
+      [
+       "had",
+       23.481,
+       23.681
+      ],
+      [
+       "two",
+       23.681,
+       23.891
+      ],
+      [
+       "shadows",
+       23.891,
+       24.401
+      ],
+      [
+       "now.",
+       24.401,
+       24.751
+      ],
+      [
+       "One",
+       25.111,
+       25.221
+      ],
+      [
+       "of",
+       25.221,
+       25.301
+      ],
+      [
+       "them",
+       25.301,
+       25.491
+      ],
+      [
+       "wore",
+       25.491,
+       25.741
+      ],
+      [
+       "a",
+       25.741,
+       25.771
+      ],
+      [
+       "hat.",
+       25.771,
+       26.151
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report1",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     8,
+     8
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "a": 26.875,
+   "b": 30.508,
+   "vo": [
+    {
+     "id": "n5",
+     "t": 27.495,
+     "d": 2.853,
+     "sub": "Pip told Gus. Gus did not turn around.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Pip",
+       27.495,
+       27.705
+      ],
+      [
+       "told",
+       27.705,
+       28.015
+      ],
+      [
+       "Gus.",
+       28.015,
+       28.515
+      ],
+      [
+       "Gus",
+       28.745,
+       29.095
+      ],
+      [
+       "did",
+       29.095,
+       29.255
+      ],
+      [
+       "not",
+       29.255,
+       29.495
+      ],
+      [
+       "turn",
+       29.495,
+       29.755
+      ],
+      [
+       "around.",
+       29.755,
+       30.345
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "report2",
+   "parent": "report",
+   "hero0": "gus",
+   "time": "day",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     -20,
+     -23
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      -1.2,
+      -13.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "lit": 0,
+     "hero": 1
+    },
+    "pip": {
+     "at": [
+      0.6,
+      -13.2
+     ],
+     "pose": "idle",
+     "face": "l"
+    },
+    "mabel": {
+     "at": [
+      -2.4,
+      -13.2
+     ],
+     "pose": "sit",
+     "face": "r"
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "a": 30.508,
+   "b": 45.433,
+   "vo": [
+    {
+     "id": "n6",
+     "t": 31.183,
+     "d": 5.95,
+     "sub": "He said he had felt it since the pool. Cold, on his left side, like standing too close to the sea.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "He",
+       31.183,
+       31.273
+      ],
+      [
+       "said",
+       31.273,
+       31.493
+      ],
+      [
+       "he",
+       31.493,
+       31.583
+      ],
+      [
+       "had",
+       31.583,
+       31.693
+      ],
+      [
+       "felt",
+       31.693,
+       32.043
+      ],
+      [
+       "it",
+       32.043,
+       32.153
+      ],
+      [
+       "since",
+       32.153,
+       32.393
+      ],
+      [
+       "the",
+       32.393,
+       32.473
+      ],
+      [
+       "pool.",
+       32.473,
+       32.993
+      ],
+      [
+       "Cold,",
+       33.513,
+       34.083
+      ],
+      [
+       "on",
+       34.083,
+       34.323
+      ],
+      [
+       "his",
+       34.323,
+       34.463
+      ],
+      [
+       "left",
+       34.463,
+       34.743
+      ],
+      [
+       "side,",
+       34.743,
+       35.353
+      ],
+      [
+       "like",
+       35.353,
+       35.513
+      ],
+      [
+       "standing",
+       35.513,
+       35.923
+      ],
+      [
+       "too",
+       35.923,
+       36.173
+      ],
+      [
+       "close",
+       36.173,
+       36.503
+      ],
+      [
+       "to",
+       36.503,
+       36.603
+      ],
+      [
+       "the",
+       36.603,
+       36.703
+      ],
+      [
+       "sea.",
+       36.703,
+       37.133
+      ]
+     ]
+    }
+   ],
+   "camEnd": 6.925
+  }
+ ],
+ "hook": "Pip counted every shadow on the island at noon. There was one too many.",
+ "hookEnd": 2.3,
+ "ask": "Two shadows. Which one is really his?",
+ "askAt": 37.433,
+ "music": {
+  "mood": "day"
+ },
+ "tags": true,
+ "outroAt": 40.633,
+ "outro": "lamp",
+ "next": {
+  "part": 52,
+  "title": "She came back to the jetty",
+  "when": "THIS AFTERNOON"
+ }
+}

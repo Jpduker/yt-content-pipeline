@@ -1,6 +1,6 @@
 {
  "code": "S00",
- "title": "Welcome to the Keeper\u2019s Island",
+ "title": "Welcome to the Keeper’s Island",
  "label": "THE KEEPER'S ISLAND",
  "DUR": 43.067,
  "shots": [
@@ -41,7 +41,7 @@
      "id": "n1",
      "t": 2.8,
      "d": 7.541,
-     "sub": "This is the Keeper\u2019s Island. One lighthouse, two hundred people, and a lamp that has not missed a night in thirty years.",
+     "sub": "This is the Keeper’s Island. One lighthouse, two hundred people, and a lamp that has not missed a night in thirty years.",
      "dlg": null,
      "emo": null,
      "swell": null,
@@ -62,7 +62,7 @@
        3.31
       ],
       [
-       "Keeper\u2019s",
+       "Keeper’s",
        3.31,
        3.83
       ],
@@ -753,6 +753,6 @@
  "next": {
   "part": 1,
   "title": "Every night at 3:12, this lighthouse goes dark",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  }
 }

@@ -1,0 +1,281 @@
+{
+ "code": "S77",
+ "day": "2026-12-26",
+ "slot": 3,
+ "title": "Mabel sits in the right place",
+ "hook": "Mabel solved it the way she solves everything. She sat in the right place.",
+ "ask": "The page is in the lighthouse now. What will Fenwick do?",
+ "askLen": 3.4,
+ "music": {
+  "mood": "dusk",
+  "track": "yt-audio-library/mystery/Wandering - Nat Keefe.mp3",
+  "hit": [
+   23.55,
+   51.9
+  ],
+  "fadeIn": 0.8,
+  "credit": "Wandering · Nat Keefe · YouTube Audio Library"
+ },
+ "shots": [
+  {
+   "id": "door1",
+   "parent": "door",
+   "hero0": "mabel",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "idle",
+     "face": "r"
+    }
+   },
+   "lines": [
+    {
+     "id": "n1",
+     "text": "That evening Mabel would not leave the lighthouse. She sat on the top step and stared at the lamp."
+    }
+   ],
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "door2",
+   "parent": "door",
+   "hero0": "mabel",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     66,
+     101
+    ],
+    "d": [
+     7.92,
+     7.52
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "arc",
+    "size": "mw"
+   },
+   "cast": {
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    },
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "idle",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n2",
+     "text": "Gus followed her look, up to the lamp room, where the light turns all night on every side at once.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "up1",
+   "parent": "up",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     50,
+     50
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      21.0,
+      -19.6
+     ],
+     "pose": "lookUp",
+     "face": "r",
+     "hero": 1
+    }
+   },
+   "lines": [
+    {
+     "id": "n3",
+     "text": "The brightest light on the island, with no corner for a shadow to stand in. And one can of oil would do.",
+     "pause": 0.5
+    }
+   ],
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "lamp": "on",
+   "amb": "creaks"
+  },
+  {
+   "id": "carry1",
+   "parent": "carry",
+   "hero0": "gus",
+   "time": "dusk",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     22,
+     19
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "gus": {
+     "at": [
+      20.4,
+      -18.8
+     ],
+     "to": [
+      21.4,
+      -20.2
+     ],
+     "walk": [
+      0.3,
+      2.0
+     ],
+     "pose": "walk",
+     "face": "r",
+     "hero": 1
+    },
+    "mabel": {
+     "at": [
+      22.5,
+      -20.0
+     ],
+     "pose": "sit",
+     "face": "l"
+    }
+   },
+   "lines": [
+    {
+     "id": "n4",
+     "text": "Gus carried Crane’s ledger up the hundred and twelve steps, and laid it open beside the lamp.",
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.6,
+   "tail": 1.0,
+   "min": 3.0,
+   "lamp": "on",
+   "amb": "creaks"
+  }
+ ],
+ "thumb": "a grey cat sitting on the top step of a white lighthouse at dusk staring up at the lamp room, an old keeper following her gaze",
+ "thumbText": "THE RIGHT PLACE",
+ "outro": "log",
+ "label": "THE KEEPER'S ISLAND · 77",
+ "grammar": "beats-v1 (compile_beats.py)",
+ "camera_check": [],
+ "next": {
+  "part": 78,
+  "title": "A knock at the lighthouse",
+  "when": "TOMORROW"
+ }
+}

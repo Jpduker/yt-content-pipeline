@@ -1,0 +1,38 @@
+[
+ {
+  "id": "n1",
+  "text": "The ferry came in through the fog at eight. One passenger stepped off. A tall man in a blue coat and a top hat.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Before he said good morning, he measured the jetty with a brass-tipped rod.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "Fenwick. Council assessor. I am here to value the island, Mr Keeper. Every stone of it.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "By the longest night, if you please.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "The longest night. Gus had not told him that.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n4",
+  "text": "Nobody had. Only the ledger knew.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

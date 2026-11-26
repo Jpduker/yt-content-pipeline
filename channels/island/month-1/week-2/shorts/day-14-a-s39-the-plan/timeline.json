@@ -1,7 +1,7 @@
 {
  "code": "S39",
  "title": "The plan",
- "label": "THE KEEPER'S ISLAND \u00b7 39",
+ "label": "THE KEEPER'S ISLAND · 39",
  "DUR": 46.743,
  "shots": [
   {
@@ -68,10 +68,9 @@
     "pip": {
      "at": [
       -2.2,
-      -11.4
+      -11.0
      ],
-     "pose": "fly",
-     "y": 2.6,
+     "pose": "idle",
      "fly": 1
     }
    },
@@ -419,13 +418,13 @@
      "id": "n3",
      "t": 18.24,
      "d": 6.178,
-     "sub": "Gus\u2019s own lantern, held at the cliff edge at exactly the right height, lined up with the tower.",
+     "sub": "Gus’s own lantern, held at the cliff edge at exactly the right height, lined up with the tower.",
      "dlg": null,
      "emo": null,
      "swell": null,
      "w": [
       [
-       "Gus\u2019s",
+       "Gus’s",
        18.24,
        18.69
       ],
@@ -858,7 +857,7 @@
  ],
  "hook": "Two lights wreck a ship. Two lights can also bring one home.",
  "hookEnd": 2.3,
- "ask": "Would you trust a lamp you didn\u2019t light yourself?",
+ "ask": "Would you trust a lamp you didn’t light yourself?",
  "askAt": 38.343,
  "music": {
   "mood": "day"
@@ -869,6 +868,6 @@
  "next": {
   "part": 40,
   "title": "Twelve seconds and no lamp",
-  "when": "TONIGHT"
+  "when": "THIS AFTERNOON"
  }
 }

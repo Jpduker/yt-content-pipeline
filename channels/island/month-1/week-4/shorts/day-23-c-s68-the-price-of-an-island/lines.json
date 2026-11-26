@@ -1,0 +1,32 @@
+[
+ {
+  "id": "n1",
+  "text": "At dusk the council met on the quay to hear the assessor\u2019s number.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "n2",
+  "text": "Fenwick did not give a number. He opened his own ledger and read from it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "d1",
+  "text": "Pledged in 1926, by the keeper of the light. Payable to the bearer, on the longest night.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "d2",
+  "text": "I am the bearer.",
+  "voice": "bm_daniel",
+  "speed": 1.0
+ },
+ {
+  "id": "n3",
+  "text": "In 1926, the keeper of the light was Gus\u2019s grandfather.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

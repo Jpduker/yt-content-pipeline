@@ -1,6 +1,5 @@
 # S02 · The boat on the north rocks
-**Upload:** month 1 · **day 1, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 48 s** · **File:** final\day-01-c-s02-the-boat-on-the-north-rocks.mp4 · not made for kids
-**File:** final/2026-11-16-s02-the-boat-on-the-north-rocks.mp4 · audience: **not made for kids** (general; mystery tone) · comments on · Related video: previous part
+**Upload:** month 1 · **day 1, slot c** of 3 (a ≈ 12:00, b ≈ 17:00, c ≈ 21:00 Berlin; keep the order, the story is serial; the calendar date is set at launch) · **Shorts, 9:16, 43 s** · **File:** final\day-01-c-s02-the-boat-on-the-north-rocks.mp4 · not made for kids
 
 ## Title (≤100 chars)
 The boat on the north rocks | The Keeper's Island, part 2

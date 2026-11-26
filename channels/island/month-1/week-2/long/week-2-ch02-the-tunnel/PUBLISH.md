@@ -13,13 +13,13 @@ Chapter 1 → (link the Chapter 1 video here)
 
 00:00 Cold open
 00:11 Previously
-00:34 S15
-01:07 S16
-01:39 S17
-02:14 S18
+00:34 Under the lighthouse there is a harbour
+01:07 A second lamp under the first
+01:39 Pip finds the slit in the cliff
+02:14 The wreckers’ light
 02:42 Memory
-03:01 S19
-03:36 S20
+03:01 Waiting in the dark harbour
+03:36 Rollo sneezes
 04:17 The boat that belonged to nobody
 04:46 Marlo saw two lights
 05:15 Solve it

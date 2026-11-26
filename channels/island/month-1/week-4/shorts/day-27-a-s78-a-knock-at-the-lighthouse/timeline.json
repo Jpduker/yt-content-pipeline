@@ -1,0 +1,770 @@
+{
+ "code": "S78",
+ "title": "A knock at the lighthouse",
+ "label": "THE KEEPER'S ISLAND · 78",
+ "DUR": 36.412,
+ "shots": [
+  {
+   "id": "knock1",
+   "parent": "knock",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.48,
+    "az": [
+     38.5,
+     41.5
+    ],
+    "d": [
+     14.84,
+     14.55
+    ],
+    "h": [
+     6.83,
+     6.69
+    ],
+    "ease": "lin",
+    "move": "establish",
+    "size": "wide"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    }
+   },
+   "lead": 1.0,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on",
+   "events": [
+    {
+     "t": 0.4,
+     "kind": "thump"
+    },
+    {
+     "t": 0.78,
+     "kind": "thump"
+    },
+    {
+     "t": 1.16,
+     "kind": "thump"
+    }
+   ],
+   "a": 0.0,
+   "b": 8.111,
+   "vo": [
+    {
+     "id": "n1",
+     "t": 2.6,
+     "d": 5.351,
+     "sub": "Fenwick stood below the tower with his hat in his hands, just outside the ring of the lamp.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Fenwick",
+       2.6,
+       3.01
+      ],
+      [
+       "stood",
+       3.01,
+       3.28
+      ],
+      [
+       "below",
+       3.28,
+       3.62
+      ],
+      [
+       "the",
+       3.62,
+       3.73
+      ],
+      [
+       "tower",
+       3.73,
+       4.17
+      ],
+      [
+       "with",
+       4.17,
+       4.33
+      ],
+      [
+       "his",
+       4.33,
+       4.49
+      ],
+      [
+       "hat",
+       4.49,
+       4.79
+      ],
+      [
+       "in",
+       4.79,
+       4.88
+      ],
+      [
+       "his",
+       4.88,
+       5.01
+      ],
+      [
+       "hands,",
+       5.01,
+       5.55
+      ],
+      [
+       "just",
+       5.96,
+       6.28
+      ],
+      [
+       "outside",
+       6.28,
+       6.79
+      ],
+      [
+       "the",
+       6.79,
+       6.86
+      ],
+      [
+       "ring",
+       6.86,
+       7.23
+      ],
+      [
+       "of",
+       7.23,
+       7.33
+      ],
+      [
+       "the",
+       7.33,
+       7.41
+      ],
+      [
+       "lamp.",
+       7.41,
+       7.95
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knock2",
+   "parent": "knock",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     54,
+     54
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "idle",
+     "face": "l",
+     "lit": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 0.9,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on",
+   "a": 8.111,
+   "b": 13.952,
+   "vo": [
+    {
+     "id": "d1",
+     "t": 8.536,
+     "d": 4.696,
+     "sub": "Keep your page, Mr Keeper. Keep it lit. Six nights is a long time to stay awake.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Keep",
+       8.536,
+       8.736
+      ],
+      [
+       "your",
+       8.736,
+       8.836
+      ],
+      [
+       "page,",
+       8.836,
+       9.246
+      ],
+      [
+       "Mr",
+       9.246,
+       9.516
+      ],
+      [
+       "Keeper.",
+       9.516,
+       9.956
+      ],
+      [
+       "Keep",
+       9.956,
+       10.166
+      ],
+      [
+       "it",
+       10.166,
+       10.266
+      ],
+      [
+       "lit.",
+       10.266,
+       10.636
+      ],
+      [
+       "Six",
+       10.846,
+       11.126
+      ],
+      [
+       "nights",
+       11.126,
+       11.446
+      ],
+      [
+       "is",
+       11.446,
+       11.576
+      ],
+      [
+       "a",
+       11.576,
+       11.626
+      ],
+      [
+       "long",
+       11.626,
+       11.996
+      ],
+      [
+       "time",
+       11.996,
+       12.296
+      ],
+      [
+       "to",
+       12.296,
+       12.376
+      ],
+      [
+       "stay",
+       12.376,
+       12.656
+      ],
+      [
+       "awake.",
+       12.656,
+       13.236
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patient1",
+   "parent": "patient",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     110,
+     110
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "pose": "idle",
+     "face": "r",
+     "twin": 215,
+     "hero": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.9,
+   "min": 3.0,
+   "lamp": "on",
+   "a": 13.952,
+   "b": 19.204,
+   "vo": [
+    {
+     "id": "d2",
+     "t": 14.822,
+     "d": 3.662,
+     "sub": "My shadow is very patient. And yours is not even your own.",
+     "dlg": "FENWICK",
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "My",
+       14.822,
+       14.992
+      ],
+      [
+       "shadow",
+       14.992,
+       15.432
+      ],
+      [
+       "is",
+       15.432,
+       15.602
+      ],
+      [
+       "very",
+       15.602,
+       15.842
+      ],
+      [
+       "patient.",
+       15.842,
+       16.452
+      ],
+      [
+       "And",
+       16.632,
+       16.772
+      ],
+      [
+       "yours",
+       16.772,
+       17.202
+      ],
+      [
+       "is",
+       17.202,
+       17.332
+      ],
+      [
+       "not",
+       17.332,
+       17.562
+      ],
+      [
+       "even",
+       17.562,
+       17.832
+      ],
+      [
+       "your",
+       17.832,
+       18.022
+      ],
+      [
+       "own.",
+       18.022,
+       18.482
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gone1",
+   "parent": "gone",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.27,
+    "aper": 105,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     119,
+     119
+    ],
+    "d": [
+     7.92,
+     7.92
+    ],
+    "h": [
+     2.38,
+     2.38
+    ],
+    "move": "locked",
+    "size": "mw",
+    "orig": {
+     "az": [
+      84,
+      84
+     ],
+     "d": [
+      7.92,
+      7.92
+     ],
+     "h": [
+      2.38,
+      2.38
+     ]
+    }
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "to": [
+      16.4,
+      -13.2
+     ],
+     "walk": [
+      0.4,
+      3.0
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 1
+    }
+   },
+   "lead": 0.6,
+   "tail": 0.2,
+   "min": 0.8,
+   "lamp": "on",
+   "a": 19.204,
+   "b": 24.088,
+   "vo": [
+    {
+     "id": "n2",
+     "t": 19.874,
+     "d": 4.054,
+     "sub": "Then he walked away down the cliff path. Only one shadow went with him.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "Then",
+       19.874,
+       19.984
+      ],
+      [
+       "he",
+       19.984,
+       20.064
+      ],
+      [
+       "walked",
+       20.064,
+       20.424
+      ],
+      [
+       "away",
+       20.424,
+       20.774
+      ],
+      [
+       "down",
+       20.774,
+       20.984
+      ],
+      [
+       "the",
+       20.984,
+       21.044
+      ],
+      [
+       "cliff",
+       21.044,
+       21.314
+      ],
+      [
+       "path.",
+       21.314,
+       21.844
+      ],
+      [
+       "Only",
+       22.224,
+       22.524
+      ],
+      [
+       "one",
+       22.524,
+       22.824
+      ],
+      [
+       "shadow",
+       22.824,
+       23.294
+      ],
+      [
+       "went",
+       23.294,
+       23.524
+      ],
+      [
+       "with",
+       23.524,
+       23.694
+      ],
+      [
+       "him.",
+       23.694,
+       23.924
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gone2",
+   "parent": "gone",
+   "hero0": "fenwick",
+   "time": "night",
+   "cam": {
+    "type": "stage",
+    "bandMin": 0.36,
+    "aper": 80,
+    "lookOff": [
+     0,
+     0,
+     0
+    ],
+    "lift": 1.27,
+    "az": [
+     52,
+     49
+    ],
+    "d": [
+     7.92,
+     14.84
+    ],
+    "h": [
+     2.38,
+     6.83
+    ],
+    "move": "pull",
+    "size": "mw"
+   },
+   "cast": {
+    "fenwick": {
+     "at": [
+      20.0,
+      -18.4
+     ],
+     "to": [
+      16.4,
+      -13.2
+     ],
+     "walk": [
+      -4.599,
+      -1.999
+     ],
+     "pose": "walk",
+     "face": "l",
+     "hero": 1
+    },
+    "gus": {
+     "at": [
+      21.4,
+      -20.4
+     ],
+     "pose": "look",
+     "face": "l",
+     "lit": 1
+    }
+   },
+   "lead": 0.25,
+   "tail": 1.0,
+   "min": 3.0,
+   "cut": "hard",
+   "lamp": "on",
+   "a": 24.088,
+   "b": 36.412,
+   "vo": [
+    {
+     "id": "n3",
+     "t": 24.763,
+     "d": 2.949,
+     "sub": "The other was somewhere on the island. On its own.",
+     "dlg": null,
+     "emo": null,
+     "swell": null,
+     "w": [
+      [
+       "The",
+       24.763,
+       24.913
+      ],
+      [
+       "other",
+       24.913,
+       25.123
+      ],
+      [
+       "was",
+       25.123,
+       25.293
+      ],
+      [
+       "somewhere",
+       25.293,
+       25.773
+      ],
+      [
+       "on",
+       25.773,
+       25.913
+      ],
+      [
+       "the",
+       25.913,
+       26.053
+      ],
+      [
+       "island.",
+       26.053,
+       26.553
+      ],
+      [
+       "On",
+       26.883,
+       27.063
+      ],
+      [
+       "its",
+       27.063,
+       27.263
+      ],
+      [
+       "own.",
+       27.263,
+       27.713
+      ]
+     ]
+    }
+   ],
+   "camEnd": 3.924
+  }
+ ],
+ "hook": "At midnight someone knocked on the lighthouse door. Politely. Three times.",
+ "hookEnd": 2.3,
+ "ask": "Only one shadow left with him. Where did the other one go?",
+ "askAt": 28.012,
+ "music": {
+  "mood": "dread"
+ },
+ "tags": true,
+ "outroAt": 31.612,
+ "outro": "lamp",
+ "next": {
+  "part": 79,
+  "title": "Twelve seconds of dark",
+  "when": "THIS AFTERNOON"
+ }
+}
