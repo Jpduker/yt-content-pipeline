@@ -1,0 +1,39 @@
+// BASIC look for the free kit: flat toon materials + one simple light rig + plain sky.
+// (The premium light/colour/grade layer is NOT included — this file only makes the engine run and look clean.)
+import * as THREE from 'three';
+import * as STORY_LOOK from '@story/look';
+const SL = STORY_LOOK as any;   // IFVERSE: a story may override the light rig, sky, ramp, ground and grade
+
+/** experiment switch kept for compatibility (always off in the kit) */
+export const X = (_k: string) => false;
+export const V5 = false;
+export type Tod = 'day' | 'golden' | 'workshop' | 'indoor';
+
+/** 3-step hard toon ramp: shadow / mid / lit */
+export const LOOK_RAMP = (() => {
+  const d = new Uint8Array(SL.RAMP ?? [110, 110, 130, 255, 190, 190, 200, 255, 255, 255, 255, 255]);
+  const t = new THREE.DataTexture(d, 3, 1, THREE.RGBAFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t;
+})();
+
+/** one simple rig: warm key sun from the front-side (~40° up), cool sky fill, a little ambient */
+export const LOOK_LIGHT = SL.LIGHT ?? {sun: '#fff3e0', sunI: 3.5, sunOff: [8, 9, 7] as [number, number, number], skyFill: '#a9c4ee', groundFill: '#c9a983', hemiI: 0.9, amb: '#ffffff', ambI: 0.25};
+
+type Sky = {stops: [number, string][]; cap: string; skyline: [string, string]; cloud: string; cloudShade: string; glow?: [number, string]};
+const SKY: Sky = {stops: [[0, '#4a86d8'], [0.6, '#9cc4ee'], [1, '#e8eff4']], cap: '#4a86d8', skyline: ['rgba(160,184,220,.7)', 'rgba(140,164,206,.75)'], cloud: 'rgba(255,255,255,.95)', cloudShade: 'rgba(170,182,220,.45)'};
+const SKY2: Sky = SL.SKY ?? SKY;
+export const LOOK_SKY: Record<Tod, Sky> = {day: SKY2, golden: SKY2, workshop: SKY2, indoor: SKY2};
+
+/** colours are used as given (no harmonising) */
+export const lookPal = (c: string) => c;
+const TINT: [string, number] | null = SL.TINT ?? null;   // IFVERSE: world colours pulled toward one hue (dusk), characters untouched
+export const lookColor = (c: THREE.ColorRepresentation) => { const k = new THREE.Color(c); return TINT ? k.lerp(new THREE.Color(TINT[0]), TINT[1]) : k; };
+export const lookHex = (c: string) => '#' + new THREE.Color(c).getHexString();
+export const lookToon = (o: THREE.MeshToonMaterialParameters, _gloss = 0) => new THREE.MeshToonMaterial({...o, ...(o.color !== undefined && TINT && !(o as any).keep ? {color: lookColor(o.color as THREE.ColorRepresentation)} : {}), gradientMap: LOOK_RAMP});
+
+/** ground colours + shadow-map size used by the kits */
+export const LOOK_PREM = {shadow: {extent: 20, mapSize: 2048, dist: 40, far: 90}, asphalt: SL.GROUND?.asphalt ?? '#5c5e6c', sidewalk: SL.GROUND?.sidewalk ?? '#b9b3a8'};
+/** IFVERSE: optional fog + screen grade (vignette / split tone) */
+export const LOOK_FOG: [string, number, number] | null = SL.FOG ?? null;
+export const LOOK_FREEZE: (rt: number) => number = SL.freezeAt ?? (() => 0);
+export const LOOK_GRADE: {vignette: string; warm: string; cool: string; warmA: number; coolA: number} | null = SL.GRADE ?? null;
+export const todAt = (_f: number): Tod => 'day';

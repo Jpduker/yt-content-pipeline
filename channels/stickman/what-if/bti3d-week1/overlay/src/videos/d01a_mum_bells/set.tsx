@@ -1,0 +1,12 @@
+import React from 'react';
+import * as THREE from 'three';
+import type {Tod} from '../../engine/look/look';
+import {useMats, type Mats} from '../../engine/kits/grocery/store';
+import {WorldSet} from '../../engine/kits/ifverse/world';
+import {STORY} from './story';
+import type {Stage} from './stage';
+export const AUDIO: {voice: string | null; bed: string | null} = {voice: `${STORY.id}/voice.wav`, bed: `${STORY.id}/bed.wav`};
+export const useSetData = () => useMats();
+type P = {d: Mats; f: number; st: Stage; cam: THREE.Vector3; vel: (THREE.Vector3 | null)[]; tod: Tod};
+export const SetBefore: React.FC<P> = ({st, tod}) => <WorldSet world={STORY.world} st={st} tod={tod} />;
+export const SetAfter: React.FC<P> = () => null;
