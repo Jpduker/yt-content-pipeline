@@ -37,3 +37,7 @@ export const LOOK_FOG: [string, number, number] | null = SL.FOG ?? null;
 export const LOOK_FREEZE: (rt: number) => number = SL.freezeAt ?? (() => 0);
 export const LOOK_GRADE: {vignette: string; warm: string; cool: string; warmA: number; coolA: number} | null = SL.GRADE ?? null;
 export const todAt = (_f: number): Tod => 'day';
+/** POST v3 (measured vs Ricks Clips 2026-12-01, cmp/measure.py): the 3D frame only, captions untouched.
+ *  sat: global saturation (BTI amber was 62 % vs RC 42 %), bright: exposure lift (L* 23 vs RC 46, kept noir), lift: screen-blended black floor
+ *  (black p2 1.7 vs RC 14 = crushed), ink: px the dark outlines grow toward the SCREEN bottom-right (RC 3.8x heavier BR than TL, ours 1.0x). */
+export const LOOK_POST: {sat: number; bright: number; lift: string; ink: number} | null = SL.POST === null ? null : {sat: 0.84, bright: 1.16, lift: '#110c17', ink: 2.4, ...(SL.POST ?? {})};

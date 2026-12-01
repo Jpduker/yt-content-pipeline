@@ -5,7 +5,7 @@
  "world": "city",
  "voice": {
   "voice": "am_michael",
-  "speed": 1.42
+  "speed": 1.05
  },
  "script": "[hook] In this world, every lie rings like a tiny bell. And your mum rings all day.\n\n[count] \"I'm fine.\" Ding. \"I already ate.\" Ding. \"I'm not tired.\" Ding. [you] You count forty-one bells before the bus even comes.\n\n[bench] So tonight, at the bus stop, you ask her straight. \"Mum, are you okay?\" [answer] She smiles. \"I'm fine.\" Ding.\n\n[sit] You don't argue. You just sit next to her, and you wait. [truth] One minute. Two. Then, very quietly. \"I'm tired. And I miss your dad.\" [silence] No bell. Nothing. The whole street goes quiet.\n\n[end] Forty-one lies to protect you. One truth, because you stayed. Who would you sit and wait for?",
  "emph": [

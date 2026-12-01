@@ -5,7 +5,7 @@
  "world": "city",
  "voice": {
   "voice": "am_michael",
-  "speed": 1.36
+  "speed": 1.05
  },
  "script": "[hook] In this world, every hug adds one minute to someone's life. And Nana keeps count.\n\n[book] She writes every single one in a little notebook. Four thousand, two hundred and six. [you] You used to hug her every day. Then you turned fifteen, and you stopped.\n\n[bus] Tonight she's waiting at the bus stop with the notebook open. The last line is from March.\n\n[walk] You don't say anything. You just walk over, and you hug her. [count] Four thousand, two hundred and seven. She laughs and writes it down.\n\n[end] Then she hugs you back. And you realise she's been adding minutes to yours, too. Who do you owe a hug?",
  "emph": [

@@ -11,7 +11,7 @@ def C(shot, subj, size, az, el, fov, at=None, move=None, **k):
     if at is not None: d["at"] = at
     if move: d["move"] = move
     d.update(k); return d
-def spec(id, title, series, script, shots, cams, music, emph=(), sfx=(), dips=(), freezes=(), waivers=(), camProps=None, speed=1.38):
+def spec(id, title, series, script, shots, cams, music, emph=(), sfx=(), dips=(), freezes=(), waivers=(), camProps=None, speed=1.05):
     d = {"id": id, "title": title, "series": series, "world": "city", "voice": {"voice": "am_michael", "speed": speed}, "script": script.strip(), "emph": list(emph),
          "shots": shots, "cams": cams, "music": {"file": music, "gain": -28}}
     for k, v in [("sfx", sfx), ("dips", dips), ("freezes", freezes), ("waivers", waivers)]:

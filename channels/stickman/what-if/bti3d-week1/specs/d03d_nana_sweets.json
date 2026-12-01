@@ -5,7 +5,7 @@
  "world": "city",
  "voice": {
   "voice": "am_michael",
-  "speed": 1.3
+  "speed": 1.05
  },
  "script": "[hook] Nana has one rule at the bus stop. If someone looks sad, you give them a sweet.\n\n[years] She's done it for thirty years. Strangers. Kids. A man in a suit who cried once. [you] You always thought it was a bit embarrassing.\n\n[bad] Then you have the worst day of your life. You miss the bus. You sit on the bench, and you don't even cry.\n\n[stranger] A woman you've never met sits down next to you. And without a word, she hands you a sweet. [reveal] \"Your nana gave me one of these,\" she says. \"Twenty years ago. On the worst day of my life.\"\n\n[end] Some rules travel further than the people who make them. What's your family's rule?",
  "emph": [

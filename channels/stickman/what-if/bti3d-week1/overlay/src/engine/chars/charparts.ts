@@ -338,7 +338,7 @@ export type InkFill = ReturnType<typeof primTex>;
 // SHAPE: limbs taper toward the extremity (thigh 32->28 mm, shin 28->23, upper arm 27->23, forearm 23->19); widths match at the joints
 const LIMB_W: Record<string, [number, number]> = {leg: [0.032, 0.028], shin: [0.028, 0.023], arm: [0.027, 0.023], fore: [0.023, 0.019], bigU: [0.095, 0.08], bigF: [0.082, 0.062]};
 /** IFVERSE v2: a round joint (knee / elbow) the width of the limb, so bends read as one continuous rubber-hose limb */
-export function jointTex(r: number): InkFill { return primTex(`joint:${r.toFixed(4)}`, [{c: [0, 0, r]}], LIMB, LIMB_INK, [-r - 0.02, -r - 0.02, r + 0.02, r + 0.02]); }
+export function jointTex(r: number, col = LIMB): InkFill { return primTex(`joint:${r.toFixed(4)}:${col}`, [{c: [0, 0, r]}], col, LIMB_INK, [-r - 0.02, -r - 0.02, r + 0.02, r + 0.02]); }
 export function limbTex(kind: 'arm' | 'fore' | 'leg' | 'shin' | 'bigU' | 'bigF', len: number, skin = '#f2d6bd'): InkFill {
   const [w, w1] = LIMB_W[kind];
   const col = kind === 'bigU' || kind === 'bigF' ? skin : LIMB;

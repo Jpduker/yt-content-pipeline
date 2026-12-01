@@ -1,0 +1,10 @@
+[hook] He mailed his boss the idea for the supermarket. Nobody ever wrote back.
+[before] Back then, a grocery was tiny. One clerk. High prices. A delivery boy for every order.
+[idea] Michael Cullen ran ninety-four of those stores. His crazy idea? One giant store. A thousand items. Cash only. No delivery. Free parking.
+[letter] He wrote it all down, and sent it to the top.
+[wait] He waited. Weeks went by. Nobody answered.
+[quit] So at forty-six, he quit, moved to New York, and rented an empty garage in Queens.
+[laugh] People laughed. A grocery store, in a garage? With no delivery?
+[open] Then the doors opened. One car pulled up. Then ten. Then the whole street.
+[result] Six years later, he had seventeen stores, and America's biggest chains were copying him.
+[twist] And the letter? The president never even saw it. Somebody decided it wasn't worth passing on.

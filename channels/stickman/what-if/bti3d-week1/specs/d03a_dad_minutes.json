@@ -5,7 +5,7 @@
  "world": "city",
  "voice": {
   "voice": "am_michael",
-  "speed": 1.38
+  "speed": 1.05
  },
  "script": "[hook] In this world, everyone can pause the world for one minute a day. Dad never uses his.\n\n[save] Not once. Not on bad days. Not when the train is late. He saves every single minute. [you] You think it's the most boring superpower in the family.\n\n[bus] Then it's the evening you leave for college. The bus pulls up. You turn to say goodbye. [pause] And the world stops. The bus. The birds. Everyone. Except Dad.\n\n[hug] He's been saving for this. Nine thousand minutes. And he spends every one of them on a single hug.\n\n[end] What would you save your minutes for?",
  "emph": [

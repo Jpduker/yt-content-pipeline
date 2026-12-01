@@ -5,7 +5,7 @@ import {AbsoluteFill, useCurrentFrame, useVideoConfig, Audio, staticFile} from '
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
-import {LOOK_LIGHT, LOOK_SKY, LOOK_FOG, LOOK_GRADE, LOOK_FREEZE} from '../look/look';
+import {LOOK_LIGHT, LOOK_SKY, LOOK_FOG, LOOK_GRADE, LOOK_FREEZE, LOOK_POST} from '../look/look';
 import {TOTAL, warp} from '../core/clock';
 import {stage, velocities} from '../core/staging';
 import {camAt, applyCam, flashAt, Cam} from '../camera/camera';
@@ -51,6 +51,15 @@ export const Video: React.FC = () => {
     <AbsoluteFill style={{backgroundColor: '#000'}}>
       {AUDIO.voice && <Audio src={staticFile(AUDIO.voice)} />}
       {AUDIO.bed && <Audio src={staticFile(AUDIO.bed)} />}
+      {LOOK_POST && <svg width={0} height={0} style={{position: 'absolute'}}><defs>
+        {/* brush ink: copy the near-black pixels, shift them toward the screen's bottom-right, lay them over the frame */}
+        <filter id="brink" x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB">
+          <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1.64 -5.51 -0.556 0 1.92" result="dk" />
+          <feComposite in="SourceGraphic" in2="dk" operator="in" result="ink" />
+          <feOffset in="ink" dx={LOOK_POST.ink} dy={LOOK_POST.ink} result="sh" />
+          <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="sh" /></feMerge>
+        </filter></defs></svg>}
+      <AbsoluteFill style={LOOK_POST ? {filter: `url(#brink) saturate(${LOOK_POST.sat}) brightness(${LOOK_POST.bright})`} : {}}>
       <ThreeCanvas width={width} height={height} shadows camera={{fov: 38, near: 0.05, far: 450}}>
         <color attach="background" args={[LOOK_SKY.day.cap]} />
         {LOOK_FOG && <fog attach="fog" args={LOOK_FOG} />}
@@ -60,6 +69,8 @@ export const Video: React.FC = () => {
         {st.people.map((p, i) => <Character key={i} c={p} f={f} cam={cam} vel={vel[i]} />)}
         <SetAfter d={d} f={f} st={st} cam={cam} vel={vel} tod="day" />
       </ThreeCanvas>
+      </AbsoluteFill>
+      {LOOK_POST && <AbsoluteFill style={{backgroundColor: LOOK_POST.lift, mixBlendMode: 'screen'}} />}
       {LOOK_FREEZE(rt) > 0 && <AbsoluteFill style={{backdropFilter: `saturate(${1 - 0.8 * LOOK_FREEZE(rt)}) brightness(${1 - 0.08 * LOOK_FREEZE(rt)})`, backgroundColor: `rgba(110,140,220,${0.16 * LOOK_FREEZE(rt)})`}} />}
       {LOOK_GRADE && <AbsoluteFill style={{background: `linear-gradient(100deg, ${LOOK_GRADE.warm} 0%, rgba(0,0,0,0) 55%, ${LOOK_GRADE.cool} 100%)`, mixBlendMode: 'soft-light', opacity: 1}} />}
       {LOOK_GRADE && <AbsoluteFill style={{background: `radial-gradient(ellipse 80% 70% at 50% 45%, rgba(0,0,0,0) 55%, ${LOOK_GRADE.vignette} 100%)`, mixBlendMode: 'multiply'}} />}

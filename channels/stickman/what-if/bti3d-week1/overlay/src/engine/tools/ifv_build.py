@@ -5,7 +5,7 @@ spec: {"id", "title", "series", "world": "city", "voice": {"voice": "am_michael"
        "script": "[hook] words ... [shot2] words ...",   (narrator; a blank line = new paragraph/section beat)
        "shots": [...], "freezes": [...], "cams": [...], "camProps": {}, "emph": [...], "waivers": [...],
        "music": {"file": "calm/Ghibli Station - The Mini Vandals.mp3", "gain": -27.5, "start": 0}}
-Checks it enforces: hook <= 22 words, 32-54 s story (+5.18 s outro <= 59.8), 3.3-3.9 words/s, every shot has a camera key, gates PASS."""
+Checks it enforces: hook <= 22 words, 32-54 s story (+5.18 s outro <= 59.8), 2.4-3.0 words/s (calm, comfortable to follow - Vivek 2026-12-01), every shot has a camera key, gates PASS."""
 import sys, os, re, json, subprocess, shutil
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../..'))   # storykit/
 YT = os.environ.get('YT', '/home/claude/yt'); MUSIC = os.environ.get('MUSIC', '/mnt/user-data/uploads/YouTube/library/music/yt-audio-library')
@@ -32,7 +32,7 @@ def build(spec_path, voice=True, fixes=10):
         secs = ['HOOK', 'ACT 1', 'ACT 2', 'ACT 3', 'END']
         md = ''.join(f'## {secs[min(i, 4)]}\nN: {" ".join(p.split())}\n' for i, p in enumerate(paras))
         open(f'{EP}/script.md', 'w').write(md)
-        vv = S.get('voice', {}); json.dump({'voices': {'N': [vv.get('voice', 'am_michael'), vv.get('speed', 1.38), 0.0]}, 'beats': {'act1': .25, 'act2': .3, 'act3': .3, 'end': .35}, 'nat': [.08, .3, .5], 'scene_beat': .3}, open(f'{EP}/voice/voice.json', 'w'))
+        vv = S.get('voice', {}); json.dump({'voices': {'N': [vv.get('voice', 'am_michael'), min(vv.get('speed', 1.0), 1.08), 0.0]}, 'beats': {'act1': .55, 'act2': .6, 'act3': .6, 'end': .75}, 'nat': [.14, .5, .8], 'scene_beat': .45}, open(f'{EP}/voice/voice.json', 'w'))
         r = sh(f'cd {YT} && LIB=tools/lemo-opuscar python3 library/styles/growkaz-ifverse/v3.3/tools/build_voice.py {EP}')
         if r.returncode: print(r.stdout[-800:], r.stderr[-1500:]); return False
         print(r.stdout.strip().splitlines()[-1])
@@ -44,8 +44,8 @@ def build(spec_path, voice=True, fixes=10):
         print(r.stdout.strip())
     dur = float(re.search(r'END_REAL = ([\d.]+)', open(f'{V}/timeline.ts').read()).group(1))
     wps = len(words) / dur
-    if not (26 <= dur <= 40): problems.append(f'story {dur:.1f}s (BTI winners: 28-34 s story + 5.18 s outro)')
-    if not (3.2 <= wps <= 3.95): problems.append(f'{wps:.2f} words/s (want 3.3-3.9)')
+    if not (28 <= dur <= 54): problems.append(f'story {dur:.1f}s (28-54 s story + 5.18 s outro, under 60 s)')
+    if not (2.4 <= wps <= 3.0): problems.append(f'{wps:.2f} words/s (want 2.4-3.0: calm pace, never sped up)')
     # ---- story files ----
     for f in ['stage.ts', 'takes.ts', 'look.ts', 'set.tsx', 'solids.ts', 'tsconfig.json', 'ENGINE', 'VERSION']: shutil.copy(f'{ROOT}/src/videos/_ifv/{f}', f'{V}/{f}')
     data = {k: S[k] for k in ['id', 'world', 'shots', 'freezes', 'cams', 'camProps', 'emph', 'waivers'] if k in S}

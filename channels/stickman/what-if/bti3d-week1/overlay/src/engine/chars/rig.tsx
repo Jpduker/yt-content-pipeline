@@ -30,7 +30,7 @@ export type PersonP = {
   gaze?: V3 | 'cam';
 };
 /** pick the action for a local frame from a list of [startFrame, act, expr]; cross-fades over `fade` frames */
-export function seq(lf: number, list: [number, ActName, Expr?][], fade = 6): Pick<PersonP, 'act' | 'expr' | 'from' | 'k' | 'lf'> {
+export function seq(lf: number, list: [number, ActName, Expr?][], fade = 10): Pick<PersonP, 'act' | 'expr' | 'from' | 'k' | 'lf'> {
   let i = 0; while (i + 1 < list.length && list[i + 1][0] <= lf) i++;
   const [a, act, expr] = list[i], prev = i > 0 ? list[i - 1] : null;
   return {act, expr, lf: lf - a, from: prev ? {act: prev[1], expr: prev[2]} : undefined, k: prev ? cl((lf - a) / fade) : 1};
@@ -38,6 +38,7 @@ export function seq(lf: number, list: [number, ActName, Expr?][], fade = 6): Pic
 
 // ---------- math ----------
 const TAU = Math.PI * 2;
+const FOOT_CLEAR = 0.008;   // sole + ink sit just above the floor, never inside it
 const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const sm = (t: number) => { t = cl(t); return t * t * (3 - 2 * t); };
 const backOut = (t: number) => { t = cl(t); const c = 1.9; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
@@ -69,7 +70,9 @@ function blend(a: Pose, b: Pose, k: number): Pose {
   const o = {...(k < 0.5 ? a : b)} as Pose;
   for (const n of NUM) (o as any)[n] = lerp(a[n] as number, b[n] as number, k);
   const la = <T extends number[]>(x: T, y: T) => x.map((v, i) => lerp(v, y[i], k)) as T;
-  o.aL = la(a.aL, b.aL); o.aR = la(a.aR, b.aR); o.lL = la(a.lL, b.lL); o.lR = la(a.lR, b.lR);
+  // HUMAN ARMS: shoulder leads, elbow follows, wrist trails (overlapping action) instead of all joints moving in lockstep
+  const st = (x: Arm, y: Arm) => [lerp(x[0], y[0], sm(k * 1.3)), lerp(x[1], y[1], sm((k - 0.12) / 0.88)), lerp(x[2], y[2], sm((k - 0.25) / 0.75))] as Arm;
+  o.aL = st(a.aL, b.aL); o.aR = st(a.aR, b.aR); o.lL = la(a.lL, b.lL); o.lR = la(a.lR, b.lR);
   return o;
 }
 
@@ -253,7 +256,7 @@ function blendArm(a: Arm, b: Arm, k: number): Arm { return [lerp(a[0], b[0], k),
 function applyGrip(p: Pose, c: PersonP, view: View, dir: number, cam: THREE.Vector3, S: number) {
   const yaw = Math.atan2(cam.x - c.p[0], cam.z - c.p[2]), h = c.hold!, sc = (h.sc ?? 1) * CART_K, k = h.k ?? 1; if (k <= 0) return;
   const side = view === 'side', sq = Math.sqrt(p.sq), sx = dir * S / sq, sy = S * p.sq;
-  const drop = (l: Leg) => SK.T * (1 - l[3]) * Math.cos(l[0]) + SK.S * Math.cos(l[0] + l[1]) + SK.FH;
+  const drop = (l: Leg) => SK.T * (1 - l[3]) * Math.cos(l[0]) + SK.S * Math.cos(l[0] + l[1]) + SK.FH + FOOT_CLEAR + 0.09 * Math.abs(Math.sin(l[2]));
   const hipY = Math.max(drop(p.lL), drop(p.lR)) + p.y, tr = -p.lean + p.tilt;
   const right = [Math.cos(yaw), -Math.sin(yaw)], r = h.ry;
   const hx = h.p[0] - 0.3 * sc * Math.cos(r), hz = h.p[2] + 0.3 * sc * Math.sin(r), bz = [Math.sin(r), Math.cos(r)];
@@ -280,7 +283,7 @@ function applyGrip(p: Pose, c: PersonP, view: View, dir: number, cam: THREE.Vect
  *  same point as camera.charPts basket) below 2 cm, the carrying arm bends (2-bone IK) to lift the hand just enough. */
 function applyCarry(p: Pose, c: PersonP, view: View, S: number) {
   const side = view === 'side', sy = S * p.sq, tr = -p.lean + p.tilt;
-  const drop = (l: Leg) => SK.T * (1 - l[3]) * Math.cos(l[0]) + SK.S * Math.cos(l[0] + l[1]) + SK.FH;
+  const drop = (l: Leg) => SK.T * (1 - l[3]) * Math.cos(l[0]) + SK.S * Math.cos(l[0] + l[1]) + SK.FH + FOOT_CLEAR + 0.09 * Math.abs(Math.sin(l[2]));
   const hipY = Math.max(drop(p.lL), drop(p.lR)) + p.y;
   const rot = (x: number, y: number, a: number): [number, number] => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a)];
   const shx = side ? 0.02 : SK.SX, shY = SK.SY * p.tsy + p.sh, a = p.aR, st = p.stR;
@@ -383,14 +386,14 @@ export const Character: React.FC<{c: PersonP; f: number; cam: THREE.Vector3; vel
   const ua = limbTex(big ? 'bigU' : 'arm', SK.UA, FACE), fa = limbTex(big ? 'bigF' : 'fore', SK.FA, FACE);
   const ex = EXPR[p.expr], eyeK = p.blink && ex.e !== 'closed' && ex.e !== 'happy' ? (ex.e === 'wink' ? 'wink' : 'blink') : ex.e;
   // ---- ground solve: the lower foot stays on the floor
-  const drop = (l: Leg) => SK.T * (1 - l[3]) * Math.cos(l[0]) + SK.S * Math.cos(l[0] + l[1]) + SK.FH;
+  const drop = (l: Leg) => SK.T * (1 - l[3]) * Math.cos(l[0]) + SK.S * Math.cos(l[0] + l[1]) + SK.FH + FOOT_CLEAR + 0.09 * Math.abs(Math.sin(l[2]));
   const hipY = Math.max(drop(p.lL), drop(p.lR)) + p.y;
   const torsoRot = -p.lean + p.tilt;
   const leg = (l: Leg, s: number, x: number, z: number, far: boolean) => (
     <group position={[x, 0, z]} rotation={[0, 0, s * l[0]]}>
       <IF t={thigh} sy={1 - l[3]} far={far} />
       <group position={[0, -SK.T * (1 - l[3]), 0]} rotation={[0, 0, s * l[1]]}>
-        <IF t={shin} far={far} />{!big && <IF t={jointTex(0.0145)} far={far} z={0.0001} />}
+        <IF t={shin} far={far} /><IF t={jointTex(0.0145)} far={far} z={0.0001} />
         <group position={[0, -SK.S, 0]} rotation={[0, 0, -s * (l[0] + l[1]) + s * l[2]]}><IF t={foot} far={far} z={0.0002} /></group>
       </group>
     </group>);
@@ -400,7 +403,7 @@ export const Character: React.FC<{c: PersonP; f: number; cam: THREE.Vector3; vel
       <group position={[x, SK.SY * p.tsy + p.sh, z]} rotation={[0, 0, s * a[0]]}>
         <IF t={ua} sy={st} far={far} />
         <group position={[0, -SK.UA * st, 0]} rotation={[0, 0, s * a[1]]}>
-          <IF t={fa} sy={st} far={far} />{!big && <IF t={jointTex(0.0118)} far={far} z={0.0001} />}
+          <IF t={fa} sy={st} far={far} /><IF t={big ? jointTex(0.041, FACE) : jointTex(0.0118)} far={far} z={0.0001} />
           <group position={[0, -SK.FA * st, 0]} rotation={[0, 0, s * a[2]]}>
             <IF t={ht} far={far} z={0.0004} />
             {basket && <group rotation={[0, 0, comp + p.swing]}><Part p={basketTex()} z={-0.0012} far={far} /></group>}
@@ -429,7 +432,7 @@ export const Character: React.FC<{c: PersonP; f: number; cam: THREE.Vector3; vel
                 {/* FACES: 3/4 turn - features slide up to ~0.16 m*turn toward the look side and compress; eyes sit low and close under the brows */}
                 {!back && <group position={[(side ? 0.12 : 0.16) * turn * hk, p.lookY * hk, 0.002]} scale={[hk * (1 - 0.22 * Math.min(1, Math.abs(turn))), hk, 1]}>
                   <Part p={L.inv ? invTex(eyesTex(eyeK === 'lid' || eyeK === 'dot' ? 'oval' : eyeK, p.look * 2.2)) : eyesTex(eyeK, p.look * 2.2)} x={p.look * 0.024} y={-0.004} z={0.001} />
-                  <Part p={L.inv ? invTex(browsTex(ex.b)) : browsTex(ex.b)} x={p.look * 0.014} y={(L.inv ? 0.072 : 0.066) + p.brow} z={0.0015} sy={L.inv ? 0.55 : 1} />
+                  <Part p={L.inv ? invTex(browsTex(ex.b)) : browsTex(ex.b)} x={p.look * 0.014} y={(L.inv ? 0.072 : 0.066) + p.brow} z={0.0015} sy={L.inv ? 0.78 : 1} />
                   <Part p={L.inv ? invTex(mouthTex(ex.m, p.vis)) : mouthTex(ex.m, p.vis)} x={p.look * 0.016 + (side ? 0.012 : 0)} y={-0.112} z={0.001} />
                   {(!L.inv || L.glasses || L.mustache) && <Part p={L.inv ? invTex(accTex(c.who)) : accTex(c.who)} z={0.002} />}
                 </group>}
