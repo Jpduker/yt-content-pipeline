@@ -120,10 +120,10 @@ function shelter(w: WB) {
   for (const x of [-1.5, 0.7]) { w.box(x, 0.22, 1.98, 0.06, 0.44, 0.45, '#2a2a3a'); w.box(x, 0.62, 1.72, 0.06, 0.4, 0.05, '#2a2a3a'); }
   w.solid(x0, x1, 0, h, zb - 0.05, zb + 0.05, 'shelter glass'); w.solid(-1.7, 0.9, 0, 0.5, 1.6, 2.2, 'stop bench'); w.solid(x1 - 0.2, x1 + 0.1, 0, 2.4, 1.6, 3.1, 'ad box');
   // the stop pole + timetable + bin
-  w.cyl(2.9, 1.5, 4.0, 0.05, 3.0, '#2a2a3a'); w.card(2.9, 2.85, 4.04, 0.55, 0.55, 0, texSign([['12', 2.2, '#fff6e0']], '#d8603a', {w: 256, h: 256}));
-  w.box(2.9, 1.6, 4.0, 0.36, 0.55, 0.05, '#f2e6d0');
+  w.cyl(-3.7, 1.5, 4.0, 0.05, 3.0, '#2a2a3a'); w.card(-3.7, 2.85, 4.04, 0.55, 0.55, 0, texSign([['12', 2.2, '#fff6e0']], '#d8603a', {w: 256, h: 256}));
+  w.box(-3.7, 1.6, 4.0, 0.36, 0.55, 0.05, '#f2e6d0');   // the stop pole stands west of the shelter, clear of the deli door
   w.cyl(-2.9, 0.45, 3.9, 0.28, 0.9, '#3a5a4a', {r2: 0.3}); w.cyl(-2.9, 0.92, 3.9, 0.3, 0.06, '#2a3a34');
-  w.solid(2.8, 3.0, 0, 3.0, 3.9, 4.1, 'stop pole'); w.solid(-3.2, -2.6, 0, 0.95, 3.6, 4.2, 'bin');
+  w.solid(-3.8, -3.6, 0, 3.0, 3.9, 4.1, 'stop pole'); w.solid(-3.2, -2.6, 0, 0.95, 3.6, 4.2, 'bin');
 }
 
 /** a modern car (facing +x when ry = 0), body length ~4.2 m */
@@ -270,7 +270,7 @@ export function buslineSolids(): Box[] {
   const o: Box[] = [];
   for (const b of BLDS) o.push([b.x0, b.x1, 0, bldTop(b), -8.2, 0.3, 'building ' + b.name]);
   o.push([-2.2, 2.2, 0, 2.6, 1.45, 1.55, 'shelter glass'], [-2.25, -2.15, 0, 2.6, 1.45, 3.25, 'shelter post L'], [2.15, 2.25, 0, 2.6, 1.45, 3.25, 'shelter post R'],
-    [-1.7, 0.9, 0, 0.5, 1.6, 2.2, 'stop bench'], [2.0, 2.3, 0, 2.4, 1.6, 3.1, 'ad box'], [2.8, 3.0, 0, 3.0, 3.9, 4.1, 'stop pole'], [-3.2, -2.6, 0, 0.95, 3.6, 4.2, 'bin']);
+    [-1.7, 0.9, 0, 0.5, 1.6, 2.2, 'stop bench'], [2.0, 2.3, 0, 2.4, 1.6, 3.1, 'ad box'], [-3.8, -3.6, 0, 3.0, 3.9, 4.1, 'stop pole'], [-3.2, -2.6, 0, 0.95, 3.6, 4.2, 'bin']);
   for (const x of LAMPS_F) o.push([x - 0.2, x + 0.2, 0, 4.7, 3.85, 4.25, 'lamp']); for (const x of LAMPS_N) o.push([x - 0.2, x + 0.2, 0, 4.7, 12.75, 13.15, 'lamp']);
   for (const x of TREES_F) o.push([x - 0.25, x + 0.25, 0, 3.0, 3.15, 3.65, 'tree']); for (const x of TREES_N) o.push([x - 0.25, x + 0.25, 0, 3.0, 13.55, 14.05, 'tree']);
   o.push([7.3, 7.7, 0, 0.7, 3.8, 4.2, 'hydrant'], [-6.7, -6.3, 0, 0.7, 13.0, 13.4, 'hydrant'], [-6.7, -4.9, 0, 1.05, 3.5, 4.0, 'newsboxes'], [-11.8, -11.2, 0, 1.4, 3.6, 4.2, 'mailbox'],

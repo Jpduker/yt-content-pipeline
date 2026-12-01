@@ -1,3 +1,4 @@
 2026-12-02 0900 d01a_mum_bells
 2026-12-02 1700 w1_cafe_rude
 2026-12-03 0900 w1_bakery_monday
+2026-12-03 1700 w1_deli_unlocked
