@@ -11,3 +11,10 @@ What made the step: real-instrument scores (lemo sampler), music bed 12/19 dB un
 (pipeline/align_words.py), endings that state the payoff, no dead silence, the tale as one continuous film, a caption style per series
 (stickman karaoke chunks = liked).
 Open notes for the next step: the tale's slow zoom-in/out did not look good (dissolves were fine); want heavier, continuous character motion.
+
+## 2026-12-01: BTI 3D v3 approved (d01a "Mum's bells", calm pace)
+- Vivek: "this version feels good (I like the narration & music, captioning timing, etc...), mark this milestone."
+- What made it: Kokoro am_michael at speed 1.05 (2.56 words/s, was 1.38-1.42 = ~3.5 w/s), longer beat pauses; v3 screen pass
+  (lifted blacks, amber sat 0.84, +16 % light, bottom-right brush ink), foot clearance, joints in every shot, shoulder-led arm blends.
+- SmallGenius King Kullen v3 (v2 kit, Full tier): "looks good". Full tier chosen over Lite.
+- Next bar (Vivek): multi-scene stories, more people, one moving camera + single hard cut, Ricks Clips niches, realistic props.
