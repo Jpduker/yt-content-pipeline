@@ -2,6 +2,8 @@
 # Download Ricks Clips' 15 most viewed Shorts + 1 fps frames for the v4 study. Run from the repo root in WSL:
 #   sh pipeline/get-ricks-top15.sh
 # Installs yt-dlp for you if it is missing. Videos stay local (.gitignore keeps *.mp4 out of git).
+cd "$(dirname "$0")/.." || exit 1   # always work from the repo root, wherever the script is started
+if [ -d pipeline/references/videos/ricks-clips/top15 ]; then mkdir -p references/videos/ricks-clips/top15 && cp -rn pipeline/references/videos/ricks-clips/top15/. references/videos/ricks-clips/top15/ && rm -rf pipeline/references && echo "moved earlier downloads to references/videos/ricks-clips/top15"; fi
 if python3 -m yt_dlp --version >/dev/null 2>&1; then :; else
   echo "installing yt-dlp ..."
   python3 -m pip install --user -U yt-dlp 2>/dev/null || python3 -m pip install --user --break-system-packages -U yt-dlp || { echo "pip failed: run  sudo apt install -y python3-pip  then try again"; exit 1; }
