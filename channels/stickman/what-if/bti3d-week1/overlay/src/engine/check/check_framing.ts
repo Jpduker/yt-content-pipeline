@@ -57,6 +57,8 @@ export function check(step = 2, from = 0, to = TOTAL, v2 = false) {
     for (const b of SET) if (!(b[6].includes('glass') && c.key.endsWith('~')) && inside(c.p, b)) add('CAMIN', `camera inside ${b[6]}`);
     st.carts.forEach((ct) => { if (inside(c.p, cartBoxOf(ct), 0.02)) add('CAMIN', 'camera inside a cart'); });
     const CARS: Box[] = st.cars.map((k, j) => { const r = k.ry ?? 0, hx = Math.abs(2.16 * Math.cos(r)) + Math.abs(0.95 * Math.sin(r)), hz = Math.abs(2.16 * Math.sin(r)) + Math.abs(0.95 * Math.cos(r)); return [k.p[0] - hx, k.p[0] + hx, 0, 1.6, k.p[2] - hz, k.p[2] + hz, 'car ' + j] as Box; });
+    // 2026-12-01: the town2 bus prop (11 x 3.4 x 2.5 m, along x) is solid for CAMIN and blocks for OCCL, like a car
+    for (const pr of (st as any).props ?? []) if (pr.kind === 'bus') CARS.push([pr.p[0] - 5.6, pr.p[0] + 5.6, 0, 3.4, pr.p[2] - 1.3, pr.p[2] + 1.3, 'bus'] as Box);
     for (const b of CARS) if (inside(c.p, b, 0.05)) add('CAMIN', `camera inside ${b[6]}`);
     if (moving) continue;   // takes v4: travelling between two subjects - only the camera-position checks apply
     const MET: Box[] = st.meters.map((m, j) => [m.p[0] - 0.12, m.p[0] + 0.12, 0, 1.45, m.p[2] - 0.1, m.p[2] + 0.1, 'meter ' + j] as Box);

@@ -12,7 +12,7 @@ import {Cafe, cafeSolids} from '../bti/cafe';
 export const CAFE_X = 300;
 type Box = [number, number, number, number, number, number, string];
 export const worldSolids = (w: string): Box[] => w === 'town2' ? [...buslineSolids(), ...cafeSolids().map((b) => [b[0] + CAFE_X, b[1] + CAFE_X, b[2], b[3], b[4], b[5], b[6]] as Box)] : [...townSolids().filter((b) => !b[6].startsWith('far car')), ...OVERLOOK_SOLIDS];   // the kit's 1930s far cars are not drawn in IFVERSE
-const Bus2: React.FC<{p: [number, number, number]}> = ({p}) => { const g = useMemo(busGroup, []); return <primitive object={g} position={p} />; };
+const Bus2: React.FC<{p: [number, number, number]}> = ({p}) => { const g = useMemo(() => busGroup(), []); return <primitive object={g} position={p} />; };
 export const WorldSet: React.FC<{world: string; st: AutoStage; tod: any}> = ({world, st, tod}) => {
   const m = useMemo(M, []);
   const town2 = world === 'town2';

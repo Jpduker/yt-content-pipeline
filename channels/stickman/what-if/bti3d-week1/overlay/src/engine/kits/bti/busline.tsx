@@ -145,7 +145,8 @@ export function car(w: WB, x: number, z: number, ry: number, col: string, r: () 
 }
 
 /** the city bus (facing -x when dir = -1): 11 m, two doors, lit route sign, seats seen through the windows. Built once, positioned per frame. */
-export function busGroup(): THREE.Group {
+/** door side: -1 = doors on -z (kerb side when it stops at the far kerb, facing -x: right-hand traffic) */
+export function busGroup(doorSide = -1): THREE.Group {
   const g = new WB(); const L = 11, Wd = 2.5, Hh = 3.0, col = '#e8a83a';
   g.box(0, 0.35 + Hh / 2, 0, L, Hh, Wd, col, {ink: 0.04});
   g.box(0, 0.45, 0, L - 0.2, 0.25, Wd + 0.02, '#3a2a3a', {ink: false});   // skirt
@@ -163,7 +164,7 @@ export function busGroup(): THREE.Group {
   g.card(-L / 2 - 0.03, 3.0, 0, 1.9, 0.32, -Math.PI / 2, texSign([['12  HARBOR', 1.5, '#ffb030']], '#1a1418', {w: 1024, h: 160}), {glow: true});
   for (const s of [-1, 1]) { g.box(-L / 2 - 0.02, 0.85, s * 0.85, 0.03, 0.22, 0.35, '#fff2c8', {glow: true, ink: false}); g.box(L / 2 + 0.02, 0.9, s * 0.95, 0.03, 0.3, 0.2, '#ff3a4a', {glow: true, ink: false}); }
   g.box(-L / 2 - 0.08, 0.55, 0, 0.14, 0.3, Wd, '#2a2030', {ink: 0.015});
-  for (const dxx of [-4.3, 0.9]) { g.box(dxx, 1.55, Wd / 2 + 0.02, 1.2, 2.3, 0.03, '#2a3058', {ink: false}); g.box(dxx, 1.55, Wd / 2 + 0.035, 0.05, 2.3, 0.02, '#2a2030', {ink: false}); }   // doors
+  for (const dxx of [-4.3, 0.9]) { g.box(dxx, 1.55, doorSide * (Wd / 2 + 0.02), 1.2, 2.3, 0.03, '#2a3058', {ink: false}); g.box(dxx, 1.55, doorSide * (Wd / 2 + 0.035), 0.05, 2.3, 0.02, '#2a2030', {ink: false}); }   // doors
   for (const wx of [-3.2, 3.4]) for (const s of [-1, 1]) { g.cyl(wx, 0.5, s * (Wd / 2 - 0.15), 0.5, 0.34, '#1e1a24', {rot: [Math.PI / 2, 0, 0], seg: 20}); g.cyl(wx, 0.5, s * (Wd / 2 + 0.03), 0.28, 0.02, '#c8c0d0', {rot: [Math.PI / 2, 0, 0], ink: false}); }
   return g.build();
 }
@@ -253,7 +254,7 @@ export function buildBusline(): {group: THREE.Group; solids: [number, number, nu
 
 /** the set + practical lights; the bus (x position, door 0..1) is optional */
 export const Busline: React.FC<{bus?: {x: number; z?: number} | null}> = ({bus}) => {
-  const set = useMemo(buildBusline, []), busG = useMemo(busGroup, []);
+  const set = useMemo(buildBusline, []), busG = useMemo(() => busGroup(), []);
   return (<>
     <primitive object={set.group} />
     {bus && <primitive object={busG} position={[bus.x, 0, bus.z ?? 6.2]} />}
