@@ -19,22 +19,29 @@ Cadence: **2 Shorts a day** (Vivek). 2 Dec = Mum's bells (approved milestone). N
 - Props upgrade: cars, buses, benches, buildings get real depth (bevels, panel lines, window interiors, roof details), contact shadows and AO.
 - Gates: POP (no one appears/vanishes in frame), FGBLOCK incl. big foreground bystanders, OCCL, CROP, FLOOR - all hard.
 
+## Titles follow the channel name (Vivek 2026-12-01): every title starts "What If"; the story inside stays the parable.
+
 ## Week 1 slate (3-8 Dec): invented parables in our Amber city with our cast (hero = green hoodie)
 | # | Title | Hook (first line) | Places | Cast |
 |---|---|---|---|---|
-| 1 | The Man Who Paid Everyone's Bus Fare | Every morning a stranger pays for the whole bus, and nobody knows why. | bus stop, bus interior, office lobby, rooftop | you, man1, driver, commuters |
-| 2 | Why He Moved His Neighbour's Car Every Night | He moved his neighbour's car one metre every night for a month. | street, apartment window, police desk, garage | dad, neighbour, cop, mum |
-| 3 | The Café That Charged Rude People More | One coffee: three dollars. "One coffee, please": two dollars. | café, street, queue, kitchen | mira, barista, customers |
-| 4 | Why Nana Kept Every Receipt | Nana kept every receipt for forty years, and the family laughed. | Nana's flat, attic, bank, kitchen | nana, you, mum, banker |
-| 5 | The Lift That Never Stopped at 13 | The lift skips floor 13, so one day he takes the stairs. | lobby, lift, stairwell, floor 13 | you, theo, porter |
+| 1 | What If Someone Paid Everyone's Bus Fare? | Every morning a stranger pays for the whole bus, and nobody knows why. | bus stop, bus interior, office lobby, rooftop | you, man1, driver, commuters |
+| 2 | What If Your Neighbour Moved Your Car Every Night? | He moved his neighbour's car one metre every night for a month. | street, apartment window, police desk, garage | dad, neighbour, cop, mum |
+| 3 | What If a Café Charged Rude People More? | One coffee: three dollars. "One coffee, please": two dollars. | café, street, queue, kitchen | mira, barista, customers |
+| 4 | What If Nana Kept Every Receipt for 40 Years? | Nana kept every receipt for forty years, and the family laughed. | Nana's flat, attic, bank, kitchen | nana, you, mum, banker |
+| 5 | What If the Lift Never Stopped at 13? | The lift skips floor 13, so one day he takes the stairs. | lobby, lift, stairwell, floor 13 | you, theo, porter |
 | 6 | What If Every Lie Froze You for 5 Seconds | In this world, every lie freezes you for five seconds. | school, street, dinner table, interview | you, jax, teacher, dad |
-| 7 | The Kid Who Never Lost a Bet | He bet the whole class he could stand on the teacher's chair, and won. | classroom, corridor, playground | theo, kid1, teacher |
-| 8 | The Bakery That Gave Bread Away on Mondays | Every Monday the baker gave all the bread away, and every Tuesday he sold out. | bakery, street, market, home | baker, pops, crowd |
-| 9 | Why the Bus Driver Waited 40 Seconds | The 7:12 bus always waits forty seconds at one empty stop. | bus, stop, hospital, flashback street | driver, nana, you |
+| 7 | What If a Kid Never Lost a Bet? | He bet the whole class he could stand on the teacher's chair, and won. | classroom, corridor, playground | theo, kid1, teacher |
+| 8 | What If a Bakery Gave Bread Away Every Monday? | Every Monday the baker gave all the bread away, and every Tuesday he sold out. | bakery, street, market, home | baker, pops, crowd |
+| 9 | What If the Bus Always Waited 40 Seconds? | The 7:12 bus always waits forty seconds at one empty stop. | bus, stop, hospital, flashback street | driver, nana, you |
 | 10 | What If You Could Rewind 10 Seconds | You can rewind ten seconds, once a day. | street, café, crossing, rooftop | you, mira |
-| 11 | The Man Who Bought the Same Newspaper for 40 Years | He bought the same paper every day and never read it. | kiosk, park bench, attic, printing press | pops, kiosk owner, you |
-| 12 | Why the Shop Left Its Door Unlocked | The shop door has been unlocked every night for 20 years, and nothing was ever stolen. | shop, street at night, police, morning | man1, cop, teens |
+| 11 | What If He Bought the Same Paper for 40 Years? | He bought the same paper every day and never read it. | kiosk, park bench, attic, printing press | pops, kiosk owner, you |
+| 12 | What If a Shop Never Locked Its Door? | The shop door has been unlocked every night for 20 years, and nothing was ever stolen. | shop, street at night, police, morning | man1, cop, teens |
 
 Worlds needed for week 1 (built first, reused after): bus stop + bus interior, street + apartment block, café, Nana's flat,
 office lobby + lift + stairwell, classroom + corridor, bakery + market, kiosk + park. Week 2-4 slates follow the same mix
 (parables 60 %, what-ifs 25 %, weird-job / loophole stories 15 %).
+
+
+## Worlds (built first, approved as keyframes)
+- A Busline (kits/bti/busline.tsx): edge density 6.7 % vs kit store 4.9 % (Ricks 8.9 %).
+- B Cafe (kits/bti/cafe.tsx): 6.2 %.
