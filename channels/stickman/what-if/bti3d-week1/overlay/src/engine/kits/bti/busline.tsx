@@ -24,7 +24,7 @@ const GF = 3.6, FL = 3.1;
 const LAMPS_F = [-28, -18, -4, 6, 18, 30], LAMPS_N = [-22, -10, 12, 24], TREES_F = [-26, -12, 9, 16], TREES_N = [-16, 4, 20], PLANTERS = [-7, 2.5, 13.5];
 const CARS: [number, string][] = [[-15, '#3a6ea5'], [-8.5, '#d8d0c8'], [9.5, '#c8423a'], [16, '#2a2a3a'], [-27, '#e8b040']];
 /** far-curb parking (x) - the bus-stop zone x -7..9 stays clear for the bus */
-const CARS_F: [number, string][] = [[-12.5, '#e8d8c0'], [-19, '#5a8a7a'], [-25.5, '#c84a6a'], [13.5, '#4a5aa8'], [19.5, '#e8a84a'], [-33, '#8a8a9a']];   // ground floor, upper floor heights
+const CARS_F: [number, string][] = [[13.5, '#4a5aa8'], [19.5, '#e8a84a'], [-34, '#8a8a9a']];   // the curb from x -30 to 9 stays clear: cameras need the lane in front of the shops   // ground floor, upper floor heights
 export const bldTop = (b: Bld) => GF + b.floors * FL;
 
 /** stripy awning canvas */
@@ -257,6 +257,8 @@ export const Busline: React.FC<{bus?: {x: number; z?: number} | null}> = ({bus})
   return (<>
     <primitive object={set.group} />
     {bus && <primitive object={busG} position={[bus.x, 0, bus.z ?? 6.2]} />}
+    {/* a warm pool under every shop awning: the sidewalk in front of each shop is lit like a stage (shopfronts sit in the building's shade) */}
+    {BLDS.map((b, i) => <pointLight key={'shop' + i} position={[(b.x0 + b.x1) / 2, 2.5, 2.2]} intensity={16} distance={8} decay={2} color="#ffcf96" />)}
     <pointLight position={[-4, 4.2, 5.0]} intensity={18} distance={11} decay={2} color="#ffc878" />
     <pointLight position={[6, 4.2, 5.0]} intensity={18} distance={11} decay={2} color="#ffc878" />
     <pointLight position={[1.9, 1.4, 2.4]} intensity={1.5} distance={3} decay={2} color="#ff9a7a" />
