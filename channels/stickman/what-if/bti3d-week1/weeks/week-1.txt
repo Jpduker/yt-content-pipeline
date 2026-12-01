@@ -4,3 +4,4 @@
 2026-12-03 1700 w1_deli_unlocked
 2026-12-04 0900 w1_bus_fare
 2026-12-04 1700 w1_lie_freeze
+2026-12-05 0900 w1_rewind

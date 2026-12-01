@@ -157,10 +157,12 @@ export function buildCafe() {
 }
 export function cafeSolids(): Box[] {
   const o: Box[] = [[-6.3, 6.3, 0, 3.7, -5.3, -4.95, 'back wall'], [-6.3, -5.95, 0, 3.7, -5.3, 3, 'left wall'], [5.95, 6.3, 0, 3.7, -5.3, 3, 'right wall'],
-    [-5.7, 0.5, 0, 0.95, -3.7, -2.65, 'counter'], [-6.3, 4.2, 0, 3.7, 2.9, 3.3, 'glass front'], [5.4, 6.4, 0, 3.7, 2.9, 3.3, 'pier'], [-5.6, 2.6, 0, 1.1, 2.4, 2.9, 'window bar'],
+    [-5.7, 0.5, 0, 0.95, -3.7, -2.65, 'counter'], [-4.2, -3.0, 0.85, 1.55, -3.65, -3.05, 'espresso machine'], [-2.05, -1.55, 0.85, 1.2, -3.4, -3.0, 'till'], [-6.3, 4.2, 0, 3.7, 2.9, 3.3, 'glass front'], [5.4, 6.4, 0, 3.7, 2.9, 3.3, 'pier'], [-5.6, 2.6, 0, 1.1, 2.4, 2.9, 'window bar'],
     [-5.85, -5.3, 0, 1.8, 0.35, 0.85, 'coat rack'], [-6.0, -5.65, 0, 1.6, -2.85, -1.15, 'bookshelf'], [-4.1, -2.7, 0, 0.9, 4.2, 5.0, 'bistro table'], [2.3, 2.9, 0, 1.0, 4.0, 4.4, 'a-board'],
     [5.15, 5.85, 0, 2.0, -4.85, -4.15, 'plant'], [-5.85, -5.15, 0, 1.6, 2.05, 2.75, 'plant'], [5.15, 5.85, 0, 1.4, 1.95, 2.65, 'plant'], [-6.2, -1.8, 0, 1.5, 7.4, 9.2, 'parked car']];
   for (const [x, z] of TABLES) o.push([x - 0.45, x + 0.45, 0, 0.8, z - 0.45, z + 0.45, 'table']);
+  // 2026-12-01: chairs are solid for the camera too (a camera inside a chair back filled a whole hook frame)
+  for (const [x, z] of TABLES) for (const sd of [-1, 1]) o.push([x + sd * 0.66 - 0.25, x + sd * 0.66 + 0.25, 0, 1.0, z + 0.12 - 0.3, z + 0.12 + 0.25, 'chair']);
   return o;
 }
 /** the cafe set + warm practical lights (interior: no sun, lamps + a purple fill) */
