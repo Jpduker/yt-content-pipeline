@@ -26,16 +26,19 @@ export function tw(shot: string, w: When | undefined): number {
 const memo = new Map<string, number>(); const twc = (shot: string, w: When | undefined) => { const k = shot + '|' + String(w); let v = memo.get(k); if (v === undefined) { v = tw(shot, w); memo.set(k, v); } return v; };
 
 /** seats of the IFVERSE worlds: [x0, x1, seat-front z] (bench at the overlook bus stop) */
-export const SEATS: [number, number, number][] = [[1.3, 3.2, 5.28]];
+export const SEATS: [number, number, number, number?][] = [[1.3, 3.2, 5.28],
+  // town2 (BTI worlds v1): Busline stop bench (seat 0.45 m), cafe chairs beside each table (seat 0.46 m, cafe at x + 300), window-bar stools (0.72 m)
+  [-1.7, 0.9, 2.17, 0.42], ...([[2.6, -0.9], [4.6, -2.8], [0.6, -0.2], [4.4, 0.9]] as [number, number][]).flatMap(([x, z]) => [[300 + x - 0.9, 300 + x - 0.42, z + 0.34, 0.44], [300 + x + 0.42, 300 + x + 0.9, z + 0.34, 0.44]] as [number, number, number, number][]),
+  ...[0, 1, 2, 3, 4].map((k) => [300 - 4.6 + k * 1.6 - 0.2, 300 - 4.6 + k * 1.6 + 0.2, 2.02, 0.7] as [number, number, number, number])];
 export type AutoStage = {people: PersonP[]; carts: any[]; extra: string[]; cars: any[]; meters: any[]; things: {}; clock: number; nStoryCars: number; props: {kind: string; p: V3; t: number}[]; shot: string};
 
 function raw(D: StoryData, f: number): AutoStage {
   const s = shotAt(f), sh = D.shots.find((x) => x.name === s.name) ?? D.shots[0], rt = f / 30, t0 = SHOT_REAL[sh.name], P: PersonP[] = [], pos: Record<string, V3> = {};
   // RULE (28 Nov, Vivek): a sitter must sit ON the seat, never behind it - the 2D body plane goes just in front of the seat edge
-  const seatSnap = (x: number, z: number, sit?: boolean): [number, number] => { if (!sit) return [x, z]; for (const b of SEATS) if (x > b[0] - 0.1 && x < b[1] + 0.1 && Math.abs(z - b[2]) < 0.6) return [x, b[2] + 0.13]; return [x, z]; };
+  const seatH: Record<string, number> = {}; const seatSnap = (x: number, z: number, sit?: boolean, who = ''): [number, number] => { if (!sit) return [x, z]; for (const b of SEATS) if (x > b[0] - 0.1 && x < b[1] + 0.1 && Math.abs(z - b[2]) < 0.6) { seatH[who] = b[3] ?? 0.3; return [x, b[2] + 0.13]; } return [x, z]; };
   const place = (p: PSpec): V3 => {
     if (p.path) { const keys: Key[] = p.path.map(([w, x, z]) => [Math.round(twc(sh.name, w) * 30), x, z]); const [x, z] = pathAt(keys, f); return [x, p.y ?? 0, z]; }
-    const [sx, sz] = seatSnap(p.at![0], p.at![1], p.sit); return [sx, p.y ?? 0, sz];
+    const [sx, sz] = seatSnap(p.at![0], p.at![1], p.sit, p.who); return [sx, p.y ?? 0, sz];
   };
   const moving = (p: PSpec) => { if (!p.path) return false; const a = twc(sh.name, p.path[0][0]), b = twc(sh.name, p.path[p.path.length - 1][0]); return rt > a + 0.05 && rt < b - 0.02; };
   for (const p of sh.people) pos[p.who] = place(p);
@@ -47,7 +50,7 @@ function raw(D: StoryData, f: number): AutoStage {
     const gz = p.gaze === undefined ? undefined : p.gaze === 'cam' ? 'cam' : typeof p.gaze === 'string' ? ([pos[p.gaze]?.[0] ?? 0, 1.25, pos[p.gaze]?.[2] ?? 0] as V3) : p.gaze;
     const talk = p.talk ? rt >= twc(sh.name, p.talk[0]) && rt < twc(sh.name, p.talk[1]) : undefined;
     P.push({who: p.who as any, p: at, ...q, ...(walking ? {act: 'walk' as any, from: undefined, k: 1} : {}), pace: p.pace ?? 1.45, ...(gz ? {gaze: gz} : {}), ...(talk !== undefined ? {talk} : {}),
-      ...(p.view ? {view: p.view as any} : {}), ...(p.dir ? {dir: p.dir} : {}), ...(p.pointUp ? {pointUp: true} : {}), ...(p.sit ? {sit: true, seatH: 0.3} : {})});
+      ...(p.view ? {view: p.view as any} : {}), ...(p.dir ? {dir: p.dir} : {}), ...(p.pointUp ? {pointUp: true} : {}), ...(p.sit ? {sit: true, seatH: seatH[p.who] ?? 0.3} : {})});
   }
   const props = (sh.props ?? []).filter((pr) => (pr.from === undefined || rt >= twc(sh.name, pr.from)) && (pr.to === undefined || rt < twc(sh.name, pr.to))).map((pr) => {
     if (!pr.path) return {kind: pr.kind, p: pr.at!, t: rt - t0};

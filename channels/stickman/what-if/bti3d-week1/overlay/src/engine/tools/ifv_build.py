@@ -15,7 +15,7 @@ def times(vid, q):
     r = sh(f'cd {ROOT} && VIDEO={vid} npx tsx --tsconfig src/videos/{vid}/tsconfig.json src/engine/tools/times.ts {p}')
     try: return json.loads(r.stdout.strip().splitlines()[-1])
     except Exception: raise SystemExit('times.ts failed: ' + r.stdout[-500:] + r.stderr[-1500:])
-def build(spec_path, voice=True, fixes=10):
+def build(spec_path, voice=True, fixes=24):
     S = json.load(open(spec_path)); vid = S['id']; V = f'{ROOT}/src/videos/{vid}'; PUB = f'{ROOT}/public/{vid}'; EP = f'{ROOT}/work/{vid}'
     os.makedirs(V, exist_ok=True); os.makedirs(PUB, exist_ok=True); os.makedirs(f'{EP}/voice', exist_ok=True)
     script = S['script'].strip(); words = re.sub(r'\[\w+\]', '', script).split()
@@ -80,7 +80,7 @@ def build(spec_path, voice=True, fixes=10):
             if c.get('at') is None: continue
         take_keys.append((re.sub('[^a-z]', '', pl) + chr(97 + ti), kidx, i)); kidx += 1
     tried = {}
-    VAR = [(15, 0, 0), (-15, 0, 0), (0, 0, 8), (30, 0, 0), (-30, 0, 4), (0, 8, 6), (45, 4, 8), (-45, 4, 8)]
+    VAR = [(15, 0, 0), (-15, 0, 0), (0, 0, 8), (0, 10, 4), (30, 0, 0), (-30, 0, 4), (15, 10, 6), (-15, 10, 6), (0, 8, 6), (45, 4, 8), (-45, 4, 8), (60, 8, 10), (-60, 8, 10), (0, 16, 10), (90, 10, 12), (-90, 10, 12)]   # 2026-12-01: interiors need higher + wider tries
     for it in range(fixes + 1):
         r = sh(f'cd {ROOT} && VIDEO={vid} timeout 280 npx tsx --tsconfig src/videos/{vid}/tsconfig.json src/engine/check/gates.ts')
         out = r.stdout + r.stderr; res = re.search(r'GATES: (\w+)\s+hard=(\d+)', out)

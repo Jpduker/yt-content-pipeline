@@ -6,16 +6,22 @@ import {townSolids} from '../downtown/townData';
 import {Car} from '../downtown/street';
 import {M, Bus, Pigeon, Overlook, Cup, Ball, Phone, Letter, Gift, Flower, Bell, Note, ModernCar, Sweet, OVERLOOK_SOLIDS} from './props';
 import type {AutoStage} from './auto';
+import {Busline, buslineSolids, busGroup} from '../bti/busline';
+import {Cafe, cafeSolids} from '../bti/cafe';
+/** town2 = BTI worlds v1: Busline at the origin + the cafe 300 m along x (never in view together; cut between them) */
+export const CAFE_X = 300;
 type Box = [number, number, number, number, number, number, string];
-export const worldSolids = (_w: string): Box[] => [...townSolids().filter((b) => !b[6].startsWith('far car')), ...OVERLOOK_SOLIDS];   // the kit's 1930s far cars are not drawn in IFVERSE
-export const WorldSet: React.FC<{world: string; st: AutoStage; tod: any}> = ({st, tod}) => {
+export const worldSolids = (w: string): Box[] => w === 'town2' ? [...buslineSolids(), ...cafeSolids().map((b) => [b[0] + CAFE_X, b[1] + CAFE_X, b[2], b[3], b[4], b[5], b[6]] as Box)] : [...townSolids().filter((b) => !b[6].startsWith('far car')), ...OVERLOOK_SOLIDS];   // the kit's 1930s far cars are not drawn in IFVERSE
+const Bus2: React.FC<{p: [number, number, number]}> = ({p}) => { const g = useMemo(busGroup, []); return <primitive object={g} position={p} />; };
+export const WorldSet: React.FC<{world: string; st: AutoStage; tod: any}> = ({world, st, tod}) => {
   const m = useMemo(M, []);
+  const town2 = world === 'town2';
   return (<>
-    <Town tod={tod} /><Overlook m={m} />
+    {town2 ? <><Busline /><group position={[CAFE_X, 0, 0]}><Cafe /></group></> : <><Town tod={tod} /><Overlook m={m} /></>}
     {st.props.map((pr, i) => {
       const p = pr.p;
       switch (pr.kind) {
-        case 'bus': return <Bus key={i} x={p[0]} z={p[2]} m={m} spin={p[0] / 0.5} />;
+        case 'bus': return town2 ? <Bus2 key={i} p={p} /> : <Bus key={i} x={p[0]} z={p[2]} m={m} spin={p[0] / 0.5} />;
         case 'car': return <ModernCar key={i} p={p} />;
         case 'pigeon': return <Pigeon key={i} p={p} flap={pr.t * 27} m={m} />;
         case 'cup': return <Cup key={i} p={p} m={m} />;
