@@ -16,8 +16,9 @@ import {camAt, applyCam, oldF, charPts, ASPECT} from '../camera/camera';
 import {check} from './check_framing';
 import {logic} from './check_logic';
 import {GATE_WAIVERS} from '@story/solids';
+import {STORY} from '@story/story';
 
-const HARD = ['LOGIC', 'FLOOR', 'CAMIN', 'CAMFACE', 'CROP', 'OCCL', 'FGBLOCK', 'POP'];
+const HARD = ['LOGIC', 'FLOOR', 'CAMIN', 'CAMFACE', 'CROP', 'OCCL', 'FGBLOCK', 'POP', 'BEAT'];
 type G = {kind: string; key: string; f: number; msg: string};
 const out: G[] = [];
 
@@ -49,6 +50,18 @@ for (let fr = 0; fr < TOTAL; fr++) {
   st.carts.forEach((k, j) => { if (Math.abs(k.p[1]) > 0.02) out.push({kind: 'FLOOR', key: c.key, f: fr, msg: `cart ${j} y=${k.p[1].toFixed(2)}`}); });
   st.cars.forEach((k, j) => { if (Math.abs(k.p[1]) > 0.02) out.push({kind: 'FLOOR', key: c.key, f: fr, msg: `car ${j} y=${k.p[1].toFixed(2)}`}); });
 }
+
+// ---- BEAT (Vivek 2026-12-02, Ricks study): the picture must follow the narration - a new view at least every ~3 s, and
+// a real share of the views are the THINGS the line names (props / inserts: 'pos:' or 'prop:' subjects), not just people talking
+{ const B = (STORY as any).beats; if (B) {
+  const maxHold = B.maxHold ?? 3.2, lastHold = B.lastHold ?? 5.0, minProps = B.minProps ?? 0.3;
+  const runs: [string, number, number][] = []; let cur = '', s0 = 0;
+  for (let fr = 0; fr <= TOTAL; fr++) { const k = fr < TOTAL ? camAt(fr / 30).key.replace(/~$/, '') : '#end'; if (k !== cur) { if (cur) runs.push([cur, s0, fr]); cur = k; s0 = fr; } }
+  runs.forEach(([k, a, b], i) => { const h = (b - a) / 30, lim = i === runs.length - 1 ? lastHold : maxHold;
+    if (h > lim) out.push({kind: 'BEAT', key: k, f: a, msg: `one view held ${h.toFixed(1)} s (max ${lim}): show the next thing the narration names`}); });
+  const cams = (STORY as any).cams as {subj: string | string[]}[], nP = cams.filter((c) => ([] as string[]).concat(c.subj).some((x) => /^(pos|prop):/.test(x))).length;
+  if (nP / cams.length < minProps) out.push({kind: 'BEAT', key: 'story', f: 0, msg: `only ${nP}/${cams.length} views show a prop / insert (need ${Math.round(minProps * 100)} %): film the things the line names`});
+} }
 
 // ---- framing (every 2nd real frame) ----
 for (const i of check(2, 0, TOTAL)) out.push({kind: i.kind, key: i.key, f: i.f, msg: i.msg});

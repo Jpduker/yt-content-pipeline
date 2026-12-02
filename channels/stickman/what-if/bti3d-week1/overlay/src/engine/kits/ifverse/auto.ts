@@ -8,7 +8,7 @@ import {K, type Take, type Props} from '../../camera/takes_api';
 export type When = number | string;
 export type PSpec = {who: string; at?: [number, number]; seq?: [When, string, string][]; gaze?: 'cam' | string | V3; talk?: [When, When];
   path?: [When, number, number][]; pace?: number; carry?: {by: string; from: When; dx?: number; dy?: number}; view?: string; dir?: 1 | -1; pointUp?: boolean; sit?: boolean; y?: number};
-export type PropSpec = {kind: string; at?: V3; path?: [When, number, number, number][]; from?: When; to?: When};
+export type PropSpec = {kind: string; at?: V3; path?: [When, number, number, number][]; from?: When; to?: When; text?: string; ry?: number; s?: number; col?: string; n?: number};
 export type ShotSpec = {name: string; place: string; people: PSpec[]; props?: PropSpec[]};
 export type FreezeSpec = {from: When; to: When; shot: string; shotTo?: string; tail?: number; movers: string[]};
 export type CamKey = {shot: string; at?: When; subj: string[]; size: string; az: number; el: number; fov: number; move?: string; dur?: number; push?: number; track?: number; sx?: number; why?: string};
@@ -30,7 +30,7 @@ export const SEATS: [number, number, number, number?][] = [[1.3, 3.2, 5.28],
   // town2 (BTI worlds v1): Busline stop bench (seat 0.45 m), cafe chairs beside each table (seat 0.46 m, cafe at x + 300), window-bar stools (0.72 m)
   [-1.7, 0.9, 2.17, 0.42], ...([[2.6, -0.9], [4.6, -2.8], [0.6, -0.2], [4.4, 0.9]] as [number, number][]).flatMap(([x, z]) => [[300 + x - 0.9, 300 + x - 0.42, z + 0.34, 0.44], [300 + x + 0.42, 300 + x + 0.9, z + 0.34, 0.44]] as [number, number, number, number][]),
   ...[0, 1, 2, 3, 4].map((k) => [300 - 4.6 + k * 1.6 - 0.2, 300 - 4.6 + k * 1.6 + 0.2, 2.02, 0.7] as [number, number, number, number])];
-export type AutoStage = {people: PersonP[]; carts: any[]; extra: string[]; cars: any[]; meters: any[]; things: {}; clock: number; nStoryCars: number; props: {kind: string; p: V3; t: number}[]; shot: string};
+export type AutoStage = {people: PersonP[]; carts: any[]; extra: string[]; cars: any[]; meters: any[]; things: {}; clock: number; nStoryCars: number; props: {kind: string; p: V3; t: number; text?: string; ry?: number; s?: number; col?: string; n?: number}[]; shot: string};
 
 function raw(D: StoryData, f: number): AutoStage {
   const s = shotAt(f), sh = D.shots.find((x) => x.name === s.name) ?? D.shots[0], rt = f / 30, t0 = SHOT_REAL[sh.name], P: PersonP[] = [], pos: Record<string, V3> = {};
@@ -53,11 +53,12 @@ function raw(D: StoryData, f: number): AutoStage {
       ...(p.view ? {view: p.view as any} : {}), ...(p.dir ? {dir: p.dir} : {}), ...(p.pointUp ? {pointUp: true} : {}), ...(p.sit ? {sit: true, seatH: seatH[p.who] ?? 0.3} : {})});
   }
   const props = (sh.props ?? []).filter((pr) => (pr.from === undefined || rt >= twc(sh.name, pr.from)) && (pr.to === undefined || rt < twc(sh.name, pr.to))).map((pr) => {
-    if (!pr.path) return {kind: pr.kind, p: pr.at!, t: rt - t0};
+    const x = {text: pr.text, ry: pr.ry, s: pr.s, col: pr.col, n: pr.n, age: pr.from === undefined ? 99 : rt - twc(sh.name, pr.from)};
+    if (!pr.path) return {kind: pr.kind, p: pr.at!, t: rt - t0, ...x};
     const ks = pr.path.map(([w, x, y, z]) => [twc(sh.name, w), x, y, z]); let p: V3 = [ks[0][1], ks[0][2], ks[0][3]];
     for (let i = 1; i < ks.length; i++) if (rt >= ks[i - 1][0]) { const u = Math.min(1, Math.max(0, (rt - ks[i - 1][0]) / Math.max(1e-3, ks[i][0] - ks[i - 1][0]))), e = u * u * (3 - 2 * u);
       p = [ks[i - 1][1] + (ks[i][1] - ks[i - 1][1]) * e, ks[i - 1][2] + (ks[i][2] - ks[i - 1][2]) * e, ks[i - 1][3] + (ks[i][3] - ks[i - 1][3]) * e]; }
-    return {kind: pr.kind, p, t: rt - t0};
+    return {kind: pr.kind, p, t: rt - t0, ...x};
   });
   autoGaze(P, []);
   return {people: P, carts: [], extra: [], cars: [], meters: [], things: {}, clock: 18, nStoryCars: 0, props, shot: sh.name};

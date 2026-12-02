@@ -8,6 +8,7 @@ import {M, Bus, Pigeon, Overlook, Cup, Ball, Phone, Letter, Gift, Flower, Bell, 
 import type {AutoStage} from './auto';
 import {Busline, buslineSolids, busGroup} from '../bti/busline';
 import {Cafe, cafeSolids} from '../bti/cafe';
+import {StoryPropMesh, PROP_KINDS} from '../bti/storyprops';
 /** town2 = BTI worlds v1: Busline at the origin + the cafe 300 m along x (never in view together; cut between them) */
 export const CAFE_X = 300;
 type Box = [number, number, number, number, number, number, string];
@@ -33,7 +34,7 @@ export const WorldSet: React.FC<{world: string; st: AutoStage; tod: any}> = ({wo
         case 'sweet': return <Sweet key={i} p={p} />;
         case 'note': return <Note key={i} p={p} t={pr.t} />;
         case 'bell': return <Bell key={i} p={p} t={pr.t} />;
-        default: return null;
+        default: return PROP_KINDS.includes(pr.kind) ? <StoryPropMesh key={i} pr={pr as any} /> : null;
       }
     })}
   </>);
