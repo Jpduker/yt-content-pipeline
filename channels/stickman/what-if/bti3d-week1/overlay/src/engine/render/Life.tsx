@@ -19,13 +19,16 @@ const coverTex = (kind: 'snow' | 'petals') => { if (typeof document === 'undefin
   else { const cols = ['#ffb8b0', '#ffd0c8', '#f8a0a8', '#fff0e8']; for (let i = 0; i < 700; i++) { g.save(); g.translate(r() * 512, r() * 512); g.rotate(r() * 6.3); g.fillStyle = cols[i % 4]; g.globalAlpha = 0.85; g.beginPath(); g.ellipse(0, 0, 3 + r() * 2.5, 1.8 + r() * 1.2, 0, 0, 7); g.fill(); g.restore(); } }
   const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t; };
 const COVER: Record<string, THREE.Texture | null> = {};
-const Cover: React.FC<{kind: 'snow' | 'petals'}> = ({kind}) => {
+const Cover: React.FC<{kind: 'snow' | 'petals'; at: THREE.Vector3}> = ({kind, at}) => {
   const tex = COVER[kind] ?? (COVER[kind] = coverTex(kind));
   if (!tex) return null;
+  // BTI worlds v2: Elm Park (x 600) gets one big patch on the grass; other v2 sets are interiors / a roof (no cover)
+  const park = Math.abs(at.x - 600) < 40;
   // town2 street: far sidewalk top y 0 (z < 4.34), road top y -0.07 (z 4.56..12.44), near sidewalk y 0 (z > 12.66)
-  const strips: [number, number, number][] = [[-6, 4.34, 0.006], [4.56, 12.44, -0.064], [12.66, 30, 0.006]];
-  const texs = React.useMemo(() => strips.map(([z0, z1]) => { const t = tex.clone(); t.needsUpdate = true; const k = kind === 'snow' ? 7 : 4; t.repeat.set(120 / k, (z1 - z0) / k); return t; }), [tex]);
-  return <group>{strips.map(([z0, z1, y], i) => <mesh key={i} position={[0, y, (z0 + z1) / 2]} rotation={[-Math.PI / 2, 0, 0]} renderOrder={1}>
+  const strips: [number, number, number][] = park ? [[-12, 14, 0.04]] : [[-6, 4.34, 0.006], [4.56, 12.44, -0.064], [12.66, 30, 0.006]];
+  const texs = React.useMemo(() => strips.map(([z0, z1]) => { const t = tex.clone(); t.needsUpdate = true; const k = kind === 'snow' ? 7 : 4; t.repeat.set(120 / k, (z1 - z0) / k); return t; }), [tex, park]);
+  if (!park && Math.abs(at.x) > 70) return null;
+  return <group>{strips.map(([z0, z1, y], i) => <mesh key={i} position={[park ? 600 : 0, y, (z0 + z1) / 2]} rotation={[-Math.PI / 2, 0, 0]} renderOrder={1}>
     <planeGeometry args={[120, z1 - z0]} />
     <meshBasicMaterial map={texs[i]} transparent depthWrite={false} opacity={kind === 'snow' ? (i === 1 ? 0.5 : 0.72) : (i === 1 ? 0.3 : 0.75)} color={kind === 'snow' ? '#f6eefa' : '#ffffff'} fog toneMapped={false} />
   </mesh>)}</group>;
@@ -43,7 +46,7 @@ export const Life: React.FC<{kind?: Kind; f: number; at: THREE.Vector3}> = ({kin
   });
   P.needsUpdate = true;
   const tw = kind === 'fireflies' || kind === 'motes' ? 0.75 + 0.25 * Math.sin(t * 5) : 1;
-  return <group>{(kind === 'snow' || kind === 'petals') && <Cover kind={kind} />}<points geometry={geo} frustumCulled={false} renderOrder={5}>
+  return <group>{(kind === 'snow' || kind === 'petals') && <Cover kind={kind} at={at} />}<points geometry={geo} frustumCulled={false} renderOrder={5}>
     <pointsMaterial size={C.size} color={C.col} map={disc ?? undefined} transparent opacity={C.op * tw} depthWrite={false} sizeAttenuation fog={kind === 'snow'} toneMapped={false}
       blending={C.add ? THREE.AdditiveBlending : THREE.NormalBlending} alphaTest={0.02} />
   </points></group>;

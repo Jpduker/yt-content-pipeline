@@ -53,3 +53,8 @@ export const PRESETS: Record<string, Preset> = {
     grade: {vignette: 'rgba(10,6,24,.85)', warm: 'rgba(255,170,80,.5)', cool: 'rgba(60,50,150,.55)', warmA: 1, coolA: 1},
     post: {sat: 0.86, bright: 1.08, lift: '#0e0a18', ink: 2.4}, charTint: '#d0ccec', life: 'fireflies'},
 };
+
+// snowy night (2026-12-06): the night light + grade with falling snow
+PRESETS.winterNight = {...PRESETS.night, fog: ['#3a3458', 18, 110], tint: ['#3a3a6a', 0.4], post: {...PRESETS.night.post, bright: 1.14}, charTint: '#d8d8f0', life: 'snow'};
+// interiors (2026-12-06): same light + grade, no falling snow / petals / fireflies indoors. Spec: "tod": {"kitchen": "winterIn"}
+for (const k of Object.keys(PRESETS)) PRESETS[k + 'In'] = {...PRESETS[k], life: k === 'dawn' || k === 'day' ? 'motes' : undefined};

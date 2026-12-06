@@ -5,6 +5,7 @@ import {SHOT_START} from '@story/timeline';
 import {pathAt, autoGaze, type Key} from '../../core/staging';
 import {seq, type PersonP} from '../../chars/rig';
 import {K, type Take, type Props} from '../../camera/takes_api';
+import {PLACES_SEATS} from '../bti/places_data';
 export type When = number | string;
 export type PSpec = {who: string; at?: [number, number]; seq?: [When, string, string][]; gaze?: 'cam' | string | V3; talk?: [When, When];
   path?: [When, number, number][]; pace?: number; carry?: {by: string; from: When; dx?: number; dy?: number}; view?: string; dir?: 1 | -1; pointUp?: boolean; sit?: boolean; y?: number};
@@ -29,7 +30,7 @@ const memo = new Map<string, number>(); const twc = (shot: string, w: When | und
 export const SEATS: [number, number, number, number?][] = [[1.3, 3.2, 5.28],
   // town2 (BTI worlds v1): Busline stop bench (seat 0.45 m), cafe chairs beside each table (seat 0.46 m, cafe at x + 300), window-bar stools (0.72 m)
   [-1.7, 0.9, 2.17, 0.42], ...([[2.6, -0.9], [4.6, -2.8], [0.6, -0.2], [4.4, 0.9]] as [number, number][]).flatMap(([x, z]) => [[300 + x - 0.9, 300 + x - 0.42, z + 0.34, 0.44], [300 + x + 0.42, 300 + x + 0.9, z + 0.34, 0.44]] as [number, number, number, number][]),
-  ...[0, 1, 2, 3, 4].map((k) => [300 - 4.6 + k * 1.6 - 0.2, 300 - 4.6 + k * 1.6 + 0.2, 2.02, 0.7] as [number, number, number, number])];
+  ...[0, 1, 2, 3, 4].map((k) => [300 - 4.6 + k * 1.6 - 0.2, 300 - 4.6 + k * 1.6 + 0.2, 2.02, 0.7] as [number, number, number, number]), ...PLACES_SEATS];
 export type AutoStage = {people: PersonP[]; carts: any[]; extra: string[]; cars: any[]; meters: any[]; things: {}; clock: number; nStoryCars: number; props: {kind: string; p: V3; t: number; text?: string; ry?: number; s?: number; col?: string; n?: number}[]; shot: string};
 
 function raw(D: StoryData, f: number): AutoStage {

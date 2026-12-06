@@ -28,7 +28,8 @@ const LIMB_INK = 0.0105;                // limb/hand/foot outline (was 9 mm)
 export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngwoman' | 'shopper' | 'shopper2' | 'kid' | 'magee' | 'preacher' | 'rancher' | 'cop'
   | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker'
   | 'you' | 'mira' | 'theo' | 'jax' | 'teen1' | 'teen2' | 'mum' | 'dad' | 'nana' | 'pops' | 'kid1' | 'man1' | 'woman1'
-  | 'elder' | 'teenA' | 'teenAW' | 'nurseA' | 'nurseAW' | 'bizA' | 'bizAW' | 'strangerA' | 'kidA' | 'ladyA' | 'curlyA';   // IFVERSE: Between the Ifs cast (black heads, cream features)   // + 7 added for the free kit (20 total)
+  | 'elder' | 'teenA' | 'teenAW' | 'nurseA' | 'nurseAW' | 'bizA' | 'bizAW' | 'strangerA' | 'kidA' | 'ladyA' | 'curlyA'
+  | 'girlF' | 'momF' | 'leo' | 'maxK' | 'teachT' | 'dadL' | 'ada' | 'bell' | 'kidP' | 'rose' | 'roseH' | 'kidQ' | 'barista' | 'manG' | 'manGS' | 'girlG' | 'theoW' | 'okoro' | 'mia' | 'sam';   // BTI week of Dec 7 (2026-12-06)   // IFVERSE: Between the Ifs cast (black heads, cream features)   // + 7 added for the free kit (20 total)
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave' | 'none';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'beanie';
@@ -96,6 +97,26 @@ export const LOOKS: Record<Who, Look> = {
   kidA: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', ifHair: 'spiky', ifHairCol: '#7a4a2a', outfit: 'tee', main: '#4aa0d8', second: '#f4efe4', accent: '#f4efe4', pattern: 'stripes', patCol: 'rgba(255,250,240,.75)', pants: '#3a3440', headCol: IF_HEAD, inv: true, rim: IF_RIM, scale: 0.68, headK: 1.1, shoe: '#f2c21a'},
   ladyA: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', ifHair: 'puffs', ifHairCol: '#4a3028', outfit: 'jacket', main: '#9a5ad6', second: '#f2c21a', accent: '#7a3ab6', pattern: 'dots', patCol: 'rgba(255,240,200,.6)', pants: '#2a2630', headCol: IF_HEAD, inv: true, rim: IF_RIM, shoe: '#1c1820'},
   curlyA: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', ifHair: 'curly', ifHairCol: '#c89a4a', outfit: 'scrubs', main: '#6a8ad8', second: '#f4efe4', accent: '#4a6ab8', pants: '#6a8ad8', badge: '#f4efe4', headCol: IF_HEAD, inv: true, rim: IF_RIM, shoe: '#f4efe4'},
+  girlF: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'puffs', ifHairCol: '#7a4a2a', outfit: 'tee', main: '#f29ac0', second: '#f4efe4', accent: '#d8709a', pattern: 'dots', patCol: 'rgba(255,250,240,.7)', pants: '#3a6ea5', scale: 0.64, headK: 1.12, shoe: '#f2c21a'},
+  momF: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'long', ifHairCol: '#4a3028', outfit: 'coat', main: '#c8423a', second: '#f4efe4', accent: '#8a2a2a', scarf: '#f2c21a', pants: '#2a2630', shoe: '#1c1820'},
+  leo: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'curly', ifHairCol: '#8a5a34', outfit: 'tee', main: '#2a8a6a', second: '#f4efe4', accent: '#f4efe4', pattern: 'stripes', patCol: 'rgba(255,240,200,.65)', pants: '#3a3440', glasses: true, scale: 0.66, headK: 1.12, shoe: '#d8504a'},
+  maxK: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'spiky', ifHairCol: '#c89a4a', hat: 'cap', hatCol: '#c8323a', outfit: 'jacket', main: '#3a6ea5', second: '#f4efe4', accent: '#2a4e7a', pants: '#2a2630', scale: 0.7, headK: 1.1, wide: 1.1, shoe: '#f4efe4'},
+  teachT: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'puffs', ifHairCol: '#5a3a2a', outfit: 'jacket', main: '#e8a23a', second: '#7a3b22', accent: '#c87a1a', pattern: 'dots', patCol: 'rgba(122,59,34,.35)', lanyard: '#3a6ea5', badge: '#f4efe4', glasses: true, pants: '#3a3040', shoe: '#4a2418'},
+  dadL: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'quiff', ifHairCol: '#4a3028', outfit: 'jacket', main: '#6a5a8a', second: '#e8dcc6', accent: '#4a3a6a', pattern: 'plaid', patCol: 'rgba(30,20,30,.3)', pants: '#2a3040', mustache: true, wide: 1.12, shoe: '#1c1820'},
+  ada: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'curly', ifHairCol: '#c8603a', outfit: 'scrubs', main: '#8a5ad6', second: '#f4efe4', accent: '#6a3ab6', pants: '#8a5ad6', lanyard: '#f2c21a', badge: '#f4efe4', shoe: '#f4efe4'},
+  bell: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'wisps', ifHairCol: '#e6e2dc', outfit: 'scrubs', main: '#a8c8e0', second: '#f4efe4', accent: '#7aa0c0', pattern: 'dots', patCol: 'rgba(40,60,100,.35)', pants: '#a8c8e0', glasses: true, mustache: true, scale: 0.94, shoe: '#6a4a3a'},
+  kidP: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'spiky', ifHairCol: '#5a3a2a', hat: 'beanie', hatCol: '#3e9c4c', outfit: 'tee', main: '#a8c8e0', second: '#f4efe4', accent: '#7aa0c0', pattern: 'dots', patCol: 'rgba(40,60,100,.35)', pants: '#a8c8e0', scale: 0.64, headK: 1.12, shoe: '#f4efe4'},
+  rose: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'puffs', ifHairCol: '#d6d0da', hat: 'cloche', hatCol: '#2f6f73', hatBand: '#f2c21a', outfit: 'coat', main: '#8a4a6a', second: '#f4efe4', accent: '#6a2a4a', scarf: '#f2c21a', glasses: true, pants: '#3a3040', scale: 0.92, shoe: '#2a1d1a'},
+  roseH: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'puffs', ifHairCol: '#d6d0da', outfit: 'scrubs', main: '#f2c0c8', second: '#f4efe4', accent: '#d8909a', pattern: 'dots', patCol: 'rgba(120,40,70,.3)', pants: '#f2c0c8', glasses: true, scale: 0.92, shoe: '#6a4a3a'},
+  kidQ: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'ponytail', ifHairCol: '#3a2a22', outfit: 'hoodie', main: '#f2c21a', second: '#f4efe4', accent: '#c89a14', pants: '#2a3a5a', scale: 0.66, headK: 1.12, shoe: '#c8423a'},
+  barista: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'ponytail', ifHairCol: '#b0602e', outfit: 'tee', main: '#2f6f73', second: '#f4efe4', accent: '#1f4f53', badge: '#f2c21a', pants: '#3a2a22', shoe: '#1c1820'},
+  manG: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'quiff', ifHairCol: '#8a8a98', outfit: 'coat', main: '#5a5e6e', second: '#f4efe4', accent: '#3a3e4c', scarf: '#9a9aa8', glasses: true, pants: '#3a3e4c', wide: 1.04, shoe: '#1c1820'},
+  manGS: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'quiff', ifHairCol: '#8a8a98', outfit: 'jacket', main: '#c8843a', second: '#f4efe4', accent: '#9a5a2a', glasses: true, pants: '#3a3e4c', wide: 1.04, shoe: '#1c1820'},
+  girlG: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'puffs', ifHairCol: '#4a3028', outfit: 'hoodie', main: '#e8743b', second: '#f4efe4', accent: '#c8541b', pants: '#9a5ad6', scale: 0.62, headK: 1.12, shoe: '#f4efe4'},
+  theoW: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, outfit: 'coat', main: '#2a3a5a', second: '#f4efe4', accent: '#1a2a4a', hat: 'beanie', hatCol: '#e8a23a', scarf: '#c8423a', pants: '#3a3440', scale: 0.7, headK: 1.1, shoe: '#d8504a'},
+  okoro: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'wisps', ifHairCol: '#e6e2dc', outfit: 'jacket', main: '#3e7a5a', second: '#efe2c8', accent: '#2a5a3a', pattern: 'plaid', patCol: 'rgba(240,220,180,.3)', pants: '#4a3a3a', mustache: true, glasses: true, scale: 0.95, shoe: '#2a1d1a'},
+  mia: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'ponytail', ifHairCol: '#2a1a14', outfit: 'hoodie', main: '#9a5ad6', second: '#f4efe4', accent: '#7a3ab6', pants: '#2a3a5a', phones: '#f2c21a', scale: 0.88, shoe: '#f4efe4'},
+  sam: {skin: IF_HEAD, hair: IF_HEAD, hairStyle: 'none', headCol: IF_HEAD, inv: true, rim: IF_RIM, ifHair: 'spiky', ifHairCol: '#3a2a22', outfit: 'tee', main: '#e8743b', second: '#f4efe4', accent: '#f4efe4', pattern: 'stripes', patCol: 'rgba(255,240,220,.55)', pants: '#3a3440', scale: 0.82, shoe: '#3a6ea5'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -139,6 +160,26 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   kidA:       {w: 1.0, h: 1.0, jaw: 0.0, sq: 2.0, sk: 0.02, lean: 0.0, tilt: 0.0},
   ladyA:      {w: 1.0, h: 0.99, jaw: -0.02, sq: 2.05, sk: -0.02, lean: 0.01, tilt: 0.0},
   curlyA:     {w: 1.01, h: 0.99, jaw: 0.02, sq: 2.1, sk: 0.02, lean: 0.0, tilt: 0.0},
+  girlF: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  momF: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  leo: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  maxK: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  teachT: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  dadL: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  ada: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  bell: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  kidP: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  rose: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  roseH: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  kidQ: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  barista: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  manG: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  manGS: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  girlG: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  theoW: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  okoro: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  mia: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
+  sam: {w: 1.0, h: 0.99, jaw: 0.0, sq: 2.05, sk: 0.0, lean: 0.0, tilt: 0.0},
   rancher:    {w: 1.05, h: 0.97, jaw: 0.14, sq: 2.45, sk: 0.03, lean: 0.018, tilt: 0.16},    // wide square jaw
   cop:        {w: 1.03, h: 0.98, jaw: 0.1, sq: 2.35, sk: 0.0, lean: 0.0, tilt: 0.0},         // square jaw, upright
   nurse:      {w: 1.0, h: 0.98, jaw: -0.03, sq: 2.05, sk: 0.02, lean: 0.0, tilt: 0.08},
