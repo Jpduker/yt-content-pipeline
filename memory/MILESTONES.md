@@ -18,3 +18,7 @@ Open notes for the next step: the tale's slow zoom-in/out did not look good (dis
   (lifted blacks, amber sat 0.84, +16 % light, bottom-right brush ink), foot clearance, joints in every shot, shoulder-led arm blends.
 - SmallGenius King Kullen v3 (v2 kit, Full tier): "looks good". Full tier chosen over Lite.
 - Next bar (Vivek): multi-scene stories, more people, one moving camera + single hard cut, Ricks Clips niches, realistic props.
+
+## 2026-12-06 · BTI-3d Milestone 1: amber graded per time of day
+- Vivek: "mark this version as milestone" (proof Short p1_bus_amber, bus-fare parable dawn -> winter -> spring).
+- What made it: amber kept in every world but graded per time of day (dawn, day, spring, winter, dusk, night), snow/petals/motes/fireflies, cast v2 (hair, hats, coats, patterns), story props. Notes: channels/stickman/what-if/bti3d-week1/milestones/M1-amber-time-of-day.md

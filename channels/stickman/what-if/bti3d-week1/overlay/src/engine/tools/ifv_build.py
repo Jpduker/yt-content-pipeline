@@ -48,7 +48,7 @@ def build(spec_path, voice=True, fixes=24):
     if not (2.4 <= wps <= 3.0): problems.append(f'{wps:.2f} words/s (want 2.4-3.0: calm pace, never sped up)')
     # ---- story files ----
     for f in ['stage.ts', 'takes.ts', 'look.ts', 'set.tsx', 'solids.ts', 'tsconfig.json', 'ENGINE', 'VERSION']: shutil.copy(f'{ROOT}/src/videos/_ifv/{f}', f'{V}/{f}')
-    data = {k: S[k] for k in ['id', 'world', 'shots', 'freezes', 'cams', 'camProps', 'emph', 'waivers'] if k in S}
+    data = {k: S[k] for k in ['id', 'world', 'shots', 'freezes', 'cams', 'camProps', 'emph', 'waivers', 'tod'] if k in S}
     def write_story(): open(f'{V}/story.ts', 'w').write(f"// GENERATED from {os.path.basename(spec_path)} by ifv_build.py - edit the spec, not this file.\nimport type {{StoryData}} from '../../engine/kits/ifverse/auto';\nexport const STORY: StoryData = {json.dumps(data, indent=1)};\n")
     write_story()
     # ---- music bed: under the voice (-27.5 LUFS ~ 13 dB down), silent through every freeze, fades in/out ----

@@ -5,7 +5,10 @@ import {AbsoluteFill, useCurrentFrame, useVideoConfig, Audio, staticFile} from '
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
-import {LOOK_LIGHT, LOOK_SKY, LOOK_FOG, LOOK_GRADE, LOOK_FREEZE, LOOK_POST} from '../look/look';
+import {LOOK_LIGHT, LOOK_SKY, LOOK_FOG, LOOK_GRADE, LOOK_FREEZE, LOOK_POST, TOD_BY_SHOT, setLookPreset, LOOK_PRESET, LOOK_CHAR_TINT, LOOK_LIFE} from '../look/look';
+import {shotAt} from '../core/clock';
+import {setCharTint} from '../chars/rig';
+import {Life} from './Life';
 import {TOTAL, warp} from '../core/clock';
 import {stage, velocities} from '../core/staging';
 import {camAt, applyCam, flashAt, Cam} from '../camera/camera';
@@ -46,6 +49,8 @@ const Caption: React.FC<{f: number; width: number; height: number}> = ({f, width
 
 export const Video: React.FC = () => {
   const fr = useCurrentFrame(), {width, height} = useVideoConfig(), rt = fr / 30, f = warp(rt) * 30;
+  // IFVERSE time of day: pick the shot's amber preset BEFORE anything reads the look (sky/tint are read while the sets build)
+  const tod = TOD_BY_SHOT[shotAt(f).name]; if (tod) { setLookPreset(tod); setCharTint(new THREE.Color(LOOK_CHAR_TINT)); }
   const d = useSetData(), st = stage(f), cc = camAt(rt), cam = cc.p, vel = velocities(f, st), fl = flashAt(rt);
   return (
     <AbsoluteFill style={{backgroundColor: '#000'}}>
@@ -61,11 +66,12 @@ export const Video: React.FC = () => {
         </filter></defs></svg>}
       <AbsoluteFill style={LOOK_POST ? {filter: `url(#brink) saturate(${LOOK_POST.sat}) brightness(${LOOK_POST.bright})`} : {}}>
       <ThreeCanvas width={width} height={height} shadows camera={{fov: 38, near: 0.05, far: 450}}>
-        <color attach="background" args={[LOOK_SKY.day.cap]} />
-        {LOOK_FOG && <fog attach="fog" args={LOOK_FOG} />}
+        <color key={'bg' + LOOK_PRESET} attach="background" args={[LOOK_SKY.day.cap]} />
+        {LOOK_FOG && <fog key={'fog' + LOOK_PRESET} attach="fog" args={[...LOOK_FOG] as any} />}
         <Rig c={cc} />
         <Lights at={cc.anchor} />
-        <SetBefore d={d} f={f} st={st} cam={cam} vel={vel} tod="day" />
+        <group key={'set' + LOOK_PRESET}><SetBefore d={d} f={f} st={st} cam={cam} vel={vel} tod="day" /></group>
+        <Life kind={LOOK_LIFE} f={fr} at={cc.anchor} />
         {st.people.map((p, i) => <Character key={i} c={p} f={f} cam={cam} vel={vel[i]} />)}
         <SetAfter d={d} f={f} st={st} cam={cam} vel={vel} tod="day" />
       </ThreeCanvas>
