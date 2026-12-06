@@ -27,4 +27,18 @@ post on the day; PUBLISH.md lists the sources.
 ## Episodes
 | Date | Folder | What | Status |
 |---|---|---|---|
+| 2026-12-06 | shorts/2026-12-06-cx001-ai-crypto-cracks | First trend Short: Anthropic + OpenAI found weaknesses in internet crypto math (sources in PUBLISH.md) | rendered, ready to post |
+| 2026-12-06 | battles/2026-12-06-b01-six-word-wifi-horror | "Same prompt, 4 AIs" #1: six-word Wi-Fi horror story (real answers, collected in Chrome) | rendered, ready to post |
 | 2026-12-06 | tests/2026-12-06-replica-agents | Faithful remake of reference reel DeR9G-JNf-8 (4 AI agents), our words + mascots | LOCAL-TEST: pipeline test, facts are the reel's, unverified |
+
+## Rules added 2026-12-06 (Vivek)
+- Approved the replica look; other styles are welcome too (lemo-opuscar styles, transitions and 3D moves from awesome-opus5-5-videos), not every video in this theme.
+- End card: "Follow for more" (not "follow for the breakdown").
+- Weekly shape is fixed: Mon–Fri trend Short, one weekday "Same prompt, 4 AIs" battle, weekends evergreen.
+- Battles: real answers only. Type the exact prompt once into each AI (temporary/incognito chats where offered), keep the first answer,
+  show the model under each name, judge only what can be checked (rules, counts, facts) and leave taste to the comments.
+- Logos/brand marks (simple-icons, thesvg, logoforge): Claude doesn't put other companies' logos, app icons or mascots in our videos;
+  product names in text + our own mascots/badges instead. Same for the Claude/Anthropic symbol (already in memory/RULES.md).
+- Trend report: Claude scheduled task "Explainers - daily AI trend report", every day 07:22 Berlin, in the cloud (laptop can be off):
+  runs pipeline/ai_trends.py, checks X + YouTube for the top 5, writes "Today's pick", commits research/trends/<date>.md, phone notification.
+- Name ideas with no existing YouTube channel of that name (checked 2026-12-06 via NexLev search): Twinsplain, Diffsplain.

@@ -1,0 +1,15 @@
+[
+{"id":"l01","text":"Two rival AI labs just said the same thing."},
+{"id":"l02","text":"Their AIs found cracks in the math that protects the internet."},
+{"id":"l03","text":"Here's what actually happened."},
+{"id":"l04","text":"While testing unreleased models, researchers at Anthropic and OpenAI each found weaknesses, separately."},
+{"id":"l05","text":"Not a bug in some app. A weakness in the math itself, one that has always been there."},
+{"id":"l06","text":"They won't say which algorithms, or how they found them."},
+{"id":"l07","text":"They reported it to the US government first."},
+{"id":"l08","text":"On December second, the NSA told national security systems to speed up their move to post-quantum encryption, starting now."},
+{"id":"l09","text":"That's the newer kind, built to survive quantum computers, and the labs say these findings don't touch it."},
+{"id":"l10","text":"Both labs are moving their own systems over by the first half of 2027, instead of several years from now."},
+{"id":"l11","text":"So is your bank account at risk today? The labs and US agencies say there's no immediate threat."},
+{"id":"l12","text":"But the clock on today's encryption just got shorter."},
+{"id":"l13","text":"Follow for more."}
+]

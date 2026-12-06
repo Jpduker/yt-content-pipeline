@@ -1,0 +1,16 @@
+[
+{"id":"l01","text":"Same prompt. Four AIs."},
+{"id":"l02","text":"Write a horror story about Wi-Fi in exactly six words."},
+{"id":"l03","text":"ChatGPT:"},
+{"id":"l04","text":"Wi-Fi connected. Someone else was already browsing.","voice":"am_michael","speed":0.92,"gap":0.2},
+{"id":"l05","text":"Gemini:"},
+{"id":"l06","text":"Unplugged the router; Wi-Fi stayed connected.","voice":"am_michael","speed":0.92,"gap":0.2},
+{"id":"l07","text":"Claude:"},
+{"id":"l08","text":"Five devices connected. I live alone.","voice":"am_michael","speed":0.92,"gap":0.2},
+{"id":"l09","text":"And DeepSeek:"},
+{"id":"l10","text":"It connected to something else instead.","voice":"am_michael","speed":0.92,"gap":0.2},
+{"id":"l11","text":"Now, the rule: exactly six words."},
+{"id":"l12","text":"ChatGPT wrote seven. The other three nailed it."},
+{"id":"l13","text":"But which one actually scared you? Comment one, two, three, or four."},
+{"id":"l14","text":"Follow for more."}
+]
