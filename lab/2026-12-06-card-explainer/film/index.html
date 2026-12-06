@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>Card Explainer</title>
+<style>
+@font-face{font-family:'ISerif';src:url(fonts/instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:'ISerif';font-style:italic;src:url(fonts/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:'Inter';font-weight:500;src:url(fonts/inter-latin-500-normal.woff2)}
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:'Inter';font-weight:800;src:url(fonts/inter-latin-800-normal.woff2)}
+@font-face{font-family:'JMono';font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:'JMono';font-weight:700;src:url(fonts/jetbrains-mono-latin-700-normal.woff2)}
+@font-face{font-family:'Fred';font-weight:500;src:url(fonts/fredoka-latin-500-normal.woff2)}
+@font-face{font-family:'Fred';font-weight:600;src:url(fonts/fredoka-latin-600-normal.woff2)}
+@font-face{font-family:'Fred';font-weight:700;src:url(fonts/fredoka-latin-700-normal.woff2)}
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+#bg,#bg2,#blobs{position:absolute;inset:0}
+.sec{position:absolute;inset:0;transform-origin:50% 45%;--ink:#111114;--sub:#8b8a88;--card:#fff;--cardline:rgba(0,0,0,.06);--shadow:0 30px 60px -20px rgba(20,20,40,.18),0 2px 6px rgba(0,0,0,.05)}
+.sec.dark{--ink:#F4F4F6;--sub:#8b8b98;--card:#17171f;--cardline:rgba(255,255,255,.08);--shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+.hl{font-family:ISerif,serif;font-weight:400;color:var(--ink);letter-spacing:-1.5px;line-height:1.02;white-space:nowrap}
+.hl i{color:var(--sub)}
+.hl i.acc{color:var(--acc)}
+.mono{font-family:JMono,monospace;font-weight:500;letter-spacing:1.5px;text-transform:uppercase}
+.card{background:var(--card);border-radius:40px;box-shadow:var(--shadow);border:1.5px solid var(--cardline)}
+.tc{text-align:center}
+.word{display:inline-block;margin:0 .13em}
+#cap{position:absolute;left:40px;right:40px;top:1400px;text-align:center;font-weight:800;font-size:60px;letter-spacing:-.5px;line-height:1.15}
+#pills{position:absolute;left:0;right:0;top:132px;display:flex;justify-content:center;gap:12px}
+.pill{font-family:JMono;font-weight:700;font-size:20px;letter-spacing:1.5px;padding:11px 20px;border-radius:40px;text-transform:uppercase}
+.bubble{position:absolute;font-size:38px;font-weight:500;padding:24px 34px;border-radius:36px;line-height:1.2;white-space:nowrap}
+.kbd{display:inline-block;font-family:JMono;font-weight:700;font-size:24px;padding:6px 14px;border-radius:10px;border:2px solid currentColor;margin:0 6px}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:#22c55e;margin-right:10px;vertical-align:middle}
+.chip{position:absolute;display:flex;align-items:center;gap:14px;font-size:30px;font-weight:600;padding:18px 26px;border-radius:26px}
+.check{width:46px;height:46px;border-radius:50%;border:3px solid var(--cardline);position:absolute;box-sizing:border-box}
+
+/* ---------- toy theme ---------- */
+.th-toy .hl{font-family:Fred,sans-serif;font-weight:700;letter-spacing:-1px}
+.th-toy .hl i{font-style:normal;color:var(--acc,#ff5a5f)}
+.th-toy .hl i .w{background:linear-gradient(transparent 62%,var(--hi,#ffd84d) 62%,var(--hi,#ffd84d) 90%,transparent 90%)}
+.th-toy .card{border:5px solid #1d1d1f;box-shadow:12px 12px 0 #1d1d1f;border-radius:34px}
+.th-toy .pill{font-family:Fred;font-weight:700;font-size:24px;letter-spacing:.5px;border:3px solid #1d1d1f}
+.th-toy #cap{font-family:Fred;font-weight:700;font-size:64px}
+.th-toy .bubble{font-family:Fred;font-weight:600;border:4px solid #1d1d1f}
+.th-toy .chip{font-family:Fred;border:4px solid #1d1d1f}
+</style></head>
+<body><div id="stage"><div id="bg"></div><div id="blobs"></div><div id="world"></div><div id="pills"></div><div id="cap"></div><div id="cursor" class="abs"></div></div>
+<script src="timeline.js"></script>
+<script src="main.js"></script>
+</body></html>

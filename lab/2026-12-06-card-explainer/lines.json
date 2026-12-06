@@ -1,0 +1,110 @@
+[
+{
+"id": "l01",
+"text": "Chatbots, copilots, agents, and orchestrators.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l02",
+"text": "They look the same.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l03",
+"text": "They're not.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l04",
+"text": "They're built for four completely different kinds of work.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l05",
+"text": "A chatbot answers.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l06",
+"text": "You ask, it replies, and then it waits for you.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l07",
+"text": "A copilot lives inside your app.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l08",
+"text": "It suggests the next line, while you stay in control.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l09",
+"text": "An agent takes a goal, not a question.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l10",
+"text": "It plans the steps, uses your tools, and keeps working in the background.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l11",
+"text": "And an orchestrator is the manager.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l12",
+"text": "It hands the work to a team of agents, and checks with you before anything risky.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l13",
+"text": "So basically:",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l14",
+"text": "chatbot, answers.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l15",
+"text": "Copilot, suggests.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l16",
+"text": "Agent, chases goals.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l17",
+"text": "Orchestrator, runs the whole team.",
+"voice": "am_michael",
+"speed": 1.0
+},
+{
+"id": "l18",
+"text": "Follow for part two: which one should you actually use?",
+"voice": "am_michael",
+"speed": 1.0
+}
+]

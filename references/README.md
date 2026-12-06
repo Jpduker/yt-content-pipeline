@@ -87,3 +87,10 @@ an emotional turn every ~5 s, music that never drops out, and a last line that r
 - Take: music-led, text-only storytelling; one emotional arc per reel (hope → ache → resolve); text timed to musical phrases;
   quiet, intimate pictures with tiny continuous motion; a comment-driven CTA.
 - Don't take: their poems, their art, their music. We write our own confessions, draw our own characters, compose our own scores.
+
+## explainers/ — added 2026-12-06 (new explainer channel + Instagram page)
+| clip | reel | notes |
+|---|---|---|
+| r3nz0fzsyryg | instagram.com/reel/DeR9G-JNf-8 | 63 s, 4 AI agents compared. Paper bg, serif headline with italic accent, 3D mascot per product, UI cards per claim, karaoke captions, chapter pills, recap stack, comparison table, URL end card. No hard cuts. |
+| w8awmge3i539 | instagram.com/reel/DeWz1ZQN7cA | 106 s, same grammar with 6 subjects; dark sections per product brand (terminal, group chat, approve/deny), orchestrator tree. |
+Transcripts: instagram-transcript-4005616888212600576.txt / -4004250303589646268.txt. Full study: library/styles/card-explainer/SPEC.md.

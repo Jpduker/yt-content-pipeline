@@ -10,3 +10,6 @@ Rule: a frozen version (`<style>/vN/`) is NEVER edited. To improve a style, copy
 | toon3d-palace | v1 | 2026-11-10 | Ricks Clips: same chibi family in warm painted 3D worlds (castle, throne hall), costume = identity | 9:16 1080x1920 30 fps | lab/2026-11-09-ricks-style-test | approved look, reserve |
 | flat2d-history | v1 | 2026-11-10 | Capital Case: flat 2D period cartoon, thin ink outline, serif chapter cards, org charts, doc subtitles | 16:9 1920x1080 30 fps | lab/2026-11-09-capitalcase-style-test | approved look, reserve |
 | spotlight-clay | draft | – | @neuronvisuals: dark spotlit stage, clay stickmen | – | lab/2026-11-08-spotlight-clay-wall | draft |
+
+## card-explainer (v0.1, 2026-12-06)
+Editorial UI-card explainer for vertical comparisons: serif headline + italic accent, one original mascot per subject, UI cards that act out each claim, karaoke captions, chapter pills, recap stack. Themes paper / night / toy. Engine + samples: lab/2026-12-06-card-explainer. Spec: library/styles/card-explainer/SPEC.md.
