@@ -116,3 +116,21 @@ What are your family rules?
 
 #grandma #familyrules #sundaydinner #animation #betweentheifs
 ```
+
+## Split into separate posts (7 Dec, 22:20 Berlin)
+Zernio's dashboard shows one time per post, so a combined YT+IG post can't show two times. Each Short is now two posts.
+Instagram rejects the same video file twice within 24 h (409 duplicate_content), so each IG post uses its own upload (`ig-dNN-*.mp4`, same bytes).
+
+| Short | YouTube post (Berlin) | external_id | Instagram post (Berlin) | external_id |
+|---|---|---|---|---|
+| d07 | 6b17182c1d2d7706c298c7ac, Tue 8 Dec 21:00 | bti-d07-yt | 6b172245cde74403149cadb5, Tue 8 Dec 17:00 | bti-d07-ig |
+| d08 | 6b171843bda7a998566c61c7, Wed 9 Dec 13:00 | bti-d08-yt | 6b1722f3bf4c1ac3e7a15093, Wed 9 Dec 21:00 | bti-d08-ig |
+| d09 | 6b171849967809ec85105136, Thu 10 Dec 17:00 | bti-d09-yt | 6b1722f8e0082889b45b186c, Thu 10 Dec 13:00 | bti-d09-ig |
+| d10 | 6b171862025a557b28e8f322, Fri 11 Dec 21:00 | bti-d10-yt | 6b1722fbbf4c1ac3e7a15106, Fri 11 Dec 17:00 | bti-d10-ig |
+| d11 | 6b171866967809ec851051ea, Sat 12 Dec 13:00 | bti-d11-yt | 6b172302bf4c1ac3e7a1514b, Sat 12 Dec 21:00 | bti-d11-ig |
+| d12 | 6b17186b967809ec85105207, Sun 13 Dec 17:00 | bti-d12-yt | 6b172307e0082889b45b18ab, Sun 13 Dec 13:00 | bti-d12-ig |
+| d13 | 6b1718703b55be9857a5515f, Mon 14 Dec 21:00 | bti-d13-yt | 6b17230ae0082889b45b18d6, Mon 14 Dec 17:00 | bti-d13-ig |
+
+Verified with posts_list: 14 scheduled. The YouTube thumbnail guard task (12:52 / 16:52 / 20:52 Berlin) matches bti-dNN-yt.
+Lesson: for a different time per platform, create separate posts. Upload the IG copy under its own file name.
+YouTube video location: the Zernio API has no field for it, so set it in YouTube Studio.
