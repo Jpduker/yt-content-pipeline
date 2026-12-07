@@ -3,15 +3,19 @@
 Shifted one day (Mon 7 Dec 17:00 slot had passed). One Zernio post per Short: YouTube (@betweentheifs, public, category 1, not for kids) + Instagram Reel (@between.the.ifs, shareToFeed, cover at 1.5 s).
 Videos uploaded from the cloud via presigned URL (works now; the 24 Nov note said zernio was unreachable). No custom thumbnails this week (YouTube picks a frame).
 
-| Date 17:00 Berlin | external_id | Zernio post | Title |
-|---|---|---|---|
-| Tue 8 Dec | bti-d07 | 6b17182c1d2d7706c298c7ac | What If You Got 10 Seconds of Frozen Time a Day? |
-| Wed 9 Dec | bti-d08 | 6b171843bda7a998566c61c7 | What If You Could Make Anyone Laugh, But Only Once? |
-| Thu 10 Dec | bti-d09 | 6b171849967809ec85105136 | What If Every Night Nurse Got One Wish at 3 AM? |
-| Fri 11 Dec | bti-d10 | 6b171862025a557b28e8f322 | The Old Lady Who Fed the Pigeons for 40 Years |
-| Sat 12 Dec | bti-d11 | 6b171866967809ec851051ea | The Barista Who Writes a Note on Every Cup |
-| Sun 13 Dec | bti-d12 | 6b17186b967809ec85105207 | Every Night He Flashed His Torch Three Times |
-| Mon 14 Dec | bti-d13 | 6b1718703b55be9857a5515f | Nana's Rule: Every Phone Goes in the Basket |
+Re-timed 7 Dec 22:00 (rotation test, see POSTING-TIMES.md). YouTube and Instagram have their own times. Thumbnails (Gemini, bti-thumbs-2026-12-08.zip) attached as YouTube thumbnail + Instagram cover.
+
+| Day | external_id | Zernio post | YouTube (Berlin) | Instagram (Berlin) | Title |
+|---|---|---|---|---|---|
+| Tue 8 Dec | bti-d07 | 6b17182c1d2d7706c298c7ac | 21:00 | 17:00 | What If You Got 10 Seconds of Frozen Time a Day? |
+| Wed 9 Dec | bti-d08 | 6b171843bda7a998566c61c7 | 13:00 | 21:00 | What If You Could Make Anyone Laugh, But Only Once? |
+| Thu 10 Dec | bti-d09 | 6b171849967809ec85105136 | 17:00 | 13:00 | What If Every Night Nurse Got One Wish at 3 AM? |
+| Fri 11 Dec | bti-d10 | 6b171862025a557b28e8f322 | 21:00 | 17:00 | The Old Lady Who Fed the Pigeons for 40 Years |
+| Sat 12 Dec | bti-d11 | 6b171866967809ec851051ea | 13:00 | 21:00 | The Barista Who Writes a Note on Every Cup |
+| Sun 13 Dec | bti-d12 | 6b17186b967809ec85105207 | 17:00 | 13:00 | Every Night He Flashed His Torch Three Times |
+| Mon 14 Dec | bti-d13 | 6b1718703b55be9857a5515f | 21:00 | 17:00 | Nana's Rule: Every Phone Goes in the Basket |
+
+Lesson: Zernio per-platform scheduledFor without "Z" was ignored on 2 of 7 updates; send per-platform times as UTC with Z and re-read the response.
 
 Known: d11 ~27-29 s Mira mostly hidden behind the counter (accepted). Music = YouTube Audio Library; licence for use off YouTube not confirmed: watch the first Reel for a mute.
 
