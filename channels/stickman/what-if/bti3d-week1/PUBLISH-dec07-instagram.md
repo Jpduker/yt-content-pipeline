@@ -1,16 +1,29 @@
-# Between the Ifs on Instagram (@between.the.ifs): captions for the week of 7-13 Dec 2026
+# Between the Ifs: YouTube + Instagram, week of 8-14 Dec 2026 (SCHEDULED 7 Dec 21:35 Berlin)
 
-Funnel: every Reel's visible line points to YouTube (link in bio). Written with the ig-caption rules (Jakeschincariol/instagram-agent-skill):
-one ask, first 125 chars carry it, no link in the caption, max 5 hashtags, search phrases in the body. caption.py: all READY. detect.py: 56-75 (review/pass).
-Same video as YouTube, same 17:00 Berlin slot. Cover = thumbOffset 1500 ms.
+Shifted one day (Mon 7 Dec 17:00 slot had passed). One Zernio post per Short: YouTube (@betweentheifs, public, category 1, not for kids) + Instagram Reel (@between.the.ifs, shareToFeed, cover at 1.5 s).
+Videos uploaded from the cloud via presigned URL (works now; the 24 Nov note said zernio was unreachable). No custom thumbnails this week (YouTube picks a frame).
 
-## d07
+| Date 17:00 Berlin | external_id | Zernio post | Title |
+|---|---|---|---|
+| Tue 8 Dec | bti-d07 | 6b17182c1d2d7706c298c7ac | What If You Got 10 Seconds of Frozen Time a Day? |
+| Wed 9 Dec | bti-d08 | 6b171843bda7a998566c61c7 | What If You Could Make Anyone Laugh, But Only Once? |
+| Thu 10 Dec | bti-d09 | 6b171849967809ec85105136 | What If Every Night Nurse Got One Wish at 3 AM? |
+| Fri 11 Dec | bti-d10 | 6b171862025a557b28e8f322 | The Old Lady Who Fed the Pigeons for 40 Years |
+| Sat 12 Dec | bti-d11 | 6b171866967809ec851051ea | The Barista Who Writes a Note on Every Cup |
+| Sun 13 Dec | bti-d12 | 6b17186b967809ec85105207 | Every Night He Flashed His Torch Three Times |
+| Mon 14 Dec | bti-d13 | 6b1718703b55be9857a5515f | Nana's Rule: Every Phone Goes in the Basket |
+
+Known: d11 ~27-29 s Mira mostly hidden behind the counter (accepted). Music = YouTube Audio Library; licence for use off YouTube not confirmed: watch the first Reel for a mute.
+
+## Instagram captions (ig-caption lint READY on all 7; funnel = YouTube link in bio)
+
+### d07
 ```
 A new what if story on YouTube every day: Between the Ifs. Link in bio.
 
 You wake up with ten seconds of frozen time. Every single morning. Use them, or they're gone at midnight.
 
-Jax didn't waste his. He kept them for the one moment that mattered, and honestly, I'd have blown mine on coffee.
+Most people would've blown theirs on coffee. You kept yours for the one moment that mattered.
 
 Would you have used yours sooner?
 
@@ -18,13 +31,13 @@ Would you have used yours sooner?
 
 ```
 
-## d08
+### d08
 ```
 A new what if story on YouTube every day: Between the Ifs. Link in bio.
 
 Leo's got the worst superpower in his class. He can make anyone laugh. Once. Ever.
 
-So he didn't spend it on the class clown or the teacher. He waited years, and saved his one laugh for his dad.
+Everyone said it was useless. He didn't waste it. He saved his one laugh for his dad.
 
 Who would you save yours for?
 
@@ -32,7 +45,7 @@ Who would you save yours for?
 
 ```
 
-## d09
+### d09
 ```
 A new what if story on YouTube every day: Between the Ifs. Link in bio.
 
@@ -46,7 +59,7 @@ Who'd you give your wish to?
 
 ```
 
-## d10
+### d10
 ```
 A new what if story on YouTube every day: Between the Ifs. Link in bio.
 
@@ -60,7 +73,7 @@ A grandma story about who waits for you.
 
 ```
 
-## d11
+### d11
 ```
 A new what if story on YouTube every day: Between the Ifs. Link in bio.
 
@@ -74,7 +87,7 @@ What would your cup say?
 
 ```
 
-## d12
+### d12
 ```
 A new what if story on YouTube every day: Between the Ifs. Link in bio.
 
@@ -87,7 +100,7 @@ Who checks on you?
 #neighbours #kindness #shortstory #animation #betweentheifs
 ```
 
-## d13
+### d13
 ```
 A new what if story on YouTube every day: Between the Ifs. Link in bio.
 
@@ -99,4 +112,3 @@ What are your family rules?
 
 #grandma #familyrules #sundaydinner #animation #betweentheifs
 ```
-
