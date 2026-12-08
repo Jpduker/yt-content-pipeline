@@ -1,0 +1,13 @@
+Dots, Muse, Grok Bot and MausBot all look the same. They’re built for four very different jobs 👇
+
+🟣 Dots (OpenAI): an 
+Omkar Satpute
+https://www.instagram.com/reel/DeR9G-JNf-8/
+
+Dots, Muse, Grokbot, and Mousebot look similar. But they're actually built for four completely different kinds of work. OpenAI Dots is like an always on worker inside ChatGPT. Give it an ongoing goal, connect your apps, and it keeps working in the background.
+
+MetaMuse is more personal, built for everyday tasks like bookings, shopping, forms, reminders, and long-term goals. Grokbot is more like building a team of AI co-workers. Give different bots different roles for research, sales, marketing, operations, and more. And Mousebot is the open-source one.
+
+It runs on your own computer on any model you like, works in your real browser and apps, and checks with you on your phone before anything risky. So basically Dots ongoing work, Muse personal life tasks, Grokbot AI teams, and Mousebot all three on your own computer. But they're very different when it comes to pricing, privacy, strengths, and limitations. Mousebot is free and open source.
+
+See the full comparison at mousebot.com.

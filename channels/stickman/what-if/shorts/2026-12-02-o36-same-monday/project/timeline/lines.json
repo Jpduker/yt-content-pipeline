@@ -1,0 +1,112 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You've lived this Monday three hundred times.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 2.95
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You're not stuck. You keep choosing it. For one sentence.",
+  "sec": "hook",
+  "start": 3.09,
+  "end": 6.693
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Monday, loop one. Breakfast. Dad's reading the paper. The radio's on.",
+  "sec": "act1",
+  "start": 7.293,
+  "end": 12.493
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You tell him you passed your driving test. He doesn't even look up.",
+  "sec": "act1",
+  "start": 12.654,
+  "end": 16.116
+ },
+ {
+  "id": "L005",
+  "tag": "DAD",
+  "thought": false,
+  "note": "",
+  "text": "I'm proud of you.",
+  "sec": "act1",
+  "start": 16.376,
+  "end": 17.479
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He's never said that before. So you press restart, to hear it again.",
+  "sec": "act1",
+  "start": 17.879,
+  "end": 22.079
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But he never says it again. Not in loop two. Not in loop fifty. Not when you cook breakfast. Not when you fix the car.",
+  "sec": "act1",
+  "start": 22.292,
+  "end": 29.977
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Loop three hundred. You're tired. So this time, you go first.",
+  "sec": "act1",
+  "start": 30.202,
+  "end": 34.361
+ },
+ {
+  "id": "L009",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Dad. I'm proud of you. For everything.",
+  "sec": "act1",
+  "start": 34.621,
+  "end": 37.347
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The paper comes down. Slowly.",
+  "sec": "act1",
+  "start": 37.747,
+  "end": 40.014
+ },
+ {
+  "id": "L011",
+  "tag": "DAD",
+  "thought": false,
+  "note": "",
+  "text": "I'm proud of you too.",
+  "sec": "act1",
+  "start": 40.274,
+  "end": 41.591
+ }
+]

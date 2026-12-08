@@ -1,0 +1,392 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You forgot every word of your speech. In front of six hundred people.",
+  "sec": "hook",
+  "start": 1.4,
+  "end": 5.625
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In this world, everyone gets one redo. One day, done again. Only one, ever.",
+  "sec": "hook",
+  "start": 5.765,
+  "end": 11.58
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And you're about to spend yours.",
+  "sec": "hook",
+  "start": 11.72,
+  "end": 13.26
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It's the end-of-year speech. You practised it forty times.",
+  "sec": "act1",
+  "start": 14.76,
+  "end": 18.335
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You walk up. You look at the crowd. Your mind goes white.",
+  "sec": "act1",
+  "start": 18.556,
+  "end": 22.293
+ },
+ {
+  "id": "L006",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Um. Hello. Thank you for. Um.",
+  "sec": "act1",
+  "start": 22.553,
+  "end": 24.524
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Someone laughs. Then a lot of people laugh.",
+  "sec": "act1",
+  "start": 24.924,
+  "end": 27.724
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You run off the stage and lock yourself in the toilets. You cry so hard the cleaner knocks.",
+  "sec": "act1",
+  "start": 27.864,
+  "end": 33.484
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "That night, you press the button everyone gets on their sixteenth birthday. It's been glowing for a year.",
+  "sec": "act1",
+  "start": 34.023,
+  "end": 39.984
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Redo.",
+  "sec": "act1",
+  "start": 40.124,
+  "end": 40.924
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Version two. Same hall. Same six hundred people.",
+  "sec": "act1",
+  "start": 41.464,
+  "end": 45.295
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "This time you know the laugh is coming, so you make a joke first. They laugh with you, not at you.",
+  "sec": "act1",
+  "start": 45.635,
+  "end": 51.275
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Standing ovation. Your teacher cries. Your phone won't stop buzzing.",
+  "sec": "act1",
+  "start": 51.492,
+  "end": 56.642
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Even the kid who laughed asks for a photo with you.",
+  "sec": "act1",
+  "start": 56.781,
+  "end": 59.831
+ },
+ {
+  "id": "L015",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It's perfect. So why does it feel like something is missing?",
+  "sec": "act1",
+  "start": 59.971,
+  "end": 63.346
+ },
+ {
+  "id": "L016",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Which day would you redo?",
+  "sec": "act1",
+  "start": 64.185,
+  "end": 65.595
+ },
+ {
+  "id": "L017",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "There's one rule nobody talks about. The person who loved you most that day keeps the first version.",
+  "sec": "act2",
+  "start": 68.095,
+  "end": 74.365
+ },
+ {
+  "id": "L018",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On Sunday, you visit Nana. She pours tea. She smiles at you like you're still six.",
+  "sec": "act2",
+  "start": 74.578,
+  "end": 80.414
+ },
+ {
+  "id": "L019",
+  "tag": "NANA",
+  "thought": false,
+  "note": "",
+  "text": "I'm so proud of what you did on that stage.",
+  "sec": "act2",
+  "start": 80.674,
+  "end": 83.144
+ },
+ {
+  "id": "L020",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "The jokes?",
+  "sec": "act2",
+  "start": 83.294,
+  "end": 84.089
+ },
+ {
+  "id": "L021",
+  "tag": "NANA",
+  "thought": false,
+  "note": "",
+  "text": "No, love. When you came back.",
+  "sec": "act2",
+  "start": 84.239,
+  "end": 86.263
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You put your cup down.",
+  "sec": "act2",
+  "start": 86.663,
+  "end": 88.03
+ },
+ {
+  "id": "L023",
+  "tag": "NANA",
+  "thought": false,
+  "note": "",
+  "text": "You ran off. You were gone ten minutes. Then you walked back out, red eyes and all, and you said every word.",
+  "sec": "act2",
+  "start": 88.29,
+  "end": 94.322
+ },
+ {
+  "id": "L024",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "That never happened, Nana.",
+  "sec": "act2",
+  "start": 94.472,
+  "end": 95.885
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But it did. In version one. The version you deleted.",
+  "sec": "act3",
+  "start": 97.785,
+  "end": 101.6
+ },
+ {
+  "id": "L026",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You don't remember walking back out. You never got to. You were too busy pressing redo.",
+  "sec": "act3",
+  "start": 101.74,
+  "end": 106.804
+ },
+ {
+  "id": "L027",
+  "tag": "NANA",
+  "thought": false,
+  "note": "",
+  "text": "I watched you walk back out there. It's the bravest thing I've ever seen.",
+  "sec": "act3",
+  "start": 107.064,
+  "end": 110.899
+ },
+ {
+  "id": "L028",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You traded the bravest thing you ever did for a standing ovation.",
+  "sec": "act3",
+  "start": 111.299,
+  "end": 115.299
+ },
+ {
+  "id": "L029",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And only Nana remembers it.",
+  "sec": "act3",
+  "start": 115.545,
+  "end": 117.47
+ },
+ {
+  "id": "L030",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you ask her to tell it again. Slowly. Every detail. The red eyes. The shaking paper. The first word, and the second.",
+  "sec": "act3",
+  "start": 117.611,
+  "end": 126.248
+ },
+ {
+  "id": "L031",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Did you ever use yours?",
+  "sec": "act3",
+  "start": 127.008,
+  "end": 128.531
+ },
+ {
+  "id": "L032",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nana laughs so hard she has to put her tea down.",
+  "sec": "act3",
+  "start": 128.931,
+  "end": 131.806
+ },
+ {
+  "id": "L033",
+  "tag": "NANA",
+  "thought": false,
+  "note": "",
+  "text": "Nineteen sixty-eight. Your grandad proposed by a lake. He dropped the ring in the water.",
+  "sec": "act3",
+  "start": 132.066,
+  "end": 137.131
+ },
+ {
+  "id": "L034",
+  "tag": "NANA",
+  "thought": false,
+  "note": "",
+  "text": "He jumped in after it. In his good suit. In March.",
+  "sec": "act3",
+  "start": 137.271,
+  "end": 140.38
+ },
+ {
+  "id": "L035",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "You redid that? Why? It went wrong.",
+  "sec": "act3",
+  "start": 140.53,
+  "end": 142.774
+ },
+ {
+  "id": "L036",
+  "tag": "NANA",
+  "thought": false,
+  "note": "",
+  "text": "It went perfectly. I just wanted to see his face twice.",
+  "sec": "act3",
+  "start": 142.924,
+  "end": 146.354
+ },
+ {
+  "id": "L037",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You don't have a redo anymore. Nobody gets two.",
+  "sec": "act3",
+  "start": 147.354,
+  "end": 150.729
+ },
+ {
+  "id": "L038",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But Nana tells you about the speech every Sunday. The version you lost. And every time, you get to be brave again.",
+  "sec": "act3",
+  "start": 150.942,
+  "end": 158.317
+ },
+ {
+  "id": "L039",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "What's one bad day you wouldn't trade?",
+  "sec": "act3",
+  "start": 158.856,
+  "end": 160.864
+ }
+]

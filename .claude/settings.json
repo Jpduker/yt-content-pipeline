@@ -1,8 +1,6 @@
 {
   "env": {
-    "LEMO_OPUSCAR_HOME": "tools/lemo-opuscar",
-    "HYPERFRAMES_NO_TELEMETRY": "1",
-    "DO_NOT_TRACK": "1"
+    "LEMO_OPUSCAR_HOME": "tools/lemo-opuscar"
   },
   "includeCoAuthoredBy": false,
   "hooks": {

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Everyone at your school got a superpower. You got the worst one.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 4.301
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Your face glows in the dark. That's it.",
+  "sec": "hook",
+  "start": 4.441,
+  "end": 7.134
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mia can fly. You're a night light.",
+  "sec": "act1",
+  "start": 7.734,
+  "end": 9.779
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "They call you Lamp. Even the teachers.",
+  "sec": "act1",
+  "start": 9.919,
+  "end": 12.564
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then the power goes out across the city. You're in a lift. Between floors. With eleven people.",
+  "sec": "act1",
+  "start": 12.703,
+  "end": 18.568
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Total darkness. Somebody screams. A little kid starts crying.",
+  "sec": "act1",
+  "start": 18.718,
+  "end": 23.314
+ },
+ {
+  "id": "L007",
+  "tag": "KID",
+  "thought": false,
+  "note": "",
+  "text": "I can't see anything!",
+  "sec": "act1",
+  "start": 23.574,
+  "end": 24.878
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mia can't fly in a lift.",
+  "sec": "act1",
+  "start": 25.278,
+  "end": 27.278
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you do the only thing you can. You glow. As bright as you've ever glowed.",
+  "sec": "act1",
+  "start": 27.418,
+  "end": 32.202
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The kid stops crying. He holds your hand. Everyone can see the hatch.",
+  "sec": "act1",
+  "start": 32.343,
+  "end": 37.193
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You lead them out, one by one, up the dark stairs, like a torch with legs.",
+  "sec": "act1",
+  "start": 37.332,
+  "end": 41.954
+ },
+ {
+  "id": "L012",
+  "tag": "KID",
+  "thought": false,
+  "note": "",
+  "text": "Best power in the building.",
+  "sec": "act1",
+  "start": 42.214,
+  "end": 43.646
+ }
+]

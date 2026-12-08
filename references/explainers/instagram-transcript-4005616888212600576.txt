@@ -1,0 +1,21 @@
+6 AI agents, compared in under 2 minutes. 
+
+Three run in someone else’s cloud. Three are open source. And one of them is
+Omkar Satpute
+https://www.instagram.com/reel/DeWz1ZQN7cA/
+
+Dots, Muse, Grokbot, Openclaw, Hermes, Mousebot, six AI agents, three run in someone else's cloud, three are open source, and one of them is something else entirely or OpenAI dots is like an always-on worker inside Chat GPT. Give it an ongoing goal, connect your apps, and it keeps working in the background. Meta Muse is more personal, built for everyday tasks, like bookings, shopping, forms, reminders, and long-term goals. Grokbot is more like building a team of AI co-workers.
+
+Give different bots different roles for research, sales, marketing, operations and more. Open claw is a service that runs in the background. You install it from the terminal, then text it from WhatsApp or Telegram like a contact. It has the biggest community, 85,000 skills.
+
+And by default, it runs commands without asking. Hermes is one agent with its own app. You create bots, each one Hermes with its own role, model, and memory. And they talk in group chats.
+
+Its superpower is learning. It writes its own skills, an AI reviewer checks its risky commands. Mouse bot is different again. It's not another agent, it's the orchestrator for the agents you already have.
+
+Cloud code, Codex and Grok work as one team. A chief of staff bot hands out the work, and you approve from your desktop or your phone. You can even add Hermes and Open claw to the team. Already use cloud code or Codex?
+
+Your bots can start right away. So, dots, ongoing work. Muse, personal tasks. Grokbot, AI teams.
+
+Open claw, an assistant in your chat apps. Hermes, an agent that keeps learning. And mouse bot, the orchestrator, all your agents, one team. Mouse bot is free and open source.
+
+Mousebot.com

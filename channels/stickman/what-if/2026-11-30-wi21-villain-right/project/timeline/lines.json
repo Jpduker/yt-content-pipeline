@@ -1,0 +1,442 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every Friday, the villain robs the power plant. Every Friday, the hero stops him.",
+  "sec": "hook",
+  "start": 1.4,
+  "end": 7.05
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You've filmed all forty-one fights.",
+  "sec": "hook",
+  "start": 7.216,
+  "end": 9.866
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Tonight, you find out the villain has been saving the city the whole time.",
+  "sec": "hook",
+  "start": 10.006,
+  "end": 14.098
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In Ridgeway, everyone loves Captain Bright. Gold cape. Perfect hair. Perfect smile.",
+  "sec": "act1",
+  "start": 15.598,
+  "end": 21.414
+ },
+ {
+  "id": "L005",
+  "tag": "BRIGHT",
+  "thought": false,
+  "note": "",
+  "text": "Stay safe, Ridgeway!",
+  "sec": "act1",
+  "start": 21.674,
+  "end": 22.843
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And everyone hates Mister Grey. Grey coat. No smile. He steals the same thing every week.",
+  "sec": "act1",
+  "start": 23.243,
+  "end": 30.318
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "A glowing core from the power plant.",
+  "sec": "act1",
+  "start": 30.534,
+  "end": 32.934
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every Friday, Bright catches him, takes the core back, and puts it exactly where it was.",
+  "sec": "act1",
+  "start": 33.117,
+  "end": 38.065
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The crowd cheers. You film it. Your channel has eleven subscribers. Most of them are your family.",
+  "sec": "act1",
+  "start": 38.405,
+  "end": 45.295
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But tonight, Grey drops something as he runs. A notebook.",
+  "sec": "act1",
+  "start": 45.908,
+  "end": 49.783
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You read it on the bus home.",
+  "sec": "act1",
+  "start": 49.923,
+  "end": 51.697
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It isn't a list of crimes. It's numbers. Temperatures. Dates.",
+  "sec": "act1",
+  "start": 51.837,
+  "end": 56.024
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Week one, normal. Week twenty, high. Week forty-one, critical.",
+  "sec": "act1",
+  "start": 56.365,
+  "end": 60.75
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And at the bottom, underlined twice.",
+  "sec": "act1",
+  "start": 60.988,
+  "end": 63.012
+ },
+ {
+  "id": "L015",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "If all six cores go back, the plant melts. Friday. Five past eight.",
+  "sec": "act1",
+  "start": 63.272,
+  "end": 68.354
+ },
+ {
+  "id": "L016",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So who do you believe? The man with the cape, or the man with the notebook?",
+  "sec": "act1",
+  "start": 69.253,
+  "end": 73.539
+ },
+ {
+  "id": "L017",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you sneak into the plant with your camera. The control screen is red. Everything is red.",
+  "sec": "act2",
+  "start": 76.039,
+  "end": 82.009
+ },
+ {
+  "id": "L018",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Grey is there. But he isn't stealing. He's pulling out a core with his bare hands. They're burnt.",
+  "sec": "act2",
+  "start": 82.149,
+  "end": 88.316
+ },
+ {
+  "id": "L019",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "You're the kid with the camera.",
+  "sec": "act2",
+  "start": 88.576,
+  "end": 90.598
+ },
+ {
+  "id": "L020",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "You're not robbing it. You're cooling it.",
+  "sec": "act2",
+  "start": 90.748,
+  "end": 92.75
+ },
+ {
+  "id": "L021",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "Every week. One core at a time. Bright puts them back, and I take them out again.",
+  "sec": "act2",
+  "start": 92.9,
+  "end": 98.394
+ },
+ {
+  "id": "L022",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Why didn't you just tell someone?",
+  "sec": "act2",
+  "start": 98.544,
+  "end": 100.21
+ },
+ {
+  "id": "L023",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "I did. I'm a villain. Nobody reads a villain's email.",
+  "sec": "act2",
+  "start": 100.36,
+  "end": 104.164
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then the roof opens, and gold light fills the room.",
+  "sec": "act2",
+  "start": 104.964,
+  "end": 107.914
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Captain Bright. Live on every screen in the city.",
+  "sec": "act2",
+  "start": 108.054,
+  "end": 111.329
+ },
+ {
+  "id": "L026",
+  "tag": "BRIGHT",
+  "thought": false,
+  "note": "",
+  "text": "It's over, Grey. All six cores go back tonight.",
+  "sec": "act2",
+  "start": 111.589,
+  "end": 114.336
+ },
+ {
+  "id": "L027",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The clock on the wall says eight o'clock.",
+  "sec": "act2",
+  "start": 114.736,
+  "end": 117.161
+ },
+ {
+  "id": "L028",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The plant melts at five past.",
+  "sec": "act2",
+  "start": 117.301,
+  "end": 119.286
+ },
+ {
+  "id": "L029",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Grey looks at you. Bright looks at the cameras.",
+  "sec": "act3",
+  "start": 121.186,
+  "end": 124.111
+ },
+ {
+  "id": "L030",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You have eleven subscribers. And a button that says live.",
+  "sec": "act3",
+  "start": 124.251,
+  "end": 127.376
+ },
+ {
+  "id": "L031",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You press it. You film the red screen. The numbers. Grey's burnt hands.",
+  "sec": "act3",
+  "start": 127.589,
+  "end": 132.648
+ },
+ {
+  "id": "L032",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Captain Bright, look at the temperature. Please. Just look.",
+  "sec": "act3",
+  "start": 132.908,
+  "end": 136.049
+ },
+ {
+  "id": "L033",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The whole city is watching. Then the whole city starts shouting. At Bright.",
+  "sec": "act3",
+  "start": 136.449,
+  "end": 141.434
+ },
+ {
+  "id": "L034",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Bright stares at the screen for a long time.",
+  "sec": "act3",
+  "start": 141.591,
+  "end": 144.216
+ },
+ {
+  "id": "L035",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then he picks up a core and carries it out of the plant. Away from the city. Into the cold river.",
+  "sec": "act3",
+  "start": 144.437,
+  "end": 150.307
+ },
+ {
+  "id": "L036",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Red turns orange. Orange turns green.",
+  "sec": "act3",
+  "start": 150.447,
+  "end": 153.771
+ },
+ {
+  "id": "L037",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Five past eight comes. And nothing happens. Which is the best thing that has ever happened.",
+  "sec": "act3",
+  "start": 154.111,
+  "end": 159.737
+ },
+ {
+  "id": "L038",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But Grey still goes to prison. Rules are rules.",
+  "sec": "act3",
+  "start": 160.677,
+  "end": 164.377
+ },
+ {
+  "id": "L039",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The next morning, the paper says HERO SAVES CITY. Bright's face. Bright's smile.",
+  "sec": "act3",
+  "start": 164.517,
+  "end": 170.362
+ },
+ {
+  "id": "L040",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On Sunday, you visit Grey. You bring his notebook back.",
+  "sec": "act3",
+  "start": 170.566,
+  "end": 173.982
+ },
+ {
+  "id": "L041",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "Keep it. Heroes get statues.",
+  "sec": "act3",
+  "start": 174.242,
+  "end": 176.502
+ },
+ {
+  "id": "L042",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "Villains just get to be right.",
+  "sec": "act3",
+  "start": 176.642,
+  "end": 178.273
+ },
+ {
+  "id": "L043",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Your channel has two million subscribers now. You only ever posted one video.",
+  "sec": "act3",
+  "start": 179.173,
+  "end": 184.498
+ },
+ {
+  "id": "L044",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Would you have pressed live?",
+  "sec": "act3",
+  "start": 184.638,
+  "end": 185.917
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Pops is eighty. This morning, he got a letter from himself.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 4.325
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Aged forty. It was meant to arrive when he was eighteen.",
+  "sec": "hook",
+  "start": 4.508,
+  "end": 8.14
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The envelope says: open before your wedding.",
+  "sec": "act1",
+  "start": 8.74,
+  "end": 11.865
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Pops got married sixty years ago. To Nana. In the rain. He dropped the ring twice.",
+  "sec": "act1",
+  "start": 12.005,
+  "end": 18.179
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "His hands shake. Because what did forty-year-old him want to warn him about?",
+  "sec": "act1",
+  "start": 18.32,
+  "end": 23.045
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "What if it says don't?",
+  "sec": "act1",
+  "start": 23.185,
+  "end": 24.56
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nana watches from the kettle. She pretends she isn't.",
+  "sec": "act1",
+  "start": 24.7,
+  "end": 27.695
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So Pops opens it. One line. In his own handwriting.",
+  "sec": "act1",
+  "start": 28.035,
+  "end": 31.701
+ },
+ {
+  "id": "L009",
+  "tag": "POPS",
+  "thought": false,
+  "note": "",
+  "text": "Marry her.",
+  "sec": "act1",
+  "start": 31.961,
+  "end": 32.895
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He laughs so hard he has to sit down.",
+  "sec": "act1",
+  "start": 33.295,
+  "end": 35.895
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nana takes the letter. Reads it. Folds it into her apron pocket.",
+  "sec": "act1",
+  "start": 36.035,
+  "end": 40.334
+ },
+ {
+  "id": "L012",
+  "tag": "NANA",
+  "thought": false,
+  "note": "",
+  "text": "Took you long enough.",
+  "sec": "act1",
+  "start": 40.594,
+  "end": 41.958
+ }
+]

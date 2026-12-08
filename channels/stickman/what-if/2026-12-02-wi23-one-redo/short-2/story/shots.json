@@ -1,0 +1,442 @@
+{
+ "title": "His Gran Remembers a Day That Never Happened",
+ "duration": 42.022,
+ "shots": [
+  {
+   "id": "s002",
+   "start": 0.0,
+   "end": 5.955,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "cam": [
+     [
+      960,
+      560,
+      0.95
+     ],
+     [
+      960,
+      560,
+      1.0
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "stand",
+      "expr": "scared",
+      "f": 1
+     }
+    ],
+    "motif": "num",
+    "hookText": "SHE REMEMBERS VERSION 1"
+   }
+  },
+  {
+   "id": "s018",
+   "start": 5.955,
+   "end": 12.438,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      980,
+      600,
+      1.15
+     ],
+     [
+      980,
+      600,
+      1.18
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "sitHands",
+      "expr": "neutral",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1140,
+      "pose": "sitTalk",
+      "expr": "smile",
+      "f": -1,
+      "seed": 3
+     }
+    ],
+    "chairs": [
+     [
+      820,
+      1
+     ],
+     [
+      1140,
+      -1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s019",
+   "start": 12.438,
+   "end": 18.534,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.24
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitTalk",
+      "expr": "tender",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s020",
+   "start": 18.534,
+   "end": 21.154,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "NANA",
+    "side": -1,
+    "bgCam": [
+     1170,
+     520,
+     1.5
+    ],
+    "expr": "tender"
+   }
+  },
+  {
+   "id": "s021",
+   "start": 21.154,
+   "end": 22.099,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     750,
+     520,
+     1.5
+    ],
+    "expr": "smirk"
+   }
+  },
+  {
+   "id": "s022",
+   "start": 22.099,
+   "end": 24.523,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "NANA",
+    "side": -1,
+    "bgCam": [
+     1170,
+     520,
+     1.5
+    ],
+    "expr": "smile"
+   }
+  },
+  {
+   "id": "s023",
+   "start": 24.523,
+   "end": 26.15,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      800,
+      600,
+      1.45
+     ],
+     [
+      800,
+      600,
+      1.55
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "confused",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitTalk",
+      "expr": "smile",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s024",
+   "start": 26.15,
+   "end": 32.332,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "shimmer",
+     "gain": -14
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "backstage"
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.14
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 0,
+      "pose": "stand",
+      "expr": "teary",
+      "f": 1,
+      "walk": [
+       640,
+       900,
+       0.45,
+       1
+      ],
+      "fade": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "s025",
+   "start": 32.332,
+   "end": 36.845,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     750,
+     520,
+     1.5
+    ],
+    "expr": "shocked",
+    "ask": {
+     "text": "Full story on the channel",
+     "at": 2.313
+    }
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 36.845,
+   "end": 42.022,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 5.96,
+   "mood": "tension",
+   "intensity": 0.3
+  },
+  {
+   "start": 6.1,
+   "end": 42.022,
+   "mood": "calm",
+   "intensity": 0.28
+  }
+ ],
+ "sfx": []
+}

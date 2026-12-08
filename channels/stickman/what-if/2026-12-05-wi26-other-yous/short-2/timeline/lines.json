@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L015",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then Tokyo You explains why they came.",
+  "sec": "act2",
+  "start": 9.015,
+  "end": 11.406
+ },
+ {
+  "id": "L016",
+  "tag": "TOKYO",
+  "thought": false,
+  "note": "",
+  "text": "Every ten years, the original can be replaced. By the version with the better life.",
+  "sec": "act2",
+  "start": 11.666,
+  "end": 16.82
+ },
+ {
+  "id": "L020",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mira You shows his kids. They have your laugh. Your actual laugh.",
+  "sec": "act2",
+  "start": 16.97,
+  "end": 21.032
+ },
+ {
+  "id": "L021",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You start to agree with them. You'd vote against yourself too.",
+  "sec": "act2",
+  "start": 21.372,
+  "end": 24.472
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Because what have you got? A flat. A job. Cereal.",
+  "sec": "act2",
+  "start": 24.693,
+  "end": 27.973
+ },
+ {
+  "id": "L023",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So they vote. Chef, yes. Tokyo, yes. Mira, yes.",
+  "sec": "act2",
+  "start": 28.113,
+  "end": 32.863
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Famous You is the only one who doesn't vote. He's looking at your fridge.",
+  "sec": "act2",
+  "start": 33.003,
+  "end": 37.083
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You vote yes. Against yourself.",
+  "sec": "act2",
+  "start": 37.222,
+  "end": 39.443
+ },
+ {
+  "id": "L026",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Four votes to one. You're out.",
+  "sec": "act2",
+  "start": 39.583,
+  "end": 41.489
+ }
+]

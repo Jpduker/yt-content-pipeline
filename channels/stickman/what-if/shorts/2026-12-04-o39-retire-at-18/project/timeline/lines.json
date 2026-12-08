@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In this world, superheroes retire at eighteen. Powers gone. No exceptions.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 6.19
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Captain Bright turns eighteen tomorrow.",
+  "sec": "hook",
+  "start": 6.33,
+  "end": 8.582
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So today, he does everything one last time.",
+  "sec": "act1",
+  "start": 9.182,
+  "end": 11.932
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "One last bank robbery. He catches the robber mid-sneeze.",
+  "sec": "act1",
+  "start": 12.072,
+  "end": 15.872
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "One last cat in a tree. He brings the whole tree down. Gently.",
+  "sec": "act1",
+  "start": 16.011,
+  "end": 20.572
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "One last sunset from the top of the bridge. Then he doesn't fly home. He walks.",
+  "sec": "act1",
+  "start": 20.711,
+  "end": 25.773
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "At 11:58, he knocks on a window. A six-year-old boy is still awake. Wearing a towel as a cape.",
+  "sec": "act1",
+  "start": 26.113,
+  "end": 33.228
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Bright takes off his real cape. Gold. Torn at the corner.",
+  "sec": "act1",
+  "start": 33.368,
+  "end": 37.712
+ },
+ {
+  "id": "L009",
+  "tag": "BRIGHT",
+  "thought": false,
+  "note": "",
+  "text": "I won't need this tomorrow.",
+  "sec": "act1",
+  "start": 37.972,
+  "end": 39.397
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Midnight. Bright's glow goes out.",
+  "sec": "act1",
+  "start": 39.797,
+  "end": 42.187
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And the boy's fingers start to spark.",
+  "sec": "act1",
+  "start": 42.408,
+  "end": 44.32
+ },
+ {
+  "id": "L012",
+  "tag": "BRIGHT",
+  "thought": false,
+  "note": "",
+  "text": "Your turn.",
+  "sec": "act1",
+  "start": 44.58,
+  "end": 45.3
+ }
+]

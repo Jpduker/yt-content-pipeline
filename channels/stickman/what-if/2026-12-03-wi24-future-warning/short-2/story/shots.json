@@ -1,0 +1,465 @@
+{
+ "title": "He Stopped His Best Friend's Train. Nothing Happened on It.",
+ "duration": 42.259,
+ "shots": [
+  {
+   "id": "s003",
+   "start": 0.0,
+   "end": 4.022,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "ins": "card",
+    "lines": [
+     "Don't let Mira",
+     "get on the 8:15 train.",
+     "\u2014 you, 40"
+    ],
+    "size": 50,
+    "gap": 0.7,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ],
+    "motif": "num",
+    "hookText": "THE TRAIN WAS FINE"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 4.022,
+   "end": 9.365,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "platform",
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "MIRA",
+      "x": 960,
+      "pose": "standPhone",
+      "expr": "sad",
+      "f": 1,
+      "seed": 2
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s017",
+   "start": 9.365,
+   "end": 14.422,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.525,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "platform",
+    "cam": [
+     [
+      1000,
+      600,
+      1.3
+     ],
+     [
+      1000,
+      600,
+      1.42
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "stand",
+      "expr": "nervous",
+      "f": 1
+     },
+     {
+      "id": "MIRA",
+      "x": 1120,
+      "pose": "holdFront",
+      "expr": [
+       [
+        0,
+        "confused"
+       ],
+       [
+        0.04449278228198703,
+        "shocked"
+       ]
+      ],
+      "f": -1,
+      "seed": 2
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s018",
+   "start": 14.422,
+   "end": 15.274,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "platform",
+    "who": "MIRA",
+    "side": -1,
+    "bgCam": [
+     1120,
+     520,
+     1.5
+    ],
+    "expr": "hurt"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s019",
+   "start": 15.274,
+   "end": 18.221,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "platform",
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     820,
+     520,
+     1.5
+    ],
+    "expr": "nervous"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s020",
+   "start": 18.221,
+   "end": 19.814,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "platform",
+    "who": "MIRA",
+    "side": -1,
+    "bgCam": [
+     1120,
+     520,
+     1.5
+    ],
+    "expr": "worried"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s021",
+   "start": 19.814,
+   "end": 22.818,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "platform",
+    "cam": [
+     [
+      820,
+      600,
+      1.45
+     ],
+     [
+      820,
+      600,
+      1.55
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "standPhone",
+      "expr": "worried",
+      "f": 1,
+      "look": [
+       0,
+       0.6
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s022",
+   "start": 22.818,
+   "end": 27.254,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "platform",
+    "ins": "card",
+    "lines": [
+     "8:15 to City",
+     "arrived 9:02",
+     "on time \u00b7 all well"
+    ],
+    "size": 50,
+    "gap": 0.8,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s023",
+   "start": 27.254,
+   "end": 30.831,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "platform",
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     820,
+     520,
+     1.5
+    ],
+    "expr": "shocked"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s024",
+   "start": 30.831,
+   "end": 37.082,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "platform",
+    "cam": [
+     [
+      980,
+      600,
+      1.35
+     ],
+     [
+      980,
+      600,
+      1.51
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "stand",
+      "expr": "guilty",
+      "f": 1
+     },
+     {
+      "id": "MIRA",
+      "x": 1120,
+      "pose": "crossArms",
+      "expr": "hurt",
+      "f": -1,
+      "seed": 2
+     }
+    ],
+    "ask": {
+     "text": "Full story on the channel",
+     "at": 4.051
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 37.082,
+   "end": 42.259,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.02,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 4.17,
+   "end": 42.259,
+   "mood": "sad",
+   "intensity": 0.28
+  }
+ ],
+ "sfx": []
+}

@@ -1,0 +1,412 @@
+{
+ "title": "The Villain Dropped a Notebook. It Wasn't a List of Crimes.",
+ "duration": 43.574,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 7.066,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      960,
+      590,
+      1.0
+     ],
+     [
+      1000,
+      590,
+      1.08
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 0,
+      "pose": "stand",
+      "expr": "flat",
+      "f": 1,
+      "walk": [
+       700,
+       1000,
+       0,
+       0.45
+      ]
+     },
+     {
+      "id": "BRIGHT",
+      "x": 0,
+      "pose": "ready",
+      "expr": "determined",
+      "f": -1,
+      "walk": [
+       1500,
+       1180,
+       0.35,
+       0.8
+      ]
+     }
+    ],
+    "motif": "num",
+    "hookText": "41 FIGHTS. 1 NOTEBOOK."
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s011",
+   "start": 7.066,
+   "end": 11.081,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.025,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      1000,
+      600,
+      1.25
+     ],
+     [
+      1000,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 0,
+      "pose": "stand",
+      "expr": "nervous",
+      "f": 1,
+      "walk": [
+       900,
+       1250,
+       0,
+       0.7
+      ]
+     },
+     {
+      "id": "YOU",
+      "x": 760,
+      "pose": "standPhone",
+      "expr": "surprised",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s012",
+   "start": 11.081,
+   "end": 12.995,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitPhone",
+      "expr": "thinking",
+      "f": 1,
+      "look": [
+       0,
+       0.6
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s013",
+   "start": 12.995,
+   "end": 22.146,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "ins": "card",
+    "lines": [
+     "WK 1   21\u00b0  normal",
+     "WK 20   68\u00b0  high",
+     "WK 41  140\u00b0  CRITICAL"
+    ],
+    "size": 44,
+    "gap": 1.1,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s014",
+   "start": 22.146,
+   "end": 24.43,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "ins": "card",
+    "lines": [
+     "6 cores back in =",
+     "MELTDOWN",
+     "Fri 20:05"
+    ],
+    "size": 52,
+    "gap": 0.7,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s015",
+   "start": 24.43,
+   "end": 30.411,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     960,
+     520,
+     1.5
+    ],
+    "expr": "scared"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s016",
+   "start": 30.411,
+   "end": 38.397,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.4
+     ],
+     [
+      960,
+      600,
+      1.52
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitPhone",
+      "expr": "worried",
+      "f": 1,
+      "look": [
+       0,
+       0.6
+      ]
+     }
+    ],
+    "ask": {
+     "text": "Who do YOU believe: the hero or the villain?",
+     "at": 5.786
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 38.397,
+   "end": 43.574,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 7.07,
+   "mood": "tension",
+   "intensity": 0.3
+  },
+  {
+   "start": 7.22,
+   "end": 43.574,
+   "mood": "mystery",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}

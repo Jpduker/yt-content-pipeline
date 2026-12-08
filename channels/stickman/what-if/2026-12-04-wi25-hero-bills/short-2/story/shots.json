@@ -1,0 +1,600 @@
+{
+ "title": "The Building Was on Fire. The Heroes Did Maths.",
+ "duration": 47.237,
+ "shots": [
+  {
+   "id": "s003",
+   "start": 0.0,
+   "end": 4.043,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "cam": [
+     [
+      960,
+      600,
+      1.05
+     ],
+     [
+      960,
+      600,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitWrite",
+      "expr": "smile",
+      "f": 1
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ],
+    "motif": "num",
+    "hookText": "SAVES COST MONEY NOW"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s018",
+   "start": 4.043,
+   "end": 8.867,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "VOLT",
+      "x": 960,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.3
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s019",
+   "start": 8.867,
+   "end": 14.6,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "office",
+    "ins": "card",
+    "lines": [
+     "1 window",
+     "(saved a cat)",
+     "\u00a3340"
+    ],
+    "size": 52,
+    "gap": 0.7,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s022",
+   "start": 14.6,
+   "end": 21.441,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "fire": [
+     {
+      "x": 1250,
+      "y": 300,
+      "w": 220,
+      "h": 200
+     },
+     {
+      "x": 1500,
+      "y": 420,
+      "w": 180,
+      "h": 170
+     }
+    ],
+    "cam": [
+     [
+      1200,
+      560,
+      0.95
+     ],
+     [
+      1200,
+      560,
+      1.0
+     ]
+    ],
+    "who": []
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s023",
+   "start": 21.441,
+   "end": 24.805,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -6
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "fire": [
+     {
+      "x": 1250,
+      "y": 300,
+      "w": 220,
+      "h": 200
+     },
+     {
+      "x": 1500,
+      "y": 420,
+      "w": 180,
+      "h": 170
+     }
+    ],
+    "cam": [
+     [
+      1000,
+      600,
+      1.0
+     ],
+     [
+      1000,
+      600,
+      1.0
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 760,
+      "pose": "ready",
+      "expr": "determined",
+      "f": 1
+     },
+     {
+      "id": "VOLT",
+      "x": 1000,
+      "pose": "ready",
+      "expr": "determined",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "id": "X5",
+      "x": 1240,
+      "pose": "ready",
+      "expr": "determined",
+      "f": -1,
+      "seed": 7
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s024",
+   "start": 24.805,
+   "end": 28.358,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "fire": [
+     {
+      "x": 1250,
+      "y": 300,
+      "w": 220,
+      "h": 200
+     },
+     {
+      "x": 1500,
+      "y": 420,
+      "w": 180,
+      "h": 170
+     }
+    ],
+    "cam": [
+     [
+      1000,
+      600,
+      1.05
+     ],
+     [
+      1000,
+      600,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 760,
+      "pose": "think",
+      "expr": "thinking",
+      "f": 1
+     },
+     {
+      "id": "VOLT",
+      "x": 1000,
+      "pose": "think",
+      "expr": "confused",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "id": "X5",
+      "x": 1240,
+      "pose": "think",
+      "expr": "thinking",
+      "f": -1,
+      "seed": 7
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s025",
+   "start": 28.358,
+   "end": 32.301,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "who": "BRIGHT",
+    "side": 1,
+    "bgCam": [
+     760,
+     520,
+     1.5
+    ],
+    "expr": "pressed"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s026",
+   "start": 32.301,
+   "end": 37.426,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -8
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "fire": [
+     {
+      "x": 1250,
+      "y": 300,
+      "w": 220,
+      "h": 200
+     },
+     {
+      "x": 1500,
+      "y": 420,
+      "w": 180,
+      "h": 170
+     }
+    ],
+    "cam": [
+     [
+      1250,
+      420,
+      1.3
+     ],
+     [
+      1250,
+      420,
+      1.42
+     ]
+    ],
+    "who": [],
+    "floaters": [
+     {
+      "k": "paper",
+      "x": 1250,
+      "y": -560
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s027",
+   "start": 37.426,
+   "end": 42.06,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "fire": [
+     {
+      "x": 1250,
+      "y": 300,
+      "w": 220,
+      "h": 200
+     },
+     {
+      "x": 1500,
+      "y": 420,
+      "w": 180,
+      "h": 170
+     }
+    ],
+    "cam": [
+     [
+      1000,
+      600,
+      1.0
+     ],
+     [
+      1000,
+      600,
+      1.0
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 760,
+      "pose": "crossArms",
+      "expr": "pressed",
+      "f": 1
+     },
+     {
+      "id": "VOLT",
+      "x": 1000,
+      "pose": "holdFront",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "id": "X5",
+      "x": 1240,
+      "pose": "crossArms",
+      "expr": "flat",
+      "f": -1,
+      "seed": 7
+     }
+    ],
+    "ask": {
+     "text": "Full story on the channel",
+     "at": 2.434
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 42.06,
+   "end": 47.237,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.04,
+   "mood": "playful",
+   "intensity": 0.36
+  },
+  {
+   "start": 4.04,
+   "end": 14.6,
+   "mood": "sad",
+   "intensity": 0.28
+  },
+  {
+   "start": 14.75,
+   "end": 47.237,
+   "mood": "tension",
+   "intensity": 0.34
+  }
+ ],
+ "sfx": []
+}

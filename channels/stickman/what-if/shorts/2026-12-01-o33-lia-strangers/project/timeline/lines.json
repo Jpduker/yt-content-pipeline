@@ -1,0 +1,102 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every hour, the world freezes for five seconds. Lia is the only one who moves.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 6.44
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She hasn't wasted a single second in a year.",
+  "sec": "hook",
+  "start": 6.579,
+  "end": 8.962
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nine o'clock. A man about to spill hot coffee on a baby. She turns the cup.",
+  "sec": "act1",
+  "start": 9.563,
+  "end": 14.863
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Ten o'clock. A boy too close to the platform edge. She moves his foot.",
+  "sec": "act1",
+  "start": 15.003,
+  "end": 19.893
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Five seconds. One stranger. Every hour.",
+  "sec": "act1",
+  "start": 20.032,
+  "end": 23.407
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But at noon, there are three. A cup. A child at a crossing. A flowerpot falling from a window.",
+  "sec": "act1",
+  "start": 23.612,
+  "end": 30.324
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Five. She runs to the child. Four. Three. She catches the cup. Two.",
+  "sec": "act1",
+  "start": 30.664,
+  "end": 35.319
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So she runs for the flowerpot. But she's too far. One.",
+  "sec": "act1",
+  "start": 35.459,
+  "end": 39.289
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Time starts. The flowerpot doesn't fall. It's sitting safely on the pavement.",
+  "sec": "act1",
+  "start": 39.506,
+  "end": 44.831
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Lia looks around. Somebody else is moving.",
+  "sec": "act1",
+  "start": 44.971,
+  "end": 47.673
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Today, on your birthday, all of them ring your doorbell.",
+  "sec": "hook",
+  "start": 9.015,
+  "end": 12.213
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The first one smells of garlic. Chef You. He took the cooking course you said no to at sixteen.",
+  "sec": "act1",
+  "start": 13.713,
+  "end": 19.645
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The second one wears sunglasses indoors. Famous You. He said yes to the band.",
+  "sec": "act1",
+  "start": 19.905,
+  "end": 25.405
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The third one flew in from Tokyo. He took the job you turned down.",
+  "sec": "act1",
+  "start": 25.545,
+  "end": 30.145
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And the fourth one is holding a photo. Of a wedding. With Mira.",
+  "sec": "act1",
+  "start": 30.383,
+  "end": 34.501
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He's the one who asked her. You're the one who didn't.",
+  "sec": "act1",
+  "start": 34.841,
+  "end": 37.891
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He hugs you like a brother. It's the strangest hug of your life.",
+  "sec": "act1",
+  "start": 38.031,
+  "end": 41.738
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And you've never felt so boring in your whole life.",
+  "sec": "act1",
+  "start": 42.578,
+  "end": 45.428
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Which version of you would show up?",
+  "sec": "act1",
+  "start": 45.972,
+  "end": 47.579
+ }
+]

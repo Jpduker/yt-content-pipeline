@@ -1,0 +1,639 @@
+{
+ "title": "In This World, Superheroes Pay for Everything They Break",
+ "duration": 51.364,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 5.8,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 5.95,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitWrite",
+      "expr": "smirk",
+      "f": 1
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ],
+    "motif": "num",
+    "hookText": "HEROES PAY FOR DAMAGE"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s002",
+   "start": 5.8,
+   "end": 8.339,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "office",
+    "ins": "card",
+    "lines": [
+     "TO: CAPTAIN BRIGHT",
+     "Bridge (bent) ....... 4.2M",
+     "PAY BY FRIDAY"
+    ],
+    "size": 44,
+    "gap": 0.5,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s003",
+   "start": 8.339,
+   "end": 12.382,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "cam": [
+     [
+      960,
+      600,
+      1.05
+     ],
+     [
+      960,
+      600,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitWrite",
+      "expr": "smile",
+      "f": 1
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s007",
+   "start": 12.382,
+   "end": 16.774,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "office",
+    "ins": "card",
+    "lines": [
+     "1 bridge, bent into",
+     "a pretzel",
+     "4,200,000"
+    ],
+    "size": 50,
+    "gap": 0.7,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s008",
+   "start": 16.774,
+   "end": 21.014,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "car": [
+     {
+      "x": 1000,
+      "c": "#3a6ea5"
+     }
+    ],
+    "cam": [
+     [
+      960,
+      590,
+      1.05
+     ],
+     [
+      960,
+      590,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 1040,
+      "pose": "holdFront",
+      "expr": "determined",
+      "f": 1,
+      "dy": -150
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s009",
+   "start": 21.014,
+   "end": 25.019,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 2.725,
+     "name": "glitch",
+     "gain": -6
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "cam": [
+     [
+      960,
+      590,
+      1.05
+     ],
+     [
+      960,
+      590,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 960,
+      "pose": "facepalm",
+      "expr": "wince",
+      "f": 1
+     }
+    ],
+    "floaters": [
+     {
+      "k": "paper",
+      "x": 760,
+      "y": -300
+     },
+     {
+      "k": "paper",
+      "x": 1180,
+      "y": -360
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s010",
+   "start": 25.019,
+   "end": 27.808,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "cam": [
+     [
+      1000,
+      600,
+      1.15
+     ],
+     [
+      1000,
+      600,
+      1.15
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 840,
+      "pose": "point",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "BRIGHT",
+      "x": 1140,
+      "pose": "holdFront",
+      "expr": "wince",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s013",
+   "start": 27.808,
+   "end": 31.223,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "cam": [
+     [
+      960,
+      590,
+      1.1
+     ],
+     [
+      960,
+      590,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 960,
+      "pose": "stand",
+      "expr": "nervous",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s014",
+   "start": 31.223,
+   "end": 37.789,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "cam": [
+     [
+      960,
+      560,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 960,
+      "pose": "ready",
+      "expr": "nervous",
+      "f": 1,
+      "dy": [
+       [
+        0,
+        -260
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s015",
+   "start": 37.789,
+   "end": 41.362,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "cam": [
+     [
+      960,
+      590,
+      1.1
+     ],
+     [
+      960,
+      590,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "X3",
+      "x": 840,
+      "pose": "sitTalk",
+      "expr": "smirk",
+      "f": 1,
+      "seed": 5
+     },
+     {
+      "id": "X4",
+      "x": 1080,
+      "pose": "sitLaugh",
+      "expr": "laugh",
+      "f": -1,
+      "seed": 6
+     }
+    ],
+    "chairs": [
+     [
+      840,
+      1
+     ],
+     [
+      1080,
+      -1
+     ]
+    ],
+    "hub": true
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s016",
+   "start": 41.362,
+   "end": 46.187,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "office",
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     960,
+     520,
+     1.5
+    ],
+    "expr": "thinking",
+    "ask": {
+     "text": "Should heroes pay for what they break?",
+     "at": 2.625
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 46.187,
+   "end": 51.364,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 12.38,
+   "mood": "playful",
+   "intensity": 0.36
+  },
+  {
+   "start": 12.38,
+   "end": 27.81,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 27.81,
+   "end": 51.364,
+   "mood": "playful",
+   "intensity": 0.4
+  }
+ ],
+ "sfx": []
+}

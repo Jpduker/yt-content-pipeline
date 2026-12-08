@@ -1,0 +1,691 @@
+{
+ "title": "The Thief Returned Everything He Ever Stole. One Note Each.",
+ "duration": 54.307,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 5.439,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "hookText": "211 THINGS CAME BACK",
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "X1",
+      "x": 860,
+      "pose": "holdFront",
+      "expr": "surprised",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "X2",
+      "x": 1080,
+      "pose": "holdFront",
+      "expr": "awe",
+      "f": -1,
+      "seed": 3
+     }
+    ],
+    "motif": "num"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s002",
+   "start": 5.439,
+   "end": 6.691,
+   "line": "",
+   "scene": "insert",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "ins": "card",
+    "lines": [
+     "Sorry.",
+     "- G"
+    ],
+    "size": 60,
+    "gap": 0.6,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.691,
+   "end": 10.539,
+   "line": "",
+   "scene": "insert",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "ins": "card",
+    "lines": [
+     "Wallet, 2009.",
+     "I was hungry. Sorry.",
+     "- G"
+    ],
+    "size": 48,
+    "gap": 0.7,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s004",
+   "start": 10.539,
+   "end": 13.368,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "X3",
+      "x": 960,
+      "pose": "holdFront",
+      "expr": "tearsmile",
+      "f": 1,
+      "seed": 4
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s005",
+   "start": 13.368,
+   "end": 20.269,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "footstep",
+     "gain": -14
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      1060,
+      600,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 0,
+      "pose": "holdFront",
+      "expr": "flat",
+      "f": 1,
+      "walk": [
+       700,
+       1150,
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s006",
+   "start": 20.269,
+   "end": 27.443,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.4
+     ],
+     [
+      960,
+      600,
+      1.54
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 960,
+      "pose": "holdFront",
+      "expr": "sad",
+      "f": 1,
+      "look": [
+       0,
+       0.6
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s007",
+   "start": 27.443,
+   "end": 34.037,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk",
+     "sunset": true
+    },
+    "vx": 960,
+    "cam": [
+     [
+      1000,
+      600,
+      1.15
+     ],
+     [
+      1000,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 860,
+      "pose": "holdFront",
+      "expr": "nervous",
+      "f": 1
+     },
+     {
+      "id": "OFFICER",
+      "x": 1100,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s008",
+   "start": 34.037,
+   "end": 35.491,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "street",
+    "so": {
+     "variant": "dusk",
+     "sunset": true
+    },
+    "who": "OFFICER",
+    "side": -1,
+    "bgCam": [
+     1100,
+     520,
+     1.5
+    ],
+    "expr": "determined"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s009",
+   "start": 35.491,
+   "end": 38.313,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk",
+     "sunset": true
+    },
+    "vx": 960,
+    "cam": [
+     [
+      1000,
+      600,
+      1.3
+     ],
+     [
+      1000,
+      600,
+      1.44
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 880,
+      "pose": "reach",
+      "expr": "tender",
+      "f": 1
+     },
+     {
+      "id": "OFFICER",
+      "x": 1100,
+      "pose": "stand",
+      "expr": [
+       [
+        0,
+        "flat"
+       ],
+       [
+        0.2037562012756918,
+        "teary"
+       ]
+      ],
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s010",
+   "start": 38.313,
+   "end": 39.599,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "street",
+    "so": {
+     "variant": "dusk",
+     "sunset": true
+    },
+    "who": "OFFICER",
+    "side": -1,
+    "bgCam": [
+     1100,
+     520,
+     1.5
+    ],
+    "expr": "tearsmile",
+    "tear": 0.4
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s011",
+   "start": 39.599,
+   "end": 45.033,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 3.195,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk",
+     "sunset": true
+    },
+    "vx": 960,
+    "cam": [
+     [
+      1000,
+      600,
+      1.2
+     ],
+     [
+      1000,
+      600,
+      1.3199999999999998
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 880,
+      "pose": "holdFront",
+      "expr": "tender",
+      "f": 1
+     },
+     {
+      "id": "OFFICER",
+      "x": 1100,
+      "pose": "holdFront",
+      "expr": "teary",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s012",
+   "start": 45.033,
+   "end": 49.13,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk",
+     "sunset": true
+    },
+    "vx": 960,
+    "cam": [
+     [
+      1000,
+      600,
+      1.3
+     ],
+     [
+      1000,
+      600,
+      1.32
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 880,
+      "pose": "holdFront",
+      "expr": "tender",
+      "f": 1
+     },
+     {
+      "id": "OFFICER",
+      "x": 1100,
+      "pose": "holdFront",
+      "expr": "tearsmile",
+      "f": -1,
+      "seed": 3
+     }
+    ],
+    "ask": {
+     "text": "What would YOU want back?",
+     "at": 1.795
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 49.13,
+   "end": 54.307,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 20.53,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 20.42,
+   "end": 39.6,
+   "mood": "sad",
+   "intensity": 0.28
+  },
+  {
+   "start": 39.75,
+   "end": 54.307,
+   "mood": "hopeful",
+   "intensity": 0.32
+  }
+ ],
+ "sfx": []
+}

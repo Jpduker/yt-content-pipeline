@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On your eighteenth birthday, your future self sends one warning.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 3.95
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Yours says: Don't get on the 8:05 bus.",
+  "sec": "hook",
+  "start": 4.09,
+  "end": 7.688
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you don't. You walk instead. In the rain. Annoyed.",
+  "sec": "act1",
+  "start": 8.288,
+  "end": 12.318
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You check the news all morning. The 8:05 arrives safely. Nothing happened. Nobody was hurt.",
+  "sec": "act1",
+  "start": 12.458,
+  "end": 19.338
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You feel stupid. You wasted your only warning on a normal bus.",
+  "sec": "act1",
+  "start": 19.478,
+  "end": 23.879
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then at 8:12, you're crossing the bridge. The one the bus never passes.",
+  "sec": "act1",
+  "start": 24.018,
+  "end": 28.642
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "A little kid is leaning over the rail for his football.",
+  "sec": "act1",
+  "start": 28.981,
+  "end": 32.056
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "His foot slips.",
+  "sec": "act1",
+  "start": 32.243,
+  "end": 33.468
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You're the only person on the bridge. You grab his hood. You pull.",
+  "sec": "act1",
+  "start": 33.608,
+  "end": 37.908
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He lands on the pavement. Holding the football. Completely fine.",
+  "sec": "act1",
+  "start": 38.048,
+  "end": 42.163
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Your phone buzzes. A second message. Nobody gets a second message.",
+  "sec": "act1",
+  "start": 42.324,
+  "end": 47.199
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It was never about the bus.",
+  "sec": "act1",
+  "start": 47.339,
+  "end": 48.746
+ }
+]

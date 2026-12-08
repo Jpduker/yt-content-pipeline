@@ -1,0 +1,512 @@
+{
+ "title": "His Future Self Sent One Warning: Don't Let Mira Get on the Train",
+ "duration": 48.583,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 6.089,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "phonebuzz",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "standPhone",
+      "expr": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        0.5665955000821153,
+        "surprised"
+       ]
+      ],
+      "f": 1
+     }
+    ],
+    "motif": "num",
+    "hookText": "ONE WARNING FROM YOU AT 40"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 6.089,
+   "end": 10.8,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     960,
+     520,
+     1.5
+    ],
+    "expr": "awe"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 10.8,
+   "end": 14.822,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "ins": "card",
+    "lines": [
+     "Don't let Mira",
+     "get on the 8:15 train.",
+     "\u2014 you, 40"
+    ],
+    "size": 50,
+    "gap": 0.7,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   }
+  },
+  {
+   "id": "s010",
+   "start": 14.822,
+   "end": 20.252,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 3.45,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.35
+     ],
+     [
+      960,
+      600,
+      1.4700000000000002
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "reach",
+      "expr": "nervous",
+      "f": 1,
+      "look": [
+       0.5,
+       0.4
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s011",
+   "start": 20.252,
+   "end": 22.787,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      980,
+      600,
+      1.15
+     ]
+    ],
+    "who": [
+     {
+      "id": "MIRA",
+      "x": 0,
+      "pose": "handsOnHead",
+      "expr": "worried",
+      "f": -1,
+      "seed": 2,
+      "walk": [
+       1240,
+       1100,
+       0,
+       0.5
+      ]
+     },
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "shrug",
+      "expr": "nervous",
+      "f": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s012",
+   "start": 22.787,
+   "end": 27.417,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      980,
+      600,
+      1.2
+     ],
+     [
+      980,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "crouch",
+      "expr": "guilty",
+      "f": 1
+     },
+     {
+      "id": "MIRA",
+      "x": 1150,
+      "pose": "crouch",
+      "expr": "worried",
+      "f": -1,
+      "seed": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "s013",
+   "start": 27.417,
+   "end": 30.75,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whistle",
+     "gain": -12
+    },
+    {
+     "at": 0.4,
+     "name": "carpass",
+     "gain": -10
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "platform",
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      1060,
+      600,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "MIRA",
+      "x": 860,
+      "pose": "reach",
+      "expr": "shocked",
+      "f": -1,
+      "seed": 2
+     },
+     {
+      "id": "YOU",
+      "x": 1100,
+      "pose": "stand",
+      "expr": "nervous",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s014",
+   "start": 30.75,
+   "end": 37.51,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "platform",
+    "cam": [
+     [
+      980,
+      600,
+      1.3
+     ],
+     [
+      980,
+      600,
+      1.44
+     ]
+    ],
+    "who": [
+     {
+      "id": "MIRA",
+      "x": 860,
+      "pose": "sad",
+      "expr": "sad",
+      "f": -1,
+      "seed": 2
+     },
+     {
+      "id": "YOU",
+      "x": 1100,
+      "pose": "stand",
+      "expr": [
+       [
+        0,
+        "guilty"
+       ],
+       [
+        0.41050295857988156,
+        "smirk"
+       ]
+      ],
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s015",
+   "start": 37.51,
+   "end": 43.406,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "platform",
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     1100,
+     520,
+     1.5
+    ],
+    "expr": "guilty",
+    "ask": {
+     "text": "What would YOUR future self warn you about?",
+     "at": 3.696
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 43.406,
+   "end": 48.583,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 14.82,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 14.97,
+   "end": 48.583,
+   "mood": "tension",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}

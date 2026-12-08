@@ -1,0 +1,677 @@
+{
+ "title": "Everyone Gets One Redo. She Used Hers at Age 7.",
+ "duration": 54.587,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 4.84,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "hookText": "SHE USED IT AT 7",
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "AVA",
+      "x": 960,
+      "pose": "stand",
+      "expr": "tender",
+      "f": 1
+     }
+    ],
+    "motif": "num"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.84,
+   "end": 9.315,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "AVA",
+      "x": 960,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "s003",
+   "start": 9.315,
+   "end": 15.229,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "KID",
+      "x": 880,
+      "pose": "sad",
+      "expr": "cry",
+      "f": 1,
+      "s": 1.1
+     },
+     {
+      "id": "PIP",
+      "x": 1080,
+      "pose": "shrug",
+      "expr": "smirk",
+      "f": -1,
+      "s": 1.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s004",
+   "start": 15.229,
+   "end": 19.227,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "X1",
+      "x": 860,
+      "pose": "holdFront",
+      "expr": "nervous",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "X2",
+      "x": 1080,
+      "pose": "standPhone",
+      "expr": "worried",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s005",
+   "start": 19.227,
+   "end": 22.567,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "clock": "TUESDAY",
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.28
+     ]
+    ],
+    "who": [
+     {
+      "id": "AVA",
+      "x": 960,
+      "pose": "sitHands",
+      "expr": "flat",
+      "f": 1,
+      "s": 1.2,
+      "grey": 1
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s006",
+   "start": 22.567,
+   "end": 29.302,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.12
+     ]
+    ],
+    "who": [
+     {
+      "id": "AVA",
+      "x": 860,
+      "pose": "crossArms",
+      "expr": "angry",
+      "f": 1,
+      "s": 1.2,
+      "grey": 1
+     },
+     {
+      "id": "POPS",
+      "x": 1080,
+      "pose": "holdFront",
+      "expr": "smile",
+      "f": -1,
+      "seed": 2,
+      "grey": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s007",
+   "start": 29.302,
+   "end": 31.63,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "AVA",
+    "side": 1,
+    "bgCam": [
+     860,
+     520,
+     1.5
+    ],
+    "expr": "angry"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 31.63,
+   "end": 33.576,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "cam": [
+     [
+      1080,
+      600,
+      1.3
+     ],
+     [
+      1080,
+      600,
+      1.42
+     ]
+    ],
+    "who": [
+     {
+      "id": "POPS",
+      "x": 0,
+      "pose": "stand",
+      "expr": "sad",
+      "f": -1,
+      "seed": 2,
+      "walk": [
+       1080,
+       1300,
+       0,
+       0.9
+      ],
+      "grey": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s009",
+   "start": 33.576,
+   "end": 37.954,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.425,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 3.6,
+     "name": "tick",
+     "gain": -10
+    },
+    {
+     "at": 0.425,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "pops": [
+     {
+      "t": "REDO",
+      "at": 0.425,
+      "c": "gold",
+      "x": 0.5,
+      "y": 0.25,
+      "sz": 150
+     }
+    ],
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "AVA",
+      "x": 960,
+      "pose": "reach",
+      "expr": "determined",
+      "f": 1,
+      "s": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "s010",
+   "start": 37.954,
+   "end": 39.334,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "AVA",
+    "side": 1,
+    "bgCam": [
+     860,
+     520,
+     1.5
+    ],
+    "expr": "tearsmile"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 39.334,
+   "end": 42.725,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "hub": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "AVA",
+      "x": 860,
+      "pose": "sitLaugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.2
+     },
+     {
+      "id": "POPS",
+      "x": 1080,
+      "pose": "sitTalk",
+      "expr": "smirk",
+      "f": -1,
+      "seed": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "s012",
+   "start": 42.725,
+   "end": 49.41,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "vx": 960,
+    "hub": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.27
+     ]
+    ],
+    "who": [
+     {
+      "id": "AVA",
+      "x": 860,
+      "pose": "sitHands",
+      "expr": "tender",
+      "f": 1,
+      "s": 1.2
+     },
+     {
+      "id": "POPS",
+      "x": 1080,
+      "pose": "sitLaugh",
+      "expr": "laugh",
+      "f": -1,
+      "seed": 2
+     }
+    ],
+    "ask": {
+     "text": "What would YOU spend your redo on?",
+     "at": 4.383
+    }
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 49.41,
+   "end": 54.587,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 19.41,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 19.38,
+   "end": 33.78,
+   "mood": "sad",
+   "intensity": 0.28
+  },
+  {
+   "start": 33.73,
+   "end": 54.587,
+   "mood": "hopeful",
+   "intensity": 0.34
+  }
+ ],
+ "sfx": []
+}

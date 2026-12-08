@@ -1,0 +1,82 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every Friday, the villain robs the power plant. Every Friday, the hero stops him.",
+  "sec": "hook",
+  "start": 1.4,
+  "end": 7.05
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But tonight, Grey drops something as he runs. A notebook.",
+  "sec": "act1",
+  "start": 7.216,
+  "end": 11.091
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You read it on the bus home.",
+  "sec": "act1",
+  "start": 11.231,
+  "end": 13.005
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It isn't a list of crimes. It's numbers. Temperatures. Dates.",
+  "sec": "act1",
+  "start": 13.145,
+  "end": 17.332
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Week one, normal. Week twenty, high. Week forty-one, critical.",
+  "sec": "act1",
+  "start": 17.673,
+  "end": 22.058
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And at the bottom, underlined twice.",
+  "sec": "act1",
+  "start": 22.296,
+  "end": 24.32
+ },
+ {
+  "id": "L015",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "If all six cores go back, the plant melts. Friday. Five past eight.",
+  "sec": "act1",
+  "start": 24.58,
+  "end": 29.662
+ },
+ {
+  "id": "L016",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So who do you believe? The man with the cape, or the man with the notebook?",
+  "sec": "act1",
+  "start": 30.561,
+  "end": 34.847
+ }
+]

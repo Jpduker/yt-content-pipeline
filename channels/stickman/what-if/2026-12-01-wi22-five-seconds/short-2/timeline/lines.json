@@ -1,0 +1,82 @@
+[
+ {
+  "id": "L018",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She has a notebook. Every hour. Every freeze. Every person.",
+  "sec": "act2",
+  "start": 6.594,
+  "end": 10.576
+ },
+ {
+  "id": "L019",
+  "tag": "LIA",
+  "thought": false,
+  "note": "",
+  "text": "It's not random. Every freeze happens next to someone who's about to get hurt.",
+  "sec": "act2",
+  "start": 10.836,
+  "end": 14.887
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So for the rest of the day, you follow Lia. Five o'clock, a ladder. Six o'clock, a dog off its lead.",
+  "sec": "act2",
+  "start": 15.287,
+  "end": 22.057
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Seven o'clock, a toddler reaching for a hot pan. You move the pan. Lia moves the toddler.",
+  "sec": "act2",
+  "start": 22.295,
+  "end": 28.175
+ },
+ {
+  "id": "L026",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "For the first time, five seconds feels long enough.",
+  "sec": "act2",
+  "start": 28.315,
+  "end": 31.71
+ },
+ {
+  "id": "L027",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Eleven o'clock. You're walking home. Alone.",
+  "sec": "act2",
+  "start": 31.849,
+  "end": 34.906
+ },
+ {
+  "id": "L028",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The world freezes. The car on the street freezes, one step from the crossing.",
+  "sec": "act2",
+  "start": 35.247,
+  "end": 40.647
+ },
+ {
+  "id": "L029",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And the person standing in front of the car is Dad.",
+  "sec": "act2",
+  "start": 40.889,
+  "end": 43.522
+ }
+]

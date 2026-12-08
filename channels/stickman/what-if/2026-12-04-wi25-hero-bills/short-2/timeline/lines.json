@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In this world, superheroes pay for everything they break.",
+  "sec": "hook",
+  "start": 0.15,
+  "end": 3.951
+ },
+ {
+  "id": "L016",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It's from Little Volt. Twelve years old. The newest hero in Ridgeway.",
+  "sec": "act2",
+  "start": 4.193,
+  "end": 8.813
+ },
+ {
+  "id": "L017",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He broke one window saving a cat. You sent him a bill. Three hundred and forty pounds.",
+  "sec": "act2",
+  "start": 9.017,
+  "end": 14.49
+ },
+ {
+  "id": "L020",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On Friday, the alarm goes off. A building on Hill Street is on fire. A family on the top floor.",
+  "sec": "act2",
+  "start": 14.75,
+  "end": 21.45
+ },
+ {
+  "id": "L021",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every hero in Ridgeway arrives in under a minute.",
+  "sec": "act2",
+  "start": 21.591,
+  "end": 24.816
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then they stand there. On the pavement. Doing maths.",
+  "sec": "act2",
+  "start": 24.955,
+  "end": 28.248
+ },
+ {
+  "id": "L023",
+  "tag": "BRIGHT",
+  "thought": false,
+  "note": "",
+  "text": "The roof. The walls. That's three million if I go through the front.",
+  "sec": "act2",
+  "start": 28.508,
+  "end": 32.051
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The windows glow orange. A little girl is waving from the top one.",
+  "sec": "act2",
+  "start": 32.451,
+  "end": 37.436
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And not one hero moves.",
+  "sec": "act2",
+  "start": 37.576,
+  "end": 39.11
+ }
+]

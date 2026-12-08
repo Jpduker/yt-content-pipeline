@@ -1,0 +1,23 @@
+{
+ "title": "What If You Could Redo One Day, But Someone Remembered?",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "ifs",
+ "duration": 173.66,
+ "captions": false,
+ "bars": "wide",
+ "fadeIn": 0.6,
+ "fadeOut": 1.2,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": 0
+ },
+ "loudness": -14,
+ "voiceover": "input/voiceover.wav",
+ "myCaptions": true
+}

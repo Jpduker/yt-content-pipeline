@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every hero in the city can fly, or punch through walls.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 4.4
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Your only power? You can make anyone say sorry.",
+  "sec": "hook",
+  "start": 4.54,
+  "end": 7.522
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You stop a mugger. He says sorry. Then he runs off with the bag anyway.",
+  "sec": "act1",
+  "start": 8.122,
+  "end": 12.782
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The other heroes call you Captain Apology.",
+  "sec": "act1",
+  "start": 12.922,
+  "end": 15.697
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then a giant robot stomps into the city. Twenty storeys tall. Lasers. Everything.",
+  "sec": "act1",
+  "start": 15.888,
+  "end": 22.303
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The strongest heroes bounce off it like tennis balls.",
+  "sec": "act1",
+  "start": 22.443,
+  "end": 26.043
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you walk up to its foot. And you point.",
+  "sec": "act1",
+  "start": 26.183,
+  "end": 28.654
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The robot stops. A voice comes out of the speaker. Very small.",
+  "sec": "act1",
+  "start": 28.994,
+  "end": 33.129
+ },
+ {
+  "id": "L009",
+  "tag": "KID",
+  "thought": false,
+  "note": "",
+  "text": "Sorry. They closed my skate park. Nobody listened.",
+  "sec": "act1",
+  "start": 33.389,
+  "end": 36.443
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The whole city goes quiet. Then the mayor steps forward. And she says sorry too.",
+  "sec": "act1",
+  "start": 36.843,
+  "end": 42.063
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The robot sits down. Very carefully.",
+  "sec": "act1",
+  "start": 42.203,
+  "end": 44.839
+ },
+ {
+  "id": "L012",
+  "tag": "KID",
+  "thought": false,
+  "note": "",
+  "text": "Sorry. I mean, thank you.",
+  "sec": "act1",
+  "start": 45.099,
+  "end": 46.506
+ }
+]

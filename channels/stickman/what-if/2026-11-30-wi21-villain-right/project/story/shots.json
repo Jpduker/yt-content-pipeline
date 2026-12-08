@@ -1,0 +1,2315 @@
+{
+ "title": "What If the Villain Was the Only One Who Saw It Coming?",
+ "duration": 198.72,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 7.066,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "clock": "FRI 20:00",
+    "cam": [
+     [
+      960,
+      590,
+      1.0
+     ],
+     [
+      1000,
+      590,
+      1.08
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 0,
+      "pose": "stand",
+      "expr": "flat",
+      "f": 1,
+      "walk": [
+       700,
+       1000,
+       0,
+       0.45
+      ]
+     },
+     {
+      "id": "BRIGHT",
+      "x": 0,
+      "pose": "ready",
+      "expr": "determined",
+      "f": -1,
+      "walk": [
+       1500,
+       1180,
+       0.35,
+       0.8
+      ]
+     }
+    ],
+    "motif": "num"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s002",
+   "start": 7.066,
+   "end": 9.856,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      900,
+      600,
+      1.3
+     ],
+     [
+      900,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "standPhone",
+      "expr": "smirk",
+      "f": 1
+     },
+     {
+      "id": "X1",
+      "x": 1060,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "X2",
+      "x": 1290,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "seed": 3
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s003",
+   "start": 9.856,
+   "end": 14.148,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     900,
+     520,
+     1.5
+    ],
+    "expr": [
+     [
+      0,
+      "smirk"
+     ],
+     [
+      0.37861136999068035,
+      "surprised"
+     ]
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s004",
+   "start": 14.148,
+   "end": 15.448,
+   "line": "",
+   "scene": "title",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "flash",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "title",
+    "lines": [
+     "WHAT IF THE VILLAIN WAS THE",
+     "ONLY ONE WHO SAW IT COMING?"
+    ],
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "bgCam": [
+     900,
+     520,
+     0.7
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s005",
+   "start": 15.448,
+   "end": 21.524,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "cam": [
+     [
+      960,
+      590,
+      1.25
+     ],
+     [
+      960,
+      590,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 960,
+      "pose": "cheer",
+      "expr": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s006",
+   "start": 21.524,
+   "end": 23.093,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "who": "BRIGHT",
+    "side": -1,
+    "bgCam": [
+     960,
+     520,
+     1.5
+    ],
+    "expr": "joy"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s007",
+   "start": 23.093,
+   "end": 30.384,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      980,
+      590,
+      1.3
+     ],
+     [
+      980,
+      590,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 980,
+      "pose": "crossArms",
+      "expr": "flat",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s008",
+   "start": 30.384,
+   "end": 32.967,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hum",
+     "gain": -16
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.23
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 960,
+      "pose": "holdFront",
+      "expr": "flat",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s009",
+   "start": 32.967,
+   "end": 38.255,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      960,
+      590,
+      1.1
+     ],
+     [
+      980,
+      590,
+      1.15
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 820,
+      "pose": "handsOnHead",
+      "expr": "worried",
+      "f": 1
+     },
+     {
+      "id": "BRIGHT",
+      "x": 1120,
+      "pose": "point",
+      "expr": "smirk",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s010",
+   "start": 38.255,
+   "end": 45.758,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "cheer",
+     "gain": -14
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      900,
+      600,
+      1.25
+     ],
+     [
+      900,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "standPhone",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "X1",
+      "x": 1060,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "X2",
+      "x": 1290,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "seed": 3
+     }
+    ],
+    "live": "11 SUBSCRIBERS"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s011",
+   "start": 45.758,
+   "end": 49.773,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.025,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      1000,
+      600,
+      1.25
+     ],
+     [
+      1000,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 0,
+      "pose": "stand",
+      "expr": "nervous",
+      "f": 1,
+      "walk": [
+       900,
+       1250,
+       0,
+       0.7
+      ]
+     },
+     {
+      "id": "YOU",
+      "x": 760,
+      "pose": "standPhone",
+      "expr": "surprised",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s012",
+   "start": 49.773,
+   "end": 51.687,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitPhone",
+      "expr": "thinking",
+      "f": 1,
+      "look": [
+       0,
+       0.6
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s013",
+   "start": 51.687,
+   "end": 60.838,
+   "line": "",
+   "scene": "insert",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "ins": "card",
+    "lines": [
+     "WK 1   21\u00b0  normal",
+     "WK 20   68\u00b0  high",
+     "WK 41  140\u00b0  CRITICAL"
+    ],
+    "size": 44,
+    "gap": 1.1,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s014",
+   "start": 60.838,
+   "end": 63.122,
+   "line": "",
+   "scene": "insert",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "ins": "card",
+    "lines": [
+     "6 cores back in =",
+     "MELTDOWN",
+     "Fri 20:05"
+    ],
+    "size": 52,
+    "gap": 0.7,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s015",
+   "start": 63.122,
+   "end": 69.103,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     960,
+     520,
+     1.5
+    ],
+    "expr": "scared"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s016",
+   "start": 69.103,
+   "end": 75.889,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "train",
+    "so": {
+     "night": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.4
+     ],
+     [
+      960,
+      600,
+      1.52
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitPhone",
+      "expr": "worried",
+      "f": 1,
+      "look": [
+       0,
+       0.6
+      ]
+     }
+    ],
+    "ask": {
+     "text": "Who do YOU believe?",
+     "at": 4.536
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s017",
+   "start": 75.889,
+   "end": 81.999,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.08
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 0,
+      "pose": "standPhone",
+      "expr": "scared",
+      "f": 1,
+      "walk": [
+       600,
+       760,
+       0,
+       0.6
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s018",
+   "start": 81.999,
+   "end": 88.426,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "cam": [
+     [
+      1060,
+      600,
+      1.25
+     ],
+     [
+      1060,
+      600,
+      1.37
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "standPhone",
+      "expr": "surprised",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 1180,
+      "pose": "holdFront",
+      "expr": "hurt",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s019",
+   "start": 88.426,
+   "end": 90.598,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "who": "GREY",
+    "side": -1,
+    "bgCam": [
+     1180,
+     520,
+     1.5
+    ],
+    "expr": "flat"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s020",
+   "start": 90.598,
+   "end": 92.75,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     820,
+     520,
+     1.5
+    ],
+    "expr": "awe"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s021",
+   "start": 92.75,
+   "end": 98.394,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "cam": [
+     [
+      1000,
+      600,
+      1.3
+     ],
+     [
+      1000,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "stand",
+      "expr": "confused",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 1180,
+      "pose": "explain",
+      "expr": "pressed",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s022",
+   "start": 98.394,
+   "end": 100.21,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     820,
+     520,
+     1.5
+    ],
+    "expr": "confused"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s023",
+   "start": 100.21,
+   "end": 104.814,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "who": "GREY",
+    "side": -1,
+    "bgCam": [
+     1180,
+     520,
+     1.5
+    ],
+    "expr": "smirk"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s024",
+   "start": 104.814,
+   "end": 107.904,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "cam": [
+     [
+      960,
+      560,
+      0.95
+     ],
+     [
+      960,
+      560,
+      1.0
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 700,
+      "pose": "handsOnHead",
+      "expr": "scared",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 1000,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1
+     },
+     {
+      "id": "BRIGHT",
+      "x": 1260,
+      "pose": "ready",
+      "expr": "determined",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s025",
+   "start": 107.904,
+   "end": 111.439,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "live": "RIDGEWAY NEWS",
+    "cam": [
+     [
+      1260,
+      600,
+      1.4
+     ],
+     [
+      1260,
+      600,
+      1.5
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 1260,
+      "pose": "pointUp",
+      "expr": "joy",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s026",
+   "start": 111.439,
+   "end": 114.586,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "who": "BRIGHT",
+    "side": -1,
+    "bgCam": [
+     1260,
+     520,
+     1.5
+    ],
+    "expr": "determined"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s027",
+   "start": 114.586,
+   "end": 117.151,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "clock",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "clock": "20:00",
+    "cam": [
+     [
+      960,
+      520,
+      1.5
+     ],
+     [
+      960,
+      520,
+      1.62
+     ]
+    ],
+    "who": []
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s028",
+   "start": 117.151,
+   "end": 121.036,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "clock": "20:05",
+    "cam": [
+     [
+      1000,
+      600,
+      1.3
+     ],
+     [
+      1000,
+      600,
+      1.44
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "standPhone",
+      "expr": "scared",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 1120,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s029",
+   "start": 121.036,
+   "end": 124.101,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "cam": [
+     [
+      980,
+      600,
+      1.0
+     ],
+     [
+      980,
+      600,
+      1.06
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 700,
+      "pose": "standPhone",
+      "expr": "worried",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 980,
+      "pose": "stand",
+      "expr": "pressed",
+      "f": -1
+     },
+     {
+      "id": "BRIGHT",
+      "x": 1260,
+      "pose": "cheer",
+      "expr": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s030",
+   "start": 124.101,
+   "end": 127.439,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "cam": [
+     [
+      820,
+      600,
+      1.45
+     ],
+     [
+      820,
+      600,
+      1.5699999999999998
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "standPhone",
+      "expr": "determined",
+      "f": 1,
+      "look": [
+       0,
+       0.5
+      ]
+     }
+    ],
+    "live": "11 SUBSCRIBERS"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s031",
+   "start": 127.439,
+   "end": 132.758,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "live": "LIVE NOW \u00b7 11 WATCHING",
+    "cam": [
+     [
+      820,
+      560,
+      1.1
+     ],
+     [
+      1060,
+      560,
+      1.15
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 700,
+      "pose": "standPhone",
+      "expr": "determined",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 1000,
+      "pose": "holdFront",
+      "expr": "hurt",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s032",
+   "start": 132.758,
+   "end": 136.299,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     700,
+     520,
+     1.5
+    ],
+    "expr": "determined"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s033",
+   "start": 136.299,
+   "end": 141.441,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "murmur",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "live": "LIVE NOW \u00b7 2.1M WATCHING",
+    "cam": [
+     [
+      960,
+      590,
+      1.0
+     ],
+     [
+      960,
+      590,
+      1.08
+     ]
+    ],
+    "who": [
+     {
+      "id": "X1",
+      "x": 760,
+      "pose": "point",
+      "expr": "angry",
+      "f": 1,
+      "seed": 3
+     },
+     {
+      "id": "X2",
+      "x": 980,
+      "pose": "point",
+      "expr": "angry",
+      "f": 1,
+      "seed": 4
+     },
+     {
+      "id": "X3",
+      "x": 1200,
+      "pose": "handsOnHead",
+      "expr": "shocked",
+      "f": -1,
+      "seed": 5
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s034",
+   "start": 141.441,
+   "end": 144.287,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true
+    },
+    "cam": [
+     [
+      1260,
+      600,
+      1.4
+     ],
+     [
+      1260,
+      600,
+      1.5999999999999999
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 1260,
+      "pose": "stand",
+      "expr": [
+       [
+        0,
+        "confused"
+       ],
+       [
+        0.8696416022487671,
+        "worried"
+       ]
+      ],
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s035",
+   "start": 144.287,
+   "end": 150.297,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      960,
+      590,
+      1.0
+     ],
+     [
+      1060,
+      590,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "BRIGHT",
+      "x": 0,
+      "pose": "carry",
+      "expr": "determined",
+      "f": 1,
+      "walk": [
+       700,
+       1400,
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s036",
+   "start": 150.297,
+   "end": 153.961,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "powerup",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true,
+     "alarm": false,
+     "label": "CORE TEMP: NORMAL"
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 760,
+      "pose": "cheer",
+      "expr": "relief",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 1140,
+      "pose": "stand",
+      "expr": "relief",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s037",
+   "start": 153.961,
+   "end": 160.527,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "so": {
+     "control": true,
+     "alarm": false,
+     "label": "CORE TEMP: NORMAL"
+    },
+    "clock": "20:05",
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.28
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 760,
+      "pose": "stand",
+      "expr": "joy",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 1140,
+      "pose": "stand",
+      "expr": "tender",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s038",
+   "start": 160.527,
+   "end": 164.367,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      1000,
+      600,
+      1.25
+     ],
+     [
+      1000,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "OFFICER",
+      "x": 1180,
+      "pose": "stand",
+      "expr": "flat",
+      "f": -1
+     },
+     {
+      "id": "GREY",
+      "x": 940,
+      "pose": "stand",
+      "expr": "pressed",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s039",
+   "start": 164.367,
+   "end": 170.416,
+   "line": "",
+   "scene": "insert",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "ins": "card",
+    "lines": [
+     "RIDGEWAY DAILY",
+     "HERO SAVES CITY"
+    ],
+    "size": 60,
+    "gap": 0.5,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s040",
+   "start": 170.416,
+   "end": 174.092,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "hall",
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "holdFront",
+      "expr": "sad",
+      "f": 1
+     },
+     {
+      "id": "GREY",
+      "x": 1100,
+      "pose": "sit",
+      "expr": "flat",
+      "f": -1
+     }
+    ],
+    "chairs": [
+     [
+      1100,
+      -1
+     ]
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -29
+   }
+  },
+  {
+   "id": "s041",
+   "start": 174.092,
+   "end": 176.492,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "hall",
+    "who": "GREY",
+    "side": -1,
+    "bgCam": [
+     1100,
+     520,
+     1.5
+    ],
+    "expr": "smirk"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -29
+   }
+  },
+  {
+   "id": "s042",
+   "start": 176.492,
+   "end": 179.023,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "hall",
+    "who": "GREY",
+    "side": -1,
+    "bgCam": [
+     1100,
+     520,
+     1.5
+    ],
+    "expr": "tender"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -29
+   }
+  },
+  {
+   "id": "s043",
+   "start": 179.023,
+   "end": 184.488,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "bedroom",
+    "so": {
+     "night": true
+    },
+    "live": "2,000,000 SUBSCRIBERS",
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitPhone",
+      "expr": "tender",
+      "f": 1,
+      "look": [
+       0,
+       0.6
+      ]
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s044",
+   "start": 184.488,
+   "end": 188.72,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "bedroom",
+    "so": {
+     "night": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.35
+     ],
+     [
+      960,
+      600,
+      1.38
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitPhone",
+      "expr": "tender",
+      "f": 1,
+      "look": [
+       0.4,
+       0
+      ]
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ],
+    "ask": {
+     "text": "Would YOU have pressed live?",
+     "at": 1.529
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 188.72,
+   "end": 198.72,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -18
+    },
+    {
+     "at": 2.8,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "silent"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 14.35,
+   "mood": "tension",
+   "intensity": 0.3
+  },
+  {
+   "start": 15.6,
+   "end": 45.55,
+   "mood": "playful",
+   "intensity": 0.38
+  },
+  {
+   "start": 45.91,
+   "end": 73.79,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 76.04,
+   "end": 104.41,
+   "mood": "tension",
+   "intensity": 0.32
+  },
+  {
+   "start": 104.96,
+   "end": 119.54,
+   "mood": "action",
+   "intensity": 0.36
+  },
+  {
+   "start": 121.19,
+   "end": 141.68,
+   "mood": "tension",
+   "intensity": 0.34
+  },
+  {
+   "start": 144.44,
+   "end": 159.99,
+   "mood": "hopeful",
+   "intensity": 0.34
+  },
+  {
+   "start": 160.68,
+   "end": 198.72,
+   "mood": "sad",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}

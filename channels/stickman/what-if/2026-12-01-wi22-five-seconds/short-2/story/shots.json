@@ -1,0 +1,674 @@
+{
+ "title": "The 11 PM Freeze Stopped in Front of His Dad",
+ "duration": 51.649,
+ "shots": [
+  {
+   "id": "s002",
+   "start": 0.0,
+   "end": 6.444,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "canteen",
+    "freeze": true,
+    "hero": "YOU",
+    "cam": [
+     [
+      1000,
+      600,
+      1.3
+     ],
+     [
+      1000,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 0,
+      "pose": "stand",
+      "expr": "joy",
+      "f": 1,
+      "walk": [
+       800,
+       1080,
+       0.1,
+       0.9
+      ]
+     }
+    ],
+    "floaters": [
+     {
+      "k": "cup",
+      "x": 1240,
+      "y": -250
+     }
+    ],
+    "motif": "num",
+    "hookText": "EVERY FREEZE SAVES SOMEONE"
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s019",
+   "start": 6.444,
+   "end": 10.686,
+   "line": "",
+   "scene": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "platform",
+    "ins": "card",
+    "lines": [
+     "3 pm  platform  boy \u00b7 edge",
+     "4 pm  cafe  cup \u00b7 hot",
+     "5 pm  ladder  Mr Ali"
+    ],
+    "size": 40,
+    "gap": 0.9,
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s020",
+   "start": 10.686,
+   "end": 15.137,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "platform",
+    "freeze": true,
+    "hero": "YOU",
+    "awake": [
+     "LIA"
+    ],
+    "who": "LIA",
+    "side": -1,
+    "bgCam": [
+     1140,
+     520,
+     1.5
+    ],
+    "expr": "determined"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -23
+   }
+  },
+  {
+   "id": "s025",
+   "start": 15.137,
+   "end": 16.997,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "freeze": true,
+    "hero": "YOU",
+    "awake": [
+     "LIA"
+    ],
+    "cam": [
+     [
+      980,
+      600,
+      1.15
+     ],
+     [
+      980,
+      600,
+      1.23
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "reach",
+      "expr": "determined",
+      "f": 1
+     },
+     {
+      "id": "LIA",
+      "x": 1140,
+      "pose": "reach",
+      "expr": "determined",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s026",
+   "start": 16.997,
+   "end": 22.145,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "freeze": true,
+    "hero": "YOU",
+    "awake": [
+     "LIA"
+    ],
+    "cam": [
+     [
+      980,
+      600,
+      1.15
+     ],
+     [
+      980,
+      600,
+      1.23
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "crouch",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "LIA",
+      "x": 1140,
+      "pose": "point",
+      "expr": "smile",
+      "f": -1
+     }
+    ],
+    "floaters": [
+     {
+      "k": "dog",
+      "x": 1000,
+      "y": 0
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s027",
+   "start": 22.145,
+   "end": 28.165,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "freeze": true,
+    "hero": "YOU",
+    "awake": [
+     "LIA"
+    ],
+    "cam": [
+     [
+      980,
+      600,
+      1.25
+     ],
+     [
+      980,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "reach",
+      "expr": "worried",
+      "f": 1
+     },
+     {
+      "id": "LIA",
+      "x": 1160,
+      "pose": "carry",
+      "expr": "tender",
+      "f": -1
+     },
+     {
+      "id": "KID",
+      "x": 1000,
+      "pose": "reach",
+      "expr": "happy",
+      "f": 1,
+      "grey": 1,
+      "s": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "s028",
+   "start": 28.165,
+   "end": 31.699,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "dusk"
+    },
+    "cam": [
+     [
+      980,
+      600,
+      1.2
+     ],
+     [
+      980,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 860,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "look": [
+       0.6,
+       0
+      ]
+     },
+     {
+      "id": "LIA",
+      "x": 1100,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s029",
+   "start": 31.699,
+   "end": 35.097,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "wind",
+     "gain": -18
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "cam": [
+     [
+      900,
+      600,
+      1.0
+     ],
+     [
+      980,
+      600,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 0,
+      "pose": "stand",
+      "expr": "tender",
+      "f": 1,
+      "walk": [
+       600,
+       820,
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s030",
+   "start": 35.097,
+   "end": 40.739,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "freeze": true,
+    "hero": "YOU",
+    "cam": [
+     [
+      1100,
+      600,
+      1.05
+     ],
+     [
+      1100,
+      600,
+      1.1300000000000001
+     ]
+    ],
+    "car": [
+     {
+      "x": 1450,
+      "f": -1
+     }
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "stand",
+      "expr": "confused",
+      "f": 1,
+      "look": [
+       0.7,
+       0
+      ]
+     },
+     {
+      "id": "DAD",
+      "x": 1180,
+      "pose": "standPhone",
+      "expr": "neutral",
+      "f": 1,
+      "grey": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s031",
+   "start": 40.739,
+   "end": 46.472,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -8
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "night"
+    },
+    "freeze": true,
+    "hero": "YOU",
+    "cam": [
+     [
+      1220,
+      600,
+      1.4
+     ],
+     [
+      1220,
+      600,
+      1.5599999999999998
+     ]
+    ],
+    "car": [
+     {
+      "x": 1450,
+      "f": -1
+     }
+    ],
+    "who": [
+     {
+      "id": "DAD",
+      "x": 1180,
+      "pose": "standPhone",
+      "expr": "neutral",
+      "f": 1,
+      "grey": 1
+     }
+    ],
+    "ask": {
+     "text": "Full story on the channel",
+     "at": 3.533
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 46.472,
+   "end": 51.649,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 6.44,
+   "mood": "playful",
+   "intensity": 0.38
+  },
+  {
+   "start": 6.44,
+   "end": 15.14,
+   "mood": "wonder",
+   "intensity": 0.32
+  },
+  {
+   "start": 15.14,
+   "end": 31.95,
+   "mood": "wonder",
+   "intensity": 0.32
+  },
+  {
+   "start": 31.84,
+   "end": 51.649,
+   "mood": "tension",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}

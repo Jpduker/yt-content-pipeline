@@ -1,0 +1,422 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every time you make a big choice, the other option becomes a real person. Another you, living the other life.",
+  "sec": "hook",
+  "start": 1.4,
+  "end": 8.875
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "They usually move far away.",
+  "sec": "hook",
+  "start": 9.015,
+  "end": 11.19
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Today, on your birthday, all of them ring your doorbell.",
+  "sec": "hook",
+  "start": 11.33,
+  "end": 14.528
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The first one smells of garlic. Chef You. He took the cooking course you said no to at sixteen.",
+  "sec": "act1",
+  "start": 16.028,
+  "end": 21.96
+ },
+ {
+  "id": "L005",
+  "tag": "CHEF",
+  "thought": false,
+  "note": "",
+  "text": "You still eat cereal for dinner, don't you?",
+  "sec": "act1",
+  "start": 22.22,
+  "end": 24.48
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He's wearing an apron. He brought his own knives.",
+  "sec": "act1",
+  "start": 24.88,
+  "end": 27.91
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The second one wears sunglasses indoors. Famous You. He said yes to the band.",
+  "sec": "act1",
+  "start": 28.05,
+  "end": 33.55
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The third one flew in from Tokyo. He took the job you turned down.",
+  "sec": "act1",
+  "start": 33.69,
+  "end": 38.29
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And the fourth one is holding a photo. Of a wedding. With Mira.",
+  "sec": "act1",
+  "start": 38.528,
+  "end": 42.646
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He's the one who asked her. You're the one who didn't.",
+  "sec": "act1",
+  "start": 42.986,
+  "end": 46.036
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He hugs you like a brother. It's the strangest hug of your life.",
+  "sec": "act1",
+  "start": 46.176,
+  "end": 49.883
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "They sit on your sofa. All four. Eating your crisps.",
+  "sec": "act1",
+  "start": 50.723,
+  "end": 54.568
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And you've never felt so boring in your whole life.",
+  "sec": "act1",
+  "start": 54.819,
+  "end": 57.669
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Which version of you would show up?",
+  "sec": "act1",
+  "start": 58.213,
+  "end": 59.82
+ },
+ {
+  "id": "L015",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then Tokyo You explains why they came.",
+  "sec": "act2",
+  "start": 61.42,
+  "end": 63.811
+ },
+ {
+  "id": "L016",
+  "tag": "TOKYO",
+  "thought": false,
+  "note": "",
+  "text": "Every ten years, the original can be replaced. By the version with the better life.",
+  "sec": "act2",
+  "start": 64.071,
+  "end": 69.225
+ },
+ {
+  "id": "L017",
+  "tag": "CHEF",
+  "thought": false,
+  "note": "",
+  "text": "We vote. It's very democratic.",
+  "sec": "act2",
+  "start": 69.375,
+  "end": 71.165
+ },
+ {
+  "id": "L018",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "They go round the room. Chef You shows his restaurant. Tokyo You shows his view.",
+  "sec": "act2",
+  "start": 71.565,
+  "end": 76.69
+ },
+ {
+  "id": "L019",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Famous You plays a video. Forty thousand people singing a song you started in your bedroom and never finished.",
+  "sec": "act2",
+  "start": 76.83,
+  "end": 83.53
+ },
+ {
+  "id": "L020",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mira You shows his kids. They have your laugh. Your actual laugh.",
+  "sec": "act2",
+  "start": 83.67,
+  "end": 87.732
+ },
+ {
+  "id": "L021",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You start to agree with them. You'd vote against yourself too.",
+  "sec": "act2",
+  "start": 88.072,
+  "end": 91.172
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Because what have you got? A flat. A job. Cereal.",
+  "sec": "act2",
+  "start": 91.393,
+  "end": 94.673
+ },
+ {
+  "id": "L023",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So they vote. Chef, yes. Tokyo, yes. Mira, yes.",
+  "sec": "act2",
+  "start": 94.813,
+  "end": 99.563
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Famous You is the only one who doesn't vote. He's looking at your fridge.",
+  "sec": "act2",
+  "start": 99.703,
+  "end": 103.783
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You vote yes. Against yourself.",
+  "sec": "act2",
+  "start": 103.922,
+  "end": 106.143
+ },
+ {
+  "id": "L026",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Four votes to one. You're out.",
+  "sec": "act2",
+  "start": 106.283,
+  "end": 108.189
+ },
+ {
+  "id": "L027",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But Famous You is still looking at the fridge. At a list stuck on it with a magnet.",
+  "sec": "act3",
+  "start": 110.089,
+  "end": 114.739
+ },
+ {
+  "id": "L028",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Sunday. Dinner at Mum's. Bring dessert.",
+  "sec": "act3",
+  "start": 114.879,
+  "end": 117.841
+ },
+ {
+  "id": "L029",
+  "tag": "FAMOUS",
+  "thought": false,
+  "note": "",
+  "text": "You still go? Every Sunday?",
+  "sec": "act3",
+  "start": 118.101,
+  "end": 119.989
+ },
+ {
+  "id": "L030",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Every Sunday. Why?",
+  "sec": "act3",
+  "start": 120.139,
+  "end": 121.779
+ },
+ {
+  "id": "L031",
+  "tag": "FAMOUS",
+  "thought": false,
+  "note": "",
+  "text": "I haven't been home in nine years.",
+  "sec": "act3",
+  "start": 121.929,
+  "end": 123.641
+ },
+ {
+  "id": "L032",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The room goes quiet.",
+  "sec": "act3",
+  "start": 124.041,
+  "end": 125.616
+ },
+ {
+  "id": "L033",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Chef You works every Sunday. Tokyo You is nine hours away. Mira You moved her family to Canada.",
+  "sec": "act3",
+  "start": 125.756,
+  "end": 132.731
+ },
+ {
+  "id": "L034",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You chose wrong four times. And every one of those wrong choices kept you two streets from Mum.",
+  "sec": "act3",
+  "start": 132.87,
+  "end": 138.65
+ },
+ {
+  "id": "L035",
+  "tag": "CHEF",
+  "thought": false,
+  "note": "",
+  "text": "I change my vote.",
+  "sec": "act3",
+  "start": 139.411,
+  "end": 140.775
+ },
+ {
+  "id": "L036",
+  "tag": "TOKYO",
+  "thought": false,
+  "note": "",
+  "text": "Me too.",
+  "sec": "act3",
+  "start": 140.925,
+  "end": 141.65
+ },
+ {
+  "id": "L037",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It ends five to nothing. For you.",
+  "sec": "act3",
+  "start": 142.05,
+  "end": 144.85
+ },
+ {
+  "id": "L038",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So on Sunday, you bring all of them to dinner. Five of you at the door.",
+  "sec": "act3",
+  "start": 145.39,
+  "end": 149.754
+ },
+ {
+  "id": "L039",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mum doesn't even blink. She puts out four more plates.",
+  "sec": "act3",
+  "start": 149.895,
+  "end": 153.595
+ },
+ {
+  "id": "L040",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Famous You takes his sunglasses off for the first time all day.",
+  "sec": "act3",
+  "start": 153.735,
+  "end": 157.258
+ },
+ {
+  "id": "L041",
+  "tag": "MUM",
+  "thought": false,
+  "note": "",
+  "text": "I always knew there were more of you. Wash your hands.",
+  "sec": "act3",
+  "start": 157.518,
+  "end": 160.119
+ },
+ {
+  "id": "L042",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Which choice would you take back?",
+  "sec": "act3",
+  "start": 161.019,
+  "end": 162.685
+ }
+]

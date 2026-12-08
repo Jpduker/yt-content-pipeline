@@ -1,0 +1,412 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On your eighteenth birthday, you get one text from yourself. Age forty.",
+  "sec": "hook",
+  "start": 1.4,
+  "end": 6.1
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Everyone gets one warning. Just one. And you can never reply.",
+  "sec": "hook",
+  "start": 6.239,
+  "end": 10.809
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Yours says: Don't let Mira get on the 8:15 train.",
+  "sec": "hook",
+  "start": 10.95,
+  "end": 14.772
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Your friends' warnings are silly. Don't cut your own hair. Sell the blue car. Never trust a man called Gary.",
+  "sec": "act1",
+  "start": 16.272,
+  "end": 23.167
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Yours is about Mira. Your best friend since you were five.",
+  "sec": "act1",
+  "start": 23.362,
+  "end": 27.197
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mira is going to the city on Friday. A university interview. Her dream.",
+  "sec": "act1",
+  "start": 27.337,
+  "end": 32.672
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She's getting the 8:15.",
+  "sec": "act1",
+  "start": 32.812,
+  "end": 34.432
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You don't know what happens on that train. Your future self didn't say.",
+  "sec": "act1",
+  "start": 35.172,
+  "end": 39.547
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you do the only thing you can think of. On Friday morning, you hide her train ticket.",
+  "sec": "act1",
+  "start": 39.687,
+  "end": 44.857
+ },
+ {
+  "id": "L010",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "Have you seen my ticket? It was right here!",
+  "sec": "act1",
+  "start": 45.117,
+  "end": 47.252
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You help her look. For twenty minutes. You look everywhere except your pocket.",
+  "sec": "act1",
+  "start": 47.652,
+  "end": 52.142
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "At 8:15, the train leaves without her.",
+  "sec": "act1",
+  "start": 52.282,
+  "end": 55.372
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She stands on the platform and watches it go. You feel sick. You also feel like a hero.",
+  "sec": "act1",
+  "start": 55.615,
+  "end": 61.535
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "What would your future self warn you about?",
+  "sec": "act1",
+  "start": 62.375,
+  "end": 64.571
+ },
+ {
+  "id": "L015",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mira gets the 9:15. She arrives an hour late. They won't see her.",
+  "sec": "act2",
+  "start": 67.071,
+  "end": 72.236
+ },
+ {
+  "id": "L016",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then she finds the ticket. In your coat. When she borrows it because she's cold.",
+  "sec": "act2",
+  "start": 72.414,
+  "end": 77.211
+ },
+ {
+  "id": "L017",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "You did this?",
+  "sec": "act2",
+  "start": 77.471,
+  "end": 78.173
+ },
+ {
+  "id": "L018",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "I got a warning. About you. About that train.",
+  "sec": "act2",
+  "start": 78.323,
+  "end": 81.12
+ },
+ {
+  "id": "L019",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "What happened on the train?",
+  "sec": "act2",
+  "start": 81.27,
+  "end": 82.463
+ },
+ {
+  "id": "L020",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You check the news. You check it again.",
+  "sec": "act2",
+  "start": 82.863,
+  "end": 85.727
+ },
+ {
+  "id": "L021",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The 8:15 arrives at the city at 9:02. On time. Nobody hurt.",
+  "sec": "act2",
+  "start": 85.867,
+  "end": 90.163
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nothing happened on that train. Nothing at all.",
+  "sec": "act2",
+  "start": 90.303,
+  "end": 93.74
+ },
+ {
+  "id": "L023",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mira looks at you like she's never met you.",
+  "sec": "act2",
+  "start": 93.88,
+  "end": 97.031
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She moves to another city in September. She doesn't say goodbye.",
+  "sec": "act3",
+  "start": 98.931,
+  "end": 103.081
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Twenty-two years go by. You think about her every birthday.",
+  "sec": "act3",
+  "start": 103.22,
+  "end": 106.67
+ },
+ {
+  "id": "L026",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You see her name once, in a newspaper. Doctor Mira Shah. She did it anyway. A year late, because of you.",
+  "sec": "act3",
+  "start": 106.871,
+  "end": 113.608
+ },
+ {
+  "id": "L027",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then you turn forty. And your phone asks you the question.",
+  "sec": "act3",
+  "start": 115.248,
+  "end": 119.273
+ },
+ {
+  "id": "L028",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "What is your one warning to your eighteen-year-old self?",
+  "sec": "act3",
+  "start": 119.498,
+  "end": 122.848
+ },
+ {
+  "id": "L029",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You stare at it all night. And for the first time, you understand.",
+  "sec": "act3",
+  "start": 122.987,
+  "end": 126.843
+ },
+ {
+  "id": "L030",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nothing was going to happen on that train. The interview was going to go perfectly. She was going to get in. And move away.",
+  "sec": "act3",
+  "start": 127.183,
+  "end": 135.318
+ },
+ {
+  "id": "L031",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Your warning was never about saving Mira. It was about keeping her.",
+  "sec": "act3",
+  "start": 135.457,
+  "end": 139.758
+ },
+ {
+  "id": "L032",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You were forty, and lonely, and you sent it anyway.",
+  "sec": "act3",
+  "start": 139.897,
+  "end": 142.782
+ },
+ {
+  "id": "L033",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So this time, you type something different. Then you do the scariest thing you've done in twenty-two years.",
+  "sec": "act3",
+  "start": 143.723,
+  "end": 149.878
+ },
+ {
+  "id": "L034",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You call her.",
+  "sec": "act3",
+  "start": 150.018,
+  "end": 151.068
+ },
+ {
+  "id": "L035",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She answers on the first ring.",
+  "sec": "act3",
+  "start": 151.208,
+  "end": 152.826
+ },
+ {
+  "id": "L036",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "I knew you'd call today.",
+  "sec": "act3",
+  "start": 153.087,
+  "end": 154.194
+ },
+ {
+  "id": "L037",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "How?",
+  "sec": "act3",
+  "start": 154.344,
+  "end": 154.857
+ },
+ {
+  "id": "L038",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "I got a warning too. On my eighteenth. I never told you what it said.",
+  "sec": "act3",
+  "start": 155.007,
+  "end": 159.157
+ },
+ {
+  "id": "L039",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "He'll try to stop you getting on the train. Forgive him.",
+  "sec": "act3",
+  "start": 159.297,
+  "end": 162.156
+ },
+ {
+  "id": "L040",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She was never angry about the ticket. She was waiting for you to be ready.",
+  "sec": "act3",
+  "start": 163.156,
+  "end": 167.556
+ },
+ {
+  "id": "L041",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "What would you warn yourself about?",
+  "sec": "act3",
+  "start": 167.695,
+  "end": 169.32
+ }
+]

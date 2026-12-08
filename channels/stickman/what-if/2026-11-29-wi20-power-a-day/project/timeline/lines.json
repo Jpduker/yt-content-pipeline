@@ -1,0 +1,412 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On Monday, you wake up and hear the goldfish next door breathing.",
+  "sec": "hook",
+  "start": 1.4,
+  "end": 5.275
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On Tuesday, you can see through walls.",
+  "sec": "hook",
+  "start": 5.509,
+  "end": 8.279
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In this world, you get one new superpower every day. And none of them switch off.",
+  "sec": "hook",
+  "start": 8.418,
+  "end": 13.427
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Day one is super hearing.",
+  "sec": "act1",
+  "start": 14.928,
+  "end": 16.778
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You hear the bus three streets away. You hear Mum humming in the shower.",
+  "sec": "act1",
+  "start": 16.917,
+  "end": 21.467
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And through the wall, you hear your little brother Theo whispering to his teddy.",
+  "sec": "act1",
+  "start": 21.71,
+  "end": 25.608
+ },
+ {
+  "id": "L007",
+  "tag": "THEO",
+  "thought": false,
+  "note": "",
+  "text": "I wish he was home more.",
+  "sec": "act1",
+  "start": 25.868,
+  "end": 27.3
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You pretend you didn't hear it.",
+  "sec": "act1",
+  "start": 27.7,
+  "end": 29.325
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Day two, x-ray eyes. You find the TV remote. You find Dad's secret chocolate. You find out what's really in your sandwich.",
+  "sec": "act1",
+  "start": 29.864,
+  "end": 38.53
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You wish you hadn't.",
+  "sec": "act1",
+  "start": 38.669,
+  "end": 39.919
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Day three, super speed. You're at school before you've finished saying goodbye.",
+  "sec": "act1",
+  "start": 40.06,
+  "end": 44.639
+ },
+ {
+  "id": "L012",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "This is the best week of my life.",
+  "sec": "act1",
+  "start": 44.899,
+  "end": 46.842
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Day four, super strength. You open a jar of pickles. The jar is gone. So is the kitchen door.",
+  "sec": "act1",
+  "start": 47.242,
+  "end": 53.677
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But nothing switches off.",
+  "sec": "act2",
+  "start": 55.177,
+  "end": 56.852
+ },
+ {
+  "id": "L015",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "By day five, the hearing never stops. Every whisper in the city, all night long.",
+  "sec": "act2",
+  "start": 56.991,
+  "end": 62.507
+ },
+ {
+  "id": "L016",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The x-ray never closes. Even with your eyes shut, you can see the street through your eyelids.",
+  "sec": "act2",
+  "start": 62.685,
+  "end": 68.575
+ },
+ {
+  "id": "L017",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And on day five, the new power arrives. You glow.",
+  "sec": "act2",
+  "start": 68.796,
+  "end": 72.203
+ },
+ {
+  "id": "L018",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Not a nice glow. Like a light bulb that forgot it's a person.",
+  "sec": "act2",
+  "start": 72.543,
+  "end": 76.42
+ },
+ {
+  "id": "L019",
+  "tag": "MUM",
+  "thought": false,
+  "note": "",
+  "text": "Love, you're very bright this morning.",
+  "sec": "act2",
+  "start": 76.68,
+  "end": 78.42
+ },
+ {
+  "id": "L020",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Theo runs to hug you, like he always does.",
+  "sec": "act2",
+  "start": 78.82,
+  "end": 81.694
+ },
+ {
+  "id": "L021",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then you touch Theo's hand. And he screams.",
+  "sec": "act2",
+  "start": 81.834,
+  "end": 84.62
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Not because it hurts much. Because it sparks. A little blue shock, right across his fingers.",
+  "sec": "act2",
+  "start": 85.66,
+  "end": 91.458
+ },
+ {
+  "id": "L023",
+  "tag": "THEO",
+  "thought": false,
+  "note": "",
+  "text": "It's okay. It only stung a bit.",
+  "sec": "act2",
+  "start": 91.718,
+  "end": 93.448
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He's hiding his hand behind his back.",
+  "sec": "act2",
+  "start": 93.848,
+  "end": 96.273
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Theo's birthday is on day seven. He asked for one thing. A piggyback ride, like when he was small.",
+  "sec": "act2",
+  "start": 96.413,
+  "end": 103.193
+ },
+ {
+  "id": "L026",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And you can't even hold his hand.",
+  "sec": "act2",
+  "start": 103.423,
+  "end": 105.179
+ },
+ {
+  "id": "L027",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Day six, you stay in your room. All day.",
+  "sec": "act3",
+  "start": 106.979,
+  "end": 109.864
+ },
+ {
+  "id": "L028",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "A drawing slides under the door. Two stick figures holding hands. One of them is glowing. He drew sparks around both.",
+  "sec": "act3",
+  "start": 110.089,
+  "end": 117.704
+ },
+ {
+  "id": "L029",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "At midnight, day seven arrives. And with it, the last power.",
+  "sec": "act3",
+  "start": 118.243,
+  "end": 122.559
+ },
+ {
+  "id": "L030",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Words appear on your ceiling, written in light.",
+  "sec": "act3",
+  "start": 122.699,
+  "end": 125.349
+ },
+ {
+  "id": "L031",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Keep one. Lose the rest.",
+  "sec": "act3",
+  "start": 125.488,
+  "end": 127.255
+ },
+ {
+  "id": "L032",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Flight. Strength. Speed. Anyone in the world would pick one of those.",
+  "sec": "act3",
+  "start": 127.596,
+  "end": 132.001
+ },
+ {
+  "id": "L033",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you think about Monday. About a whisper through a wall.",
+  "sec": "act3",
+  "start": 132.141,
+  "end": 135.671
+ },
+ {
+  "id": "L034",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You keep day one. Super hearing. The useless one.",
+  "sec": "act3",
+  "start": 135.811,
+  "end": 139.18
+ },
+ {
+  "id": "L035",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The glow goes out. The sparks stop. The walls go solid again.",
+  "sec": "act3",
+  "start": 140.02,
+  "end": 144.49
+ },
+ {
+  "id": "L036",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "At seven in the morning, you hear it. Small feet on the stairs.",
+  "sec": "act3",
+  "start": 144.63,
+  "end": 148.124
+ },
+ {
+  "id": "L037",
+  "tag": "THEO",
+  "thought": false,
+  "note": "",
+  "text": "Is it still my birthday?",
+  "sec": "act3",
+  "start": 148.384,
+  "end": 149.837
+ },
+ {
+  "id": "L038",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You carry him round the garden on your back. Eleven times. He counts every lap.",
+  "sec": "act3",
+  "start": 150.237,
+  "end": 155.462
+ },
+ {
+  "id": "L039",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You can't fly anymore. You can't stop a train.",
+  "sec": "act3",
+  "start": 155.602,
+  "end": 158.952
+ },
+ {
+  "id": "L040",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But every night from now on, you'll hear it when Theo needs you.",
+  "sec": "act3",
+  "start": 159.156,
+  "end": 162.447
+ },
+ {
+  "id": "L041",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Which power would you keep?",
+  "sec": "act3",
+  "start": 163.287,
+  "end": 164.696
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In this world, you get stronger every time someone believes in you.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 4.725
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Ben is the weakest person alive.",
+  "sec": "hook",
+  "start": 4.865,
+  "end": 7.066
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nobody believes in Ben. Not his coach. Not his team. He can barely lift his bag.",
+  "sec": "act1",
+  "start": 7.666,
+  "end": 13.816
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then his little sister Ava draws him a medal. In crayon.",
+  "sec": "act1",
+  "start": 14.003,
+  "end": 17.483
+ },
+ {
+  "id": "L005",
+  "tag": "AVA",
+  "thought": false,
+  "note": "",
+  "text": "You'll win. I know it.",
+  "sec": "act1",
+  "start": 17.743,
+  "end": 19.169
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Ben lifts his bag with one finger.",
+  "sec": "act1",
+  "start": 19.569,
+  "end": 21.894
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On race day, Ava screams his name. So the crowd believes too. Then a thousand people.",
+  "sec": "act1",
+  "start": 22.106,
+  "end": 28.086
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Ben's first step cracks the track. His second leaves a crater.",
+  "sec": "act1",
+  "start": 28.226,
+  "end": 32.296
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But he's too strong to steer. He's heading straight for the wall.",
+  "sec": "act1",
+  "start": 32.436,
+  "end": 35.978
+ },
+ {
+  "id": "L010",
+  "tag": "BEN",
+  "thought": false,
+  "note": "",
+  "text": "Stop believing! Everyone, stop!",
+  "sec": "act1",
+  "start": 36.238,
+  "end": 38.386
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The crowd goes quiet. Except one small voice.",
+  "sec": "act1",
+  "start": 38.786,
+  "end": 41.966
+ },
+ {
+  "id": "L012",
+  "tag": "AVA",
+  "thought": false,
+  "note": "",
+  "text": "I still believe in you.",
+  "sec": "act1",
+  "start": 42.226,
+  "end": 43.654
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Ben wins by one step. Perfectly normal speed.",
+  "sec": "act1",
+  "start": 44.054,
+  "end": 47.529
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "One person is enough.",
+  "sec": "act1",
+  "start": 47.67,
+  "end": 48.896
+ }
+]

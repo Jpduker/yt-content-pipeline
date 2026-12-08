@@ -1,0 +1,379 @@
+{
+ "spec": {
+  "ssim_min": 0.9,
+  "psnr_min": 28.0,
+  "dur_tol": 0.12,
+  "outro_audio_min_db": -45,
+  "_doc": "proof frame vs golden: full-frame SSIM AND PSNR (PSNR catches a mostly-black iris frame with the SUBSCRIBE text missing: 15 dB vs 46 dB when correct)",
+  "roi_ssim_min": 0.975,
+  "audio_match_db": 15.0,
+  "_audio_doc": "final audio vs build/mix.flac (whole file and outro window): difference must be >= 15 dB below the signal (same mix ~25 dB; misplaced sfx or old mix much less)"
+ },
+ "items": [
+  {
+   "project": "2026-11-29-wi20-power-a-day/project",
+   "dest": "2026-11-29-wi20-power-a-day/final/what-if-you-gained-a-superpower-every-day-and-couldn-t-stop-1080p.mp4",
+   "duration": 177.5,
+   "outro_start": 167.5,
+   "variant": "ident",
+   "proof_t": 171.5,
+   "golden": "golden/16x9_ident.png",
+   "roi": [
+    0.55,
+    0.05,
+    0.4,
+    0.9
+   ]
+  },
+  {
+   "project": "2026-11-29-wi20-power-a-day/short-1",
+   "dest": "2026-11-29-wi20-power-a-day/final/wi20-short-1-9x16.mp4",
+   "duration": 53.136,
+   "outro_start": 47.959,
+   "variant": "iris",
+   "proof_t": 52.709,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-11-29-wi20-power-a-day/short-2",
+   "dest": "2026-11-29-wi20-power-a-day/final/wi20-short-2-9x16.mp4",
+   "duration": 49.769,
+   "outro_start": 44.592,
+   "variant": "iris",
+   "proof_t": 49.342,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-11-29-o29-believe-strength/project",
+   "dest": "shorts/2026-11-29-o29-believe-strength/final/o29-believe-strength-9x16.mp4",
+   "duration": 56.477,
+   "outro_start": 51.3,
+   "variant": "iris",
+   "proof_t": 56.05,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-11-29-o30-useless-glow/project",
+   "dest": "shorts/2026-11-29-o30-useless-glow/final/o30-useless-glow-9x16.mp4",
+   "duration": 51.227,
+   "outro_start": 46.05,
+   "variant": "iris",
+   "proof_t": 50.8,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-11-30-wi21-villain-right/project",
+   "dest": "2026-11-30-wi21-villain-right/final/what-if-the-villain-was-the-only-one-who-saw-it-coming-1080p.mp4",
+   "duration": 198.72,
+   "outro_start": 188.72,
+   "variant": "silent",
+   "proof_t": 192.32,
+   "golden": "golden/16x9_silent.png",
+   "roi": null
+  },
+  {
+   "project": "2026-11-30-wi21-villain-right/short-1",
+   "dest": "2026-11-30-wi21-villain-right/final/wi21-short-1-9x16.mp4",
+   "duration": 43.574,
+   "outro_start": 38.397,
+   "variant": "iris",
+   "proof_t": 43.147,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-11-30-wi21-villain-right/short-2",
+   "dest": "2026-11-30-wi21-villain-right/final/wi21-short-2-9x16.mp4",
+   "duration": 51.524,
+   "outro_start": 46.347,
+   "variant": "iris",
+   "proof_t": 51.097,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-11-30-o31-thief-returns/project",
+   "dest": "shorts/2026-11-30-o31-thief-returns/final/o31-thief-returns-9x16.mp4",
+   "duration": 54.307,
+   "outro_start": 49.13,
+   "variant": "iris",
+   "proof_t": 53.88,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-11-30-o32-villain-day-off/project",
+   "dest": "shorts/2026-11-30-o32-villain-day-off/final/o32-villain-day-off-9x16.mp4",
+   "duration": 52.357,
+   "outro_start": 47.18,
+   "variant": "iris",
+   "proof_t": 51.93,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-01-wi22-five-seconds/project",
+   "dest": "2026-12-01-wi22-five-seconds/final/what-if-time-stopped-for-5-seconds-every-hour-1080p.mp4",
+   "duration": 185.78,
+   "outro_start": 175.78,
+   "variant": "button",
+   "proof_t": 180.18,
+   "golden": "golden/16x9_button.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-01-wi22-five-seconds/short-1",
+   "dest": "2026-12-01-wi22-five-seconds/final/wi22-short-1-9x16.mp4",
+   "duration": 45.376,
+   "outro_start": 40.199,
+   "variant": "iris",
+   "proof_t": 44.949,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-01-wi22-five-seconds/short-2",
+   "dest": "2026-12-01-wi22-five-seconds/final/wi22-short-2-9x16.mp4",
+   "duration": 51.649,
+   "outro_start": 46.472,
+   "variant": "iris",
+   "proof_t": 51.222,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-01-o33-lia-strangers/project",
+   "dest": "shorts/2026-12-01-o33-lia-strangers/final/o33-lia-strangers-9x16.mp4",
+   "duration": 55.247,
+   "outro_start": 50.07,
+   "variant": "iris",
+   "proof_t": 54.82,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-01-o34-sunset-freeze/project",
+   "dest": "shorts/2026-12-01-o34-sunset-freeze/final/o34-sunset-freeze-9x16.mp4",
+   "duration": 50.867,
+   "outro_start": 45.69,
+   "variant": "iris",
+   "proof_t": 50.44,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-02-wi23-one-redo/project",
+   "dest": "2026-12-02-wi23-one-redo/final/what-if-you-could-redo-one-day-but-someone-remembered-1080p.mp4",
+   "duration": 173.66,
+   "outro_start": 163.66,
+   "variant": "ident",
+   "proof_t": 167.66,
+   "golden": "golden/16x9_ident.png",
+   "roi": [
+    0.55,
+    0.05,
+    0.4,
+    0.9
+   ]
+  },
+  {
+   "project": "2026-12-02-wi23-one-redo/short-1",
+   "dest": "2026-12-02-wi23-one-redo/final/wi23-short-1-9x16.mp4",
+   "duration": 55.226,
+   "outro_start": 50.049,
+   "variant": "iris",
+   "proof_t": 54.799,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-02-wi23-one-redo/short-2",
+   "dest": "2026-12-02-wi23-one-redo/final/wi23-short-2-9x16.mp4",
+   "duration": 42.022,
+   "outro_start": 36.845,
+   "variant": "iris",
+   "proof_t": 41.595,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-02-o35-redo-at-seven/project",
+   "dest": "shorts/2026-12-02-o35-redo-at-seven/final/o35-redo-at-seven-9x16.mp4",
+   "duration": 54.587,
+   "outro_start": 49.41,
+   "variant": "iris",
+   "proof_t": 54.16,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-02-o36-same-monday/project",
+   "dest": "shorts/2026-12-02-o36-same-monday/final/o36-same-monday-9x16.mp4",
+   "duration": 49.167,
+   "outro_start": 43.99,
+   "variant": "iris",
+   "proof_t": 48.74,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-03-wi24-future-warning/project",
+   "dest": "2026-12-03-wi24-future-warning/final/what-if-your-future-self-could-send-you-one-warning-1080p.mp4",
+   "duration": 182.12,
+   "outro_start": 172.12,
+   "variant": "silent",
+   "proof_t": 175.72,
+   "golden": "golden/16x9_silent.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-03-wi24-future-warning/short-1",
+   "dest": "2026-12-03-wi24-future-warning/final/wi24-short-1-9x16.mp4",
+   "duration": 48.583,
+   "outro_start": 43.406,
+   "variant": "iris",
+   "proof_t": 48.156,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-03-wi24-future-warning/short-2",
+   "dest": "2026-12-03-wi24-future-warning/final/wi24-short-2-9x16.mp4",
+   "duration": 42.259,
+   "outro_start": 37.082,
+   "variant": "iris",
+   "proof_t": 41.832,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-03-o37-letter-late/project",
+   "dest": "shorts/2026-12-03-o37-letter-late/final/o37-letter-late-9x16.mp4",
+   "duration": 49.537,
+   "outro_start": 44.36,
+   "variant": "iris",
+   "proof_t": 49.11,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-03-o38-dont-get-on-bus/project",
+   "dest": "shorts/2026-12-03-o38-dont-get-on-bus/final/o38-dont-get-on-bus-9x16.mp4",
+   "duration": 56.327,
+   "outro_start": 51.15,
+   "variant": "iris",
+   "proof_t": 55.9,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-04-wi25-hero-bills/project",
+   "dest": "2026-12-04-wi25-hero-bills/final/what-if-superheroes-had-to-pay-for-everything-they-broke-1080p.mp4",
+   "duration": 185.23,
+   "outro_start": 175.23,
+   "variant": "button",
+   "proof_t": 179.63,
+   "golden": "golden/16x9_button.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-04-wi25-hero-bills/short-1",
+   "dest": "2026-12-04-wi25-hero-bills/final/wi25-short-1-9x16.mp4",
+   "duration": 51.364,
+   "outro_start": 46.187,
+   "variant": "iris",
+   "proof_t": 50.937,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-04-wi25-hero-bills/short-2",
+   "dest": "2026-12-04-wi25-hero-bills/final/wi25-short-2-9x16.mp4",
+   "duration": 47.237,
+   "outro_start": 42.06,
+   "variant": "iris",
+   "proof_t": 46.81,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-04-o39-retire-at-18/project",
+   "dest": "shorts/2026-12-04-o39-retire-at-18/final/o39-retire-at-18-9x16.mp4",
+   "duration": 52.877,
+   "outro_start": 47.7,
+   "variant": "iris",
+   "proof_t": 52.45,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-04-o40-sorry-power/project",
+   "dest": "shorts/2026-12-04-o40-sorry-power/final/o40-sorry-power-9x16.mp4",
+   "duration": 54.087,
+   "outro_start": 48.91,
+   "variant": "iris",
+   "proof_t": 53.66,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-05-wi26-other-yous/project",
+   "dest": "2026-12-05-wi26-other-yous/final/what-if-every-big-choice-created-another-you-1080p.mp4",
+   "duration": 175.49,
+   "outro_start": 165.49,
+   "variant": "ident",
+   "proof_t": 169.49,
+   "golden": "golden/16x9_ident.png",
+   "roi": [
+    0.55,
+    0.05,
+    0.4,
+    0.9
+   ]
+  },
+  {
+   "project": "2026-12-05-wi26-other-yous/short-1",
+   "dest": "2026-12-05-wi26-other-yous/final/wi26-short-1-9x16.mp4",
+   "duration": 55.406,
+   "outro_start": 50.229,
+   "variant": "iris",
+   "proof_t": 54.979,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "2026-12-05-wi26-other-yous/short-2",
+   "dest": "2026-12-05-wi26-other-yous/final/wi26-short-2-9x16.mp4",
+   "duration": 49.616,
+   "outro_start": 44.439,
+   "variant": "iris",
+   "proof_t": 49.189,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-05-o41-coin-both/project",
+   "dest": "shorts/2026-12-05-o41-coin-both/final/o41-coin-both-9x16.mp4",
+   "duration": 54.387,
+   "outro_start": 49.21,
+   "variant": "iris",
+   "proof_t": 53.96,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  },
+  {
+   "project": "shorts/2026-12-05-o42-copies-vote/project",
+   "dest": "shorts/2026-12-05-o42-copies-vote/final/o42-copies-vote-9x16.mp4",
+   "duration": 47.977,
+   "outro_start": 42.8,
+   "variant": "iris",
+   "proof_t": 47.55,
+   "golden": "golden/9x16_iris.png",
+   "roi": null
+  }
+ ]
+}

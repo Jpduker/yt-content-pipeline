@@ -1,0 +1,731 @@
+{
+ "title": "Every Choice Makes Another You. His Copies Started Voting.",
+ "duration": 47.977,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 4.635,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "hookText": "37 COPIES OF ME",
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 860,
+      "pose": "stand",
+      "expr": "confused",
+      "f": 1
+     },
+     {
+      "id": "YOU_CARD",
+      "x": 1080,
+      "pose": "wave",
+      "expr": "smile",
+      "f": -1,
+      "seed": 5
+     }
+    ],
+    "motif": "num"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.635,
+   "end": 9.04,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.05
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU_CHEF",
+      "x": 760,
+      "pose": "crossArms",
+      "expr": "smirk",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "YOU_STAR",
+      "x": 960,
+      "pose": "crossArms",
+      "expr": "smirk",
+      "f": 1,
+      "seed": 3
+     },
+     {
+      "id": "YOU_TOKYO",
+      "x": 1160,
+      "pose": "crossArms",
+      "expr": "smirk",
+      "f": -1,
+      "seed": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "s003",
+   "start": 9.04,
+   "end": 11.675,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1.55,
+     "name": "cheer",
+     "gain": -12
+    },
+    {
+     "at": 1.55,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.02
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU_CHEF",
+      "x": 760,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "YOU_STAR",
+      "x": 960,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "seed": 3
+     },
+     {
+      "id": "YOU_TOKYO",
+      "x": 1160,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "seed": 4
+     }
+    ],
+    "pops": [
+     {
+      "t": "37 - 1",
+      "at": 1.55,
+      "c": "gold",
+      "x": 0.5,
+      "y": 0.22,
+      "sz": 110
+     }
+    ]
+   }
+  },
+  {
+   "id": "s004",
+   "start": 11.675,
+   "end": 14.804,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU_FIT",
+      "x": 960,
+      "pose": "crossArms",
+      "expr": "flat",
+      "f": 1,
+      "seed": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "s005",
+   "start": 14.804,
+   "end": 19.894,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.02
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU_CHEF",
+      "x": 760,
+      "pose": "point",
+      "expr": "angry",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "YOU_STAR",
+      "x": 960,
+      "pose": "point",
+      "expr": "angry",
+      "f": 1,
+      "seed": 3
+     },
+     {
+      "id": "YOU_TOKYO",
+      "x": 1160,
+      "pose": "point",
+      "expr": "angry",
+      "f": -1,
+      "seed": 4
+     }
+    ],
+    "floaters": [
+     {
+      "k": "paper",
+      "x": 960,
+      "y": -300
+     }
+    ]
+   }
+  },
+  {
+   "id": "s006",
+   "start": 19.894,
+   "end": 23.836,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "standPhone",
+      "expr": "thinking",
+      "f": 1,
+      "look": [
+       0,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s007",
+   "start": 23.836,
+   "end": 30.141,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 5.29,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.02
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU_CHEF",
+      "x": 760,
+      "pose": "pointBoth",
+      "expr": "angry",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "YOU_STAR",
+      "x": 960,
+      "pose": "pointBoth",
+      "expr": "angry",
+      "f": 1,
+      "seed": 3
+     },
+     {
+      "id": "YOU_TOKYO",
+      "x": 1160,
+      "pose": "pointBoth",
+      "expr": "angry",
+      "f": -1,
+      "seed": 4
+     }
+    ],
+    "pops": [
+     {
+      "t": "18 - 19",
+      "at": 0.15,
+      "c": "red",
+      "x": 0.5,
+      "y": 0.22,
+      "sz": 110
+     }
+    ],
+    "floaters": [
+     {
+      "k": "paper",
+      "x": 1040,
+      "y": -360
+     }
+    ]
+   }
+  },
+  {
+   "id": "s008",
+   "start": 30.141,
+   "end": 32.655,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "phonering",
+     "gain": -8
+    },
+    {
+     "at": 0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "standPhone",
+      "expr": "surprised",
+      "f": 1,
+      "look": [
+       0,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s009",
+   "start": 32.655,
+   "end": 36.896,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.02
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU_CHEF",
+      "x": 760,
+      "pose": "reach",
+      "expr": "shocked",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "YOU_STAR",
+      "x": 960,
+      "pose": "reach",
+      "expr": "shocked",
+      "f": 1,
+      "seed": 3
+     },
+     {
+      "id": "YOU_TOKYO",
+      "x": 1160,
+      "pose": "reach",
+      "expr": "shocked",
+      "f": -1,
+      "seed": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "s010",
+   "start": 36.896,
+   "end": 38.907,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.1800000000000002
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU_CHEF",
+      "x": 760,
+      "pose": "pointUp",
+      "expr": "joy",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "YOU_STAR",
+      "x": 960,
+      "pose": "pointUp",
+      "expr": "joy",
+      "f": 1,
+      "seed": 3
+     },
+     {
+      "id": "YOU_TOKYO",
+      "x": 1160,
+      "pose": "pointUp",
+      "expr": "joy",
+      "f": -1,
+      "seed": 4
+     }
+    ],
+    "pops": [
+     {
+      "t": "38 - 0",
+      "at": 0.15,
+      "c": "gold",
+      "x": 0.5,
+      "y": 0.22,
+      "sz": 110
+     }
+    ]
+   }
+  },
+  {
+   "id": "s011",
+   "start": 38.907,
+   "end": 42.8,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.27
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "standPhone",
+      "expr": "joy",
+      "f": 1
+     }
+    ],
+    "ask": {
+     "text": "Which version of YOU picks up?",
+     "at": 1.595
+    }
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 42.8,
+   "end": 47.977,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 20.15,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 20.04,
+   "end": 30.4,
+   "mood": "playful",
+   "intensity": 0.34
+  },
+  {
+   "start": 30.29,
+   "end": 47.977,
+   "mood": "hopeful",
+   "intensity": 0.34
+  }
+ ],
+ "sfx": []
+}

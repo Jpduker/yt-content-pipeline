@@ -1,0 +1,482 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It's twelve o'clock. The whole world just stopped.",
+  "sec": "hook",
+  "start": 1.4,
+  "end": 4.625
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every hour, on the hour, time freezes for five seconds. And you're the only one who can move.",
+  "sec": "hook",
+  "start": 4.765,
+  "end": 11.07
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "At least, that's what you thought.",
+  "sec": "hook",
+  "start": 11.209,
+  "end": 12.747
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You've had this for a month. You've used it wisely.",
+  "sec": "act1",
+  "start": 14.248,
+  "end": 17.398
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You swap your sandwich with the principal's.",
+  "sec": "act1",
+  "start": 17.537,
+  "end": 20.012
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You move the ball into the goal during the final. Your team wins. Nobody knows why.",
+  "sec": "act1",
+  "start": 20.238,
+  "end": 26.213
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Five seconds is plenty, if you plan.",
+  "sec": "act1",
+  "start": 26.353,
+  "end": 28.671
+ },
+ {
+  "id": "L008",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Three, two, one, and act normal.",
+  "sec": "act1",
+  "start": 28.931,
+  "end": 31.177
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But at three o'clock, on the station platform, something moves that shouldn't.",
+  "sec": "act1",
+  "start": 31.977,
+  "end": 36.282
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "A girl. Walking through the frozen crowd. Calmly. Like she does this every day.",
+  "sec": "act1",
+  "start": 36.423,
+  "end": 42.396
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She catches a falling coffee cup. She puts it back in a man's hand.",
+  "sec": "act1",
+  "start": 42.536,
+  "end": 47.036
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She moves a little boy's foot away from the edge of the platform.",
+  "sec": "act1",
+  "start": 47.176,
+  "end": 50.319
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then time starts again. Nobody notices. The boy never knows.",
+  "sec": "act1",
+  "start": 50.659,
+  "end": 54.915
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "What would you do with five seconds?",
+  "sec": "act1",
+  "start": 55.755,
+  "end": 57.417
+ },
+ {
+  "id": "L015",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "At four o'clock, you find her again.",
+  "sec": "act2",
+  "start": 59.917,
+  "end": 62.03
+ },
+ {
+  "id": "L016",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "You can move too.",
+  "sec": "act2",
+  "start": 62.29,
+  "end": 63.469
+ },
+ {
+  "id": "L017",
+  "tag": "LIA",
+  "thought": false,
+  "note": "",
+  "text": "I'm Lia. You're the sandwich guy.",
+  "sec": "act2",
+  "start": 63.619,
+  "end": 65.63
+ },
+ {
+  "id": "L018",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She has a notebook. Every hour. Every freeze. Every person.",
+  "sec": "act2",
+  "start": 66.03,
+  "end": 70.012
+ },
+ {
+  "id": "L019",
+  "tag": "LIA",
+  "thought": false,
+  "note": "",
+  "text": "It's not random. Every freeze happens next to someone who's about to get hurt.",
+  "sec": "act2",
+  "start": 70.272,
+  "end": 74.323
+ },
+ {
+  "id": "L020",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "A cup about to scald someone. A kid about to fall. A bike about to hit a door.",
+  "sec": "act2",
+  "start": 74.723,
+  "end": 79.903
+ },
+ {
+  "id": "L021",
+  "tag": "LIA",
+  "thought": false,
+  "note": "",
+  "text": "Five seconds to fix it. Every hour.",
+  "sec": "act2",
+  "start": 80.163,
+  "end": 82.501
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You think about the sandwich. The goal. A whole month of freezes.",
+  "sec": "act2",
+  "start": 82.901,
+  "end": 87.246
+ },
+ {
+  "id": "L023",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nobody fixed those. Because you were busy being funny.",
+  "sec": "act2",
+  "start": 87.386,
+  "end": 90.722
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So for the rest of the day, you follow Lia. Five o'clock, a ladder. Six o'clock, a dog off its lead.",
+  "sec": "act2",
+  "start": 91.562,
+  "end": 98.332
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Seven o'clock, a toddler reaching for a hot pan. You move the pan. Lia moves the toddler.",
+  "sec": "act2",
+  "start": 98.57,
+  "end": 104.45
+ },
+ {
+  "id": "L026",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "For the first time, five seconds feels long enough.",
+  "sec": "act2",
+  "start": 104.59,
+  "end": 107.985
+ },
+ {
+  "id": "L027",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Eleven o'clock. You're walking home. Alone.",
+  "sec": "act2",
+  "start": 108.124,
+  "end": 111.181
+ },
+ {
+  "id": "L028",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The world freezes. The car on the street freezes, one step from the crossing.",
+  "sec": "act2",
+  "start": 111.522,
+  "end": 116.922
+ },
+ {
+  "id": "L029",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And the person standing in front of the car is Dad.",
+  "sec": "act2",
+  "start": 117.164,
+  "end": 119.797
+ },
+ {
+  "id": "L030",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Five.",
+  "sec": "act3",
+  "start": 121.697,
+  "end": 122.022
+ },
+ {
+  "id": "L031",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You push. He doesn't move. A grown man in a frozen world weighs as much as a wall.",
+  "sec": "act3",
+  "start": 122.213,
+  "end": 127.888
+ },
+ {
+  "id": "L032",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Four.",
+  "sec": "act3",
+  "start": 128.097,
+  "end": 128.497
+ },
+ {
+  "id": "L033",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You push again. Your shoes slip.",
+  "sec": "act3",
+  "start": 128.709,
+  "end": 130.999
+ },
+ {
+  "id": "L034",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Three.",
+  "sec": "act3",
+  "start": 131.139,
+  "end": 131.989
+ },
+ {
+  "id": "L035",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then someone runs up beside you. Lia. She was following you this time.",
+  "sec": "act3",
+  "start": 132.129,
+  "end": 136.465
+ },
+ {
+  "id": "L036",
+  "tag": "LIA",
+  "thought": false,
+  "note": "",
+  "text": "Together. Now.",
+  "sec": "act3",
+  "start": 136.725,
+  "end": 137.797
+ },
+ {
+  "id": "L037",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Two.",
+  "sec": "act3",
+  "start": 138.197,
+  "end": 138.447
+ },
+ {
+  "id": "L038",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He slides. One step. Two. Onto the pavement.",
+  "sec": "act3",
+  "start": 138.587,
+  "end": 141.687
+ },
+ {
+  "id": "L039",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "One.",
+  "sec": "act3",
+  "start": 141.934,
+  "end": 142.159
+ },
+ {
+  "id": "L040",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The car rushes past. Dad blinks.",
+  "sec": "act3",
+  "start": 142.779,
+  "end": 145.168
+ },
+ {
+  "id": "L041",
+  "tag": "DAD",
+  "thought": false,
+  "note": "",
+  "text": "Huh. I could have sworn I was in the road.",
+  "sec": "act3",
+  "start": 145.428,
+  "end": 147.747
+ },
+ {
+  "id": "L042",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He never knows. That's how it works.",
+  "sec": "act3",
+  "start": 148.147,
+  "end": 150.697
+ },
+ {
+  "id": "L043",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You don't tell him. You just hold his arm the whole way home, and he lets you.",
+  "sec": "act3",
+  "start": 150.838,
+  "end": 155.297
+ },
+ {
+  "id": "L044",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Since that night, you spend every freeze like Lia does. Every single one.",
+  "sec": "act3",
+  "start": 156.136,
+  "end": 160.536
+ },
+ {
+  "id": "L045",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Until midnight on Friday. When a third person moves.",
+  "sec": "act3",
+  "start": 160.715,
+  "end": 164.645
+ },
+ {
+  "id": "L046",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "A small kid on the other side of the street. Watching you. Smiling.",
+  "sec": "act3",
+  "start": 164.784,
+  "end": 169.058
+ },
+ {
+  "id": "L047",
+  "tag": "KID",
+  "thought": false,
+  "note": "",
+  "text": "You're new.",
+  "sec": "act3",
+  "start": 169.319,
+  "end": 170.043
+ },
+ {
+  "id": "L048",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Who do you think is stopping time?",
+  "sec": "act3",
+  "start": 170.943,
+  "end": 172.975
+ }
+]

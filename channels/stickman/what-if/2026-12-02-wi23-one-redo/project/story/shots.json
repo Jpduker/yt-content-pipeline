@@ -1,0 +1,2154 @@
+{
+ "title": "What If You Could Redo One Day, But Someone Remembered?",
+ "duration": 173.66,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 5.615,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "heartbeat",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "clock": "VERSION 1",
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.44
+     ]
+    ],
+    "roll": 0.01,
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "stand",
+      "expr": "scared",
+      "f": 1,
+      "look": [
+       0,
+       -0.2
+      ]
+     }
+    ],
+    "motif": "num"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 5.615,
+   "end": 11.57,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "cam": [
+     [
+      960,
+      560,
+      0.95
+     ],
+     [
+      960,
+      560,
+      1.0
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "stand",
+      "expr": "scared",
+      "f": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s003",
+   "start": 11.57,
+   "end": 13.31,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     960,
+     520,
+     1.5
+    ],
+    "expr": "determined"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 13.31,
+   "end": 14.61,
+   "line": "",
+   "scene": "title",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "flash",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "title",
+    "lines": [
+     "WHAT IF YOU COULD REDO ONE DAY,",
+     "BUT SOMEONE REMEMBERED?"
+    ],
+    "set": "stage",
+    "bgCam": [
+     900,
+     520,
+     0.7
+    ]
+   }
+  },
+  {
+   "id": "s005",
+   "start": 14.61,
+   "end": 18.406,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "backstage"
+    },
+    "clock": "VERSION 1",
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "holdFront",
+      "expr": "nervous",
+      "f": 1,
+      "look": [
+       0,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s006",
+   "start": 18.406,
+   "end": 22.403,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.51,
+     "name": "slowmo",
+     "gain": -8
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.4
+     ]
+    ],
+    "roll": -0.012,
+    "who": [
+     {
+      "id": "YOU",
+      "x": 0,
+      "pose": "stand",
+      "expr": [
+       [
+        0,
+        "nervous"
+       ],
+       [
+        0.5529146860145102,
+        "shocked"
+       ]
+      ],
+      "f": 1,
+      "walk": [
+       760,
+       960,
+       0,
+       0.4
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s007",
+   "start": 22.403,
+   "end": 24.774,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     960,
+     520,
+     1.6
+    ],
+    "expr": "scared",
+    "roll": 0.015
+   }
+  },
+  {
+   "id": "s008",
+   "start": 24.774,
+   "end": 27.714,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "murmur",
+     "gain": -8
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "cam": [
+     [
+      960,
+      640,
+      1.0
+     ],
+     [
+      960,
+      640,
+      1.0
+     ]
+    ],
+    "chairs": [
+     [
+      700,
+      1
+     ],
+     [
+      960,
+      1
+     ],
+     [
+      1240,
+      -1
+     ]
+    ],
+    "who": [
+     {
+      "id": "X1",
+      "x": 700,
+      "pose": "sit",
+      "expr": "neutral",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "X2",
+      "x": 1240,
+      "pose": "sit",
+      "expr": "neutral",
+      "f": -1,
+      "seed": 4
+     },
+     {
+      "id": "X3",
+      "x": 960,
+      "pose": "sitLaugh",
+      "expr": "laugh",
+      "f": 1,
+      "seed": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "s009",
+   "start": 27.714,
+   "end": 33.873,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 3.92,
+     "name": "tick",
+     "gain": -8
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "hall",
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.42
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitSad",
+      "expr": "cry",
+      "f": 1,
+      "tear": 0.2
+     },
+     {
+      "id": "CLEANER",
+      "x": 1240,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -29
+   }
+  },
+  {
+   "id": "s010",
+   "start": 33.873,
+   "end": 39.974,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "bedroom",
+    "so": {
+     "night": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.44
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitSad",
+      "expr": "teary",
+      "f": 1,
+      "look": [
+       0.5,
+       0.6
+      ]
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ],
+    "floaters": [
+     {
+      "k": "coin",
+      "x": 1120,
+      "y": -180
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s011",
+   "start": 39.974,
+   "end": 41.314,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "bedroom",
+    "so": {
+     "night": true
+    },
+    "pops": [
+     {
+      "t": "REDO",
+      "at": 0.15,
+      "c": "gold",
+      "x": 0.5,
+      "y": 0.3,
+      "sz": 170
+     }
+    ],
+    "cam": [
+     [
+      960,
+      600,
+      1.4
+     ],
+     [
+      960,
+      600,
+      1.45
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "reach",
+      "expr": "determined",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s012",
+   "start": 41.314,
+   "end": 45.485,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "clock": "VERSION 2",
+    "cam": [
+     [
+      900,
+      560,
+      0.95
+     ],
+     [
+      1020,
+      560,
+      1.0
+     ]
+    ],
+    "chairs": [
+     [
+      700,
+      1
+     ],
+     [
+      1240,
+      -1
+     ]
+    ],
+    "who": [
+     {
+      "id": "X1",
+      "x": 700,
+      "pose": "sit",
+      "expr": "neutral",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "X2",
+      "x": 1240,
+      "pose": "sit",
+      "expr": "neutral",
+      "f": -1,
+      "seed": 4
+     },
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "stand",
+      "expr": "smirk",
+      "f": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s013",
+   "start": 45.485,
+   "end": 51.342,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.55,
+     "name": "cheer",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.05
+     ],
+     [
+      960,
+      600,
+      1.12
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "explain",
+      "expr": [
+       [
+        0,
+        "smirk"
+       ],
+       [
+        0.3329349496329184,
+        "laugh"
+       ]
+      ],
+      "f": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s014",
+   "start": 51.342,
+   "end": 56.631,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "applause",
+     "gain": -6
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.06
+     ]
+    ],
+    "who": [
+     {
+      "id": "X1",
+      "x": 700,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1
+     },
+     {
+      "id": "X2",
+      "x": 1220,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "seed": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "s015",
+   "start": 56.631,
+   "end": 59.821,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "hall",
+    "cam": [
+     [
+      980,
+      600,
+      1.25
+     ],
+     [
+      980,
+      600,
+      1.33
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 860,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "X3",
+      "x": 1100,
+      "pose": "standPhone",
+      "expr": "joy",
+      "f": -1,
+      "seed": 5
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -29
+   }
+  },
+  {
+   "id": "s016",
+   "start": 59.821,
+   "end": 64.035,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "bedroom",
+    "so": {
+     "night": true
+    },
+    "cam": [
+     [
+      960,
+      600,
+      1.35
+     ],
+     [
+      960,
+      600,
+      1.4900000000000002
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "sitPhone",
+      "expr": "confused",
+      "f": 1,
+      "look": [
+       0,
+       0.5
+      ]
+     }
+    ],
+    "chairs": [
+     [
+      960,
+      1
+     ]
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s017",
+   "start": 64.035,
+   "end": 67.945,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "bedroom",
+    "so": {
+     "night": true
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     960,
+     520,
+     1.5
+    ],
+    "expr": "thinking",
+    "ask": {
+     "text": "Which day would YOU redo?",
+     "at": 1.66
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s018",
+   "start": 67.945,
+   "end": 74.428,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      980,
+      600,
+      1.15
+     ],
+     [
+      980,
+      600,
+      1.18
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "sitHands",
+      "expr": "neutral",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1140,
+      "pose": "sitTalk",
+      "expr": "smile",
+      "f": -1,
+      "seed": 3
+     }
+    ],
+    "chairs": [
+     [
+      820,
+      1
+     ],
+     [
+      1140,
+      -1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s019",
+   "start": 74.428,
+   "end": 80.524,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.24
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitTalk",
+      "expr": "tender",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s020",
+   "start": 80.524,
+   "end": 83.144,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "NANA",
+    "side": -1,
+    "bgCam": [
+     1170,
+     520,
+     1.5
+    ],
+    "expr": "tender"
+   }
+  },
+  {
+   "id": "s021",
+   "start": 83.144,
+   "end": 84.089,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     750,
+     520,
+     1.5
+    ],
+    "expr": "smirk"
+   }
+  },
+  {
+   "id": "s022",
+   "start": 84.089,
+   "end": 86.513,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "NANA",
+    "side": -1,
+    "bgCam": [
+     1170,
+     520,
+     1.5
+    ],
+    "expr": "smile"
+   }
+  },
+  {
+   "id": "s023",
+   "start": 86.513,
+   "end": 88.14,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      800,
+      600,
+      1.45
+     ],
+     [
+      800,
+      600,
+      1.55
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "confused",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitTalk",
+      "expr": "smile",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s024",
+   "start": 88.14,
+   "end": 94.322,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "shimmer",
+     "gain": -14
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "backstage"
+    },
+    "clock": "VERSION 1",
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.14
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 0,
+      "pose": "stand",
+      "expr": "teary",
+      "f": 1,
+      "walk": [
+       640,
+       900,
+       0.45,
+       1
+      ],
+      "fade": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "s025",
+   "start": 94.322,
+   "end": 97.635,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     750,
+     520,
+     1.5
+    ],
+    "expr": "shocked"
+   }
+  },
+  {
+   "id": "s026",
+   "start": 97.635,
+   "end": 101.59,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "clock": "VERSION 1",
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "holdFront",
+      "expr": "teary",
+      "f": 1,
+      "fade": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "id": "s027",
+   "start": 101.59,
+   "end": 106.914,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      800,
+      600,
+      1.4
+     ],
+     [
+      800,
+      600,
+      1.54
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitSad",
+      "expr": "guilty",
+      "f": 1,
+      "look": [
+       0,
+       0.5
+      ]
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitHands",
+      "expr": "tender",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s028",
+   "start": 106.914,
+   "end": 111.149,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "NANA",
+    "side": -1,
+    "bgCam": [
+     1170,
+     520,
+     1.5
+    ],
+    "expr": "tearsmile",
+    "tear": 0.3
+   }
+  },
+  {
+   "id": "s029",
+   "start": 111.149,
+   "end": 115.395,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     750,
+     520,
+     1.5
+    ],
+    "expr": "hurt"
+   }
+  },
+  {
+   "id": "s030",
+   "start": 115.395,
+   "end": 117.461,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      1100,
+      600,
+      1.4
+     ],
+     [
+      1100,
+      600,
+      1.52
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitSad",
+      "expr": "sad",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitHands",
+      "expr": "tender",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s031",
+   "start": 117.461,
+   "end": 119.62,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "tearsmile",
+      "f": 1,
+      "look": [
+       0.6,
+       0
+      ]
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitTalk",
+      "expr": "tender",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s032",
+   "start": 119.62,
+   "end": 126.858,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "stage",
+    "so": {
+     "variant": "front"
+    },
+    "clock": "VERSION 1",
+    "cam": [
+     [
+      960,
+      600,
+      1.25
+     ],
+     [
+      960,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "holdFront",
+      "expr": "determined",
+      "f": 1,
+      "fade": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s033",
+   "start": 126.858,
+   "end": 128.781,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     750,
+     520,
+     1.5
+    ],
+    "expr": "smile"
+   }
+  },
+  {
+   "id": "s034",
+   "start": 128.781,
+   "end": 131.916,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      1100,
+      600,
+      1.35
+     ],
+     [
+      1100,
+      600,
+      1.4300000000000002
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitLaugh",
+      "expr": "laugh",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s035",
+   "start": 131.916,
+   "end": 137.121,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 4.34,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.05
+     ],
+     [
+      960,
+      600,
+      1.1
+     ]
+    ],
+    "so": {},
+    "who": [
+     {
+      "id": "POPS",
+      "x": 860,
+      "pose": "kneel",
+      "expr": "nervous",
+      "f": 1,
+      "seed": 2,
+      "fade": 0.3
+     },
+     {
+      "id": "NANA",
+      "x": 1100,
+      "pose": "handsOnHead",
+      "expr": "surprised",
+      "f": -1,
+      "seed": 3,
+      "fade": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s036",
+   "start": 137.121,
+   "end": 140.38,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "POPS",
+      "x": 860,
+      "pose": "cheer",
+      "expr": "laugh",
+      "f": 1,
+      "seed": 2,
+      "fade": 0.3
+     },
+     {
+      "id": "NANA",
+      "x": 1100,
+      "pose": "sitLaugh",
+      "expr": "laugh",
+      "f": -1,
+      "seed": 3,
+      "fade": 0.3
+     }
+    ],
+    "floaters": [
+     {
+      "k": "splash",
+      "x": 860,
+      "y": -40
+     }
+    ]
+   }
+  },
+  {
+   "id": "s037",
+   "start": 140.38,
+   "end": 142.774,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     750,
+     520,
+     1.5
+    ],
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s038",
+   "start": 142.774,
+   "end": 147.204,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "NANA",
+    "side": -1,
+    "bgCam": [
+     1170,
+     520,
+     1.5
+    ],
+    "expr": [
+     [
+      0,
+      "tender"
+     ],
+     [
+      0.32167042889390085,
+      "tearsmile"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s039",
+   "start": 147.204,
+   "end": 150.792,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.14
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "tender",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitTalk",
+      "expr": "smile",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s040",
+   "start": 150.792,
+   "end": 158.706,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "clock": "EVERY SUNDAY",
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.3099999999999998
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "tearsmile",
+      "f": 1,
+      "look": [
+       0.6,
+       0
+      ]
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitTalk",
+      "expr": "tender",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s041",
+   "start": 158.706,
+   "end": 163.66,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "hub": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.31
+     ],
+     [
+      960,
+      600,
+      1.33
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 750,
+      "pose": "sitHands",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "NANA",
+      "x": 1170,
+      "pose": "sitTalk",
+      "expr": "laugh",
+      "f": -1,
+      "seed": 3
+     }
+    ],
+    "ask": {
+     "text": "What bad day wouldn't YOU trade?",
+     "at": 2.258
+    }
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 163.66,
+   "end": 173.66,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "bands",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 0.65,
+     "name": "hit",
+     "gain": -9
+    },
+    {
+     "at": 1.2,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.3,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.7,
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": 3.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "ident"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 13.51,
+   "mood": "tension",
+   "intensity": 0.3
+  },
+  {
+   "start": 14.76,
+   "end": 40.23,
+   "mood": "sad",
+   "intensity": 0.28
+  },
+  {
+   "start": 41.46,
+   "end": 60.08,
+   "mood": "playful",
+   "intensity": 0.38
+  },
+  {
+   "start": 59.97,
+   "end": 65.84,
+   "mood": "mystery",
+   "intensity": 0.28
+  },
+  {
+   "start": 68.09,
+   "end": 96.14,
+   "mood": "calm",
+   "intensity": 0.28
+  },
+  {
+   "start": 97.78,
+   "end": 126.5,
+   "mood": "sad",
+   "intensity": 0.3
+  },
+  {
+   "start": 127.01,
+   "end": 173.66,
+   "mood": "hopeful",
+   "intensity": 0.34
+  }
+ ],
+ "sfx": []
+}

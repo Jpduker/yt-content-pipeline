@@ -1,0 +1,102 @@
+[
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Yours says: Don't let Mira get on the 8:15 train.",
+  "sec": "hook",
+  "start": 0.15,
+  "end": 3.972
+ },
+ {
+  "id": "L015",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mira gets the 9:15. She arrives an hour late. They won't see her.",
+  "sec": "act2",
+  "start": 4.172,
+  "end": 9.337
+ },
+ {
+  "id": "L016",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then she finds the ticket. In your coat. When she borrows it because she's cold.",
+  "sec": "act2",
+  "start": 9.515,
+  "end": 14.312
+ },
+ {
+  "id": "L017",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "You did this?",
+  "sec": "act2",
+  "start": 14.572,
+  "end": 15.274
+ },
+ {
+  "id": "L018",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "I got a warning. About you. About that train.",
+  "sec": "act2",
+  "start": 15.424,
+  "end": 18.221
+ },
+ {
+  "id": "L019",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "What happened on the train?",
+  "sec": "act2",
+  "start": 18.371,
+  "end": 19.564
+ },
+ {
+  "id": "L020",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You check the news. You check it again.",
+  "sec": "act2",
+  "start": 19.964,
+  "end": 22.828
+ },
+ {
+  "id": "L021",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The 8:15 arrives at the city at 9:02. On time. Nobody hurt.",
+  "sec": "act2",
+  "start": 22.968,
+  "end": 27.264
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Nothing happened on that train. Nothing at all.",
+  "sec": "act2",
+  "start": 27.404,
+  "end": 30.841
+ },
+ {
+  "id": "L023",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mira looks at you like she's never met you.",
+  "sec": "act2",
+  "start": 30.981,
+  "end": 34.132
+ }
+]

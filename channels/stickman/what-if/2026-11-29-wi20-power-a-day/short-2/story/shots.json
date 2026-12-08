@@ -1,0 +1,654 @@
+{
+ "title": "The Last Power Hurt the Person He Loved Most",
+ "duration": 49.769,
+ "shots": [
+  {
+   "id": "s003",
+   "start": 0.0,
+   "end": 5.209,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "bedroom",
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     900,
+     520,
+     1.5
+    ],
+    "expr": [
+     [
+      0,
+      "joy"
+     ],
+     [
+      0.6776732578229989,
+      "worried"
+     ]
+    ],
+    "motif": "num",
+    "hookText": "DAY 5: HE GLOWS"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s020",
+   "start": 5.209,
+   "end": 8.956,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 2.875,
+     "name": "powerup",
+     "gain": -6
+    },
+    {
+     "at": 0,
+     "name": "flash",
+     "gain": -12
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "bedroom",
+    "cam": [
+     [
+      960,
+      600,
+      1.3
+     ],
+     [
+      960,
+      600,
+      1.42
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "stand",
+      "expr": [
+       [
+        0,
+        "confused"
+       ],
+       [
+        0.6872164398185223,
+        "shocked"
+       ]
+      ],
+      "f": 1,
+      "aura": "#9ad8ff"
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s021",
+   "start": 8.956,
+   "end": 13.093,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "bedroom",
+    "cam": [
+     [
+      960,
+      560,
+      1.6
+     ],
+     [
+      960,
+      560,
+      1.7000000000000002
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 960,
+      "pose": "shrug",
+      "expr": "worried",
+      "f": 1,
+      "aura": "#9ad8ff"
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s022",
+   "start": 13.093,
+   "end": 15.233,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      1000,
+      600,
+      1.2
+     ],
+     [
+      1000,
+      600,
+      1.28
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 860,
+      "pose": "stand",
+      "expr": "nervous",
+      "f": 1,
+      "aura": "#9ad8ff"
+     },
+     {
+      "id": "MUM",
+      "x": 1160,
+      "pose": "talk",
+      "expr": "smile",
+      "f": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s023",
+   "start": 15.233,
+   "end": 18.247,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      980,
+      600,
+      1.25
+     ],
+     [
+      980,
+      600,
+      1.35
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "aura": "#9ad8ff"
+     },
+     {
+      "id": "THEO",
+      "x": 0,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.38,
+      "walk": [
+       1300,
+       1040,
+       0,
+       0.8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s024",
+   "start": 18.247,
+   "end": 22.073,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.25,
+     "name": "glitch",
+     "gain": -4
+    },
+    {
+     "at": 2.25,
+     "name": "buzz",
+     "gain": -8
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      930,
+      600,
+      1.45
+     ],
+     [
+      930,
+      600,
+      1.5699999999999998
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 820,
+      "pose": "reach",
+      "expr": [
+       [
+        0,
+        "smile"
+       ],
+       [
+        0.5096706743335092,
+        "shocked"
+       ]
+      ],
+      "f": 1,
+      "aura": "#9ad8ff"
+     },
+     {
+      "id": "THEO",
+      "x": 1040,
+      "pose": [
+       [
+        0,
+        "reach"
+       ],
+       [
+        0.5619445896497672,
+        "handsOnHead"
+       ]
+      ],
+      "expr": [
+       [
+        0,
+        "joy"
+       ],
+       [
+        0.5096706743335092,
+        "hurt"
+       ]
+      ],
+      "f": -1,
+      "s": 1.38
+     }
+    ]
+   }
+  },
+  {
+   "id": "s025",
+   "start": 22.073,
+   "end": 28.131,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "THEO",
+    "side": -1,
+    "bgCam": [
+     1040,
+     520,
+     1.5
+    ],
+    "expr": "wince"
+   }
+  },
+  {
+   "id": "s026",
+   "start": 28.131,
+   "end": 30.261,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "THEO",
+    "side": -1,
+    "bgCam": [
+     1040,
+     520,
+     1.5
+    ],
+    "expr": "tearsmile",
+    "tear": 0.3
+   }
+  },
+  {
+   "id": "s027",
+   "start": 30.261,
+   "end": 32.826,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      1040,
+      600,
+      1.4
+     ],
+     [
+      1040,
+      600,
+      1.5799999999999998
+     ]
+    ],
+    "who": [
+     {
+      "id": "THEO",
+      "x": 1040,
+      "pose": "holdFront",
+      "expr": "tearsmile",
+      "f": -1,
+      "s": 1.38
+     }
+    ]
+   }
+  },
+  {
+   "id": "s028",
+   "start": 32.826,
+   "end": 37.061,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "cam": [
+     [
+      1000,
+      600,
+      1.3
+     ],
+     [
+      1000,
+      600,
+      1.4000000000000001
+     ]
+    ],
+    "who": [
+     {
+      "id": "THEO",
+      "x": 1040,
+      "pose": "sitSmall",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.38,
+      "look": [
+       -0.4,
+       -0.3
+      ]
+     }
+    ],
+    "chairs": [
+     [
+      1040,
+      -1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s029",
+   "start": 37.061,
+   "end": 39.836,
+   "line": "",
+   "scene": "scene",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.28
+     ]
+    ],
+    "who": [
+     {
+      "id": "YOU",
+      "x": 900,
+      "pose": "cheer",
+      "expr": "laugh",
+      "f": 1,
+      "fade": 0.35
+     },
+     {
+      "id": "THEO",
+      "x": 1080,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.38,
+      "fade": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "id": "s030",
+   "start": 39.836,
+   "end": 44.592,
+   "line": "",
+   "scene": "face",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "kitchen",
+    "so": {
+     "drawing": false
+    },
+    "who": "YOU",
+    "side": 1,
+    "bgCam": [
+     760,
+     520,
+     1.5
+    ],
+    "expr": "sad",
+    "look": [
+     0,
+     0.6
+    ],
+    "ask": {
+     "text": "Full story on the channel",
+     "at": 2.556
+    }
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 44.592,
+   "end": 49.769,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 5.21,
+   "mood": "wonder",
+   "intensity": 0.32
+  },
+  {
+   "start": 5.21,
+   "end": 18.5,
+   "mood": "tension",
+   "intensity": 0.32
+  },
+  {
+   "start": 22.22,
+   "end": 49.769,
+   "mood": "sad",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}

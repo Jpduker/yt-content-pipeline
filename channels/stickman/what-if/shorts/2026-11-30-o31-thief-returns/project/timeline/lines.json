@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "For one week, every person in Ridgeway found something they'd lost on their doorstep.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 5.45
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "With a note.",
+  "sec": "hook",
+  "start": 5.589,
+  "end": 6.24
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "A wallet, missing since 2009. I was hungry. Sorry.",
+  "sec": "act1",
+  "start": 6.841,
+  "end": 10.549
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "A bike. I needed to get away. Sorry.",
+  "sec": "act1",
+  "start": 10.689,
+  "end": 13.378
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Two hundred and eleven things. Two hundred and eleven notes. All signed with a small grey G.",
+  "sec": "act1",
+  "start": 13.518,
+  "end": 20.279
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "But the last one is a teddy bear. Missing one eye. Taken from a little girl twenty years ago.",
+  "sec": "act1",
+  "start": 20.419,
+  "end": 27.253
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He finds the address. He knocks. And the woman who opens the door is wearing a police uniform.",
+  "sec": "act1",
+  "start": 27.593,
+  "end": 33.927
+ },
+ {
+  "id": "L008",
+  "tag": "OFFICER",
+  "thought": false,
+  "note": "",
+  "text": "You're under arrest.",
+  "sec": "act1",
+  "start": 34.187,
+  "end": 35.241
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He holds out the bear. Her face changes.",
+  "sec": "act1",
+  "start": 35.641,
+  "end": 38.203
+ },
+ {
+  "id": "L010",
+  "tag": "OFFICER",
+  "thought": false,
+  "note": "",
+  "text": "Mister Buttons.",
+  "sec": "act1",
+  "start": 38.463,
+  "end": 39.349
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She takes it. She looks at it for a long time. Then she closes the handcuffs. Gently.",
+  "sec": "act1",
+  "start": 39.749,
+  "end": 44.923
+ },
+ {
+  "id": "L012",
+  "tag": "OFFICER",
+  "thought": false,
+  "note": "",
+  "text": "I always wondered where he went.",
+  "sec": "act1",
+  "start": 45.183,
+  "end": 46.728
+ }
+]

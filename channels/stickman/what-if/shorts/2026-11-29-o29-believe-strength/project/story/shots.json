@@ -1,0 +1,781 @@
+{
+ "title": "In This World, You Get Stronger When Someone Believes in You",
+ "duration": 56.477,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 4.715,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "hookText": "BELIEF = STRENGTH",
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "BEN",
+      "x": 860,
+      "pose": "holdFront",
+      "expr": "nervous",
+      "f": 1
+     },
+     {
+      "id": "AVA",
+      "x": 1080,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.25
+     }
+    ],
+    "motif": "num"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.715,
+   "end": 7.516,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "BEN",
+      "x": 960,
+      "pose": "sad",
+      "expr": "sad",
+      "f": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s003",
+   "start": 7.516,
+   "end": 13.853,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.1800000000000002
+     ]
+    ],
+    "who": [
+     {
+      "id": "X1",
+      "x": 800,
+      "pose": "crossArms",
+      "expr": "flat",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "BEN",
+      "x": 1000,
+      "pose": "holdFront",
+      "expr": "hurt",
+      "f": 1
+     },
+     {
+      "id": "X2",
+      "x": 1210,
+      "pose": "shrug",
+      "expr": "smirk",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s004",
+   "start": 13.853,
+   "end": 17.593,
+   "line": "",
+   "scene": "insert",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "insert",
+    "set": "garden",
+    "day": true,
+    "ins": "kiddraw",
+    "glow": false,
+    "caption": "BEN WINS",
+    "bgCam": [
+     960,
+     700,
+     2.2
+    ]
+   }
+  },
+  {
+   "id": "s005",
+   "start": 17.593,
+   "end": 19.419,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "garden",
+    "day": true,
+    "who": "AVA",
+    "side": -1,
+    "bgCam": [
+     1080,
+     520,
+     1.5
+    ],
+    "expr": "joy"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 19.419,
+   "end": 21.956,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "powerup",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "BEN",
+      "x": 960,
+      "pose": "pointUp",
+      "expr": [
+       [
+        0,
+        "surprised"
+       ],
+       [
+        0.39416633819471775,
+        "joy"
+       ]
+      ],
+      "f": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s007",
+   "start": 21.956,
+   "end": 28.076,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "cheer",
+     "gain": -8
+    },
+    {
+     "at": 2.805,
+     "name": "applause",
+     "gain": -6
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.0
+     ],
+     [
+      960,
+      600,
+      1.08
+     ]
+    ],
+    "who": [
+     {
+      "id": "X1",
+      "x": 760,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "seed": 2
+     },
+     {
+      "id": "AVA",
+      "x": 960,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.25
+     },
+     {
+      "id": "X2",
+      "x": 1170,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "seed": 3
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s008",
+   "start": 28.076,
+   "end": 32.286,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0.825,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 2.745,
+     "name": "impact",
+     "gain": -4
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.05
+     ],
+     [
+      1060,
+      600,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "BEN",
+      "x": 0,
+      "pose": "stand",
+      "expr": "shocked",
+      "f": 1,
+      "walk": [
+       860,
+       1100,
+       0,
+       0.8
+      ],
+      "aura": "#ffd25a"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s009",
+   "start": 32.286,
+   "end": 36.088,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -8
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      1000,
+      600,
+      1.15
+     ],
+     [
+      1000,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "BEN",
+      "x": 0,
+      "pose": "handsOnHead",
+      "expr": "scared",
+      "f": 1,
+      "walk": [
+       860,
+       1080,
+       0,
+       1
+      ],
+      "aura": "#ffd25a"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s010",
+   "start": 36.088,
+   "end": 38.636,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "who": "BEN",
+    "side": 1,
+    "bgCam": [
+     1080,
+     520,
+     1.5
+    ],
+    "expr": "scared"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s011",
+   "start": 38.636,
+   "end": 42.076,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "slowmo",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "who": [
+     {
+      "id": "AVA",
+      "x": 960,
+      "pose": "holdFront",
+      "expr": "determined",
+      "f": 1,
+      "s": 1.25
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s012",
+   "start": 42.076,
+   "end": 43.904,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "who": "AVA",
+    "side": 1,
+    "bgCam": [
+     960,
+     520,
+     1.5
+    ],
+    "expr": "tender"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s013",
+   "start": 43.904,
+   "end": 47.52,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "BEN",
+      "x": 860,
+      "pose": "cheer",
+      "expr": "laugh",
+      "f": 1
+     },
+     {
+      "id": "AVA",
+      "x": 1080,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.25
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s014",
+   "start": 47.52,
+   "end": 51.3,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "so": {
+     "variant": "am"
+    },
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.22
+     ]
+    ],
+    "who": [
+     {
+      "id": "BEN",
+      "x": 860,
+      "pose": "hug",
+      "expr": "tender",
+      "f": 1
+     },
+     {
+      "id": "AVA",
+      "x": 1040,
+      "pose": "hug",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.25
+     }
+    ],
+    "ask": {
+     "text": "Who believes in YOU?",
+     "at": 1.476
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 51.3,
+   "end": 56.477,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 19.42,
+   "mood": "sad",
+   "intensity": 0.3
+  },
+  {
+   "start": 19.57,
+   "end": 38.64,
+   "mood": "wonder",
+   "intensity": 0.34
+  },
+  {
+   "start": 38.79,
+   "end": 56.477,
+   "mood": "triumph",
+   "intensity": 0.36
+  }
+ ],
+ "sfx": []
+}

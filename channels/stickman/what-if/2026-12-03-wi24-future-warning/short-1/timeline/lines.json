@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "On your eighteenth birthday, you get one text from yourself. Age forty.",
+  "sec": "hook",
+  "start": 1.4,
+  "end": 6.1
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Everyone gets one warning. Just one. And you can never reply.",
+  "sec": "hook",
+  "start": 6.239,
+  "end": 10.809
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Yours says: Don't let Mira get on the 8:15 train.",
+  "sec": "hook",
+  "start": 10.95,
+  "end": 14.772
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you do the only thing you can think of. On Friday morning, you hide her train ticket.",
+  "sec": "act1",
+  "start": 14.972,
+  "end": 20.142
+ },
+ {
+  "id": "L010",
+  "tag": "MIRA",
+  "thought": false,
+  "note": "",
+  "text": "Have you seen my ticket? It was right here!",
+  "sec": "act1",
+  "start": 20.402,
+  "end": 22.537
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You help her look. For twenty minutes. You look everywhere except your pocket.",
+  "sec": "act1",
+  "start": 22.937,
+  "end": 27.427
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "At 8:15, the train leaves without her.",
+  "sec": "act1",
+  "start": 27.567,
+  "end": 30.657
+ },
+ {
+  "id": "L013",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "She stands on the platform and watches it go. You feel sick. You also feel like a hero.",
+  "sec": "act1",
+  "start": 30.9,
+  "end": 36.82
+ },
+ {
+  "id": "L014",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "What would your future self warn you about?",
+  "sec": "act1",
+  "start": 37.66,
+  "end": 39.856
+ }
+]

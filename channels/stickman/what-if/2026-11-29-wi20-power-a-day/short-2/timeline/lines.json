@@ -1,0 +1,112 @@
+[
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In this world, you get one new superpower every day. And none of them switch off.",
+  "sec": "hook",
+  "start": 0.15,
+  "end": 5.159
+ },
+ {
+  "id": "L017",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And on day five, the new power arrives. You glow.",
+  "sec": "act2",
+  "start": 5.359,
+  "end": 8.766
+ },
+ {
+  "id": "L018",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Not a nice glow. Like a light bulb that forgot it's a person.",
+  "sec": "act2",
+  "start": 9.106,
+  "end": 12.983
+ },
+ {
+  "id": "L019",
+  "tag": "MUM",
+  "thought": false,
+  "note": "",
+  "text": "Love, you're very bright this morning.",
+  "sec": "act2",
+  "start": 13.243,
+  "end": 14.983
+ },
+ {
+  "id": "L020",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Theo runs to hug you, like he always does.",
+  "sec": "act2",
+  "start": 15.383,
+  "end": 18.257
+ },
+ {
+  "id": "L021",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then you touch Theo's hand. And he screams.",
+  "sec": "act2",
+  "start": 18.397,
+  "end": 21.183
+ },
+ {
+  "id": "L022",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Not because it hurts much. Because it sparks. A little blue shock, right across his fingers.",
+  "sec": "act2",
+  "start": 22.223,
+  "end": 28.021
+ },
+ {
+  "id": "L023",
+  "tag": "THEO",
+  "thought": false,
+  "note": "",
+  "text": "It's okay. It only stung a bit.",
+  "sec": "act2",
+  "start": 28.281,
+  "end": 30.011
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "He's hiding his hand behind his back.",
+  "sec": "act2",
+  "start": 30.411,
+  "end": 32.836
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Theo's birthday is on day seven. He asked for one thing. A piggyback ride, like when he was small.",
+  "sec": "act2",
+  "start": 32.976,
+  "end": 39.756
+ },
+ {
+  "id": "L026",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "And you can't even hold his hand.",
+  "sec": "act2",
+  "start": 39.986,
+  "end": 41.742
+ }
+]

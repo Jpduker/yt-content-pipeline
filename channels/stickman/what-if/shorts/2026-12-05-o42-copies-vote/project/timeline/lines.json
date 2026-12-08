@@ -1,0 +1,102 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Every time you make a choice, the other option becomes another you.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 4.645
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You now have thirty-seven copies. And they've started voting.",
+  "sec": "hook",
+  "start": 4.785,
+  "end": 8.59
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Dinner. Pizza wins, thirty-seven to one. The one is Healthy You. Nobody likes Healthy You.",
+  "sec": "act1",
+  "start": 9.19,
+  "end": 14.815
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Haircut. The vote ends in a fight. Three of you shave your heads in protest.",
+  "sec": "act1",
+  "start": 14.954,
+  "end": 19.904
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then the big one. A job, far away. Should you move?",
+  "sec": "act1",
+  "start": 20.044,
+  "end": 23.646
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Eighteen say go. Nineteen say stay. They argue for six hours. Someone throws a cushion.",
+  "sec": "act1",
+  "start": 23.986,
+  "end": 30.151
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then your phone rings. Mum.",
+  "sec": "act1",
+  "start": 30.291,
+  "end": 32.666
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The room goes silent. Thirty-eight hands reach for one phone.",
+  "sec": "act1",
+  "start": 32.805,
+  "end": 36.905
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "There's never been a vote this fast.",
+  "sec": "act1",
+  "start": 37.046,
+  "end": 38.797
+ },
+ {
+  "id": "L010",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Thirty-eight to nothing.",
+  "sec": "act1",
+  "start": 39.057,
+  "end": 40.402
+ }
+]

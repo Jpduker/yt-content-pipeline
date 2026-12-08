@@ -1,0 +1,705 @@
+{
+ "title": "Every Villain Gets One Day Off. He Babysits the Hero's Kid.",
+ "duration": 52.357,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 4.19,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "hookText": "VILLAIN DAY OFF",
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.25
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 960,
+      "pose": "crossArms",
+      "expr": "smirk",
+      "f": 1
+     }
+    ],
+    "motif": "num"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.19,
+   "end": 8.522,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.12
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 860,
+      "pose": "crossArms",
+      "expr": "flat",
+      "f": 1
+     },
+     {
+      "id": "KID",
+      "x": 1080,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s003",
+   "start": 8.522,
+   "end": 12.612,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "flat",
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 860,
+      "pose": "holdFront",
+      "expr": "flat",
+      "f": 1
+     },
+     {
+      "id": "BRIGHT",
+      "x": 1080,
+      "pose": "holdFront",
+      "expr": "flat",
+      "f": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s004",
+   "start": 12.612,
+   "end": 17.077,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "garden",
+    "day": true,
+    "who": "KID",
+    "side": -1,
+    "bgCam": [
+     1080,
+     520,
+     1.5
+    ],
+    "expr": "determined"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 17.077,
+   "end": 20.537,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 2.175,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.1
+     ],
+     [
+      960,
+      600,
+      1.1
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 0,
+      "pose": "stand",
+      "expr": "nervous",
+      "f": -1,
+      "walk": [
+       1100,
+       840,
+       0,
+       0.6
+      ]
+     },
+     {
+      "id": "KID",
+      "x": 0,
+      "pose": "cheer",
+      "expr": "laugh",
+      "f": -1,
+      "s": 1.1,
+      "walk": [
+       1260,
+       1040,
+       0.1,
+       0.7
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s006",
+   "start": 20.537,
+   "end": 22.927,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      960,
+      600,
+      1.15
+     ],
+     [
+      960,
+      600,
+      1.15
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 860,
+      "pose": "fall",
+      "expr": "wince",
+      "f": 1
+     },
+     {
+      "id": "KID",
+      "x": 1080,
+      "pose": "kick",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s007",
+   "start": 22.927,
+   "end": 28.454,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -18
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "clock": "16:00",
+    "cam": [
+     [
+      960,
+      600,
+      1.2
+     ],
+     [
+      960,
+      600,
+      1.3
+     ]
+    ],
+    "chairs": [
+     [
+      880,
+      1
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 880,
+      "pose": "sitArms",
+      "expr": "flat",
+      "f": 1
+     },
+     {
+      "id": "KID",
+      "x": 1100,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s008",
+   "start": 28.454,
+   "end": 35.109,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      980,
+      600,
+      1.05
+     ],
+     [
+      980,
+      600,
+      1.08
+     ]
+    ],
+    "chairs": [
+     [
+      820,
+      1
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 820,
+      "pose": "sitArms",
+      "expr": "flat",
+      "f": 1
+     },
+     {
+      "id": "KID",
+      "x": 1000,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.1
+     },
+     {
+      "id": "BRIGHT",
+      "x": 1200,
+      "pose": "handsOnHead",
+      "expr": "shocked",
+      "f": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s009",
+   "start": 35.109,
+   "end": 36.421,
+   "line": "",
+   "scene": "face",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "face",
+    "set": "garden",
+    "day": true,
+    "who": "BRIGHT",
+    "side": -1,
+    "bgCam": [
+     1200,
+     520,
+     1.5
+    ],
+    "expr": "shocked"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 36.421,
+   "end": 39.861,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "cheer",
+     "gain": -12
+    }
+   ],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      900,
+      600,
+      1.2
+     ],
+     [
+      900,
+      600,
+      1.3
+     ]
+    ],
+    "chairs": [
+     [
+      820,
+      1
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 820,
+      "pose": "sitArms",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "KID",
+      "x": 960,
+      "pose": "pointUp",
+      "expr": "joy",
+      "f": -1,
+      "s": 1.1,
+      "dy": -60
+     }
+    ]
+   }
+  },
+  {
+   "id": "s011",
+   "start": 39.861,
+   "end": 43.443,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      980,
+      600,
+      1.1
+     ],
+     [
+      980,
+      600,
+      1.12
+     ]
+    ],
+    "chairs": [
+     [
+      820,
+      1
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 820,
+      "pose": "sitArms",
+      "expr": "smirk",
+      "f": 1
+     },
+     {
+      "id": "BRIGHT",
+      "x": 1140,
+      "pose": "stand",
+      "expr": [
+       [
+        0,
+        "confused"
+       ],
+       [
+        0.4466778336125073,
+        "smirk"
+       ]
+      ],
+      "f": -1
+     }
+    ]
+   }
+  },
+  {
+   "id": "s012",
+   "start": 43.443,
+   "end": 47.18,
+   "line": "",
+   "scene": "scene",
+   "bars": null,
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [],
+   "captions": true,
+   "params": {
+    "k": "scene",
+    "set": "garden",
+    "day": true,
+    "vx": 960,
+    "cam": [
+     [
+      980,
+      600,
+      1.2
+     ],
+     [
+      980,
+      600,
+      1.22
+     ]
+    ],
+    "chairs": [
+     [
+      820,
+      1
+     ]
+    ],
+    "who": [
+     {
+      "id": "GREY",
+      "x": 820,
+      "pose": "sitArms",
+      "expr": "smile",
+      "f": 1
+     },
+     {
+      "id": "BRIGHT",
+      "x": 1140,
+      "pose": "crossArms",
+      "expr": "smirk",
+      "f": -1
+     }
+    ],
+    "ask": {
+     "text": "Who would YOU trust with your kid?",
+     "at": 1.436
+    }
+   }
+  },
+  {
+   "id": "sOUT",
+   "start": 47.18,
+   "end": 52.357,
+   "line": "",
+   "scene": "outro",
+   "bars": "none",
+   "in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "sfx": [
+    {
+     "at": 2.66,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.92,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.62,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "captions": false,
+   "params": {
+    "k": "outro",
+    "v": "iris",
+    "line": "See you between the ifs!"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 28.51,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 28.6,
+   "end": 40.12,
+   "mood": "playful",
+   "intensity": 0.36
+  },
+  {
+   "start": 40.01,
+   "end": 52.357,
+   "mood": "hopeful",
+   "intensity": 0.34
+  }
+ ],
+ "sfx": []
+}

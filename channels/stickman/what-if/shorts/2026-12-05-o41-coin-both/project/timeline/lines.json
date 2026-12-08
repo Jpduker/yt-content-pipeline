@@ -1,0 +1,112 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You flip a coin. Heads, you stay home. Tails, you leave for the city.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 5.19
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It lands on its edge. And both sides happen.",
+  "sec": "hook",
+  "start": 5.39,
+  "end": 8.358
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "There are two of you now. One unpacks his bag. One gets on the train.",
+  "sec": "act1",
+  "start": 8.958,
+  "end": 13.758
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Heads-you stays. Works at the bakery. Learns Mum's bread recipe. Never sees the ocean.",
+  "sec": "act1",
+  "start": 13.898,
+  "end": 20.288
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Tails-you leaves. Big job. Tall buildings. But he eats dinner alone most nights.",
+  "sec": "act1",
+  "start": 20.521,
+  "end": 26.392
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Ten years later, on Mum's birthday, you both knock on the same door. At the same time.",
+  "sec": "act1",
+  "start": 26.732,
+  "end": 32.457
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "You stare at each other. Same face. Different shoes.",
+  "sec": "act1",
+  "start": 32.597,
+  "end": 36.144
+ },
+ {
+  "id": "L008",
+  "tag": "TWIN",
+  "thought": false,
+  "note": "",
+  "text": "Is the city nice?",
+  "sec": "act1",
+  "start": 36.404,
+  "end": 37.622
+ },
+ {
+  "id": "L009",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Is the bread still good?",
+  "sec": "act1",
+  "start": 37.772,
+  "end": 39.097
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you trade one thing each. A photo of the ocean. A handwritten recipe.",
+  "sec": "act1",
+  "start": 39.497,
+  "end": 44.487
+ },
+ {
+  "id": "L011",
+  "tag": "MUM",
+  "thought": false,
+  "note": "",
+  "text": "Same time next year. Both of you.",
+  "sec": "act1",
+  "start": 44.747,
+  "end": 46.809
+ }
+]

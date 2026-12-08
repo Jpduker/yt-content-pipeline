@@ -1,0 +1,23 @@
+{
+ "title": "His Future Self Sent One Warning: Don't Let Mira Get on the Train",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "ifs",
+ "duration": 48.583,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0.15,
+ "fadeOut": 0.3,
+ "music": {
+  "enabled": true,
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": 0
+ },
+ "loudness": -14,
+ "voiceover": "input/voiceover.wav",
+ "myCaptions": true
+}

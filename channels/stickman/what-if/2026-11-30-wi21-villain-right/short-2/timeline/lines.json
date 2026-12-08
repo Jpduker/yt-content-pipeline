@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L017",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So you sneak into the plant with your camera. The control screen is red. Everything is red.",
+  "sec": "act2",
+  "start": 0.15,
+  "end": 6.12
+ },
+ {
+  "id": "L018",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Grey is there. But he isn't stealing. He's pulling out a core with his bare hands. They're burnt.",
+  "sec": "act2",
+  "start": 6.26,
+  "end": 12.427
+ },
+ {
+  "id": "L019",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "You're the kid with the camera.",
+  "sec": "act2",
+  "start": 12.687,
+  "end": 14.709
+ },
+ {
+  "id": "L020",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "You're not robbing it. You're cooling it.",
+  "sec": "act2",
+  "start": 14.859,
+  "end": 16.861
+ },
+ {
+  "id": "L021",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "Every week. One core at a time. Bright puts them back, and I take them out again.",
+  "sec": "act2",
+  "start": 17.011,
+  "end": 22.505
+ },
+ {
+  "id": "L022",
+  "tag": "YOU",
+  "thought": false,
+  "note": "",
+  "text": "Why didn't you just tell someone?",
+  "sec": "act2",
+  "start": 22.655,
+  "end": 24.321
+ },
+ {
+  "id": "L023",
+  "tag": "GREY",
+  "thought": false,
+  "note": "",
+  "text": "I did. I'm a villain. Nobody reads a villain's email.",
+  "sec": "act2",
+  "start": 24.471,
+  "end": 28.275
+ },
+ {
+  "id": "L024",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then the roof opens, and gold light fills the room.",
+  "sec": "act2",
+  "start": 29.075,
+  "end": 32.025
+ },
+ {
+  "id": "L025",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Captain Bright. Live on every screen in the city.",
+  "sec": "act2",
+  "start": 32.165,
+  "end": 35.44
+ },
+ {
+  "id": "L026",
+  "tag": "BRIGHT",
+  "thought": false,
+  "note": "",
+  "text": "It's over, Grey. All six cores go back tonight.",
+  "sec": "act2",
+  "start": 35.7,
+  "end": 38.447
+ },
+ {
+  "id": "L027",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The clock on the wall says eight o'clock.",
+  "sec": "act2",
+  "start": 38.847,
+  "end": 41.272
+ },
+ {
+  "id": "L028",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The plant melts at five past.",
+  "sec": "act2",
+  "start": 41.412,
+  "end": 43.397
+ }
+]

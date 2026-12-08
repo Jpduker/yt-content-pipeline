@@ -1,0 +1,18 @@
+const { E: ENG, setStyle } = __core, { POSES } = __rig2d, { CAST } = __cast, { drawChar, bust, EX } = __chars;
+setStyle('ifs');
+const ids = Object.keys(CAST), COLS = 8, CW = 240, CH = 380, BUSTH = 300, TOP = 50, cv = document.getElementById('c'), g = cv.getContext('2d');
+const rows = Math.ceil(ids.length / COLS); cv.width = COLS * CW; cv.height = TOP + rows * CH + BUSTH;
+ENG.W = cv.width; ENG.H = cv.height;
+const sel = (id, opts, def) => { const s = document.getElementById(id); for (const o of opts) { const e = document.createElement('option'); e.textContent = o; if (o === def) e.selected = true; s.appendChild(e); } s.onchange = draw; return s; };
+const P = sel('pose', Object.keys(POSES), 'stand'), X = sel('expr', Object.keys(EX), 'happy'), F = document.getElementById('face'); F.onchange = draw;
+function draw() {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#F4EFE6'; g.fillRect(0, 0, cv.width, cv.height);
+  ids.forEach((id, i) => { const cx = (i % COLS) * CW + CW / 2, cy = TOP + Math.floor(i / COLS) * CH + CH - 70;
+    g.fillStyle = 'rgba(0,0,0,.08)'; g.beginPath(); g.ellipse(cx, cy, 60, 10, 0, 0, 7); g.fill();
+    try { drawChar(g, id, { x: cx, y: cy, s: 1.25, facing: +F.value, pose: POSES[P.value], expr: X.value }, 0); } catch (e) { g.fillStyle = 'red'; g.fillText('ERR ' + e.message, cx - 100, cy - 100); }
+    g.fillStyle = '#333'; g.font = '700 16px system-ui'; g.textAlign = 'center'; g.fillText(id, cx, cy + 40); });
+  const by = TOP + rows * CH + BUSTH / 2; g.fillStyle = '#333'; g.font = '700 16px system-ui'; g.textAlign = 'left'; g.fillText('close-up bust (face shots)', 20, TOP + rows * CH + 24);
+  ['YOU', 'THEO', 'MUM', 'DAD'].filter(id => CAST[id]).forEach((id, i) => { try { bust(g, 200 + i * 340, by + 20, 90, id, { expr: X.value }); } catch (e) {} });
+}
+document.fonts && document.fonts.ready.then(draw); draw();
+</script></body></html>

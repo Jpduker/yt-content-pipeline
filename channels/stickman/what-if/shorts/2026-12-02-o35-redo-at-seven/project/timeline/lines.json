@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In this world, everyone gets one redo. One day, done again.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 4.85
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Ava used hers when she was seven. Everybody says she wasted it.",
+  "sec": "hook",
+  "start": 4.99,
+  "end": 8.865
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Seven-year-olds use redos on spilled ice cream. Lost games. Bad haircuts.",
+  "sec": "act1",
+  "start": 9.465,
+  "end": 15.24
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Grown-ups save theirs for exams, weddings, job interviews.",
+  "sec": "act1",
+  "start": 15.379,
+  "end": 19.164
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Ava used hers on a Tuesday. A boring one.",
+  "sec": "act1",
+  "start": 19.377,
+  "end": 22.577
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Grandad came round to play cards. But she was busy. She was angry about something she can't even remember.",
+  "sec": "act1",
+  "start": 22.717,
+  "end": 29.192
+ },
+ {
+  "id": "L007",
+  "tag": "AVA",
+  "thought": false,
+  "note": "",
+  "text": "Go away. I hate you.",
+  "sec": "act1",
+  "start": 29.452,
+  "end": 31.38
+ },
+ {
+  "id": "L008",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "That was the last time she saw him.",
+  "sec": "act1",
+  "start": 31.78,
+  "end": 33.53
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So she pressed the button. Same Tuesday. Same knock on the door.",
+  "sec": "act1",
+  "start": 33.726,
+  "end": 37.844
+ },
+ {
+  "id": "L010",
+  "tag": "AVA",
+  "thought": false,
+  "note": "",
+  "text": "Stay for cake.",
+  "sec": "act1",
+  "start": 38.104,
+  "end": 39.084
+ },
+ {
+  "id": "L011",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "They ate cake. He cheated at cards. She let him.",
+  "sec": "act1",
+  "start": 39.484,
+  "end": 42.659
+ },
+ {
+  "id": "L012",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It was the last time she saw him. This time, the last thing was cake.",
+  "sec": "act1",
+  "start": 42.875,
+  "end": 47.008
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "L001",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "In this world, every villain gets one day off a year.",
+  "sec": "hook",
+  "start": 0.5,
+  "end": 4.2
+ },
+ {
+  "id": "L002",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Mister Grey spends his babysitting Captain Bright's six-year-old.",
+  "sec": "hook",
+  "start": 4.34,
+  "end": 8.072
+ },
+ {
+  "id": "L003",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "It was a trade. Nobody remembers whose idea it was.",
+  "sec": "act1",
+  "start": 8.672,
+  "end": 12.622
+ },
+ {
+  "id": "L004",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The kid has one rule. We play heroes. And you're the bad guy.",
+  "sec": "act1",
+  "start": 12.762,
+  "end": 17.087
+ },
+ {
+  "id": "L005",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "So Grey loses. He loses at tag. He loses at sword fights with a pool noodle.",
+  "sec": "act1",
+  "start": 17.227,
+  "end": 22.852
+ },
+ {
+  "id": "L006",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "By four o'clock, Grey is tied to a garden chair with a skipping rope. Defeated.",
+  "sec": "act1",
+  "start": 23.077,
+  "end": 28.264
+ },
+ {
+  "id": "L007",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Then Captain Bright comes home early. He sees his greatest enemy, tied up, wearing a paper crown.",
+  "sec": "act1",
+  "start": 28.604,
+  "end": 34.999
+ },
+ {
+  "id": "L008",
+  "tag": "BRIGHT",
+  "thought": false,
+  "note": "",
+  "text": "What is happening?",
+  "sec": "act1",
+  "start": 35.259,
+  "end": 36.171
+ },
+ {
+  "id": "L009",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "The kid stands on Grey's lap and raises a fist.",
+  "sec": "act1",
+  "start": 36.571,
+  "end": 39.871
+ },
+ {
+  "id": "L010",
+  "tag": "N",
+  "thought": false,
+  "note": "",
+  "text": "Grey winks at Bright. Bright pretends he didn't see it.",
+  "sec": "act1",
+  "start": 40.011,
+  "end": 43.333
+ },
+ {
+  "id": "L011",
+  "tag": "BRIGHT",
+  "thought": false,
+  "note": "",
+  "text": "Same time next year?",
+  "sec": "act1",
+  "start": 43.593,
+  "end": 44.779
+ }
+]
