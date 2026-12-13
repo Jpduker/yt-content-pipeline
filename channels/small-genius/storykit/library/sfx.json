@@ -1,0 +1,272 @@
+{
+ "clang": {
+  "file": "spike/151624_clank_car_crash_collision_by_qubodup.mp3",
+  "st": 0,
+  "len": 0.5,
+  "db": -13,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "tick_metal": {
+  "file": "spike/151624_clank_car_crash_collision_by_qubodup.mp3",
+  "st": 0,
+  "len": 0.09,
+  "db": -22,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "phone_buzz": {
+  "file": "spike/179012_cell_phone_vibrate_wav_by_codygudmundsen.mp3",
+  "st": 0,
+  "len": 0.5,
+  "db": -20,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "bang_hollow": {
+  "file": "spike/212463_barrel_bangs_by_unfa.mp3",
+  "st": 8.7,
+  "len": 0.9,
+  "db": -13,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "crickets": {
+  "file": "spike/221164_crickets_in_the_night_by_caquet.mp3",
+  "st": 2,
+  "len": 8,
+  "db": -25,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "tyres": {
+  "file": "spike/233558_sfx_car_screech_2_by_waveplaysfx.mp3",
+  "st": 0,
+  "len": 0.7,
+  "db": -15,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "car_crash": {
+  "file": "spike/237375_car_crash_by_squareal.mp3",
+  "st": 0.2,
+  "len": 1.8,
+  "db": -9,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "door_pound": {
+  "file": "spike/250539_door_pounding_increasing_intensity_by_jh.mp3",
+  "st": 0,
+  "len": 1.2,
+  "db": -14,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "crowd_small": {
+  "file": "spike/32260_smallcrowd_wav_by_moxobna.mp3",
+  "st": 0.5,
+  "len": 1.8,
+  "db": -15,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "car_start": {
+  "file": "spike/324138_car_door_close_engine_start_by_frederik_.mp3",
+  "st": 0,
+  "len": 2.5,
+  "db": -18,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "crowd_angry": {
+  "file": "spike/325196_walking_through_protests_in_sofia_bulgar.mp3",
+  "st": 57,
+  "len": 2.5,
+  "db": -19,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "street": {
+  "file": "spike/36734_citystreet3_wav_by_moxobna.mp3",
+  "st": 30,
+  "len": 8,
+  "db": -27,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "click": {
+  "file": "spike/42897_canon_dos_d30_3x_with_flash_wav_by_freqm.mp3",
+  "st": 15.2,
+  "len": 0.3,
+  "db": -14,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "horn": {
+  "file": "spike/436589_jm_transport_ext_horn_01a_car_short_mini.mp3",
+  "st": 0,
+  "len": 0.45,
+  "db": -18,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "engine": {
+  "file": "spike/58150_car_stop_breaks_screech_engine_rev_by_mo.mp3",
+  "st": 20,
+  "len": 2.2,
+  "db": -23,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "thud": {
+  "file": "bd/146981_thud1_wav_by_jwmalahy.mp3",
+  "st": 0,
+  "len": 0.6,
+  "db": -12,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "coins": {
+  "file": "bd/184372_coin_spill_by_clairinski.mp3",
+  "st": 0,
+  "len": 1.2,
+  "db": -16,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "drop": {
+  "file": "bd/339365_drop05_wav_by_newagesoup.mp3",
+  "st": 0,
+  "len": 0.6,
+  "db": -14,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "footsteps": {
+  "file": "bd/421645_footsteps_on_sidewalk_actions_by_julius_.mp3",
+  "st": 1,
+  "len": 3,
+  "db": -21,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "people_murmur": {
+  "file": "bd/725605_people_ambience_in_the_old_town_by_white.mp3",
+  "st": 5,
+  "len": 8,
+  "db": -25,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "shovel": {
+  "file": "kit/268056_metal_shovel_into_icy_snow_by_jobel0092.mp3",
+  "st": 2.95,
+  "len": 0.5,
+  "db": -16,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "cheer": {
+  "file": "kit/324892_crowd_cheer_wav_by_deleted_user_2104797.mp3",
+  "st": 1,
+  "len": 2.5,
+  "db": -15,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "steps_grass": {
+  "file": "kit/411206_going_on_a_forest_road_gravel_and_grass_.mp3",
+  "st": 2,
+  "len": 4,
+  "db": -21,
+  "fade": [
+   0.3,
+   0.5
+  ]
+ },
+ "bell": {
+  "file": "kit/425172_church_bell_wav_by_audeption.mp3",
+  "st": 0,
+  "len": 3,
+  "db": -19,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "whoosh": {
+  "file": "kit/521052_whoosh_stuttermuted_er_sfx_14_wav_by_ale.mp3",
+  "st": 0,
+  "len": 0.8,
+  "db": -17,
+  "fade": [
+   0.005,
+   0.12
+  ]
+ },
+ "birds": {
+  "file": "kit/163997_backyard_nature_by_danieldouch.mp3",
+  "st": 2,
+  "len": 8,
+  "db": -26,
+  "fade": [
+   0.4,
+   0.6
+  ]
+ },
+ "wind": {
+  "file": "kit/405561_wind_realistic_a_wav_by_inspectorj.mp3",
+  "st": 2,
+  "len": 6,
+  "db": -25,
+  "fade": [
+   0.6,
+   0.8
+  ]
+ }
+}

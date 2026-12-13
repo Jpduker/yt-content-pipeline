@@ -69,3 +69,9 @@ channels/stickman/what-if/render/thumbs-*/upload/
 channels/stickman/what-if/render/thumbs-*/frames/
 channels/stickman/what-if/render/thumbs-*/sheets/
 */_upload/
+
+# storykit (channels/small-genius): textures and sounds are fetched by `python make.py setup`; renders, voices and painted faces are rebuilt
+channels/small-genius/storykit/textures/
+channels/small-genius/storykit/stories/*/build/
+channels/small-genius/storykit/local.json
+channels/small-genius/storykit/.blender_user/
