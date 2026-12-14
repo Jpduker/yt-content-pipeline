@@ -16,15 +16,7 @@ One text file per story in, a finished Short out. Start with [storykit/GUIDE.md]
 - Town and car test: `storykit/stories/town-test`.
 - Textures, sounds, voices and rendered frames stay out of git. `setup` brings the textures and sounds back on another computer.
 
-## Old plan and new pipeline
-| | Before | Now |
-|---|---|---|
-| Engine | animated-shorts-kit (Three.js and Remotion) | storykit (Blender) |
-| New world | a room or street re-dressed in code | listed in the story file |
-| Tests | King Kullen v3, "looks good" (Vivek, 2026-12) | Spike city test, "really impressed" (Vivek, 2026-12-13) |
-| Story ideas | [WORLDS-2026-12.md](WORLDS-2026-12.md), 21 ideas, facts still to check | the same ideas work, indoor ones need a room kind first |
-
-The old plan and the King Kullen test (`lab/2026-12-01-sg-king-kullen-v2kit`) are kept as they were. Nothing is deleted until Vivek says the new pipeline replaces the old one.
+This is the only pipeline for this channel. Vivek, 2026-12-14: "I don't want the old small genius pipeline, replace it with our new kit pipeline." The old plan (Three.js and Remotion) and its King Kullen test code were removed that day; they are in the git history before that date. The ideas are in [STORY-IDEAS.md](STORY-IDEAS.md), and the measurements against Ricks Clips are still in `lab/2026-12-01-sg-king-kullen-v2kit/REPORT.md`.
 
 ## To improve before episode 1
 - Vivek 2026-12-13, against Ricks Clips: something is missing, maybe the colour grading; backgrounds sometimes look too simple; people must stand where the action happens (digging on the path, not on the grass beside it).
@@ -36,6 +28,6 @@ The old plan and the King Kullen test (`lab/2026-12-01-sg-king-kullen-v2kit`) ar
 1. **Name.** Small Genius is only a working name. Is it taken, and does it fit?
 2. **True stories only, or made-up ones too?** True needs sources for every story.
 3. **One recurring host or a new cast every time?** A host is easier to remember.
-4. **How often?** A final render takes one to two hours on this laptop, so one a day is realistic and three a day is not.
+4. **How often?** A final render takes a few hours on this laptop, plugged in and with the lid open, so one a day is realistic and three a day is not.
 5. **Narrator.** am_michael was used in both tests. Keep him?
-6. **First ten stories.** From the 21 ideas, which ones happen outdoors and can be made today?
+6. **First ten stories.** From STORY-IDEAS.md, which ones happen outdoors and can be made today?

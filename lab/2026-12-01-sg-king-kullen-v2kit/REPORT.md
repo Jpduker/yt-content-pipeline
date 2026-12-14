@@ -1,5 +1,7 @@
 # SmallGenius test: King Kullen on the v2 "Premium Light" kit, measured against Ricks Clips
 
+> Kept for the measurements only. The engine and test code described here were removed on 2026-12-14; Small Genius now uses channels/small-genius/storykit.
+
 Date: 2026-12-01. Pillar: *the person everyone ignored* (Michael Cullen mailed his boss the supermarket idea; it was never passed on).
 Preview: `smallgenius-king-kullen-v2kit-lite-preview.mp4` (Lite tier, 540x960, 51.3 s, gates PASS, voice Kokoro am_michael, bed "Ghibli Station" - The Mini Vandals, YT Audio Library).
 Reference: Ricks Clips `VS1Z_Q-Klt8.mp4` (608x1080, 64.9 s), 32 frames sampled every 2 s.

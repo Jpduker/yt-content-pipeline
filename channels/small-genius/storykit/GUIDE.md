@@ -10,9 +10,9 @@ The easiest way: tell Claude the story idea and ask for "a new storykit story". 
 | `python make.py check my-story` | the voice, every mistake in plain words, and a look through the camera | 2 min |
 | `python make.py stills my-story` | one picture per camera checkpoint in `build/stills.jpg` | 2 to 4 min |
 | `python make.py draft my-story` | the whole film, small, with sound and captions | about 15 min |
-| `python make.py final my-story` | 1080x1920, motion blur, plus a small copy to share and CREDITS.md, in `final/` | 1 to 2 hours |
+| `python make.py final my-story` | 1080x1920, motion blur, plus a small copy to share and CREDITS.md, in `final/` | 2 to 4 hours, plugged in, lid open |
 
-If the laptop restarts, run the same command again: finished frames are kept and a half-written one is made again.
+A closed lid puts the laptop to sleep and stops the render. If the laptop sleeps or restarts, run the same command again: finished frames are kept and a half-written one is made again.
 If you change the story, only the frames that really changed are rendered again.
 `python make.py list` prints every name you can use. `python make.py sound splash "water splash"` fetches a free recording (CC0 or CC BY) and calls it `splash`.
 
