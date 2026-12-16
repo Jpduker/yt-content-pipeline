@@ -42,15 +42,28 @@ def set_haze(c): _col_group("HazeCol", c).nodes["V"].outputs[0].default_value = 
 
 
 HAZE = (70.0, 620.0, 0.72)
+def set_val(name, v): _val_group(name, 0.0).nodes["V"].outputs[0].default_value = v
+def set_col(name, c): _col_group(name, (0, 0, 0, 1)).nodes["V"].outputs[0].default_value = tuple(c)[:3] + (1.0,)
+def haze_factor(nt, d=HAZE):
+    """how much of the air's colour lies over a point: distance haze + the story's fog (FogK per metre). An object can melt ('gone' 0..1)
+    or shine through ('clear' 0..1) with a custom property"""
+    N = nt.nodes; L = nt.links.new; cd = N.new("ShaderNodeCameraData"); hf = N.new("ShaderNodeMapRange"); hf.interpolation_type = "SMOOTHSTEP"
+    hf.inputs["From Min"].default_value = d[0]; hf.inputs["From Max"].default_value = d[1]; hf.inputs["To Min"].default_value = 0.0; hf.inputs["To Max"].default_value = d[2]
+    L(cd.outputs["View Distance"], hf.inputs["Value"])
+    def prop(n): a = N.new("ShaderNodeAttribute"); a.attribute_type = "OBJECT"; a.attribute_name = n; return a.outputs["Fac"]
+    fk = N.new("ShaderNodeGroup"); fk.node_tree = _val_group("FogK", 0.0); far = _math(nt, "MAXIMUM", _math(nt, "SUBTRACT", cd.outputs["View Distance"], 5.0), 0.0)
+    ex = _math(nt, "EXPONENT", _math(nt, "MULTIPLY", _math(nt, "MULTIPLY", far, fk.outputs[0]), -1.0)); ex = _math(nt, "ADD", ex, _math(nt, "MULTIPLY", _math(nt, "SUBTRACT", 1.0, ex), prop("clear")))
+    left = _math(nt, "MULTIPLY", _math(nt, "MULTIPLY", _math(nt, "SUBTRACT", 1.0, hf.outputs["Result"]), ex), _math(nt, "SUBTRACT", 1.0, prop("gone"))); return _math(nt, "SUBTRACT", 1.0, left)
 def add_haze(m, d=HAZE):
     nt = m.node_tree; N = nt.nodes; L = nt.links.new
     out = next(n for n in N if n.type == "OUTPUT_MATERIAL"); src = out.inputs["Surface"].links[0].from_socket
-    cd = N.new("ShaderNodeCameraData"); hf = N.new("ShaderNodeMapRange"); hf.interpolation_type = "SMOOTHSTEP"
-    hf.inputs["From Min"].default_value = d[0]; hf.inputs["From Max"].default_value = d[1]; hf.inputs["To Min"].default_value = 0.0; hf.inputs["To Max"].default_value = d[2]
-    L(cd.outputs["View Distance"], hf.inputs["Value"])
     em = N.new("ShaderNodeEmission"); L(haze_node(nt), em.inputs["Color"])
-    mx = N.new("ShaderNodeMixShader"); L(hf.outputs["Result"], mx.inputs[0]); L(src, mx.inputs[1]); L(em.outputs[0], mx.inputs[2]); L(mx.outputs[0], out.inputs["Surface"])
+    mx = N.new("ShaderNodeMixShader"); L(haze_factor(nt, d), mx.inputs[0]); L(src, mx.inputs[1]); L(em.outputs[0], mx.inputs[2]); L(mx.outputs[0], out.inputs["Surface"])
     return m
+def haze_card(m):
+    """the same air over a see-through painted card (its transparent part stays clear)"""
+    nt = m.node_tree; N = nt.nodes; L = nt.links.new; out = next(n for n in N if n.type == "OUTPUT_MATERIAL"); mx = out.inputs["Surface"].links[0].from_node; src = mx.inputs[2].links[0].from_socket
+    em = N.new("ShaderNodeEmission"); L(haze_node(nt), em.inputs["Color"]); m2 = N.new("ShaderNodeMixShader"); L(haze_factor(nt), m2.inputs[0]); L(src, m2.inputs[1]); L(em.outputs[0], m2.inputs[2]); L(m2.outputs[0], mx.inputs[2])
 
 
 # ------------------------------------------------------------------ materials
@@ -241,6 +254,29 @@ class MB:
         me.update(); o = bpy.data.objects.new(self.name, me); (coll or bpy.context.scene.collection).objects.link(o)
         if parent: o.parent = parent
         return o
+
+
+def _ink_tree(cam, width):
+    """push the shell out along its normals by a fixed share of the distance to the lens: the same line width near and far, like a pen"""
+    nm_ = "ink_live_%.2f" % width; g = bpy.data.node_groups.get(nm_)
+    if g: return g
+    g = bpy.data.node_groups.new(nm_, "GeometryNodeTree"); g.interface.new_socket("Geometry", in_out="INPUT", socket_type="NodeSocketGeometry"); g.interface.new_socket("Geometry", in_out="OUTPUT", socket_type="NodeSocketGeometry")
+    N = g.nodes; L = g.links.new; i = N.new("NodeGroupInput"); o = N.new("NodeGroupOutput"); oi = N.new("GeometryNodeObjectInfo"); oi.transform_space = "RELATIVE"; oi.inputs["Object"].default_value = cam
+    ps = N.new("GeometryNodeInputPosition"); ds = N.new("ShaderNodeVectorMath"); ds.operation = "DISTANCE"; L(ps.outputs[0], ds.inputs[0]); L(oi.outputs["Location"], ds.inputs[1])
+    k = _math(g, "MINIMUM", _math(g, "MULTIPLY", ds.outputs["Value"], .00165), .030); k = _math(g, "MULTIPLY", k, float(width)); nm = N.new("GeometryNodeInputNormal"); sc = N.new("ShaderNodeVectorMath"); sc.operation = "SCALE"; L(nm.outputs[0], sc.inputs[0]); L(_math(g, "MULTIPLY", k, -1.0), sc.inputs["Scale"])      # the faces are turned inside out, so their normals point inwards
+    sp = N.new("GeometryNodeSetPosition"); L(i.outputs["Geometry"], sp.inputs["Geometry"]); L(sc.outputs[0], sp.inputs["Offset"]); L(sp.outputs[0], o.inputs[0]); return g
+def ink_live(obj, cam, width=1.0):
+    """a drawn outline that keeps its width on screen. One shell per object, faces turned inside out, only its far side shows"""
+    import bmesh
+    m = bpy.data.materials.get("ink_line")
+    if not m:
+        m = bpy.data.materials.new("ink_line"); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); o = nt.nodes.new("ShaderNodeOutputMaterial"); e = nt.nodes.new("ShaderNodeEmission"); e.inputs["Color"].default_value = lin("#1a1422"); nt.links.new(e.outputs[0], o.inputs[0]); add_haze(m)
+        src = o.inputs[0].links[0].from_socket; g = nt.nodes.new("ShaderNodeNewGeometry"); tr = nt.nodes.new("ShaderNodeBsdfTransparent"); mx = nt.nodes.new("ShaderNodeMixShader"); nt.links.new(g.outputs["Backfacing"], mx.inputs[0]); nt.links.new(src, mx.inputs[1]); nt.links.new(tr.outputs[0], mx.inputs[2]); nt.links.new(mx.outputs[0], o.inputs[0]); m.use_backface_culling = True
+    me = obj.data.copy(); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=0.0008); bm.normal_update(); bm.to_mesh(me); bm.free(); me.materials.clear(); me.materials.append(m); me.polygons.foreach_set("material_index", [0] * len(me.polygons)); me.polygons.foreach_set("use_smooth", [True] * len(me.polygons))
+    h = bpy.data.objects.new(obj.name + "_ink", me); bpy.context.scene.collection.objects.link(h); h.parent = obj
+    for k in ("shadow", "diffuse", "glossy", "transmission"): setattr(h, "visible_" + k, False)
+    md = h.modifiers.new("ink", "NODES"); md.node_group = _ink_tree(cam, width)
+    bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.reverse_faces(bm, faces=bm.faces[:]); bm.to_mesh(me); bm.free(); return h
 
 
 def ink_hull(obj, t, sc=None):

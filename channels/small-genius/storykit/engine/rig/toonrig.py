@@ -140,6 +140,15 @@ def _plane_mesh(name, x0, x1, y0, y1):
     return me
 
 
+def rim_mat(name, png):
+    """a flat ink silhouette of one painted part"""
+    m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; N = nt.nodes; L = nt.links.new
+    for n in list(N): N.remove(n)
+    t = N.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(png, check_existing=True); t.extension = "CLIP"; a = N.new("ShaderNodeMath"); a.operation = "GREATER_THAN"; a.inputs[1].default_value = .5; L(t.outputs["Alpha"], a.inputs[0])
+    e = N.new("ShaderNodeEmission"); e.inputs["Color"].default_value = INK; tr = N.new("ShaderNodeBsdfTransparent"); mx = N.new("ShaderNodeMixShader"); L(a.outputs[0], mx.inputs[0]); L(tr.outputs[0], mx.inputs[1]); L(e.outputs[0], mx.inputs[2])
+    o = N.new("ShaderNodeOutputMaterial"); L(mx.outputs[0], o.inputs["Surface"]); return m
+
+
 def ink_mat():
     m = bpy.data.materials.get("rig_ink")
     if m: return m
@@ -189,12 +198,17 @@ class Toon:
             me.materials.append(flatshade.card_material(name + "_tails", os.path.join(d, "tails.png"), os.path.join(d, "tails_n.png"), key, **kw))
             o = bpy.data.objects.new(name + "_tails", me); col.objects.link(o); o.rotation_mode = "QUATERNION"; o.visible_glossy = True
             self.o_tails = o; self.tails_rest = [Vector(v) for v in vs]
+        self.rims = []; self._plane = plane      # r6: Rick's line is 3-4x heavier at the lower right than at the upper left; an ink twin peeks out there
+        def rim(src, nm, png):
+            o = bpy.data.objects.new(name + "_" + nm + "_rim", src.data.copy()); o.data.materials.clear(); o.data.materials.append(rim_mat(name + "_" + nm + "_rim", png)); col.objects.link(o); o.rotation_mode = "QUATERNION"; o.visible_shadow = False; self.rims.append((o, src, nm)); return o
+        rim(self.o_body, "body", os.path.join(d, "body.png")); rim(self.o_head, "head", os.path.join(d, "head.png"))
         cols = self.meta.get("colors", {}); self.col_sleeve = cols.get("sleeve", "#a8865a"); self.col_legs = cols.get("legs", "#3a3240")
         self.o_hat = None
         if self.meta["has_hat"]:   # hat canvas: head centre at (W/2, cy); pivot at the head top
             ht = self.meta["hat"]; tp = (0.0, -1.05 * g["headk"])
             self.o_hat = plane("hat", os.path.join(d, "hat.png"), os.path.join(d, "hat_n.png"),
                                (-ht["w"] / 2 - tp[0], ht["w"] / 2 - tp[0]), (-(ht["h"] - ht["cy"] - tp[1]), -(-ht["cy"] - tp[1])))
+            rim(self.o_hat, "hat", os.path.join(d, "hat.png"))
         self.limbs = {}
         for nm in ("armL", "armR", "legL", "legR"):
             rad = ARM_R if nm.startswith("arm") else LEG_R
@@ -269,6 +283,8 @@ class Toon:
             V["lean"] += 0.7 * math.sin(2 * math.pi * f / 23.0 + ph * 1.3) + 0.35 * math.sin(2 * math.pi * f / 13.0 + ph * 3.1)
             V["tilt"] += 1.1 * math.sin(2 * math.pi * f / 19.0 + ph * 0.4) + 0.5 * math.sin(2 * math.pi * f / 11.0 + ph * 2.3)
             V["hdy"] += 0.012 * math.sin(2 * math.pi * f / 17.0 + ph * 1.9)
+            # r6: standing people rest on one foot, then the other: the hips glide over, the feet stay, the shoulders tilt back
+            sw_ = math.sin(2 * math.pi * f / 118.0 + ph * 2.7); sw_ = math.copysign(abs(sw_) ** .6, sw_) * (1 - min(1.0, V["turn"] * 1.5)) * (0.0 if getattr(self, "seated", False) else 1.0); V["_sway"] = .07 * sw_; V["lean"] -= 1.3 * sw_
             # overlap: the head trails the body - lean and hop changes kick a damped spring on the head (2-3 frames behind)
             if prev_bl is not None:
                 hd_v = hd_v * 0.66 + (V["lean"] - prev_bl) * 0.55 - hd_a * 0.24; hd_a += hd_v
@@ -327,7 +343,7 @@ class Toon:
             return a_.lerp(Vector(fn(fb)), w) if w > 0 else a_
         q, X, Y, Z = self.frame_axes(f)
         O = T(self.root_fn) if self.root_fn else Vector((0, 0, 0))
-        root = Vector((V["dx"], V["hop"]))
+        root = Vector((V["dx"] + V.get("_sway", 0.0), V["hop"]))
         sy = V["squash"]; sx = (1.0 / math.sqrt(max(0.3, sy))) * (1 - 0.2 * V["turn"])
         def body_xf(p):   # rest point -> posed (rides the body: lean + squash about the hips)
             r = p - self.hips; r = Vector((r.x * sx, r.y * sy)); return self.hips + root + rot2(r, -V["lean"])
@@ -355,6 +371,8 @@ class Toon:
         if self.o_hat:
             top = head_xf(self.htop) + Vector((0, V["hat_lift"] + V["_hat_l"]))
             place(self.o_hat, top, hang + V["hat_tilt"] + V["_hat_a"], (1, 1), 0.028)
+        for o, src, nm in self.rims:
+            k = {"body": .040, "head": .046, "hat": .040}[nm] * self.u; o.rotation_quaternion = src.rotation_quaternion; o.scale = src.scale; o.location = src.location + X * k - Y * k - Z * (.007 * self.u)
         # ---- arms
         # r3d (user: "if we are looking at his right side his left arm should be behind his body and right in front, and vice
         # versa"): the face stays front-on, so the shoulder on the screen side OPPOSITE where he faces reads as the near

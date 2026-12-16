@@ -22,3 +22,8 @@ Open notes for the next step: the tale's slow zoom-in/out did not look good (dis
 ## 2026-12-06 · BTI-3d Milestone 1: amber graded per time of day
 - Vivek: "mark this version as milestone" (proof Short p1_bus_amber, bus-fare parable dawn -> winter -> spring).
 - What made it: amber kept in every world but graded per time of day (dawn, day, spring, winter, dusk, night), snow/petals/motes/fireflies, cast v2 (hair, hats, coats, patterns), story props. Notes: channels/stickman/what-if/bti3d-week1/milestones/M1-amber-time-of-day.md
+
+## 2026-12-17: two Shorts pipelines kept (cartoon-shorts-kit + our storykit), the third dropped
+- Vivek on the harbour story: kit 1 "Perfect is the only word"; ours "everything is perfect, cast dressing is nice"; kit 2 (mromidev) "feels cheap", discarded.
+- Open for both: real walking, body and hand acting, shoes and accessories. Ours: birds. Kit 1: better cast dressing.
+- Frozen state + how to restore: milestones/2026-12-17-two-pipelines/MILESTONE.md (git tag milestone-2026-12-17-two-pipelines).

@@ -27,6 +27,11 @@ class Lights:
         self.fill.data.energy = .8 * (1 - night) + .05 * night; self.fill.data.color = mixc(lin("#ffd8b8")[:3], lin("#6a80d8")[:3], night); w["Ambient"].inputs[1].default_value = .78 * (1 - night) + 1.1 * night
         K.set_haze(mixc(mixc(lin("#b4d2ec")[:3], lin("#f4c0a0")[:3], dawn * .7), lin("#1c2c5c")[:3], night)); self.aim(-128 if az is None else az, 42 if el is None else el)
         for p in self.pts: p.data.energy = 2600 * max(0, night - .25) / .75
+    def look(self, q, f=0):
+        """q = looks.unpack(...): colours on top of the plain time of day"""
+        s = self.sun.data; s.energy *= q["sun_k"]; s.color = mixc(s.color, q["sun"], q["sun_m"]); w = bpy.context.scene.world.node_tree.nodes; w["Ambient"].inputs[1].default_value *= q["amb_k"]
+        K.set_col("SkyTop", q["top"]); K.set_col("SkyHor", q["hor"]); K.set_val("SkyMix", q["sky_m"]); h = K._col_group("HazeCol", lin("#b9d4ea")).nodes["V"].outputs[0].default_value; K.set_haze(mixc(tuple(h)[:3], q["haze"], q["haze_m"])); K.set_val("FogK", q["fog"])
+        K.set_col("SeaDeep", q["deep"]); K.set_col("SeaLit", q["lit"]); K.set_val("SeaTime", f / 24.0)
     def near(self, cam, look):
         """the street lamps closest to what the camera sees get the real lights"""
         c = Vector(cam).lerp(Vector(look), .6); ls = sorted(self.R["lamps"], key=lambda p: (p - c).length)

@@ -1,0 +1,66 @@
+{
+ "sig": "e6802b74770247ecdf37f7dea447596f",
+ "T": 41.81516666666667,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "This woman just painted her house the loudest pink on the whole island, and her neighbors hate it.",
+   "s": 0.0,
+   "e": 4.723
+  },
+  {
+   "id": "l02",
+   "text": "Every other house here is gray. Gray like the sea, gray like the sky.",
+   "s": 4.923,
+   "e": 8.805
+  },
+  {
+   "id": "l03",
+   "text": "My eyes! Paint it back!",
+   "s": 9.005,
+   "e": 10.641
+  },
+  {
+   "id": "l04",
+   "text": "But her husband is a fisherman, and one evening the fog rolls in so thick, he can't see his own hands.",
+   "s": 11.091,
+   "e": 17.072
+  },
+  {
+   "id": "l05",
+   "text": "One by one, the gray houses just disappear.",
+   "s": 17.322,
+   "e": 19.865
+  },
+  {
+   "id": "l06",
+   "text": "The other boats row in circles. But he spots one tiny smudge of pink, and rows straight home.",
+   "s": 20.165,
+   "e": 25.342
+  },
+  {
+   "id": "l07",
+   "text": "Next morning, there's a line outside the paint shop.",
+   "s": 25.692,
+   "e": 28.247
+  },
+  {
+   "id": "l08",
+   "text": "But here's the problem. If every house is pink, nobody finds their own.",
+   "s": 28.497,
+   "e": 32.549
+  },
+  {
+   "id": "l09",
+   "text": "So every family picks a different color.",
+   "s": 32.849,
+   "e": 34.932
+  },
+  {
+   "id": "l10",
+   "text": "That's the legend of Burano, a real island near Venice, where you still need permission to paint your house.",
+   "s": 35.232,
+   "e": 40.615
+  }
+ ]
+}

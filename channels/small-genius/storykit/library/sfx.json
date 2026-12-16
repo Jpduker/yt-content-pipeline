@@ -268,5 +268,25 @@
    0.6,
    0.8
   ]
+ },
+ "water": {
+  "file": "local/Water Lapping Wind, YouTube Audio Library.mp3",
+  "st": 20,
+  "len": 8,
+  "db": -22,
+  "fade": [
+   0.4,
+   0.6
+  ]
+ },
+ "oar_stroke": {
+  "file": "local/Water Lapping Wind, YouTube Audio Library.mp3",
+  "st": 60,
+  "len": 1.1,
+  "db": -19,
+  "fade": [
+   0.25,
+   0.6
+  ]
  }
 }

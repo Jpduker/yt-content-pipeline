@@ -9,15 +9,16 @@ FPS = 24
 MOODS = "neutral happy grin smug laugh angry shout shock worried sad sleepy sly".split()
 POSES = "idle arms_up hips point_left point_right point_up wave cheer talk shrug think facepalm slump hold work crossed run_panic nod shake jump".split()
 SHOTS = "close medium wide full low high crane aerial top window".split()
-PROPS = "placard mug phone clipboard balloon shovel book broom letter".split()
+PROPS = "placard mug phone clipboard balloon shovel book broom letter pot lantern".split()
 FX = "leaves snow rain confetti dust sparks smoke fireflies birds petals shake".split()
 WIND = {"still": 0.0, "calm": .5, "breeze": 1.0, "windy": 1.9, "gale": 3.0}
 TIMES = {"night": (1, 0, -118, 44), "dawn": (0, 1, -60, 34), "morning": (0, .15, -60, 32), "day": (0, 0, -128, 42), "evening": (0, .55, -150, 24), "dusk": (.35, .9, -158, 10)}
-KINDS = "house tower tree lamp bench hydrant cone mailbox post billboard road area fence fountain statue planter flag bunting stall crate stones box hill rock trail".split()
-KEYS = {"story": "title voice speed script world season light wind signs cast crowd act cars camera fx sfx music captions tail extras fps".split(),
-        "line": "id say gap voice speed by shout".split(), "world": "base ground hills skyline seed things centre tuft_r tufts".split(),
-        "cast": "look from height at hold drives on facing mood".split(), "crowd": "n along spacing speed at box height look seed on hold mood pose jitter spread".split(),
-        "act": "at who mood pose look walk over place hold jump face hop".split(), "cars": "style color taxi path at over speed on driver still park steer".split(),
+import looks; TIMES.update(looks.TIMES)
+KINDS = "house tower tree lamp bench hydrant cone mailbox post billboard road area fence fountain statue planter flag bunting stall crate stones box hill rock trail casa jetty pole barrel pots plant qlamp laundry campanile".split()
+KEYS = {"story": "title voice speed names script world season light wind signs cast crowd act cars camera fx sfx music captions tail extras fps".split(),
+        "line": "id say gap voice speed by shout".split(), "world": "base ground hills skyline seed things centre tuft_r tufts quay land".split(),
+        "cast": "look from height at hold drives on facing mood ground".split(), "crowd": "n along spacing speed at box height look seed on hold mood pose jitter spread".split(),
+        "act": "at who mood pose look walk over place hold jump face hop ground".split(), "cars": "style color taxi path at over speed on driver still park steer".split(),
         "camera": "at see shot from dist up lens cut aim shift over offset".split(), "fx": "at is for near where amount size".split(), "sfx": "at play db from len fade pan soft".split()}
 
 
@@ -54,11 +55,12 @@ class Plan:
         if len(set(ids)) != len(ids): self.E("two script lines share one id")
         if not L: self.E("the story has no script")
         if self.err: return False
-        sig = hashlib.md5(json.dumps([L, self.s.get("voice"), self.s.get("speed"), self.s.get("tail")], sort_keys=True).encode()).hexdigest(); vl = os.path.join(self.b, "audio", "vo_lines.json")
+        sig = hashlib.md5(json.dumps([L, self.s.get("voice"), self.s.get("speed"), self.s.get("tail")] + ([self.s["names"]] if self.s.get("names") else []), sort_keys=True).encode()).hexdigest(); vl = os.path.join(self.b, "audio", "vo_lines.json")
         if os.path.exists(vl) and os.path.exists(os.path.join(self.b, "audio", "vo.wav")):
             J = json.load(open(vl))
             if J.get("sig") == sig: self.J = J; self.words = json.load(open(os.path.join(self.b, "audio", "vo_words.json"))); return True
-        import soundfile as sf, subprocess; q = os.path.join(self.b, "audio", "_say"); json.dump([dict(text=l["say"], voice=l.get("voice", self.s.get("voice", "am_michael")), speed=float(l.get("speed", self.s.get("speed", 1.15)))) for l in L], open(q + "_in.json", "w", encoding="utf-8"))
+        import soundfile as sf, subprocess; q = os.path.join(self.b, "audio", "_say"); nm_ = self.s.get("names") or {}; spoken = lambda x: re.sub("|".join(map(re.escape, nm_)), lambda m: "[%s](/%s/)" % (m[0], nm_[m[0]]), x) if nm_ else x      # names the voice does not know, written in sounds
+        json.dump([dict(text=spoken(l["say"]), voice=l.get("voice", self.s.get("voice", "am_michael")), speed=float(l.get("speed", self.s.get("speed", 1.15)))) for l in L], open(q + "_in.json", "w", encoding="utf-8"))
         print("  recording the voice", flush=True); r = subprocess.run([TTS_PY, "-X", "utf8", os.path.join(HERE, "say.py"), q + "_in.json", q, TTS], capture_output=True, text=True, encoding="utf-8", errors="replace")
         if r.returncode: raise SystemExit("the voice stopped:\n" + r.stderr[-900:])
         O = json.load(open(q + ".json"))
@@ -103,11 +105,11 @@ class Plan:
 
     # -------------------------------------------------------------- everything else
     def world(self):
-        w = dict(self.s.get("world") or {}); self.keys(w, "world", "world"); self.pick(w.setdefault("base", "open"), ("open", "town"), "world base"); self.pick(w.setdefault("ground", "grass"), "grass sand dirt snow paving cobble asphalt".split(), "world ground"); self.things = {}; T = []
+        w = dict(self.s.get("world") or {}); self.keys(w, "world", "world"); self.pick(w.setdefault("base", "open"), ("open", "town", "harbor"), "world base"); self.pick(w.setdefault("ground", "grass"), "grass sand dirt snow paving cobble asphalt".split(), "world ground"); self.things = {}; T = []
         for i, d in enumerate(w.get("things") or []):
             d = dict(d); nm = "thing %d (%s)" % (i + 1, d.get("id", d.get("kind", "?")))
             if not self.pick(d.get("kind"), KINDS, nm): continue
-            need = "pts" if d["kind"] in ("road", "trail", "fence", "bunting") else "box" if d["kind"] == "area" else None if "scatter" in d else "at"
+            need = "pts" if d["kind"] in ("road", "trail", "fence", "bunting", "laundry") else "box" if d["kind"] == "area" else None if "scatter" in d else "at"
             if need and need not in d: self.E("%s needs '%s'" % (nm, need)); continue
             if need == "pts": d["pts"] = [self.xy(p, nm) for p in d["pts"]]
             if need == "at": d["at"] = self.xy(d["at"], nm)
@@ -142,7 +144,7 @@ class Plan:
         ok = set(KNOWN) | {k for r in cast.ROLES.values() for k in r}
         for k in lk:
             if k not in ok: self.E("cast %s look: unknown word '%s'%s" % (nm, k, self.near(k, ok)))
-        if lk.get("hat"): self.pick(lk["hat"], "cowboy straw flat bowler top toque chief helmet beanie cap".split(), "cast %s hat" % nm)
+        if lk.get("hat"): self.pick(lk["hat"], "cowboy straw flat bowler top toque chief helmet beanie cap scarf".split(), "cast %s hat" % nm)
         sp.update(lk); sp.setdefault("belt", False); sp.setdefault("seed", sum(map(ord, nm)) % 97); return sp
     def cast(self):
         sys.path.insert(0, os.path.join(HERE, "chars")); C = {}; roles = {}; import random
@@ -152,7 +154,7 @@ class Plan:
             sp = self.look(nm, d); p = dict(role="s_" + nm, h=float(d.get("height", 1.7)), on=self.on(d.get("on"), w), seed=sp["seed"], mood=d.get("mood", "neutral"), facing=d.get("facing"), acts=[]); self.pick(p["mood"], MOODS, w + " mood")
             if d.get("drives"): sp["bodyh"] = min(1.5, sp.get("bodyh", 1.5)); p["drives"] = d["drives"]; self.pick(d["drives"], self.s.get("cars") or {}, w + " drives")
             elif "at" not in d: self.E("%s needs a place: at: [x, y]" % w)
-            p["at"] = self.xy(d.get("at", [0, 0]), w); self.hold(p, d.get("hold"), w); roles[p["role"]] = sp; C[nm] = p
+            p["at"] = self.xy(d.get("at", [0, 0]), w); p["ground"] = [[1, self.ground(d["ground"], w)]] if "ground" in d else []; self.hold(p, d.get("hold"), w); roles[p["role"]] = sp; C[nm] = p
         for nm, d in (self.s.get("crowd") or {}).items():
             w = "crowd " + nm
             if not self.keys(d, "crowd", w): continue
@@ -178,6 +180,10 @@ class Plan:
             if l.get("by"):
                 if self.pick(l["by"], C, "script %s by" % l["id"]): q = next(x for x in self.J["lines"] if x["id"] == l["id"]); C[l["by"]].setdefault("says", []).append([q["s"], q["e"]])
         json.dump(roles, open(os.path.join(self.b, "cast.json"), "w", encoding="utf-8"), indent=1); return C
+    def ground(self, g, w):
+        """where the feet have to be from now on: the id of a trail, road, area or jetty, or 'any'. The look-check fails when they are somewhere else"""
+        if g != "any" and g not in self.things: self.E("%s ground: no thing called '%s'%s" % (w, g, self.near(g, self.things)))
+        return g
     def hold(self, p, h, w):
         if not h: return
         h = h if isinstance(h, dict) else {"prop": h}; pr = h.get("prop") or ("placard" if h.get("sign") else None)
@@ -193,6 +199,8 @@ class Plan:
             if "mood" in a: self.pick(a["mood"], MOODS, w + " mood")
             if "pose" in a: self.pick(a["pose"], POSES, w + " pose")
             e = {k: a[k] for k in ("mood", "pose", "jump", "face", "look") if k in a}; e["f"] = f
+            if "ground" in a:
+                for k in ppl: self.C[k].setdefault("ground", []).append([f, self.ground(a["ground"], w)])
             if "walk" in a:
                 q = a["walk"]; q = [q] if isinstance(q, str) or (isinstance(q, list) and q and not isinstance(q[0], (list, str))) else q; e["walk"] = [self.xy(x, w) for x in q]
                 if "over" in a: e["over"] = float(a["over"])
@@ -302,4 +310,4 @@ class Plan:
         json.dump(F, open(os.path.join(self.b, "film.json"), "w", encoding="utf-8"), indent=1); return F
 
 
-KNOWN = "hat hat_col band coat coat_kind shirt plaid tie vest hivis belt belt3 apron suspenders leather_vest bandana moustache beard glasses monocle freckles stubble blush hair hair_style base bodyw bodyh headk seed".split()
+KNOWN = "stripes skirt hat hat_col band coat coat_kind shirt plaid tie vest hivis belt belt3 apron suspenders leather_vest bandana moustache beard glasses monocle freckles stubble blush hair hair_style base bodyw bodyh headk seed".split()

@@ -1,7 +1,7 @@
 """frames + captions + sound -> mp4"""
 import os, sys, json, subprocess
 from PIL import Image, ImageDraw, ImageFont
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import settings
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import settings; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import looks, numpy as np
 FT = os.path.join(settings.FONTS, "BarlowSemiCondensed-Bold.ttf")
 ST = set("a the of to and in on at his her he she it so you your this its for with be as has had by i me my is are was an or but no".split())
 def captions(b, F):
@@ -32,7 +32,7 @@ def run(b, d, out, W=1080, step=1, crf=17, preset="slow"):
         q = os.path.join(d, "f%04d.png" % f)
         if os.path.exists(q): im = Image.open(q).convert("RGB"); im = im if im.size == (W, HH) else im.resize((W, HH), Image.LANCZOS)
         else: miss += 1
-        t = (f - 1) / F["fps"]; g = next((g for g in G if g["s"] - .02 <= t < g["e"]), None); fr = im.copy() if im else Image.new("RGB", (W, HH))
+        t = (f - 1) / F["fps"]; g = next((g for g in G if g["s"] - .02 <= t < g["e"]), None); fr = Image.fromarray(looks.grade(np.asarray(im), looks.at(F["light"], t, looks.gvec))) if im else Image.new("RGB", (W, HH))
         if g: c = cap(g, int((t - g["s"]) * 24)); fr.paste(c, (0, int(HH * .69 - c.height / 2)), c)
         p.stdin.write(fr.tobytes())
     p.stdin.close()

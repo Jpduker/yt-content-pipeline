@@ -4,7 +4,7 @@ A thing is {kind, at: [x, y] or [x, y, z], ...}. Metres, +Y is north, people are
 Things with an id, show/hide or moves become their own object; everything else is merged into one mesh (fast)."""
 import bpy, math, random
 from mathutils import Vector, Matrix, Quaternion
-import sets as S, meshkit as K, city as T, car as C
+import sets as S, meshkit as K, city as T, car as C, harbor as HB
 from meshkit import MB, V, lin
 hx = T.hx
 GROUND = {"grass": ("#6f9a3e", "park_dirt", 3.0), "sand": ("#d8b878", "park_dirt", 3.5), "dirt": ("#9a7650", "dirt_floor", 3.0), "snow": ("#eef3fa", "white_plaster_rough_01", 5.0),
@@ -143,7 +143,7 @@ def th_stones(b, M, d, R, rng):
         for i in range(n): b.box((x + (i - (n - 1) / 2) * .46, y + r.uniform(-.06, .06), .09 + lv * .17), (.43, .62, .155), M["stone"], col=hx(r.choice(["#d8cbb0", "#c8bda8", "#b8b0a0"])), rz=r.uniform(-.08, .08))
 def th_hill(b, M, d, R, rng): r = d.get("r", 60); m = K.flat("hill", "#6f9a52", rough=1.0); seasonize(m, "G"); b.ball((d["at"][0], d["at"][1], -2), r, m, n=26, sz=(1, 1, d.get("h", 18) / r))
 def th_rock(b, M, d, R, rng): s = d.get("s", .6); b.ball((d["at"][0], d["at"][1], s * .25), s, M["stone"], col=hx(d.get("color", "#a8a498")), n=8, sz=(1, .8, .65))
-KIND = {k[3:]: v for k, v in list(globals().items()) if k.startswith("th_")}
+KIND = {k[3:]: v for k, v in list(globals().items()) if k.startswith("th_")}; KIND.update(HB.KIND)
 SOLO = {"trail"}                     # kinds that are always their own object
 
 
@@ -167,16 +167,19 @@ class World:
     def __init__(self, spec):
         self.spec = spec; self.solo = {}; self.trails = {}; self.t0 = 0; rng = random.Random(spec.get("seed", 12))
         if spec.get("base", "open") == "town": R = T.build(); self.z0 = .0
+        elif spec["base"] == "harbor": R = dict(M=T.mats(), canopies=[], lamps=[], lights=[]); seasonize(T.leaf_mat(), "L"); HB.base(spec, R["M"], R, rng)
         else: R = self.open(spec, rng)
         for k, v in (("canopies", []), ("lamps", []), ("lights", []), ("flags", []), ("bulbs", []), ("fountains", [])): R.setdefault(k, v)
-        self.R = R; M = R["M"]; b = MB("set"); self.where = {}
+        self.R = R; M = R["M"]; b = MB("set"); self.where = {}; self.casa = {}
         for d in expand(spec.get("things", []), spec.get("seed", 12)):
             i = d.get("id")
             if i: self.where[i] = self.centre(d)
             if d["kind"] == "trail": self.trail(d); continue
+            if d["kind"] == "casa":
+                s = MB(i or "casa%d" % len(self.casa)); HB.th_casa(s, M, d, R, rng); o = s.build(); o.location = (*d["at"][:2], 0); o["front"] = -99.0; o["new"] = (1.0, 0.0, 0.3); o["wet"] = 0.0; o["gone"] = 0.0; o["clear"] = 0.0; self.casa[o.name] = (o, d); HB.ink(o.name, .8 if not d.get("lod") else .6); continue
             if any(k in d for k in ("f", "show", "hide", "moves")): s = MB(i or d["kind"]); x, y = (d.get("at") or [0, 0])[:2]; KIND[d["kind"]](s, M, d, R, rng); self.solo[i or "solo%d" % len(self.solo)] = (s.build(), d)
             else: KIND[d["kind"]](b, M, d, R, rng)
-        if b.v: b.build()
+        if b.v: b.build(); HB.ink("set", .8)
         # grass clumps near the middle, none on roads / paths / floors
         if spec.get("base", "open") == "open" and spec.get("ground", "grass") == "grass" and spec.get("tufts", 5200):
             cx, cy = spec.get("centre", [0, 0]); rr = spec.get("tuft_r", 26); no = self.blocked(spec); pts = []
@@ -203,6 +206,7 @@ class World:
         return no
     def centre(self, d):
         """where the camera looks when the story says 'see: <thing>' -> (point, height to show)"""
+        if d["kind"] == "casa": w, dp, h = d.get("size", [6.2, 8, 5.6]); return V(*d["at"][:2], h * .45), h * 1.3, 0
         if d["kind"] == "house": w, dp = d.get("size", [10, 9]); n = {"s": V(0, -1, 0), "n": V(0, 1, 0), "e": V(1, 0, 0), "w": V(-1, 0, 0)}[d.get("face", "s")]; h = d.get("ground_h", 4.0) + d.get("floors", 2) * 3.3; return V(*d["at"][:2], h * .42) + n * .2, max(h * 1.15, w * 1.9), math.degrees(math.atan2(n.x, -n.y))
         if "pts" in d: p = [V(*q[:2], 0) for q in d["pts"]]; c = sum(p, V(0, 0, 0)) / len(p); return c + V(0, 0, .3), max((q - c).length for q in p) * 2.4, 0
         if "box" in d: x0, y0, x1, y1 = d["box"]; return V((x0 + x1) / 2, (y0 + y1) / 2, .5), max(x1 - x0, y1 - y0) * 1.4, 0

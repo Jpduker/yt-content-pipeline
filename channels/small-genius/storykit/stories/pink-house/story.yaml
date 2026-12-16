@@ -1,0 +1,196 @@
+# The Ugliest House in the Harbor: the same story, staging and camera as the two other kits (track24.json). See extras.py for boats and paint.
+title: The Ugliest House in the Harbor
+voice: am_michael
+speed: 1.16
+tail: 0.5
+names:
+  Burano: bʊɹˈɑnO
+script:
+  - {id: l01, say: 'This woman just painted her house the loudest pink on the whole island, and her neighbors hate it.', gap: 0.2}
+  - {id: l02, say: 'Every other house here is gray. Gray like the sea, gray like the sky.', gap: 0.2}
+  - {id: l03, say: My eyes! Paint it back!, voice: bm_george, speed: 1.05, by: neighbor, gap: 0.45}
+  - {id: l04, say: 'But her husband is a fisherman, and one evening the fog rolls in so thick, he can''t see his own hands.', gap: 0.25}
+  - {id: l05, say: 'One by one, the gray houses just disappear.', gap: 0.3}
+  - {id: l06, say: 'The other boats row in circles. But he spots one tiny smudge of pink, and rows straight home.', gap: 0.35}
+  - {id: l07, say: 'Next morning, there''s a line outside the paint shop.', gap: 0.25}
+  - {id: l08, say: 'But here''s the problem. If every house is pink, nobody finds their own.', gap: 0.3}
+  - {id: l09, say: So every family picks a different color., gap: 0.3}
+  - {id: l10, say: 'That''s the legend of Burano, a real island near Venice, where you still need permission to paint your house.', gap: 0.0}
+signs:
+  paint: {text: PAINT, bg: '#c8284a', color: '#fff3d8', border: '#fff3d8', shape: shop}
+world:
+  base: harbor
+  quay: [-48, 48]
+  land: 52
+  seed: 7
+  things:
+    - {id: c0, kind: casa, at: [-26.6, 5.0], size: [6.0, 8, 6.0], color: '#8d949c', roof: '#a8573c', seed: 5}
+    - {id: c1, kind: casa, at: [-20.1, 5.0], size: [6.2, 8, 5.5], color: '#a3a8ad', roof: '#a8573c', seed: 6}
+    - {id: c2, kind: casa, at: [-13.5, 5.0], size: [6.2, 8, 6.3], color: '#8f969d', roof: '#a8573c', seed: 7}
+    - {id: c3, kind: casa, at: [-6.9, 5.0], size: [6.2, 8, 5.6], color: '#a0a6ac', roof: '#a8573c', seed: 8}
+    - {id: c4, kind: casa, at: [0.0, 5.0], size: [6.6, 8, 5.6], color: '#979da4', roof: '#a8573c', seed: 9, door: '#2f5a86', shutter: '#2f6f5e'}
+    - {id: c5, kind: casa, at: [6.9, 5.0], size: [6.2, 8, 6.1], color: '#8b929a', roof: '#a8573c', seed: 10}
+    - {id: c6, kind: casa, at: [13.5, 5.0], size: [6.2, 8, 5.7], color: '#a2a7ad', roof: '#a8573c', seed: 11, sign: paint, awning: '#d8452e'}
+    - {id: c7, kind: casa, at: [20.1, 5.0], size: [6.2, 8, 6.4], color: '#8f959c', roof: '#a8573c', seed: 12}
+    - {id: c8, kind: casa, at: [26.6, 5.0], size: [6.0, 8, 5.6], color: '#9ea4aa', roof: '#a8573c', seed: 13}
+    - {id: c9, kind: casa, at: [-23.0, 19.0], size: [7.0, 8, 9.2], color: '#9aa0a6', roof: '#9c5038', seed: 14, lod: 1}
+    - {id: c10, kind: casa, at: [-15.0, 19.0], size: [7.4, 8, 8.4], color: '#868d95', roof: '#9c5038', seed: 15, lod: 1}
+    - {id: c11, kind: casa, at: [-7.0, 19.0], size: [7.2, 8, 9.6], color: '#989ea5', roof: '#9c5038', seed: 16, lod: 1}
+    - {id: c12, kind: casa, at: [1.0, 19.0], size: [7.4, 8, 8.8], color: '#8a9199', roof: '#9c5038', seed: 17, lod: 1}
+    - {id: c13, kind: casa, at: [9.2, 19.0], size: [7.2, 8, 9.8], color: '#9ba1a7', roof: '#9c5038', seed: 18, lod: 1}
+    - {id: c14, kind: casa, at: [17.0, 19.0], size: [7.4, 8, 8.6], color: '#878e96', roof: '#9c5038', seed: 19, lod: 1}
+    - {id: c15, kind: casa, at: [25.0, 19.0], size: [7.0, 8, 9.4], color: '#959ba2', roof: '#9c5038', seed: 20, lod: 1}
+    - {kind: campanile, at: [-11, 31], w: 4.2, h: 23}
+    - {id: jetty0, kind: jetty, at: [3.3, -0.02], len: 5.2, w: 1.7, z: -0.2}
+    - {id: jetty1, kind: jetty, at: [-17.6, -0.02], len: 5.6, w: 1.7, z: -0.2}
+    - {kind: pole, at: [2.25, -5.6], h: 2.3}
+    - {kind: pole, at: [4.4, -5.5], h: 1.9}
+    - {kind: pole, at: [-16.5, -5.9], h: 2.2}
+    - {kind: pole, at: [-18.8, -6], h: 1.8}
+    - {kind: pole, at: [-8, -8.2], h: 2.4}
+    - {kind: pole, at: [10.8, -7.4], h: 2.6}
+    - {kind: pole, at: [19, -6.2], h: 2.1}
+    - {kind: pole, at: [-25, -7.6], h: 2.4}
+    - {kind: qlamp, at: [-10.2, 0.9]}
+    - {kind: qlamp, at: [-3.45, 0.75]}
+    - {kind: qlamp, at: [10.25, 0.8]}
+    - {kind: qlamp, at: [16.9, 0.9]}
+    - {kind: qlamp, at: [-23.3, 0.9]}
+    - {kind: qlamp, at: [23.4, 0.9]}
+    - {kind: crate, at: [-8.9, 1.1], s: 0.7, turn: 11}
+    - {kind: crate, at: [-9.5, 1.5], s: 0.6, turn: -6}
+    - {kind: crate, at: [-9.1, 1.2, 0.7], s: 0.5, turn: 29}
+    - {kind: crate, at: [5.6, 1], s: 0.65, turn: 6}
+    - {kind: crate, at: [17.8, 4.2], s: 0.7, turn: 0}
+    - {kind: crate, at: [18.5, 4.1], s: 0.6, turn: 17}
+    - {kind: crate, at: [-21.5, 1.4], s: 0.7, turn: 6}
+    - {kind: barrel, at: [6.5, 0.95]}
+    - {kind: barrel, at: [7.15, 1.15]}
+    - {kind: barrel, at: [-12.2, 4.3]}
+    - {kind: barrel, at: [-12.9, 4.35]}
+    - {kind: barrel, at: [21.6, 1.2]}
+    - {kind: barrel, at: [-3.9, 4.4]}
+    - {kind: plant, at: [-2.75, 4.55]}
+    - {kind: plant, at: [-9.4, 4.55]}
+    - {kind: plant, at: [9.3, 4.55]}
+    - {kind: plant, at: [16, 4.55]}
+    - {kind: plant, at: [-15.9, 4.55]}
+    - {kind: pots, at: [15.4, 4.3]}
+    - {kind: laundry, pts: [[-12.6, 4.5], [-8.0, 4.5]], z: 3.35}
+    - {kind: laundry, pts: [[8.0, 4.5], [10.6, 4.5]], z: 3.35, seed: 2}
+    - {kind: laundry, pts: [[18.2, 4.5], [22.6, 4.5]], z: 3.4, seed: 4}
+light:
+  - {at: 0, is: gray}
+  - {at: 11.0, over: 0, is: sunset}
+  - {at: 13.7, over: 1.9, is: fog}
+  - {at: 20.1, over: 0, is: haar}
+  - {at: 22.17, over: 0, is: fog}
+  - {at: 25.66, over: 0, is: gold}
+  - {at: 28.45, over: 0, is: mist}
+  - {at: 32.82, over: 0, is: bright}
+wind: breeze
+cast:
+  rosa: {look: {hat: scarf, hat_col: '#1fa396', band: '#fff6e8', shirt: '#f6b83c', skirt: '#2f5f9c', apron: '#f6f1e6', hair: '#5a3420', hair_style: bob, blush: true, bodyw: 0.62, bodyh: 2.1}, height: 1.62, at: [0.322, 3.55], mood: happy, 'on': [[0.0, 10.958], [23.417, 25.625], [32.833, 41.792]], hold: {prop: lantern, at: 23.38, until: 25.6}}
+  neighbor: {look: {coat: '#5a3f8c', coat_kind: jacket, shirt: '#f4ead2', hair: '#8a8488', hair_style: bald, moustache: handlebar, base: '#2c2440', bodyw: 0.78, bodyh: 2.05}, height: 1.74, at: [-5.75, 3.3], mood: angry, 'on': [[0.0, 10.958], [25.667, 28.417], [32.833, 38.333]], hold: {prop: pot, at: 25.66, until: 28.4}}
+  nonna: {look: {hat: scarf, hat_col: '#7a2f6a', band: '#f6d8e8', shirt: '#b8456a', skirt: '#2c3a66', hair: '#dcd8dc', hair_style: long, glasses: '#2a2430', bodyw: 0.78, bodyh: 2.0}, height: 1.5, at: [-6.73, 3.65], mood: angry, 'on': [[0.0, 10.958], [25.667, 28.417], [32.833, 38.333]], hold: {prop: pot, at: 25.66, until: 28.4}}
+  lad: {look: {shirt: '#f4f0e4', stripes: '#2f9a58', hair: '#d8702a', hair_style: fringe, freckles: true, base: '#2c4a7a', bodyw: 0.56, bodyh: 1.95}, height: 1.55, at: [-7.71, 3.3], mood: angry, 'on': [[0.0, 10.958], [25.667, 28.417], [32.833, 38.333]], hold: {prop: pot, at: 25.66, until: 28.4}}
+  husband: {look: {hat: straw, hat_col: '#f0c552', band: '#c8302a', shirt: '#f6f2ea', stripes: '#2f68c8', hair: '#3a2418', hair_style: short, beard: true, base: '#27406e', bodyw: 0.68, bodyh: 2.1}, height: 1.76, at: [4.0, -21.65], mood: happy, 'on': [[11.0, 25.625], [28.458, 41.792]]}
+  fisher1: {look: {hat: beanie, hat_col: '#e8702a', shirt: '#f2c23a', suspenders: '#3a4a5a', hair: '#3a2a20', stubble: true, base: '#3a4a5a', bodyw: 0.7, bodyh: 2.0}, height: 1.68, at: [-4.572, -17.202], mood: worried, 'on': [[20.125, 22.167], [28.458, 32.792]]}
+  fisher2: {look: {hat: flat, hat_col: '#6a5a44', band: '#3a2c20', shirt: '#a83a3a', plaid: '#f2dcc0', hair: '#6a4a2a', moustache: walrus, base: '#3a3a2a', bodyw: 0.74, bodyh: 2.0}, height: 1.72, at: [-6.388, -27.066], mood: worried, 'on': [[20.125, 22.167], [28.458, 32.792]]}
+  folk1: {look: {shirt: '#e8643a', hair: '#2a2024', hair_style: bun, skirt: '#7a3a5a', blush: true, bodyw: 0.6, bodyh: 2.05}, height: 1.66, at: [9.91, 3.35], mood: happy, 'on': [[25.667, 28.417], [32.833, 38.333]], hold: {prop: pot, at: 25.66, until: 28.4}}
+  folk2: {look: {hat: cap, hat_col: '#2a7f78', shirt: '#3a7ac0', suspenders: '#3a2a1a', hair: '#8a4a22', moustache: droopy, base: '#3a3a50', bodyw: 0.66, bodyh: 2.1}, height: 1.78, at: [8.79, 3.47], mood: neutral, 'on': [[25.667, 28.417], [32.833, 35.167]], hold: {prop: pot, at: 25.66, until: 28.4}}
+  folk3: {look: {shirt: '#f2c84a', plaid: '#f4f0e4', hair: '#8a4a22', hair_style: long, base: '#4a2a44', blush: true, bodyw: 0.58, bodyh: 2.0}, height: 1.6, at: [7.67, 3.35], mood: happy, 'on': [[25.667, 28.417]], hold: {prop: pot, at: 25.66, until: 28.4}}
+  keeper: {look: {shirt: '#f4f0e4', apron: '#e85a8a', hair: '#c8843a', hair_style: poof, moustache: handlebar, base: '#4a3a5a', bodyw: 0.84, bodyh: 2.0}, height: 1.7, at: [14.75, 3.95], mood: grin, 'on': [[25.667, 28.417]]}
+  official: {look: {hat: chief, hat_col: '#27408c', band: '#f0b429', coat: '#27408c', coat_kind: jacket, shirt: '#f4f0e4', tie: '#141a30', moustache: walrus, hair: '#8a8480', base: '#1c2444', bodyw: 0.6, bodyh: 2.25}, height: 1.8, at: [1.6, 2.65], mood: neutral, 'on': [[35.208, 41.792]], hold: clipboard}
+act:
+  - {at: 0.0, who: rosa, pose: idle, mood: happy}
+  - {at: 0.0, who: neighbor, pose: crossed, mood: angry}
+  - {at: 0.0, who: nonna, pose: crossed, mood: angry}
+  - {at: 0.0, who: lad, pose: crossed, mood: angry}
+  - {at: 2.458, who: rosa, pose: hips, mood: happy}
+  - {at: 8.958, who: neighbor, pose: arms_up, mood: shout}
+  - {at: 9.0, who: rosa, pose: hips, mood: smug}
+  - {at: 11.0, who: husband, pose: idle, mood: happy}
+  - {at: 13.917, who: husband, pose: idle, mood: worried}
+  - {at: 15.5, who: husband, pose: hold, mood: worried}
+  - {at: 17.208, who: husband, pose: think, mood: worried}
+  - {at: 20.125, who: fisher1, pose: idle, mood: worried}
+  - {at: 20.125, who: fisher2, pose: idle, mood: worried}
+  - {at: 22.417, who: husband, pose: arms_up, mood: shock}
+  - {at: 23.417, who: husband, pose: idle, mood: grin}
+  - {at: 23.417, who: rosa, pose: wave, mood: happy}
+  - {at: 25.667, who: lad, pose: idle, mood: happy}
+  - {at: 25.667, who: nonna, pose: idle, mood: neutral}
+  - {at: 25.667, who: folk1, pose: idle, mood: happy}
+  - {at: 25.667, who: folk2, pose: idle, mood: neutral}
+  - {at: 25.667, who: folk3, pose: idle, mood: happy}
+  - {at: 25.667, who: neighbor, pose: idle, mood: angry}
+  - {at: 25.667, who: keeper, pose: cheer, mood: grin}
+  - {at: 28.458, who: husband, pose: think, mood: worried}
+  - {at: 28.458, who: fisher1, pose: think, mood: worried}
+  - {at: 28.458, who: fisher2, pose: think, mood: worried}
+  - {at: 31.208, who: husband, pose: shrug, mood: worried}
+  - {at: 31.208, who: fisher1, pose: shrug, mood: worried}
+  - {at: 31.208, who: fisher2, pose: shrug, mood: worried}
+  - {at: 32.833, who: lad, pose: idle, mood: grin}
+  - {at: 32.833, who: neighbor, pose: idle, mood: grin}
+  - {at: 32.833, who: nonna, pose: idle, mood: grin}
+  - {at: 32.833, who: folk2, pose: idle, mood: grin}
+  - {at: 32.833, who: folk1, pose: idle, mood: grin}
+  - {at: 32.833, who: rosa, pose: cheer, mood: happy}
+  - {at: 32.833, who: husband, pose: cheer, mood: grin}
+  - {at: 32.875, who: lad, pose: idle, mood: happy}
+  - {at: 32.875, who: neighbor, pose: idle, mood: happy}
+  - {at: 32.875, who: nonna, pose: idle, mood: happy}
+  - {at: 32.875, who: folk2, pose: idle, mood: happy}
+  - {at: 32.875, who: folk1, pose: idle, mood: happy}
+  - {at: 34.333, who: lad, pose: cheer, mood: grin}
+  - {at: 34.5, who: neighbor, pose: cheer, mood: grin}
+  - {at: 34.833, who: nonna, pose: cheer, mood: grin}
+  - {at: 35.125, who: folk2, pose: cheer, mood: grin}
+  - {at: 35.208, who: rosa, pose: hips, mood: happy}
+  - {at: 35.208, who: husband, pose: idle, mood: grin}
+  - {at: 35.208, who: official, pose: idle, mood: neutral}
+  - {at: 35.208, who: neighbor, pose: cheer, mood: happy}
+  - {at: 35.208, who: lad, pose: cheer, mood: happy}
+  - {at: 35.208, who: nonna, pose: cheer, mood: happy}
+  - {at: 35.208, who: folk1, pose: cheer, mood: grin}
+  - {at: 39.0, who: rosa, pose: hips, mood: smug}
+sfx:
+  - {at: 0, play: water, len: 11.0, db: -27}
+  - {at: 0.1, play: people_murmur, len: 3.4, db: -27}
+  - {at: 8.95, play: whoosh, db: -21}
+  - {at: 10.7, play: crowd_angry, len: 1.0, db: -24}
+  - {at: 11.0, play: water, len: 14.66, db: -20, from: 60}
+  - {at: 13.6, play: wind, len: 10.5, db: -25}
+  - {at: 17.1, play: bell, len: 3.0, db: -25}
+  - {at: 22.17, play: whoosh, db: -21}
+  - {at: 25.1, play: thud, db: -21}
+  - {at: 25.66, play: people_murmur, len: 2.8, db: -23}
+  - {at: 25.66, play: birds, len: 2.8, db: -26}
+  - {at: 28.45, play: water, len: 4.37, db: -21, from: 110}
+  - {at: 32.82, play: birds, len: 8.9, db: -25}
+  - {at: 32.85, play: whoosh, db: -21}
+  - {at: 34.6, play: cheer, len: 1.3, db: -23}
+  - {at: 35.2, play: water, len: 6.5, db: -26, from: 20}
+music:
+  track: Floating Lanterns
+  db: -23
+  from: 9
+camera:
+  - {at: 0, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 3.72, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 4.9, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 8.95, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 11, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 17.2, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 20.1, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 22.17, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 23.38, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 24.2, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 25.66, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 28.45, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 31.2, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 32.82, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 35.2, cut: true, see: [0, 4, 1.5], shot: medium}
+  - {at: 38.35, cut: true, see: [0, 4, 1.5], shot: medium}

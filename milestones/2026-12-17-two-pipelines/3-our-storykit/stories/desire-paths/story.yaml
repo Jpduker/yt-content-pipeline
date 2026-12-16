@@ -1,0 +1,163 @@
+# One file, the whole Short. Times: start, end, l03 (a line starts), l03.end, l03@word, plus or minus seconds.
+title: The Campus With No Paths
+voice: am_michael
+speed: 1.16
+tail: 1.3
+music: {track: Ghibli Station, db: -19}
+
+script:
+  - {id: l01, say: "This architect built a whole campus, and she forgot the paths.", gap: 0.3}
+  - {id: l02, say: "At least, that's what everybody thought.", gap: 0.2}
+  - {id: l03, say: "Where are the sidewalks?", voice: bm_george, speed: 1.05, by: dean, gap: 0.2}
+  - {id: l04, say: "And she just says,", gap: 0.1}
+  - {id: l05, say: "Wait.", voice: af_heart, speed: 0.9, by: ada, gap: 0.45}
+  - {id: l06, say: "So all summer long, hundreds of students cut across the grass, any way they like.", gap: 0.25}
+  - {id: l07, say: "By autumn the lawn is a mess, and the dean wants her gone.", gap: 0.3}
+  - {id: l08, say: "Then one night she comes back with a shovel and a pile of stone, and she paves only the lines their feet have drawn.", gap: 0.35}
+  - {id: l09, say: "By morning, every single path goes exactly where people want to go.", gap: 0.3}
+  - {id: l10, say: "And nobody has walked on the grass since.", gap: 0.0}
+
+signs:
+  sg_lib: {text: LIBRARY, bg: "#1f4f6a", color: "#ffe7a8", border: "#ffe7a8", shape: shop}
+  sg_sci: {text: SCIENCE HALL, bg: "#8a2f2c", color: "#fff0cf", border: "#fff0cf", shape: shop}
+  sg_dorm: {text: SLEEPY DORM, bg: "#3a2f6a", color: "#ffd9ee", border: "#ffd9ee", shape: shop}
+  sg_caf: {text: THE CANTEEN, bg: "#e8a52c", color: "#3a2030", border: "#3a2030", shape: shop}
+  mud: {text: [MY SHOES!], bg: "#f6f0e0", color: "#b02a24"}
+  paths: {text: [PATHS, PLEASE], bg: "#ffe08a", color: "#2a1a30"}
+
+world:
+  base: open
+  ground: grass
+  skyline: 12
+  seed: 5
+  things:
+    - {id: library, kind: house, at: [0, 21], face: s, size: [20, 11], floors: 3, look: 2, roof: gable, sign: sg_lib}
+    - {id: science, kind: house, at: [21, 2], face: w, size: [17, 11], floors: 2, look: 0, sign: sg_sci}
+    - {id: dorm, kind: house, at: [-21, 3], face: e, size: [17, 11], floors: 3, look: 1, sign: sg_dorm}
+    - {id: canteen, kind: house, at: [9, -22], face: n, size: [13, 9], floors: 1, look: 4, roof: gable, sign: sg_caf}
+    # the lines their feet draw: worn in during line 6, paved during line 8
+    - {id: t1, kind: trail, pts: [[-20.8, 3], [-11, 5.5], [-3, 12], [0, 20.8]], w: 1.9, wear: [l06, l06.end], pave: [l08@paves, l08.end]}
+    - {id: t2, kind: trail, pts: [[-20.8, 1.5], [-8, 0], [8, 2.4], [20.8, 2]], w: 1.9, wear: [l06, l06.end], pave: [l08@paves+0.2, l08.end+0.1]}
+    - {id: t3, kind: trail, pts: [[8.5, -21.8], [5, -10], [1.5, 3], [0, 20.8]], w: 1.9, wear: [l06+0.4, l06.end], pave: [l08@only, l08.end+0.2]}
+    - {id: t4, kind: trail, pts: [[10, -21.8], [13, -12], [17, -4], [20.8, 0.5]], w: 1.7, wear: [l06+0.6, l06.end], pave: [l08@lines, l08.end+0.3]}
+    - {id: t5, kind: trail, pts: [[-20.8, -0.5], [-10, -9], [0, -17], [7, -21.8]], w: 1.7, wear: [l06+0.3, l06.end], pave: [l08@only, l08.end+0.3]}
+    - {id: stones, kind: stones, at: [-6.3, -5.4], show: l08-0.5, hide: l09-0.6}
+    - {kind: lamp, at: [-13, 10], arm: 1}
+    - {kind: lamp, at: [12.5, 9.5], arm: -1}
+    - {kind: lamp, at: [-8.4, -5.5], arm: 1}
+    - {kind: lamp, at: [9.5, -7], arm: -1}
+    - {kind: bench, at: [-8, -14.5], turn: 0}
+    - {kind: bench, at: [-12.5, 14], turn: 0}
+    - {kind: tree, scatter: {n: 10, box: [-19, -16, 18, 17], gap: 6, avoid: [[-9, -20, 13, 20], [-21, -3, 21, 7], [-21, -14, -5, 4], [10, -22, 21, 3], [-14, 3, 1, 14]]}}
+    - {kind: tree, scatter: {n: 34, box: [-60, 34, 60, 80], gap: 6}, h: 7}
+    - {kind: tree, scatter: {n: 12, box: [-60, -40, -33, 30], gap: 6}, h: 7}
+    - {kind: tree, scatter: {n: 12, box: [34, -40, 60, 30], gap: 6}, h: 7}
+
+season:
+  - {at: start, is: summer}
+  - {at: l07-0.5, is: autumn, over: 1.4}
+  - {at: l10, is: spring, over: 1.4}
+light:
+  - {at: start, is: day}
+  - {at: l07@mess, is: evening, over: 1.2}
+  - {at: l08-0.3, is: night, over: 1.0}
+  - {at: l08.end+0.1, is: dawn, over: 0.9}
+  - {at: l09+0.8, is: day, over: 1.6}
+wind:
+  - {at: start, is: breeze}
+  - {at: l07, is: windy}
+  - {at: l08, is: calm}
+  - {at: l09, is: breeze}
+
+cast:
+  ada:
+    look: {hat: helmet, hat_col: "#f6c21c", band: "#e8742a", coat: "#2a7f78", coat_kind: jacket, shirt: "#f6f2ea", hair: "#3a2230", hair_style: long, glasses: "#2a2430", base: "#2c3350", blush: true, bodyw: 0.58, bodyh: 1.95}
+    height: 1.68
+    at: [-4.6, -5.2]
+    hold: {prop: clipboard, until: l04}
+    mood: smug
+  dean:
+    look: {hat: bowler, hat_col: "#3a2a3a", band: "#8a2f2c", coat: "#6a3a5a", coat_kind: frock, shirt: "#f4ead2", vest: "#d8a83a", tie: "#8a2f2c", hair: "#b8b4ac", moustache: walrus, monocle: true, base: "#33283a", bodyw: 0.86, bodyh: 1.9, hair_style: short}
+    height: 1.78
+    at: [1.6, -4.6]
+    on: [start, l08]
+crowd:
+  a: {along: t1, n: 5, spacing: 5.2, speed: 1.9, look: 11, mood: happy, on: [l06-0.2, l07.end]}
+  b: {along: t2, n: 6, spacing: 6.5, speed: 2.0, look: 31, on: [l06-0.2, l07.end]}
+  c: {along: t3, n: 6, spacing: 6.8, speed: 1.9, look: 51, mood: happy, on: [l06-0.2, l07.end]}
+  d: {along: t5, n: 4, spacing: 7.5, speed: 2.0, look: 71, on: [l06-0.2, l07.end]}
+  grumpy: {at: [-2.9, -3.0], n: 3, look: 91, mood: angry, hold: [{prop: placard, sign: mud}, {prop: placard, sign: paths}], on: [l07, l08]}
+  a2: {along: t1, n: 5, spacing: 5.2, speed: 1.5, look: 11, mood: happy, on: [l09-0.3, end]}
+  b2: {along: t2, n: 6, spacing: 6.5, speed: 1.6, look: 31, mood: happy, on: [l09-0.3, end]}
+  c2: {along: t3, n: 6, spacing: 6.8, speed: 1.5, look: 51, mood: happy, on: [l09-0.3, end]}
+
+act:
+  - {at: start, who: ada, pose: hips}
+  - {at: l01@forgot, who: ada, mood: happy, look: left}
+  - {at: l02, who: dean, mood: shock, walk: [-2.0, -4.9], over: 1.4}
+  - {at: l03-0.1, who: dean, mood: angry, pose: arms_up, look: left}
+  - {at: l03, who: ada, mood: smug, look: right}
+  - {at: l04, who: dean, pose: shrug}
+  - {at: l05-0.15, who: ada, mood: sly, pose: point_up}
+  - {at: l05.end+0.2, who: ada, pose: hips, mood: grin}
+  - {at: l07, who: ada, mood: neutral, pose: hips, look: right, place: [-4.6, -5.2]}
+  - {at: l07, who: dean, place: [-1.9, -4.9], mood: angry, pose: cheer, look: left}
+  - {at: l07@dean, who: dean, mood: shout, pose: point_left}
+  - {at: l07@gone, who: ada, mood: sly, pose: idle}
+  - {at: l08, who: ada, place: [-4.4, -6.0], hold: {prop: shovel, until: l09-0.2}, mood: happy, pose: work}
+  - {at: l09-0.3, who: ada, walk: [-5.4, -12.9], over: 3.2, mood: happy, pose: idle}
+  - {at: l10-0.3, who: ada, pose: hips}
+  - {at: l10, who: ada, mood: grin, look: ahead}
+  - {at: l10@since, who: ada, mood: smug, pose: crossed}
+
+camera:
+  - {at: start, see: [0, 1, 0], shot: aerial, from: -24, dist: 56, over: 44}
+  - {at: l01@campus, see: [-2, 0, 1], shot: wide, from: -20, dist: 26, over: 26}
+  - {at: l01@forgot, see: ada, shot: medium, from: -14}
+  - {at: l02, see: ada, shot: medium, from: -4}
+  - {at: l02.end, see: [ada, dean], shot: medium, from: 8}
+  - {at: l03, cut: true, see: dean, shot: close, from: 14}
+  - {at: l04, cut: true, see: ada, shot: medium, from: -18}
+  - {at: l05, see: ada, shot: close, from: -8}
+  - {at: l05.end+0.05, see: ada, shot: close, from: -4}
+  - {at: l06@long, see: [0, 2, 0], shot: aerial, from: 4, dist: 36, over: 52}
+  - {at: l06@grass, see: [0, 3, 0], shot: aerial, from: 34, dist: 30, over: 44}
+  - {at: l06.end, see: [0, 4, 1], shot: wide, from: 48, dist: 20, over: 20}
+  - {at: l07, cut: true, see: [0, -1, 0], shot: high, from: 20, dist: 24, over: 34}
+  - {at: l07@dean, see: [ada, dean, grumpy], shot: medium, from: 4}
+  - {at: l07.end, see: [ada, dean], shot: medium, from: -4}
+  - {at: l08, cut: true, see: ada, shot: full, from: -30}
+  - {at: l08@stone, see: ada, shot: medium, from: 4}
+  - {at: l08@paves, see: [0, 0, 0], shot: high, from: 12, dist: 24, over: 40}
+  - {at: l08.end, see: [0, 2, 0], shot: aerial, from: 26, dist: 34, over: 56}
+  - {at: l09@single, see: [0, 2, 0], shot: aerial, from: 8, dist: 30, over: 40}
+  - {at: l09@where, see: [0, 2, 0.5], shot: wide, from: -14, dist: 17, over: 16}
+  - {at: l10, see: ada, shot: full, from: -12}
+  - {at: l10@grass, see: ada, shot: medium, from: -4}
+  - {at: end, see: [0, 1, 0], shot: aerial, from: -24, dist: 50, over: 44}
+
+fx:
+  - {at: start, is: birds, for: 3.5, where: [0, 6, 2]}
+  - {at: l07-0.4, is: leaves, for: 4.0}
+  - {at: l08, is: fireflies, for: 5.5, where: [0, -2]}
+  - {at: l08@comes, is: dust, near: stones}
+  - {at: l10, is: petals, for: 4.0}
+  - {at: l09, is: birds, for: 3.5, where: [0, 4, 2]}
+
+sfx:
+  - {at: start, play: birds, len: to l07}
+  - {at: start, play: whoosh, db: -20}
+  - {at: l02@thought, play: steps_grass, len: 1.2}
+  - {at: l06, play: steps_grass, len: to l06.end, db: -19}
+  - {at: l06, play: people_murmur, len: to l07.end, db: -24}
+  - {at: l06-0.1, play: whoosh, db: -20}
+  - {at: l07-0.4, play: wind, len: to l08}
+  - {at: l07@dean, play: crowd_angry, len: 1.8, db: -21}
+  - {at: l08-0.2, play: crickets, len: to l09}
+  - {at: l08@comes, play: thud, db: -17}
+  - {at: l08@shovel, play: shovel, db: -15}
+  - {at: l08@stone, play: shovel, db: -17}
+  - {at: l08@paves, play: whoosh, db: -20}
+  - {at: l09, play: birds, len: to end}
+  - {at: l09, play: bell, len: 3.0, db: -23}
+  - {at: l10, play: footsteps, len: 2.0, db: -24}

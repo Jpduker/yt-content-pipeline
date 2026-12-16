@@ -1,0 +1,48 @@
+# A small working story in the town world. Change the words and run:  python make.py check <name>
+# Times you can use everywhere: start, end, 12.5, l02 (line starts), l02.end, l02@word, each with + or - seconds.
+title: The Honest Taxi
+voice: am_michael
+speed: 1.15
+tail: 1.0
+music: {track: Tiptoe, db: -19}
+
+script:
+  - {id: l01, say: "This taxi driver found a suitcase full of money.", gap: 0.3}
+  - {id: l02, say: "So he drove straight back to the man who lost it.", gap: 0.3}
+  - {id: l03, say: "You are late!", voice: bm_george, by: boss, gap: 0.4}
+
+signs:
+  shop1: {text: "BANK OF MAYBE", bg: "#1f6f6a", color: "#ffe7a8"}      # same name as a town sign = replaces it
+
+world:
+  base: town            # town = streets, shops, junction. open = an empty stage you fill yourself
+  things:
+    - {id: case, kind: box, at: [9.2, -30, 0.15], size: [0.6, 0.25, 0.45], color: "#7a4a2a"}
+
+light: [{at: start, is: evening}, {at: l02, is: night, over: 2}]
+wind: breeze
+
+cast:
+  cabbie: {from: cabbie_s, drives: cab, mood: worried}
+  boss: {look: {hat: top, hat_col: "#2a2a3a", coat: "#2c3f7a", coat_kind: frock, shirt: "#f4ead2", tie: "#b02a24", hair: "#5a3a2a", moustache: handlebar}, height: 1.8, at: [9.6, -28.6], mood: worried}
+
+cars:
+  cab: {style: sedan, color: "#f6b51e", taxi: true, path: [[4, -75], [4, -50], [4.4, -29]], at: start, over: 5.2}
+  red: {style: hatch, color: "#d8362c", path: [[-4, 0], [-4, -110]], at: start, speed: 8}
+
+act:
+  - {at: l01@money, who: cabbie, mood: shock}
+  - {at: l02, who: cabbie, mood: happy}
+  - {at: l03-0.1, who: boss, mood: shout, pose: arms_up}
+
+camera:
+  - {at: start, see: cab, shot: window}
+  - {at: l01@suitcase, see: cabbie, shot: window}
+  - {at: l02, cut: true, see: cab, shot: high, from: 160}
+  - {at: l02.end, see: boss, shot: full, from: -60}
+  - {at: l03, cut: true, see: boss, shot: close, from: -70}
+
+sfx:
+  - {at: start, play: street, len: to end}
+  - {at: start, play: engine, len: to l02.end, db: -27}
+  - {at: l02@lost, play: tyres, db: -20}

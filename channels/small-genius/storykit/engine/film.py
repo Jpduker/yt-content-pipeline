@@ -9,9 +9,9 @@ a = sys.argv[sys.argv.index("--") + 1:]; STORY = os.path.abspath(a[0]); B = os.p
 for p in (os.path.join(HERE, "paint"), os.path.join(HERE, "rig"), HERE):
     if p in sys.path: sys.path.remove(p)
     sys.path.insert(0, p)
-import sets as S, meshkit as K, city as T, light as LT, car as C, toonrig as TR, world as WD
+import sets as S, meshkit as K, city as T, light as LT, car as C, toonrig as TR, world as WD, looks as LK, harbor as HB
 from meshkit import MB, V, lin
-ENGINE = "1"      # raise when a change here changes the picture: every frame is then rendered again
+ENGINE = "2"      # raise when a change here changes the picture: every frame is then rendered again
 F = json.load(open(os.path.join(B, "film.json"), encoding="utf-8")); FPS = F["fps"]; NF = F["nf"]; PI = math.pi; hx = T.hx
 def arg(k, d=None): return a[a.index(k) + 1] if k in a else d
 OUT = os.path.abspath(arg("--out", os.path.join(B, "draft"))); PCT = int(arg("--pct", "45")); SPP = int(arg("--spp", "24")); STEP = int(arg("--step", "1"))
@@ -24,7 +24,10 @@ rnd = lambda i, k=0: (math.sin(i * 127.1 + k * 311.7) * 43758.5453) % 1.0
 def within(f, on): return any(x <= f <= y for x, y in on)
 
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; LT.settings(SPP); sc.render.resolution_percentage = PCT; sc.render.fps = FPS
+if "--cpu" in a: sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = SPP; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 3; sc.cycles.transparent_max_bounces = 24; sc.render.threads_mode = "FIXED"; sc.render.threads = 6      # test pictures while the graphics card is busy
 W = WD.World(F["world"]); R = W.R; M = R["M"]; L = LT.Lights(R); log("world built")
+EX = None; TOUCH = []      # one-off gags of this story. extras.people(film): before anybody is posed; extras.setup(film); extras.frame(film, f); extras.state(film, f). TOUCH: (name, tool point(f), target point(f), f0, f1) is checked by --check
+if os.path.exists(os.path.join(STORY, "extras.py")): sys.path.insert(0, STORY); import extras as EX
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.objects.link(cam); sc.camera = cam; cam.rotation_mode = "QUATERNION"; cam.data.sensor_width = 36; cam.data.clip_start = .05; cam.data.clip_end = 900
 link = sc.collection.objects.link
 
@@ -70,6 +73,7 @@ class Mover:
         return any(f0 <= f < f1 for f0, f1, pa, _ in self.seg if pa)
     def vis(self, f): return not self.along or all(.35 < self.d(g) < self.path.L - .35 for g in (f - 1, f, f + 1)) and abs(self.d(f + 1) - self.d(f - 1)) < 1
 PPL = {n: dict(p, mv=Mover(p)) for n, p in F["people"].items()}
+if EX and hasattr(EX, "people"): EX.people(sys.modules[__name__])
 
 # ================================================================ cars
 CARS = {}
@@ -142,9 +146,15 @@ class Flight:
         v = [(2 * t3 - 3 * t2 + 1) * self.r[i][c] + (t3 - 2 * t2 + t) * h * self.m[c][i] + (3 * t2 - 2 * t3) * self.r[i + 1][c] + (t3 - t2) * h * self.m[c][i + 1] for c in range(7)]
         g = min(max(f, self.f0), self.f1); lo = int(math.floor(g)); q = self.c[lo].lerp(self.c.get(lo + 1, self.c[lo]), g - lo); lk = V(*v[:3]) + q; D = math.exp(v[5]); p = lk + V(math.sin(v[3]) * math.cos(v[4]), -math.cos(v[3]) * math.cos(v[4]), math.sin(v[4])) * D; p.z = max(.3, p.z); b = .012; p += V(b * math.sin(f * .061), b * math.sin(f * .047 + 2), b * math.sin(f * .073 + 4)); return p, lk, v[6]
 KEYS = F["camera"]; CUTS = [k["f"] for k in KEYS if k["cut"]]; FL = []
+OWN_CAM = getattr(EX, "cam_at", None)      # a story can bring its own camera track
 for i, s in enumerate(CUTS): e = CUTS[i + 1] if i + 1 < len(CUTS) else NF + 1; FL.append((s, Flight([k for k in KEYS if s <= k["f"] < e], e - 1)))
-def cam_at(f): return [c for s_, c in FL if f >= s_ - .5][-1].at(f)
-def set_cam(f): l, t, n = cam_at(f); cam.location = l; cam.rotation_quaternion = (t - l).to_track_quat("-Z", "Y"); cam.data.lens = n; return l, t
+def cam_at(f): return OWN_CAM(f) if OWN_CAM else [c for s_, c in FL if f >= s_ - .5][-1].at(f)
+def set_cam(f): l, t, n = cam_at(f); cam.location = l; cam.rotation_quaternion = (t - l).to_track_quat("-Z", "Y"); cam.data.lens = n; focus(f, l, t, n); return l, t
+FOCUS = float(F.get("focus", 1.0))
+def focus(f, l, t, n):
+    """close shots fall out of focus behind the people, wide shots stay sharp all over"""
+    d = (t - l).normalized(); zs = [z for z in ((p["mv"].root(f) + V(0, 0, p["h"] * .75) - l).dot(d) for nm, p in PPL.items() if within(f, p["on"]) and not p.get("drives") and (p["mv"].root(f) + V(0, 0, p["h"] * .75) - l).length > .6 and (p["mv"].root(f) + V(0, 0, p["h"] * .75) - l).normalized().dot(d) > math.cos(math.atan(10 / n))) if z > .6]
+    z = min(zs) if zs else (t - l).length; b = FOCUS * .020 * max(0.0, min(1.0, 1 - (z - 3.0) / 8.0)); do = cam.data.dof; do.use_dof = b > .001 and "--cpu" not in a; do.focus_distance = z; do.aperture_fstop = max(.05, (n / 1000) ** 2 / max(1e-6, b * .036 * z))
 SHAKE = [(e["f"], .06 * e["size"]) for e in F["fx"] if e["kind"] == "shake"]
 def shake(f):
     d = V(0, 0, 0)
@@ -241,12 +251,16 @@ for nm, p in PPL.items():
     for o in [t.o_body, t.o_head, t.o_face, t.o_hat, t.o_tails]:      # people dim with the night
         if o is None: continue
         nt = o.active_material.node_tree
+        K.haze_card(o.active_material)
         for n in list(nt.nodes):
-            if n.type == "EMISSION":
+            if n.type == "EMISSION" and not (n.inputs["Color"].is_linked and n.inputs["Color"].links[0].from_node.type == "GROUP"):
                 s = n.inputs["Strength"]; k = K._math(nt, "SUBTRACT", 1.0, K._math(nt, "MULTIPLY", K.night_node(nt), .52)); src = s.links[0].from_socket if s.is_linked else s.default_value; nt.links.new(K._math(nt, "MULTIPLY", k, src), s)
     if p.get("says"): t.speak([tuple(x) for x in p["says"]], 0.0, os.path.join(B, "audio", "vo_words.json"), os.path.join(B, "audio", "vo.wav"), FPS, nf=NF)
+    if EX and hasattr(EX, "rig"): EX.rig(sys.modules[__name__], nm, t)      # grips and turns of this story
     t._tr = None; t.solve(range(1, NF + 3))
-NEVER = {o.name for o in bpy.data.objects if o.get("never")}; log("people", len(TOONS))
+for t in TOONS.values():
+    for o, _, _ in t.rims: K.haze_card(o.active_material)
+K.add_haze(TR.ink_mat()); NEVER = {o.name for o in bpy.data.objects if o.get("never")}; log("people", len(TOONS))
 
 # ================================================================ things in hands, and the air
 def obj(nm, fn): b = MB(nm); fn(b); o = b.build(); o.rotation_mode = "QUATERNION"; o.hide_render = True; return o
@@ -259,6 +273,8 @@ PROP = {"placard": (None, .62), "mug": (lambda b: (b.lathe((0, 0, 0), [(0, 0), (
         "clipboard": (lambda b: (b.box((0, 0, 0), (.30, .02, .40), M["wood"], col=hx("#a8683a")), b.box((0, -.013, -.02), (.26, .008, .33), P_, col=hx("#f8f6ee")), [b.box((0, -.02, .08 - i * .06), (.2, .004, .012), M["dark"]) for i in range(5)], b.box((0, -.02, .18), (.12, .02, .04), M["chrome"])), .1),
         "letter": (lambda b: b.box((0, 0, 0), (.30, .008, .40), P_, col=hx("#fbf7ea")), .12), "book": (lambda b: (b.box((0, 0, 0), (.26, .06, .34), P_, col=hx("#c8402e")), b.box((.01, 0, 0), (.25, .045, .32), P_, col=hx("#f8f2e0"))), .06),
         "shovel": (lambda b: (b.cyl((0, 0, -.55), (0, 0, .55), .02, .02, M["wood"], n=8, col=hx("#b88a58")), b.box((0, -.01, -.72), (.24, .03, .36), K.flat("blade", "#8d98a6", rough=.5, metal=.2)), b.box((0, 0, .57), (.16, .03, .04), M["wood"], col=hx("#8a5a34"))), -.1), "broom": (lambda b: (b.cyl((0, 0, -.6), (0, 0, .7), .018, .018, M["wood"], n=8, col=hx("#b88a58")), b.box((0, 0, -.74), (.34, .08, .3), M["wood"], col=hx("#d8a83a"))), -.1),
+        "pot": (lambda b: (b.cyl((0, 0, -.36), (0, 0, -.12), .105, .115, M["chrome"], n=16), b.cyl((0, 0, -.33), (0, 0, -.18), .112, .116, P_, n=16, col=hx("#ff3f97"), caps=False), b.cyl((0, 0, -.125), (0, 0, -.118), .105, .105, P_, n=16, col=hx("#ff3f97")), [b.cyl((.11 * math.cos(PI * i / 6), 0, -.12 + .12 * math.sin(PI * i / 6)), (.11 * math.cos(PI * (i + 1) / 6), 0, -.12 + .12 * math.sin(PI * (i + 1) / 6)), .007, .007, M["dark"], n=5) for i in range(6)]), .0),
+        "lantern": (lambda b: (b.lathe((0, 0, -.34), [(.07, 0), (.09, .02), (.075, .05)], P_, n=10, col=hx("#27323c")), b.lathe((0, 0, -.29), [(.06, 0), (.075, .09), (.05, .17)], K.flat("lantern_glow", "#ffd27a", rough=.5, emit=5.0), n=10), b.lathe((0, 0, -.12), [(.09, 0), (.05, .06), (0, .07)], P_, n=10, col=hx("#27323c")), b.cyl((0, 0, -.06), (0, 0, .0), .006, .006, M["dark"], n=5)), .0),
         "balloon": (lambda b: (b.ball((0, 0, .95), .24, P_, col=hx("#e0432a"), n=16, sz=(1, 1, 1.15)), b.cyl((0, 0, 0), (0, 0, .68), .004, .004, M["dark"], n=5)), .0)}
 HELD = []
 for nm, p in PPL.items():
@@ -328,7 +344,7 @@ def air(f):
 # ================================================================ time of day, season
 def tween(ks, f, get):
     v = list(get(ks[0]))
-    for k in ks[1:]: t = sm(k["f"], k["f"] + k["over"] * FPS, f); v = [x + (y - x) * t for x, y in zip(v, get(k))]
+    for k in ks[1:]: t = sm(k["f"], k["f"] + k["over"] * FPS, f) if k["over"] > .05 else float(f >= k["f"] - .5); v = [x + (y - x) * t for x, y in zip(v, get(k))]
     return v
 def season(f):
     cur = F["season"][0]["name"]; nx, t = cur, 0.0
@@ -342,14 +358,18 @@ def day(f):
 
 
 # ================================================================ every frame
-EX = None
-if os.path.exists(os.path.join(STORY, "extras.py")):      # one-off gags of this story: extras.setup(film), extras.frame(film, f)
-    sys.path.insert(0, STORY); import extras as EX; EX.setup(sys.modules[__name__])
+if EX and hasattr(EX, "setup"): EX.setup(sys.modules[__name__])
+INKS = []
+if F["world"].get("ink", True):      # drawn outlines on the world
+    bpy.context.view_layer.update()
+    for nm_, w_ in HB.INK + [(o.name, .8) for o, *_ in HELD] + [(o.name, .8) for o, _ in W.solo.values()]:
+        if nm_ in bpy.data.objects: INKS.append(K.ink_live(bpy.data.objects[nm_], cam, w_))
+    log("outlines")
 LAST = {}
 def toon_show(t, v):
     if LAST.get(t.name) == v: return
     LAST[t.name] = v
-    for o in [t.o_body, t.o_head, t.o_face, t.o_hat, t.o_tails] + list(t.limbs.values()) + list(t.hands.values()) + list(t.feet.values()) + [s for _, s in (t._shadow or [])]:
+    for o in [t.o_body, t.o_head, t.o_face, t.o_hat, t.o_tails] + [r_[0] for r_ in t.rims] + list(t.limbs.values()) + list(t.hands.values()) + list(t.feet.values()) + [s for _, s in (t._shadow or [])]:
         if o is not None: o.hide_render = (not v) or (o.name.replace("_shd", "") in NEVER)
 def here(nm, f):
     p = PPL[nm]
@@ -359,7 +379,7 @@ def here(nm, f):
 def pose_all(f, fi=None, sub=0.0, faces=None, full=False):
     """everything at one instant. A scene update costs half a second with a big crowd, so the camera and sun matrices are written directly and
     the render brings the rest up to date itself; full=True when Python wants to look at the finished scene"""
-    fi = fi if fi is not None else int(round(f)); l, t = set_cam(f); cam.matrix_world = Matrix.LocRotScale(l + shake(f), cam.rotation_quaternion, None); n, dw, az, el, sk = day(f); L.set(n, dw, az, el, sk); L.near(l, t); WD.set_season(*season(f)); W.frame(f, wind(f))
+    fi = fi if fi is not None else int(round(f)); l, t = set_cam(f); cam.matrix_world = Matrix.LocRotScale(l + shake(f), cam.rotation_quaternion, None); n, dw, az, el, sk = day(f); L.set(n, dw, az, el, sk); L.look(LK.unpack(LK.at(F["light"], (f - 1) / FPS, LK.scene)), f); L.near(l, t); WD.set_season(*season(f)); W.frame(f, wind(f))
     for nm, d in CARS.items():
         c = d["c"]; v = within(fi, d["on"])
         if c.root.get("vis") != v:
@@ -377,6 +397,9 @@ def pose_all(f, fi=None, sub=0.0, faces=None, full=False):
         if v: p = TOONS[nm].hands["R"].location; nz = V(Z.x, Z.y, 0).normalized(); o.location = p + V(0, 0, lift) + Z * .05 + X * (.14 if h["prop"] in ("shovel", "broom") else 0); o.rotation_quaternion = nz.to_track_quat("-Y", "Z") @ Quaternion((0, 1, 0), (.10 if h["prop"] in ("placard", "balloon") else .04) * math.sin(f * .2 + PPL[nm]["seed"]))
     air(f)
     if EX: EX.frame(sys.modules[__name__], f)
+    for nm, t_ in TOONS.items():      # somebody who looks away from the lens shows the back of the head
+        if getattr(t_, "back_fn", None) and here(nm, fi): t_.o_face.hide_render = bool(t_.back_fn(f))
+    for o in INKS: o.hide_render = o.parent.hide_render
     if full: bpy.context.view_layer.update()
 def speed(f):
     """how far the picture moves per frame, as a share of the frame width"""
@@ -394,9 +417,34 @@ NS = lambda v: 1 if v < .010 else max(3, min(13, int(v * 75) + 2))      # blur i
 if "--check" in a:
     from bpy_extras.object_utils import world_to_camera_view as wcv
     rep = []; sec = lambda f: "%.1f s" % ((f - 1) / FPS); seen = set()
-    toon_objs = {o.name for t in TOONS.values() for o in [t.o_body, t.o_head, t.o_face, t.o_hat, t.o_tails] + list(t.limbs.values()) + list(t.hands.values()) + list(t.feet.values()) if o}
+    toon_objs = {o.name for t in TOONS.values() for o in [x[0] for x in t.rims] + [t.o_body, t.o_head, t.o_face, t.o_hat, t.o_tails] + list(t.limbs.values()) + list(t.hands.values()) + list(t.feet.values()) if o}
+    FLOORS = [o for o in sc.objects if o.type == "MESH" and o.name not in toon_objs and not o.name.endswith(("_shd", "_ink", "_rim")) and not o.name.startswith("fx_") and not any(o.name.startswith(n_ + "_") for n_ in PPL)]
+    def stands(nm, f):
+        """what is under the feet, and is it what the story asked for"""
+        p = PPL[nm]; r = p["mv"].root(f); o0 = r + V(0, 0, .5); hit = None
+        for ob in FLOORS:      # every solid thing on its own, so thin cards and outlines on the ground cannot hide it
+            if ob.hide_render: continue
+            mi = ob.matrix_world.inverted(); ok, q, _, _ = ob.ray_cast(mi @ o0, (mi.to_3x3() @ V(0, 0, -1)).normalized(), distance=1.7)
+            if ok: q = ob.matrix_world @ q; hit = (ob.name, q.z) if not hit or q.z > hit[1] else hit
+        if not hit or hit[1] < r.z - .16: return "stands on nothing"
+        if hit[0] == "sea": return "stands on the water"
+        if hit[1] > r.z + .16: return "is sunk into '%s'" % hit[0]
+        g = [x for x in p.get("ground") or [] if x[0] <= f]; g = g[-1][1] if g else "any"
+        if g != "any":
+            d = next(x for x in F["world"]["things"] if x.get("id") == g)
+            if "pts" in d:
+                w = d.get("w", 8 if d["kind"] == "road" else 1.6) / 2 + .1; P2 = r.xy; near = 99
+                for p0, p1 in zip(d["pts"], d["pts"][1:]): p0, p1 = Vector(p0[:2]), Vector(p1[:2]); u = p1 - p0; near = min(near, (p0 + u * max(0, min(1, (P2 - p0).dot(u) / max(1e-6, u.dot(u)))) - P2).length)
+                if near > w: return "should be on '%s' but is %.1f m beside it" % (g, near - w)
+            elif "box" in d and not (d["box"][0] <= r.x <= d["box"][2] and d["box"][1] <= r.y <= d["box"][3]): return "should be on '%s' but is beside it" % g
     for f in range(1, NF + 1, 4):
         k = [k for k in KEYS if k["f"] <= f][-1]; pose_all(float(f), f, full=True); dg = bpy.context.evaluated_depsgraph_get(); l, t, n = cam_at(f); d0, d1 = [(q[1] - q[0]) for q in (cam_at(f - .5), cam_at(f + .5))]; v = 0.0 if any(abs(f - c_) <= 1 for c_ in CUTS) else (d0.angle(d1) + (d1 - d0).length / max(1.5, d0.length) * .7) * n / 20.0      # riding along with a car is not a fast move
+        for x in PPL:
+            if PPL[x].get("crowd") or PPL[x].get("drives") or ("feet", x, k["f"]) in seen or not here(x, f) or PPL[x]["mv"].walking(f) and PPL[x]["mv"].along: continue
+            w_ = stands(x, f)
+            if w_: rep.append("%s: %s %s" % (sec(f), x, w_)); seen.add(("feet", x, k["f"]))
+        for nm_, p0_, p1_, f0_, f1_ in TOUCH:
+            if f0_ <= f <= f1_ and (nm_, "touch") not in seen and (p0_(f) - p1_(f)).length > .12: rep.append("%s: %s misses what it works on by %.2f m" % (sec(f), nm_, (p0_(f) - p1_(f)).length)); seen.add((nm_, "touch"))
         for x in k["see"]:
             if not isinstance(x, str) or x not in PPL or (x, k["f"]) in seen or SHOT[k["shot"]][0] > 6 or f - k["f"] > 7: continue
             if len(k["see"]) > 4: continue
@@ -407,7 +455,7 @@ if "--check" in a:
             while left > .1:
                 ok, p, _, _, ob, _ = sc.ray_cast(dg, o0, d.normalized(), distance=left)
                 if not ok: break
-                if ob.name not in toon_objs and not ob.name.endswith("_shd") and not ob.hide_render and "glass" not in ob.name and not ob.name.startswith("fx_") and not (PPL[x].get("drives") and ob.name.startswith(PPL[x]["drives"])): hit = ob.name; break
+                if ob.name not in toon_objs and not ob.name.endswith(("_shd", "_ink")) and not ob.hide_render and "glass" not in ob.name and not ob.name.startswith("fx_") and not (PPL[x].get("drives") and ob.name.startswith(PPL[x]["drives"])): hit = ob.name; break
                 st = (p - o0).length + .02; o0 = o0 + d.normalized() * st; left -= st
             if hit: rep.append("%s: something (%s) stands between the camera and %s" % (sec(f), hit, x)); seen.add((x, k["f"]))
         if v > .16 and ("fast", k["f"]) not in seen: rep.append("%s: the camera moves very fast here (%.0f%% of the picture per frame); give it more time or cut" % (sec(f), v * 100)); seen.add(("fast", k["f"]))
@@ -428,6 +476,7 @@ def finger(f):
         h.update((o.name + r(o.matrix_basis)).encode())
     for nm in TOONS:
         if here(nm, f): h.update(os.path.basename(FP.get((nm, f), "")).encode())
+    h.update(repr((EX.state(sys.modules[__name__], f) if EX and hasattr(EX, "state") else 0, [round(x, 3) for x in LK.at(F["light"], (f - 1) / FPS, LK.scene)], round(cam.data.dof.aperture_fstop, 2))).encode())
     h.update(repr(([round(x, 3) for x in day(f)], season(f), round(wind(f), 3), round(cam.data.lens, 2), {k: v for k, v in USE.items()}, [(n, round(N.node_tree.nodes["Wear"].outputs[0].default_value, 3), round(N.node_tree.nodes["Pave"].outputs[0].default_value, 2)) for n, (_, N, _, _) in W.trails.items()], NS(speed(f)) if "--mb" in a else 1)).encode()); return h.hexdigest()[:16]
 FP = {}
 need = {nm: [f for f in FRAMES if here(nm, f)] for nm in TOONS}; FP.update(TR.paint_faces([t for nm, t in TOONS.items() if need[nm]], need)); log("faces painted")

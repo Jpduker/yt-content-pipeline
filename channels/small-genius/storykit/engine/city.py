@@ -198,6 +198,9 @@ def sky_world():
     li = N.new("ShaderNodeMix"); li.data_type = "RGBA"; L(n, li.inputs[0]); li.inputs[7].default_value = lin("#2c418c")
     amb = N.new("ShaderNodeMix"); amb.data_type = "RGBA"; amb.inputs[0].default_value = .55; L(cl.outputs[0], amb.inputs[6]); L(d2.outputs[2], amb.inputs[7]); L(amb.outputs[2], li.inputs[6])
     b2 = N.new("ShaderNodeBackground"); L(cam.outputs[2], b2.inputs[0]); b2.inputs[1].default_value = 1.0; L(li.outputs[2], bg.inputs[0]); bg.name = "Ambient"; bg.inputs[1].default_value = .75
+    kt, kh, km = [N.new("ShaderNodeGroup") for _ in range(3)]; kt.node_tree = K._col_group("SkyTop", lin("#2d74c4")); kh.node_tree = K._col_group("SkyHor", lin("#cfe6f4")); km.node_tree = K._val_group("SkyMix", 0.0)      # looks.py paints over the sky
+    zr = N.new("ShaderNodeMapRange"); zr.interpolation_type = "SMOOTHSTEP"; zr.inputs[1].default_value = -.02; zr.inputs[2].default_value = .55; L(sx.outputs[2], zr.inputs[0]); gr = N.new("ShaderNodeMix"); gr.data_type = "RGBA"; L(zr.outputs[0], gr.inputs[0]); L(kh.outputs[0], gr.inputs[6]); L(kt.outputs[0], gr.inputs[7])
+    for s_, d_ in ((cam.outputs[2], b2.inputs[0]), (li.outputs[2], bg.inputs[0])): q_ = N.new("ShaderNodeMix"); q_.data_type = "RGBA"; L(km.outputs[0], q_.inputs[0]); L(s_, q_.inputs[6]); L(gr.outputs[2], q_.inputs[7]); L(q_.outputs[2], d_)
     lp = N.new("ShaderNodeLightPath"); ms = N.new("ShaderNodeMixShader"); L(lp.outputs["Is Camera Ray"], ms.inputs[0]); L(bg.outputs[0], ms.inputs[1]); L(b2.outputs[0], ms.inputs[2]); L(ms.outputs[0], out.inputs["Surface"]); return w
 
 def build(light=False):

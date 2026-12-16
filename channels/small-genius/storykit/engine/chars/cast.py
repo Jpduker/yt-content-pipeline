@@ -83,6 +83,8 @@ def overalls_shirt(pn, mb, sp, x0, x1, y0, y1):
             pn.line(bow(x0 - 0.3, x1 + 0.3, yy, 0.04), 0.07, c2, clip=mb, opacity=0.55)
         for xx in np.arange(x0 - 0.2, x1 + 0.2, 0.22):
             pn.line([(xx + 0.09, y0 - 0.1), (xx + 0.11, y1 + 0.2)], 0.015, "#ffffff", clip=mb, opacity=0.35)
+    if sp.get("stripes"):      # a fisherman's shirt: bands that follow the round belly
+        for yy in np.arange(y0 + 0.2, y1 + 0.2, 0.3): hband(pn, mb, x0 - 0.3, x1 + 0.3, yy, yy + 0.15, sp["stripes"], a=0.07)
     cx = (x0 + x1) / 2 + 0.05
     pn.line([(cx, y0 + 0.05), (cx + 0.02, y1 - 0.3)], 0.025, INK, clip=mb, opacity=0.6)   # button placket
     for yy in np.arange(y0 + 0.3, y1 - 0.4, 0.3): pn.ell(cx + 0.06, yy, 0.03, 0.03, "#f4ecd8", lw=0.012)
@@ -293,6 +295,11 @@ def hat(pn, sp, tilt=0.0):
         # the brim's near edge passes in front of the head: redraw its lower arc over the crown base
         arc = [T(wide * math.cos(a), by + 0.26 * math.sin(a) - (0.12 * math.cos(a) ** 2 if k == "cowboy" else 0)) for a in np.linspace(0.05, math.pi - 0.05, 30)]
         pn.line(arc, 0.05, INK, n=0)
+    elif k == "scarf":      # a knotted headscarf with dots
+        by = -0.42; m_ = mix(c, "#000000", 0.25)
+        for q in ([(0.92, -0.42), (1.36, -0.62), (1.5, -0.36), (1.1, -0.26)], [(0.94, -0.36), (1.3, -0.2), (1.34, 0.12), (1.02, -0.14)]): pn.shape([T(*p) for p in q], m_, lw=0.04, n=8)
+        hm = pn.shape([T(-1.07, by + 0.2), T(-1.08, by - 0.2), T(-0.72, by - 0.64), T(0.0, by - 0.82), T(0.72, by - 0.64), T(1.08, by - 0.2), T(1.07, by + 0.12), T(0.6, by - 0.16), T(0.0, by - 0.24), T(-0.6, by - 0.12)], pn.grad(mix(c, "#ffffff", 0.14), mix(c, "#000000", 0.16), T(-0.4, by - 0.8), T(0.5, by + 0.1)), lw=0.05, n=20)
+        for x, y in ((-0.78, -0.24), (-0.46, -0.48), (-0.1, -0.62), (0.28, -0.56), (0.62, -0.36), (-0.22, -0.34), (0.16, -0.32), (0.88, -0.08), (-0.94, 0.02)): pn.eblob(*T(x, by + y), 0.062, 0.062, sp.get("band", "#fff6e8"), clip=hm)
     elif k == "bowler":
         by = -0.7
         pn.shape([T(1.05 * math.cos(a), by + 0.17 * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 40, endpoint=False)], pn.grad(mix(c, "#ffffff", 0.1), mix(c, "#000000", 0.3), T(0, by - 0.1), T(0, by + 0.15)), lw=0.045, n=0)
@@ -388,6 +395,9 @@ def person(cv, ox, oy, R, sp, pose=None):
     mb = underrobe(pn, x0, x1, y0, y1, col=sp.get("base", "#3a3240"), back=(-0.1, 0.04, 1.03))
     if sp.get("coat"): coat(pn, mb, sp, x0, x1, y0, y1)
     else: overalls_shirt(pn, mb, sp, x0, x1, y0, y1)
+    if sp.get("skirt"):      # a long skirt from the waist down, two soft folds
+        sk = sp["skirt"]; wy = y0 + (y1 - y0) * 0.46; sm_ = pn.shape(bow(x0 - 0.3, x1 + 0.3, wy, 0.05) + [(x1 + 0.3, y1 + 0.3), (x0 - 0.3, y1 + 0.3)], pn.grad(mix(sk, "#ffffff", 0.10), mix(sk, "#000000", 0.22), (0, wy), (0, y1)), lw=0.04, clip=mb, n=0)
+        for q in (-0.3, 0.08, 0.36): pn.line([(bx + q * bw * 1.4, wy + 0.2), (bx + q * bw * 1.9, y1)], 0.022, INK, clip=sm_, opacity=0.45)
     if sp.get("apron"):   # 02 bakers-dozen: a flour-dusted apron over the shirt, inside the body outline
         ac = sp["apron"]; ay = y0 + 0.62
         am = pn.shape([(x0 + 0.3, ay), (x1 - 0.26, ay), (x1 - 0.12, y1 + 0.05), (x0 + 0.16, y1 + 0.05)], pn.grad(ac, "#d6ccb8", (x0, ay), (x1, y1)), lw=0.035, clip=mb, n=12)
