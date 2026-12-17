@@ -330,17 +330,17 @@ class Toon:
     def pose(self, f, face_png=None, sub=0.0):
         """sub: shutter offset in frames (-0.5..0.5) for motion-blur sub-renders - the pose and every world track are blended
         toward the neighbouring frame (the camera is set by scene.frame_set(f, subframe) before this)"""
-        fb = (f + 1 if sub > 0 else f - 1) if sub else f; w = abs(sub) if fb in self.solved else 0.0
+        f_to = (f + 1 if sub > 0 else f - 1) if sub else f; w = abs(sub) if f_to in self.solved and max(f, f_to) not in getattr(self, "shot_starts", ()) else 0.0      # never smear across a cut
         V = self.solved[f]
         if w > 0:
-            B = self.solved[fb]; V = dict(V)
+            B = self.solved[f_to]; V = dict(V)
             for k_, a_ in list(V.items()):
                 b_ = B.get(k_, a_)
                 if isinstance(a_, (int, float)) and not isinstance(a_, bool): V[k_] = a_ + (b_ - a_) * w
                 elif hasattr(a_, "lerp"): V[k_] = a_.lerp(b_, w)
         def T(fn):
             a_ = Vector(fn(f))
-            return a_.lerp(Vector(fn(fb)), w) if w > 0 else a_
+            return a_.lerp(Vector(fn(f_to)), w) if w > 0 else a_
         q, X, Y, Z = self.frame_axes(f)
         O = T(self.root_fn) if self.root_fn else Vector((0, 0, 0))
         root = Vector((V["dx"] + V.get("_sway", 0.0), V["hop"]))

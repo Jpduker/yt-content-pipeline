@@ -60,7 +60,7 @@ def pole_pt(q, k): return P3([q["grip"][c] + q["u"][c] * k for c in range(3)])
 
 def rig(F, n, t):
     """whole-body motion from the shared staging (motion.ts): planted feet that take real steps, hips, spine, arms, hands and head, every frame"""
-    mv = F.PPL[n]["mv"]; t.free_grab = t.free_arms = True; MAP = {}; u = t.u
+    mv = F.PPL[n]["mv"]; t.free_grab = t.free_arms = True; t.shot_starts = {c + 1 for c in CUT}; MAP = {}; u = t.u
     for c in ("lean", "squash", "hop", "dx", "turn", "dir", "tilt", "hdx", "hdy", "look", "aLx", "aLy", "aRx", "aRy", "gL", "gR", "fL", "fR", "eL", "eR", "lLx", "lLy", "lRx", "lRy", "pL", "pR", "tL", "tR"): t.ch[c] = {}
     def axes(f): l, tg, _ = F.cam_at(f); q = (tg - l).to_track_quat("-Z", "Y"); return l, q @ V(1, 0, 0), q @ V(0, 1, 0), q @ V(0, 0, 1)
     def plane(ax, O, P):
