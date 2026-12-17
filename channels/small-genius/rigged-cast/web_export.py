@@ -17,7 +17,7 @@ for f in os.listdir(H + "/cast"):
     if not f.endswith(".npz") or f[0] == "_": continue
     n = f[:-4]; d = np.load(H + "/cast/" + f); V, F, w = d["V"], d["F"], d["weld"]; N = nrmv(V, F, np.arange(len(V)), len(V)); Nw = nrmv(V, F, w, w.max() + 1)[w]; N = np.where(((N * Nw).sum(1) > .6)[:, None], Nw, N); o = np.argsort(d["M"], kind="stable"); F = F[o]; b = Bin(); wi = d["wi"]; ww = d["ww"]
     h = dict(k=int(wi.shape[1]), nb=len(d["R0"]), split=int((d["M"] == 0).sum()) * 3, v=b.add(V.astype(f4)), n=b.add(N.astype(f4)), ni=b.add(Nw.astype(f4)), u=b.add(d["UV"].astype(f4)), f=b.add(F.astype(u4)), ink=b.add(F[d["I"][o] > 0].astype(u4)), wi=b.add(wi.astype(u4)), ww=b.add(ww.astype(f4)), R0=b.add(d["R0"].astype(f4)), p0=b.add(d["p0"].astype(f4)), head=d["head"].tolist()); b.save(O + "/cast_" + n, h)
-    for t in ("body", "face"): shutil.copy(H + "/cast/%s_%s.png" % (n, t), O + "/%s_%s.png" % (n, t))
+    for t in ("body", "face"): shutil.copy(H + "/cast/%s_%s1.png" % (n, t), O + "/%s_%s.png" % (n, t))
 # the acting
 F = json.load(open(H + "/film/30/film.json"))
 for s in F["shots"]:

@@ -47,4 +47,4 @@ Everything follows the voice. `l03` = line 3 starts, `l03.end`, `l03@money` = th
 Two ready-made bases (town and open). People are the flat hand-drawn kind and always face the camera. There are no indoor rooms or animals yet; those need a new kind in `engine/world.py`. Paths to Blender, the voice, fonts and music are in `settings.py`; your own go in `local.json`.
 
 ## Walking and hand acting
-The storykit cast still glides. The new 3D cast in `../rigged-cast` walks with planted feet and acts with its hands; it is tested on its own film first and moves in here after Vivek has approved it (2026-12-17).
+The storykit cast still glides. The new rigged stickman cast in `../rigged-cast` walks with planted feet and acts with its hands; it is tested on its own film first and moves in here after Vivek has approved it (2026-12-17).

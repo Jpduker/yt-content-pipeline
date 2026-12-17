@@ -30,7 +30,7 @@ def run(cmd, cwd=ROOT, env=None, show=lambda l: True):
 
 def kit1(out):
     """three.js: the film in short pieces, so a stop costs a few minutes at most"""
-    pd = ROOT + ("/out/kit1-test" if TEST else "/out/kit1"); os.makedirs(pd, exist_ok=True); CH = 100; nf = F30["nf"]; R = [(a, min(nf, a + CH) - 1) for a in range(0, nf, CH)]; f0 = 0; cli = KIT1 + "/node_modules/@remotion/cli/remotion-cli.js"
+    pd = ROOT + ("/out/stick1-test" if TEST else "/out/stick1"); os.makedirs(pd, exist_ok=True); CH = 100; nf = F30["nf"]; R = [(a, min(nf, a + CH) - 1) for a in range(0, nf, CH)]; f0 = 0; cli = KIT1 + "/node_modules/@remotion/cli/remotion-cli.js"
     if TEST: f0 = round(AT * 30); R = [(f0, f0 + 59)]
     for i, (a, b) in enumerate(R):
         p = "%s/p%04d.mp4" % (pd, a)
@@ -55,7 +55,7 @@ def kit1(out):
 
 def ours(out):
     """Blender: one picture per frame; what is there already is skipped"""
-    d = ROOT + ("/out/ours-test" if TEST else "/out/ours"); os.makedirs(d, exist_ok=True); a, b = (round(AT * 24), round(AT * 24) + 47) if TEST else (0, F24["nf"] - 1); env = dict(os.environ, BLENDER_USER_RESOURCES=ROOT + "\\.blender_user")
+    d = ROOT + ("/out/stick2-test" if TEST else "/out/stick2"); os.makedirs(d, exist_ok=True); a, b = (round(AT * 24), round(AT * 24) + 47) if TEST else (0, F24["nf"] - 1); env = dict(os.environ, BLENDER_USER_RESOURCES=ROOT + "\\.blender_user")
     def missing():
         L = []
         for f in range(a, b + 1):

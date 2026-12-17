@@ -4,7 +4,8 @@ LOCAL TEST (2026-12-17). Working copy: `Downloads/pink-cell` on Vivek's laptop; 
 | File | Does |
 |---|---|
 | `clips.py`, `clips.npz` | 60 CC0 human motion clips on our 67-joint skeleton |
-| `skel.py`, `body.py`, `faces.py`, `cast.py` | 10 people with fingers, clothes, shoes, accessories, 24 faces each |
+| `skel.py`, `body.py`, `faces.py`, `cast.py` | **the stickman cast (v2, use this)**: 10 people with white round heads, bean bodies, thin ink limbs, small hands, real clothes, shoes and accessories; 24 faces each in two styles (ours / cartoon-shorts-kit) |
+| `cast_human.py`, `faces_human.py` | the first, human-like cast. Vivek did not want it (2026-12-17); kept because `cast.py` uses its cloth painter |
 | `unirig/` | skin weights learned from UniRig, blended into our own |
 | `perform.py` | acting: `Act(who, clip, walk=[...], hands={...}, look, mood, says)`. Steps follow the distance covered, a foot stays planted until it lifts, hands reach real points, eyes look at things |
 | `world.py` | sets, props, gulls and sparrows |

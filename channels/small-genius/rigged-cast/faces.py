@@ -1,7 +1,10 @@
-"""painted faces: one sheet per person, 24 cells (6 x 4) of 512 px. Ink features, like both kits draw them"""
-from PIL import Image, ImageDraw, ImageFilter, ImageChops
-import math
-INK = (34, 24, 30, 255); C = 512; SS = 2
+"""painted faces for the stickmen: one sheet per person, 24 cells (6 x 4) of 512 px.
+style "ours": lidded eyes under a heavy pen line, thick brows, a wide mouth full of separate teeth (our storykit cast).
+style "kit1": two small ringed eyes, short thin brows, a small mouth (the cartoon-shorts-kit cast)."""
+from PIL import Image, ImageDraw, ImageFilter
+import math, random
+from faces_human import LOOK
+C = 512; SS = 2; INK = (28, 20, 28, 255); NAVY = (38, 24, 40, 255); TOOTH = (252, 250, 243, 255); TONG = (216, 78, 96, 255)
 
 
 def sheet(cells, o):
@@ -11,86 +14,91 @@ def sheet(cells, o):
 
 
 def face(c, o):
-    """c = the expression, o = who it is (skin, blush, brow colour, ...)"""
-    S = C * SS; im = Image.new("RGBA", (S, S), o["skin"]); k = S * .43 / 100      # px per degree from the nose
-    P = lambda x, y: (S / 2 + x * k, S / 2 - y * k)
-    soft = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(soft)
-    for e in (-1, 1): x, y = P(e * 36, -12); d.ellipse([x - 13 * k, y - 8 * k, x + 13 * k, y + 8 * k], fill=o.get("blush", (240, 120, 100))[:3] + (int(min(255, 90 * c.get("flush", 1))),))
-    if o.get("bags"):
-        for e in (-1, 1): x, y = P(e * 19, -2); d.ellipse([x - 9 * k, y - 6 * k, x + 9 * k, y + 6 * k], fill=(120, 80, 120, 70))
-    if o.get("stubble"): x, y = P(0, -34); d.ellipse([x - 42 * k, y - 26 * k, x + 42 * k, y + 30 * k], fill=o["stubble"])
-    if c.get("red"): d.rectangle([0, 0, S, S], fill=(230, 60, 40, int(90 * c["red"])))
-    im.alpha_composite(soft.filter(ImageFilter.GaussianBlur(5 * k))); d = ImageDraw.Draw(im)
+    S = C * SS; k = S * .43 / 100; im = Image.new("RGBA", (S, S), o["skin"]); P = lambda x, y: (S / 2 + x * k, S / 2 - y * k); ours = o.get("style", "ours") == "ours"; INKC = INK if ours else (46, 26, 28, 255)
+    T = [q / 10 - 1 for q in range(21)]; wide = c.get("wide", 0); op = c.get("open", 1.0); lk = c.get("look", (0, 0)); m = c.get("mouth", "flat"); red = c.get("red", 0)
+    soft = Image.new("RGBA", (S, S), (240, 110, 110, 0)); d = ImageDraw.Draw(soft)
+    if red: d.rectangle([0, 0, S, S], fill=(232, 64, 42, int(150 * red)))
+    ch = 90 if c.get("flush", 1) > 1.2 or red else (46 if m in ("laugh", "grin", "yell", "smile") else 0)
+    if ch:
+        for e in (-1, 1): x, y = P(e * 34, -10); d.ellipse([x - 9 * k, y - 5.5 * k, x + 9 * k, y + 5.5 * k], fill=(240, 120, 124, ch))
+    im.alpha_composite(soft.filter(ImageFilter.GaussianBlur(3 * k))); d = ImageDraw.Draw(im)
+    if o.get("stubble"):
+        r = random.Random(3)
+        for _ in range(150):
+            x, y = r.uniform(-44, 44), r.uniform(-52, -16)
+            if y < -20 - 12 * (1 - abs(x) / 44) and x * x + (y + 6) ** 2 < 50 ** 2: a, b = P(x, y); d.ellipse([a - .65 * k, b - .65 * k, a + .65 * k, b + .65 * k], fill=(104, 94, 110, 255))
     if o.get("freckles"):
         for e in (-1, 1):
-            for a, b in ((24, -7), (30, -10), (34, -5), (27, -13), (38, -10)): x, y = P(e * a, b); d.ellipse([x - .9 * k, y - .9 * k, x + .9 * k, y + .9 * k], fill=(190, 110, 70, 200))
-    lw = int(1.5 * k)
+            for a, b in ((25, -7), (31, -10), (36, -5), (29, -14)): x, y = P(e * a, b); d.ellipse([x - 1.1 * k, y - 1.1 * k, x + 1.1 * k, y + 1.1 * k], fill=(206, 120, 72, 255))
 
-    def stroke(pts, w, col=INK):
-        for i in range(len(pts) - 1): d.line([pts[i], pts[i + 1]], fill=col, width=int(w))
-        for x, y in pts: d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=col)
-    T16 = [q / 8 - 1 for q in range(17)]
-    op, lk, wide = c.get("open", 1.0), c.get("look", (0, 0)), c.get("wide", 0); ex = o.get("ex", 19); es = o.get("es", 1.0)
+    def stroke(pts, w, col=INKC):
+        """w: one width or one per point (a tapered pen stroke)"""
+        n = len(pts); W = w if hasattr(w, "__len__") else [w] * n
+        for i in range(n - 1):
+            for j in range(9): t = j / 8; x = pts[i][0] + (pts[i + 1][0] - pts[i][0]) * t; y = pts[i][1] + (pts[i + 1][1] - pts[i][1]) * t; r = (W[i] + (W[i + 1] - W[i]) * t) / 2; d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+
+    def clipped(pts, fn):
+        M = Image.new("L", (S, S), 0); ImageDraw.Draw(M).polygon(pts, fill=255); L = im.copy(); fn(ImageDraw.Draw(L)); im.paste(L, (0, 0), M); return ImageDraw.Draw(im)
+    ex, cy = (o.get("ex", 15.5), 5) if ours else (o.get("ex", 13.5), 4); brow = c.get("brow", 0)
     for e in (-1, 1):
-        a = c.get("openL", op) if e > 0 else c.get("openR", op); cx, cy = e * ex, 4
-        if c.get("arc"): stroke([P(cx + t * 8 * es, cy - 2 + 6 * (1 - t * t)) for t in T16], 2.6 * k)      # happy closed eyes
-        elif a <= .08: stroke([P(cx + t * 8 * es, cy - 1 - 3 * (1 - t * t)) for t in T16], 2.4 * k)
+        cx = e * ex
+        if ours:
+            if c.get("arc"): stroke([P(cx + t * 8, cy - 3 + 7 * (1 - t * t)) for t in T], [(1.6 + 1.8 * (1 - t * t)) * k for t in T]); top = cy + 5
+            elif op <= .08: stroke([P(cx + t * 8, cy - 1 - 3.4 * (1 - t * t)) for t in T], 2.4 * k); top = cy + 1
+            elif wide > .3 or op > 1.1 or lk[1] > .3:      # round, when something really happens
+                rx, ry = 9 + 2.2 * wide, 10.5 + 3 * wide; x, y = P(cx, cy); pr = 4.6 - 1.5 * wide; d.ellipse([x - rx * k, y - ry * k, x + rx * k, y + ry * k], fill=(255, 255, 255, 255), outline=INKC, width=int(1.9 * k)); px, py = x + lk[0] * (rx - pr - 1) * k, y - lk[1] * (ry - pr - 1) * k; d.ellipse([px - pr * k, py - pr * 1.15 * k, px + pr * k, py + pr * 1.15 * k], fill=INKC); d.ellipse([px - pr * .55 * k, py - pr * .75 * k, px, py - pr * .15 * k], fill=(255, 255, 255, 255)); top = cy + ry
+            else:
+                h = 3.5 + 7.5 * op * (1 - .35 * c.get("squint", 0)); ly = cy + 3.2 * op; sl = e * (c.get("slant", 0) * 3.2 - (1.2 if not c.get("slant") else 0))      # how far the eye shows under the lid
+                L = [(cx + t * 8.2, ly + sl * t + 1.0 * (1 - t * t)) for t in T]; lo = [(cx - t * 7.4, ly - sl * t * .4 - h * (1 - t * t) ** .6) for t in T]; clip = [P(*q) for q in L + lo]
+                d.polygon(clip, fill=(255, 255, 255, 255)); x, y = P(cx + lk[0] * 3 + .6, ly - h * .34); pr = 4.9; d = clipped(clip, lambda q: (q.ellipse([x - pr * k, y - pr * 1.25 * k, x + pr * k, y + pr * 1.25 * k], fill=INKC), q.ellipse([x - 2.6 * k, y - 1.2 * k, x - .4 * k, y + 1.2 * k], fill=(255, 255, 255, 255))))
+                stroke([P(*q) for q in lo], .7 * k, (96, 84, 100, 255)); stroke([P(*q) for q in L], [(2.0 + 1.4 * (1 - t * t)) * k for t in T]); top = ly
+            if o.get("lash"): stroke([P(cx + e * 8, top - (0 if wide < .3 else 6)), P(cx + e * 12.5, top + (3.5 if wide < .3 else 0))], [2.2 * k, .9 * k]); stroke([P(cx + e * 6, top + (1 if wide < .3 else -2)), P(cx + e * 10, top + (6 if wide < .3 else 3.5))], [2 * k, .8 * k])
+            by = cy + 15 + 6 * (c.get("lift", 0) + (c.get("cock", 0) if e > 0 else 0)) + 5 * wide + (2 if c.get("arc") else 0); b = -.45 if abs(brow) < .15 else brow; B = [(cx + e * t * 9.5, by + b * 4.8 * t + 1.6 * (1 - t * t)) for t in T]; bw = o.get("bw", 3.6); stroke([P(*q) for q in B], [bw * (.45 + .75 * (1 - (t + 1) / 2)) * k for t in T], o.get("brow", INKC))
         else:
-            rx, ry = (9.5 + 2.5 * wide) * es, (12 + 4 * wide) * es; x, y = P(cx, cy); box = [x - rx * k, y - ry * k, x + rx * k, y + ry * k]
-            d.ellipse(box, fill=(255, 253, 248, 255), outline=INK, width=lw)
-            pr = (5.6 - 1.6 * wide) * es; px, py = x + lk[0] * (rx - pr) * .8 * k, y - lk[1] * (ry - pr) * .75 * k; h = pr * .36
-            d.ellipse([px - pr * k, py - pr * 1.2 * k, px + pr * k, py + pr * 1.2 * k], fill=INK); d.ellipse([px - pr * .45 * k - h * k, py - pr * .55 * k - h * k, px - pr * .45 * k + h * k, py - pr * .55 * k + h * k], fill=(255, 255, 255, 255))
+            if c.get("arc"): stroke([P(cx + t * 5.4, cy - 1 + 4.5 * (1 - t * t)) for t in T], 1.6 * k); top = cy + 5
+            elif op <= .08: stroke([P(cx + t * 5.4, cy - 1 - 2 * (1 - t * t)) for t in T], 1.6 * k); top = cy + 3
+            else:
+                rx, ry = 6.0 + 1.6 * wide, 8.8 + 2.2 * wide; x, y = P(cx, cy); lid = max(0, (1 - op) * .95); d.ellipse([x - rx * k, y - ry * k, x + rx * k, y + ry * k], fill=(255, 255, 255, 255), outline=INKC, width=int(1.15 * k)); pr = 2.9 - .5 * wide; px, py = x + lk[0] * 2.6 * k, y - lk[1] * 3.6 * k + lid * ry * .7 * k
+                d.ellipse([px - pr * k, py - pr * 1.55 * k, px + pr * k, py + pr * 1.55 * k], fill=INKC); d.ellipse([px - 1.5 * k, py - 2.6 * k, px - .1 * k, py - .8 * k], fill=(255, 255, 255, 255)); top = cy + ry
+                if lid > .12: ly = cy + ry - 2 * ry * lid; sl = e * c.get("slant", 0) * 1.6; a, b_ = P(cx - rx - 1, cy + ry + 1.5); d.polygon([P(cx - rx - 1, cy + ry + 1.5), P(cx + rx + 1, cy + ry + 1.5), P(cx + rx + 1, ly + sl), P(cx - rx - 1, ly - sl)], fill=im.getpixel((int(P(0, cy)[0]), int(P(0, cy)[1])))); stroke([P(cx - rx, ly - sl), P(cx + rx, ly + sl)], 1.5 * k); top = ly + 2
+            if o.get("lash"): stroke([P(cx + e * 5, top - 2), P(cx + e * 8.5, top + 1.5)], 1.2 * k); stroke([P(cx + e * 3.4, top - .6), P(cx + e * 6.2, top + 3.4)], 1.1 * k)
+            by = cy + 14.5 + 4.5 * (c.get("lift", 0) + (c.get("cock", 0) if e > 0 else 0)) + 2.5 * wide; b = -.25 if abs(brow) < .15 else brow; stroke([P(cx + e * t * 5.6, by + b * 3 * t + 1.2 * (1 - t * t)) for t in T], [o.get("bw", 3.2) * .55 * (.75 + .35 * (1 - t * t)) * k for t in T], o.get("brow", INKC))
+    my = (-18 if ours else -14) + o.get("my", 0); z = (1.0 if ours else .74 if m in ("yell", "grit", "laugh", "grin") else .56) * (1 if not c.get("mw") else c["mw"]); lw = (2.5 if ours else 1.5) * k; mx = 1.2 if ours else 0
 
-            def lid(top, f):
-                if f <= .01: return
-                m = Image.new("L", (S, S), 0); g = lw * .6; ImageDraw.Draw(m).ellipse([box[0] - g, box[1] - g, box[2] + g, box[3] + g], fill=255)
-                ly = y - ry * k + 2 * ry * k * f if top else y + ry * k - 2 * ry * k * f; sl = (e * c.get("slant", 0) * k * 8) if top else 0; far = y - 60 * k if top else y + 60 * k
-                n = Image.new("L", (S, S), 0); ImageDraw.Draw(n).polygon([(x - 40 * k, ly + sl), (x + 40 * k, ly - sl), (x + 40 * k, far), (x - 40 * k, far)], fill=255)
-                im.paste(Image.new("RGBA", (S, S), o.get("lid", o["skin"])), (0, 0), ImageChops.multiply(m, n)); w = rx * math.sqrt(max(0, 1 - ((ly - y) / (ry * k)) ** 2))
-                ImageDraw.Draw(im).line([(x - w * k * 1.04, ly + sl * w / 40), (x + w * k * 1.04, ly - sl * w / 40)], fill=INK, width=int(2.2 * k))
-            lid(True, max(0, (1 - a) * .95)); lid(False, c.get("squint", 0) * .35); d = ImageDraw.Draw(im)
-            if o.get("lash"): stroke([P(cx + e * rx * .75, cy + ry * .62), P(cx + e * (rx + 4.5), cy + ry * .95)], 1.8 * k); stroke([P(cx + e * rx * .95, cy + ry * .3), P(cx + e * (rx + 5), cy + ry * .45)], 1.6 * k)
-        b = c.get("brow", 0); bl = c.get("lift", 0) + (c.get("cock", 0) if e > 0 else 0); by = cy + 19 + bl * 7 + 3 * wide      # brow > 0: inner ends down (angry)
-        stroke([P(cx + e * t * 9.5, by + b * 4.5 * t + 2.2 * (1 - t * t)) for t in T16], o.get("bw", 3.6) * k, o.get("brow", INK))
-    n = o.get("nose", 1); stroke([P(2.5 * n, 0), P(5.5 * n, -7 * n), P(3.5 * n, -10 * n), P(-1.5 * n, -9.5 * n)], 1.9 * k, o.get("nosec", (150, 85, 62, 255)))
-    m = c.get("mouth", "flat"); my = -24 + o.get("my", 0); w = c.get("mw", 1.0)
+    def line(hw, sag, asym=0): stroke([P(mx + t * hw * z, my + (sag * t * t - sag * .4 + asym * t) * (1 if ours else .6)) for t in T], [lw * (.6 + .5 * (1 - t * t)) for t in T])
+    def bow(hw, cr, top, bot, rows=1, tongue=0, n=5, th=5.0):
+        """an open mouth between two curves. cr = corners up, top / bot = the middle of the upper / lower lip"""
+        v = 1 if ours else .78 if m in ("yell", "grit", "laugh", "grin") else .64; L = [(mx + t * hw * z, my + (cr * t * t + top * (1 - t * t)) * v) for t in T]; B = [(mx - t * hw * z, my + (cr * t * t + bot * (1 - t * t) ** .72 * 1.0) * v) for t in T]; pts = [P(*q) for q in L + B]
 
-    def lips(wd, hp, top=0, teeth=0, tongue=1, cv=0, sh=1.0, grit=0):
-        """an open mouth: half width, depth; cv bends the corners up"""
-        N = 24; A = [math.pi * i / N for i in range(N + 1)]; up = [(-wd * math.cos(t), my + top * math.sin(t) + cv * math.cos(t) ** 2) for t in A]; lo = [(wd * math.cos(t), my - hp * math.sin(t) ** sh + cv * math.cos(t) ** 2) for t in A]; pts = [P(*q) for q in up + lo]
-        M = Image.new("L", (S, S), 0); ImageDraw.Draw(M).polygon(pts, fill=255); L = Image.new("RGBA", (S, S), (92, 26, 34, 255)); q = ImageDraw.Draw(L); x, y = P(0, my)
-        if tongue: y1 = P(0, my - hp * .95)[1]; q.ellipse([x - wd * .62 * k, y1 - hp * .5 * k, x + wd * .62 * k, y1 + hp * .6 * k], fill=(224, 104, 104, 255))
-        if teeth: y1 = P(0, my + max(top, cv) + 3)[1]; q.rectangle([x - wd * k, y1 - 3 * k, x + wd * k, y1 + (teeth + 3 + max(top, cv)) * k], fill=(255, 252, 244, 255))
-        if grit:
-            q.rectangle([0, 0, S, S], fill=(255, 252, 244, 255)); ym = P(0, my + (top - hp) / 2)[1]; q.line([(0, ym), (S, ym)], fill=INK, width=int(1.2 * k))
-            for t in range(-3, 4): q.line([(x + t * wd * .28 * k, 0), (x + t * wd * .28 * k, S)], fill=INK, width=int(1.0 * k))
-        im.paste(L, (0, 0), M); stroke(pts + [pts[0]], 1.9 * k)
-    curve = lambda wd, b, cx=0, tilt=0, ww=2.6: stroke([P(cx + t * wd, my + b * t * t - b * .35 + tilt * t) for t in [q / 10 - 1 for q in range(21)]], ww * k)
-    if m == "flat": curve(8 * w, 0)
-    elif m == "smile": curve(12 * w, 7)
-    elif m == "smirk": curve(10, 4, 3, 3)
-    elif m == "frown": curve(10 * w, -7)
-    elif m == "wavy": stroke([P(t * 13, my + 2.2 * math.sin(t * 8)) for t in [q / 16 - 1 for q in range(33)]], 2.5 * k)
-    elif m == "grin": lips(15 * w, 11, 0, 5, 1, cv=3)
-    elif m == "laugh": lips(18 * w, 21, 0, 6, 1, cv=4, sh=.8)
-    elif m == "grit": lips(14 * w, 7, 5, grit=1, sh=.5)
-    elif m == "yell": lips(14 * w, 19, 5, 4, 1, cv=-3, sh=.7)
-    elif m == "gasp": lips(6.5 * w, 12, 5)
-    elif m == "o": lips(5.5, 7, 4, 0, 0)
-    elif m == "a": lips(11 * w, 11, 2, 3, 1, cv=c.get("cv", 0))
-    elif m == "e": lips(12 * w, 6, 1, 4, 0, cv=c.get("cv", 1))
-    elif m == "yawn": lips(10, 20, 9, 0, 1, sh=.8)
-    elif m == "tiny": curve(4, 1)
+        def inside(q):
+            q.rectangle([0, 0, S, S], fill=NAVY)
+            if tongue: x, y = P(mx, my + bot * v); q.ellipse([x - hw * z * .5 * k, y - tongue * v * k, x + hw * z * .5 * k, y + tongue * v * k], fill=TONG)
+            if ours or rows == 2 and m == "grit":
+                for r in range(rows):      # separate teeth
+                    for i in range(n):
+                        a, b = -.86 + 1.72 * i / n + .03, -.86 + 1.72 * (i + 1) / n - .03; f = (lambda t: cr * t * t + top * (1 - t * t)) if r == 0 else (lambda t: cr * t * t + bot * (1 - t * t) ** .72); h = -th if r == 0 else th * .85; q.polygon([P(mx + a * hw * z, my + f(a) + (2 if r == 0 else -2)), P(mx + b * hw * z, my + f(b) + (2 if r == 0 else -2)), P(mx + b * hw * z, my + f(b) + h), P(mx + a * hw * z, my + f(a) + h)], fill=TOOTH)
+            elif rows: y = P(0, my + (top + cr * .3) * v)[1]; q.rectangle([0, y - 30 * k, S, y + th * .5 * k], fill=TOOTH)
+        nonlocal d; d = clipped(pts, inside); stroke(pts + [pts[0]], lw * .85)
+        if ours and cr > 3:
+            for e in (-1, 1): stroke([P(mx + e * (hw * z - 1.4), my + cr + 2.6), P(mx + e * (hw * z + 2), my + cr - 1.6)], lw * .7)
+    if m == "flat": line(15, 0, 1.6)
+    elif m == "smile": bow(23, 6, -1.5, -8, n=6, th=4.2) if ours else line(14, 8)
+    elif m == "smirk": line(17, 3, 4.4); stroke([P(mx + 17 * z - 1.5, my + 8 * (1 if ours else .5)), P(mx + 17 * z + 1.8, my + 4.2 * (1 if ours else .5))], lw * .7)
+    elif m == "frown": line(16, -9)
+    elif m == "wavy": stroke([P(mx + t * 17 * z, my + (2.6 if ours else 1.9) * math.sin(t * 7.5)) for t in [q / 16 - 1 for q in range(33)]], lw)
+    elif m == "grin": bow(26, 8, -1, -13, n=6, th=5.5)
+    elif m == "laugh": bow(26, 8, 0, -23, n=6, th=5.6, tongue=7)
+    elif m == "grit": bow(20, -1, 5, -6, rows=2, n=6, th=5.1)
+    elif m == "yell": bow(19, -5, 6, -20, rows=2, n=5, th=4.8, tongue=6)
+    elif m == "gasp": bow(9, -3, 5, -13, rows=0, tongue=4)
+    elif m == "o": bow(7.5, -1, 4.5, -7, rows=0)
+    elif m == "a": bow(18, 3, 1.5, -12, n=5, th=4.6, tongue=4)
+    elif m == "e": bow(20, 4, 0, -7, n=6, th=4.2)
+    elif m == "yawn": bow(13, -8, 8, -18, rows=1, n=4, th=3.6, tongue=7)
+    elif m == "tiny": line(6, 1)
     if c.get("sweat"):
-        x, y = P(40, 20); B = (120, 190, 235, 255); d.polygon([(x, y - 9 * k), (x - 4.5 * k, y + 1 * k), (x + 4.5 * k, y + 1 * k)], fill=B); d.ellipse([x - 4.8 * k, y - 3 * k, x + 4.8 * k, y + 6.5 * k], fill=B)
+        for (a, b, q) in ((37, 24, 1.0), (-40, 14, .8)): x, y = P(a, b); d.polygon([(x, y - 9 * q * k), (x - 4.2 * q * k, y + k), (x + 4.2 * q * k, y + k)], fill=(150, 210, 246, 255)); d.ellipse([x - 4.5 * q * k, y - 3 * q * k, x + 4.5 * q * k, y + 6 * q * k], fill=(150, 210, 246, 255))
     if c.get("vein"):
-        for a, b in (((-40, 30), (-34, 25)), ((-34, 25), (-29, 31)), ((-34, 25), (-35, 18))): stroke([P(*a), P(*b)], 2.2 * k, (190, 40, 40, 255))
+        for q in (((-40, 33), (-34, 28)), ((-34, 28), (-29, 34)), ((-34, 28), (-35, 21))): stroke([P(*a) for a in q], 2.3 * k, (200, 34, 44, 255))
     if o.get("extra"): o["extra"](im, P, k, stroke)
     return im.resize((C, C), Image.LANCZOS)
-
-
-LOOK = {"calm": dict(mouth="flat"), "happy": dict(mouth="smile", lift=.3), "laugh": dict(arc=1, mouth="laugh", lift=.5), "grin": dict(mouth="grin", lift=.3, squint=.4), "bored": dict(open=.45, mouth="flat", brow=-.1, mw=1.1),
-        "annoyed": dict(open=.55, mouth="frown", brow=.5, slant=.5), "strict": dict(open=.78, mouth="flat", brow=.75, slant=.6), "smirk": dict(open=.7, mouth="smirk", cock=.8), "angry": dict(open=.8, mouth="grit", brow=1.2, slant=1.1, red=.35, vein=1),
-        "rage": dict(wide=.5, mouth="yell", brow=1.3, red=.6, vein=1), "strain": dict(open=.5, squint=.6, mouth="grit", brow=1.1, red=.5, sweat=1), "shock": dict(wide=1, mouth="gasp", lift=1, brow=-.3), "stun": dict(wide=.8, mouth="tiny", lift=.8),
-        "worried": dict(mouth="wavy", brow=-.9, lift=.4, sweat=1), "sad": dict(open=.7, mouth="frown", brow=-.9), "dreamy": dict(open=.35, mouth="smile", brow=-.4, lift=.2, flush=1.6), "sleep": dict(open=0, mouth="tiny", brow=-.2),
-        "yawn": dict(open=0, mouth="yawn", brow=-.5, lift=.4), "think": dict(mouth="smirk", look=(.6, .7), cock=.9, brow=.1)}

@@ -15,7 +15,7 @@ def lerp(a,b,t): return a+(b-a)*t
 def sst(a,b,x): t=min(1,max(0,(x-a)/(b-a))); return t*t*(3-2*t)
 class Body:
     def __init__(s,name,sk):
-        s.name=name; s.sk=sk; s.k=sk.size; s.V=[]; s.UV=[]; s.F=[]; s.W=[]; s.M=[]; s.I=[]; s.n=0; s.sw={}; s.J={n:sk.p0[i]/sk.size for n,i in IX.items()}
+        s.name=name; s.shk=1.0; s.sk=sk; s.k=sk.size; s.V=[]; s.UV=[]; s.F=[]; s.W=[]; s.M=[]; s.I=[]; s.n=0; s.sw={}; s.J={n:sk.p0[i]/sk.size for n,i in IX.items()}
     # ---- colours: small flat swatches in the sheet
     def sc(s,c):
         if c not in s.sw: s.sw[c]=len(s.sw)
@@ -167,11 +167,12 @@ class Person(Body):
                     if not t0<=t<=t1: continue
                     q=t*(len(hts)-1); i=min(len(hts)-2,int(q)); h=lerp(hts[i],hts[i+1],q-i); h=h*math.sqrt(max(.02,1-max(0,(t-.84)/.17)**2))*math.sqrt(max(.05,1-max(0,(.1-t)/.11)**2)); R.append((np.array([x0+sx*.006*t,y0+h*.40,lerp(z0+.004,z1-.004,t)]),[1,0,0],[0,1,0],half(t)-.004+g,h*.62,2.6,W(lerp(z0,z1,t))))
                 s.tube(R,col,n=n)
-            def shaft(col,h,r,y0=.05,r2=None): s.tube([(np.array([x0-sx*.003,y,lerp(f[2]+.008,f[2]*.5+.004,min(1,(y-y0)/.16))]),[1,0,0],[0,0,1],lerp(r,r2 or r,(y-y0)/h),lerp(r*1.2,r2 or r,(y-y0)/h),2.1,{"foot_"+k:1-sst(f[1]-.03,f[1]+.05,y),"calf_"+k:sst(f[1]-.03,f[1]+.05,y)}) for y in np.linspace(y0,y0+h,8)],col,n=16)
+            def shaft(col,h,r,y0=.05,r2=None):
+                r=r*s.shk; r2=r2*s.shk if r2 else None; s.tube([(np.array([x0-sx*.003,y,lerp(f[2]+.008,f[2]*.5+.004,min(1,(y-y0)/.16))]),[1,0,0],[0,0,1],lerp(r,r2 or r,(y-y0)/h),lerp(r*1.2,r2 or r,(y-y0)/h),2.1,{"foot_"+k:1-sst(f[1]-.03,f[1]+.05,y),"calf_"+k:sst(f[1]-.03,f[1]+.05,y)}) for y in np.linspace(y0,y0+h,8)],col,n=16)
             def lace(col,ys): 
                 for t,h in ys: z=lerp(z0,z1,t); s.rope([np.array([x0+e*.026,h-.006*abs(e),z+.002]) for e in (-1,-.5,0,.5,1)],.0042,col,W(z),n=6)
             if kind=="boot":
-                slab(0,.026,.005,sole); slab(0,.034,.0,sole); upper(c,(.105,.115,.105,.085,.075,.070,.05),.022); shaft(c,.13,.047,.06,.053); s.tube([(np.array([x0,y,f[2]*.5+.004]),[1,0,0],[0,0,1],.056,.056,2.1,{"calf_"+k:1}) for y in (.172,.178,.196,.202)],c2,n=16); lace("#d9c9a0",((.40,.112),(.48,.101),(.56,.092)))
+                slab(0,.026,.005,sole); slab(0,.034,.0,sole); upper(c,(.105,.115,.105,.085,.075,.070,.05),.022); shaft(c,.13,.047,.06,.053); s.tube([(np.array([x0,y,f[2]*.5+.004]),[1,0,0],[0,0,1],.056*s.shk,.056*s.shk,2.1,{"calf_"+k:1}) for y in (.172,.178,.196,.202)],c2,n=16); lace("#d9c9a0",((.40,.112),(.48,.101),(.56,.092)))
             elif kind=="oxford":
                 slab(0,.016,.005,sole); s.box((x0,.014,z0+.034),(.074*w,.028,.066),sole,W(z0)); upper(c,(.072,.080,.080,.070,.060,.054,.040),.014); shaft(c2,.08,.033,.05,.031); upper(c2 if False else c,(.0,.0,.084,.078,.0,.0,.0),.016,t0=.28,t1=.62,g=.002,T=(.28,.34,.46,.56,.62)); lace("#1c1411",((.40,.083),(.48,.078)))
             elif kind=="sneaker":
@@ -182,7 +183,7 @@ class Person(Body):
                 if top: slab(0,top,.009,c); slab(top-.005,top+.001,.006,c2)
                 sk=s.skin; y=top
                 T=(0,.02,.07,.16,.28,.4,.52,.62,.70,.76,.80); upper(sk,(.070,.074,.070,.056,.044,.034,.022),y,T=T); shaft(sk,.12,.034,y+.04,.036)
-                for i,(dx,r,zz) in enumerate(((-.030,.0155,.0),(-.008,.0120,.004),(.009,.0110,-.004),(.024,.0100,-.013),(.037,.0092,-.025))): zt=z1-.034+zz; s.ball((x0+sx*(dx*1.02+.004)*1.0,y+r*.95,zt),(r*.95,r,r*1.7),sk,W(z1),n=10)
+                for i,(dx,r,zz) in enumerate(() if kind=="slipper" else ((-.030,.0155,.0),(-.008,.0120,.004),(.009,.0110,-.004),(.024,.0100,-.013),(.037,.0092,-.025))): zt=z1-.034+zz; s.ball((x0+sx*(dx*1.02+.004)*1.0,y+r*.95,zt),(r*.95,r,r*1.7),sk,W(z1),n=10)
                 if kind=="flipflop":
                     a=np.array([x0-sx*.016,y+.004,z1-.040]); b=np.array([x0-sx*.014,y+.046,z1-.082])
                     for e,zz in ((1,-.15),(-1,-.15)): q=np.array([x0+e*.052,y+.004,z1-.150]); m=np.array([x0+e*.040,y+.047,z1-.112]); s.rope([b,lerp(b,m,.5)+[0,.006,0],m,lerp(m,q,.6)+[e*.008,0,0],q],(.008,.009,.010,.010,.008),c2,[W(p[2]) for p in (b,b,m,q,q)],n=8)
@@ -224,8 +225,8 @@ class Person(Body):
             p,n=s.hd(e*az,y,.016); Z=nrm(n*np.array([.6,.2,1])); X=nrm(np.cross([0,1,0],Z)); M=np.stack([X,np.cross(Z,X),Z],1); pts=s.ringpts(p,(r,r*sq),M,n=22); s.rope(pts,.0062,col,W,n=6,closed=True,ink=0); A.append((p,M))
         a,b=A[0],A[1]; s.rope([a[0]+a[1]@[r,0.01,0],lerp(a[0]+a[1]@[r,0,0],b[0]-b[1]@[r,0,0],.5)+[0,.016,.008],b[0]-b[1]@[r,-.01,0]],.006,col,W,n=6,ink=0)
         for (p,M),e in zip(A,(-1,1)): q,_=s.hd(e*90,3,.006); s.rope([p+M@[e*r,.01,0],s.hd(e*62,4,.012)[0],q],.005,col,W,n=6,ink=0)
-    def guardcap(s,col,band,visor="#15131a",badge="#f2c14a",tilt=-6,sc=1.0):
-        W={"head":1}; c=s.hc+np.array([0,s.hr[1]*.52,-.006]); r=s.hr[0]*sc; t=math.radians(tilt); A=np.array([[1,0,0],[0,math.cos(t),-math.sin(t)],[0,math.sin(t),math.cos(t)]]); P=lambda h,k,z=0: (c+A@np.array([0,h,z]),A@[1,0,0],A@[0,0,1],r*k,r*k*.98,2)
+    def guardcap(s,col,band,visor="#15131a",badge="#f2c14a",tilt=-6,sc=1.0,up=.52):
+        W={"head":1}; c=s.hc+np.array([0,s.hr[1]*up,-.006]); r=s.hr[0]*sc; t=math.radians(tilt); A=np.array([[1,0,0],[0,math.cos(t),-math.sin(t)],[0,math.sin(t),math.cos(t)]]); P=lambda h,k,z=0: (c+A@np.array([0,h,z]),A@[1,0,0],A@[0,0,1],r*k,r*k*.98,2)
         s.tube([(*P(h,k,z),W) for h,k,z in ((0,.955,0),(.004,.985,0),(.052,.985,0),(.056,.96,0))],band,n=32); s.tube([(*P(h,k,z),W) for h,k,z in ((.050,.96,0),(.060,1.0,0),(.085,1.17,.004),(.104,1.24,.008),(.120,1.20,.006),(.136,1.02,.0),(.146,.70,-.01),(.150,.2,-.01))],col,n=32)
         G=[]      # visor
         for j in range(5):
@@ -234,8 +235,8 @@ class Person(Body):
             G.append(row)
         s.plate(G,.007,visor,W)
         p=c+A@np.array([0,.085,r*1.13]); s.ball(p,(.026,.030,.010),badge,W,n=10); s.rope([c+A@np.array([r*1.005*math.sin(math.radians(a)),.014,r*1.0*math.cos(math.radians(a))]) for a in range(-64,65,8)],.0065,badge,W,n=6,ink=0)
-    def ballcap(s,col,col2,back=False):
-        W={"head":1}; e=-1 if back else 1; s.cap_hair(col,lambda az: 20 if not back else 24,off=.016,m=12); r=s.hr; G=[]; c=s.hc+np.array([0,r[1]*.36,0])
+    def ballcap(s,col,col2,back=False,el=20,up=.36):
+        W={"head":1}; e=-1 if back else 1; s.cap_hair(col,lambda az: el if not back else 24,off=.016,m=12); r=s.hr; G=[]; c=s.hc+np.array([0,r[1]*up,0])
         for j in range(5):
             q=j/4; row=[]
             for i in range(15): a=math.radians(-52+104*i/14); L=.115*math.cos(a*1.1)**.6; k=.955; row.append((c+np.array([math.sin(a)*(r[0]*k+.012+L*q*.35),.0-.028*q*q,e*(math.cos(a)*(r[2]*k+.012)+L*q)]),nrm(np.array([0,1,e*.25*q]))))
