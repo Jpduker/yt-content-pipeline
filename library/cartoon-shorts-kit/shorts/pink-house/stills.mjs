@@ -1,0 +1,6 @@
+// node shorts/pink-house/stills.mjs OUTDIR [scale] [frame,frame,...] [Composition]: single frames (the BTI compositions come from shorts/bti)
+import { bundle } from "@remotion/bundler"; import { renderStill, selectComposition, openBrowser } from "@remotion/renderer"; import fs from "node:fs"; import path from "node:path";
+const [out, scale = "0.35", list, id = "Pink"] = process.argv.slice(2), fr = list ? list.split(",").map(Number) : [30]; fs.mkdirSync(out, { recursive: true });
+const serveUrl = await bundle({ entryPoint: path.resolve(id.startsWith("Bti") ? "shorts/bti/index.tsx" : "shorts/pink-house/index.tsx") }), chromiumOptions = { gl: "angle" }, b = await openBrowser("chrome", { chromiumOptions }), o = { serveUrl, puppeteerInstance: b, chromiumOptions, timeoutInMilliseconds: 180000, onBrowserLog: (l) => { if (l.type === "error") console.log("PAGE", l.text.slice(0, 300)); } }, composition = await selectComposition({ ...o, id });
+for (const f of fr) { const t = Date.now(); await renderStill({ ...o, composition, frame: f, scale: Number(scale), output: `${out}/f${String(f).padStart(4, "0")}.png`, overwrite: true }); console.log("still", f, Date.now() - t, "ms"); }
+await b.close({ silent: true }); process.exit(0);

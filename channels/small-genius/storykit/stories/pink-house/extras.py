@@ -53,36 +53,82 @@ def tool(f, i):
 ROLLS = {"rosa": 4, "lad": 2, "neighbor": 3, "nonna": 5, "folk2": 6, "folk1": 7}; SAIL = {"husband": "hero", "fisher1": "b1", "fisher2": "b2"}
 
 
+SWAP = {"official": lambda f: True, "rosa": lambda f: FR[f - 1]["t"] > 23 and FR[f - 1]["t"] < 25.66}      # what they carry hangs on the rig's right hand
+CARRY = {n: (lambda f: 25.6 < FR[f - 1]["t"] < 28.5) for n in ("lad", "nonna", "folk1", "folk2", "folk3", "neighbor")}
+def pole_pt(q, k): return P3([q["grip"][c] + q["u"][c] * k for c in range(3)])
+
+
 def rig(F, n, t):
-    """turn everybody to where they look, and put both hands on the tool while they work"""
-    mv = F.PPL[n]["mv"]; t.free_grab = True; was = None; hold = None
-    def side(f): x = F.right(f); y = mv.yaw(f); d = V(math.sin(y), -math.cos(y), 0); l, tg, _ = cam_at(f); c = (l - mv.root(f)); c.z = 0; return d.dot(x), d.dot(c.normalized())
-    def grip(which):
-        def fn(f):
-            g = round(f); a = mv.act(g)
-            if a == "roll":
-                q = tool(f, ROLLS.get(n, 4)) or tool(f - 1, ROLLS.get(n, 4))
-                if q: r, h = q; u = (r - h).normalized(); return h + u * (.0 if which == "L" else -.24) if u.z > -.2 else h + u * (.24 if which == "L" else 0)
-            b = boat(f, SAIL[n]) if n in SAIL else None
-            if b: g_, bl = oar(f, b); u = (bl - g_).normalized(); return g_ + u * (.22 if which == "R" else .0)
-            return mv.root(f) + V(0, -.2, 1)
-        return fn
-    t.grab["L"] = grip("L"); t.grab["R"] = grip("R")
+    """whole-body motion from the shared staging (motion.ts): planted feet that take real steps, hips, spine, arms, hands and head, every frame"""
+    mv = F.PPL[n]["mv"]; t.free_grab = t.free_arms = True; MAP = {}; u = t.u
+    for c in ("lean", "squash", "hop", "dx", "turn", "dir", "tilt", "hdx", "hdy", "look", "aLx", "aLy", "aRx", "aRy", "gL", "gR", "fL", "fR", "eL", "eR", "lLx", "lLy", "lRx", "lRy", "pL", "pR", "tL", "tR"): t.ch[c] = {}
+    def axes(f): l, tg, _ = F.cam_at(f); q = (tg - l).to_track_quat("-Z", "Y"); return l, q @ V(1, 0, 0), q @ V(0, 1, 0), q @ V(0, 0, 1)
+    def plane(ax, O, P):
+        C, X_, Y_, Z_ = ax; r = P - C; d = Z_.dot(r); r = r * (Z_.dot(O - C) / d) if abs(d) > 1e-9 else r; Q = C + r - O; return V(Q.dot(X_) / u, Q.dot(Y_) / u)
+    # which of the drawn limbs is his right one: it only changes while he is seen exactly from the side, where both limbs hang from the same place
+    seg = []
     for i in mv.ix:
-        f = i + 1; a = mv.act(f); s, fr = side(f); tn = min(.85, abs(s) * 1.1) if abs(s) > .3 else .0; tn = max(tn, .62) if a == "roll" else tn; di = 1 if s >= 0 else -1; di = -1 if a == "roll" else di; cut = i in CUT or i - 1 not in mv.ix
-        st = (round(tn, 1), di if tn > .2 else 0)
-        if cut or st != was:
-            if cut and i > 0: t.key(f - 1, turn=was[0] if was else tn, dir=(was[1] or 1) if was else di)
-            t.key(f if cut else f + 3, turn=tn, dir=di) if cut or was is None or st[1] == was[1] else (t.key(f, dir=was[1] or 1), t.key(f + 1, dir=di), t.key(f + 3, turn=tn)); was = st
-        g = 1 if a in ("roll", "row") else 0; one = 1 if a == "lost" and n in SAIL else 0; want = (g or one, g)
-        if want != hold or cut:
-            if hold and not cut: t.key(f, gL=hold[0], gR=hold[1])
-            elif i > 0: t.key(f - 1, gL=(hold or want)[0], gR=(hold or want)[1])
-            t.key(f if cut else f + 4, gL=want[0], gR=want[1]); hold = want
-            if g: t.key(f if cut else f + 4, fL=1, fR=1)
-    if n in SAIL: t.back_fn = lambda f: side(f)[1] < -.45 and mv.act(round(f)) in ("row", "lost", "shrug", "spot")
+        if not seg or i in CUT or i - 1 != seg[-1][-1]: seg.append([])
+        seg[-1].append(i)
+    for s in seg:
+        a = None
+        for i in s:
+            m = V(-math.cos(who(FR[i], n)["yaw"]), -math.sin(who(FR[i], n)["yaw"]), 0).dot(F.right(i + 1)); a = a if a and abs(m) < .06 else "R" if m > 0 else "L"; MAP[i + 1] = a
+    other = {"L": "R", "R": "L"}
+    def arm_of(f): b = MAP[f]; return "R" if (n in SWAP and SWAP[n](f) and n != "official") or (n in CARRY and CARRY[n](f)) else "L" if n == "official" else b      # the hand of his that is drawn as ... (official: the board is in his left)
+    def world(p, w, f):
+        """the point in the world a hand holds on to"""
+        k = w[0]
+        if k == "w": return P3(w[1:])
+        if k == "pole": return pole_pt(FR[int(round(f)) - 1]["pole"][p["house"]], w[1])
+        g, bl = oar(f, boat(f, SAIL[n])); return g + (bl - g) * w[1]
+    GRIP = ("w", "pole", "oar")
+    def grip(side):
+        def fn(f):
+            g = max(1, min(N, int(round(f)))); p = who(FR[g - 1], n)
+            if not p: return mv.root(f)
+            h = p["R" if arm_of(g) == side else "L"]; q = [w for _, w in h if w[0] in GRIP]; return world(p, q[-1], g) if q else mv.root(f) + V(0, 0, 1)
+        return fn
+    def foot(side):
+        def fn(f):
+            g = max(1, min(N, int(round(f)))); p = who(FR[g - 1], n)
+            if not p: return mv.root(f)
+            o = p["fR" if MAP[g] == side else "fL"]["p"]; return mv.root(g) + V(o[0], -o[2], o[1])
+        return fn
+    for s in "LR": t.grab[s] = grip(s); t.plant[s] = foot(s)
+    G = t.G; BW = G["x1"] - G["x0"]; sh_y = t.sh["L"].y + .08; mid = (t.sh["L"].x + t.sh["R"].x) / 2
+    for i in mv.ix:
+        f = i + 1; p = who(FR[i], n); ax = axes(f); C, X_, Y_, Z_ = ax; O = mv.root(f); g = p["yaw"]; front = V(math.sin(g), -math.cos(g), 0); rt = V(-math.cos(g), -math.sin(g), 0); sf = front.dot(X_); c = C - O; c.z = 0; toward = front.dot(c.normalized())
+        a = abs(sf); turn = min(.85, a * 1.1) * max(0, min(1, (a - .2) / .25)); di = 1 if sf >= 0 else -1; wsw = max(0, min(1, (turn - .3) / .3)); wsw = wsw * wsw * (3 - 2 * wsw)
+        lean = math.degrees(p["lean"] * sf + p["side"] * rt.dot(X_)); near = -(p["lean"] * toward)      # leaning to or from the lens reads as a small squash
+        hip = V(p["hip"][0], -p["hip"][2], 0); dx = hip.dot(X_) / u; hop = p["hip"][1] / u
+        for s in "LR":      # never higher than the legs are long
+            q = plane(ax, O, foot(s)(f)); hop = min(hop, q.y + math.sqrt(max(1.0, 2.28 ** 2 - (t.hp[s].x + dx - q.x) ** 2)) - t.hp[s].y)
+        # the face is always drawn to the front: a turned head shows in the eyes and a small shift
+        ha = g + p["head"][0]; hx = V(math.sin(ha), -math.cos(ha), 0).dot(X_); k = dict(lean=lean, squash=1 + .10 * near + max(-.05, min(.04, p["hip"][1] * .5)), dx=dx, hop=hop, turn=turn, dir=di, look=max(-1, min(1, hx * 1.25)), tilt=-math.degrees(p["head"][2]) - 5 * hx, hdx=.10 * hx, hdy=-.22 * p["head"][1])
+        root = V(dx, hop)
+        for kit in "RL":
+            s = arm_of(f) if kit == "R" else other[arm_of(f)]; sg = 1 if s == "R" else -1; S0 = V(t.sh[s].x, sh_y).lerp(V((G["x1"] if di > 0 else G["x0"]) - di * .25 * BW, t.sh["L"].y + .22), wsw); acc = V(0, 0); wt = 0; gw = 0; fr = 0
+            for w, (kd, a_, b_, d_) in p[kit]:
+                if kd in GRIP: gw += w; fr += w; continue
+                if kd == "a": q = S0 + V(sg * a_ * 1.45 * (1 - .75 * wsw) + d_ * sf * 1.45, b_ * 1.45 - d_ * toward * .10); fr += w * (1 if (d_ > .25 and b_ > -.7) or (wsw > .5 and (s == "L") == (di > 0)) else 0)
+                elif kd == "c": q = V(mid + sg * a_ * BW / 2 * (1 - .5 * wsw) + d_ * sf * BW * .4, t.hips.y + b_ * (sh_y - t.hips.y)); fr += w * (1 if abs(a_) < 1 else 0)
+                elif kd == "h": q = V(t.hc.x + sg * a_ + hx * d_ * .2, t.hc.y + b_ + .10); fr += w
+                else: v = P3([a_, b_, d_]) - (O + V(0, 0, S0.y * u)); v = v.normalized() * 1.45; q = S0 + V(v.dot(X_), v.dot(Y_))
+                if kd == "a" and wsw < .5 and q.y > t.hc.y - 1.0: q.x = mid + sg * max(abs(q.x - mid), 1.38 * min(1, (q.y - t.hc.y + 1.0) / .3))      # a raised hand stays beside the face
+                if kd == "c" and n == "official": q.y -= .5      # the board below his face
+                acc += q * w; wt += w
+            gw = max(0.0, min(1.0, gw)); q = acc / wt if abs(wt) > .02 else S0 + V(0, -1.3); L_ = q - S0; q = S0 + L_ * min(1, 1.49 / max(.01, L_.length)) if gw < .5 else q
+            k["a%sx" % s] = q.x; k["a%sy" % s] = q.y; k["g" + s] = gw; k["f" + s] = 1.0 if fr > .5 and (toward > -.35 or wsw > .5) else 0.0
+            ff = p["f" + kit]; l_ = MAP[f] if kit == "R" else other[MAP[f]]; k["p" + l_] = 1; k["t" + l_] = ff["toe"]
+        t.key(f, **k)
+    if n in SAIL: t.back_fn = lambda f: V(math.sin(mv.yaw(f)), -math.cos(mv.yaw(f)), 0).dot((F.cam_at(f)[0] - mv.root(f)).xy.to_3d().normalized()) < -.45
 
 
+def roll_at(a, b, k, i):
+    p, q = a["pole"][i], b["pole"][i]
+    if not p and not q: return None
+    p = p or q; q = q or p; return P3(p["head"]).lerp(P3(q["head"]), k), P3(p["end"]).lerp(P3(q["end"]), k)
 X = {}
 def setup(F):
     HB = F.HB; M = F.M; hx = F.hx
@@ -95,7 +141,7 @@ def setup(F):
         X["roll"][i] = (r, HB.pole("rpole_%d" % i, M)); HB.ink(r.name, .8); HB.ink("rpole_%d" % i, .7)
     ld = F.bpy.data.lights.new("lantern", "POINT"); ld.color = (1, .62, .25); ld.energy = 0; ld.shadow_soft_size = .1; X["lamp"] = F.bpy.data.objects.new("lantern", ld); F.link(X["lamp"])
 def state(F, f):
-    a, b, k = mixf(f); return [round(x + (y - x) * k, 3) for q in ("paint", "gone") for x, y in zip(a[q], b[q])], a["color"], [[round(v, 3) if isinstance(v, float) else v for v in (boat(f, i) or {}).values()] for i in X["boat"]], round(f * .01, 2)
+    a, b, k = mixf(f); return a["pole"], a["people"], [round(x + (y - x) * k, 3) for q in ("paint", "gone") for x, y in zip(a[q], b[q])], a["color"], [[round(v, 3) if isinstance(v, float) else v for v in (boat(f, i) or {}).values()] for i in X["boat"]], round(f * .01, 2)
 
 
 def frame(F, f):
@@ -105,10 +151,10 @@ def frame(F, f):
         o["gone"] = float(a["gone"][i] + (b["gone"][i] - a["gone"][i]) * k); o["clear"] = .58 if i == 4 and 15 < t < 25.66 else 0.0; o.update_tag()
         for ch in o.children: ch["gone"] = o["gone"]; ch["clear"] = o["clear"] * .8; ch.update_tag()
     for i, (r, p) in X["roll"].items():
-        q = tool(f, i); r.hide_render = p.hide_render = q is None
-        if q: r.location = q[0] + V(0, -.02, 0); u = (q[1] - q[0]).normalized(); r.rotation_quaternion = Matrix((V(1, 0, 0), u.cross(V(1, 0, 0)).normalized(), u)).transposed().to_quaternion() if abs(u.x) < .2 else u.to_track_quat("Z", "Y"); s = q[0] + u * .16; e = q[1] + u * .34; p.location = s; p.rotation_quaternion = (e - s).to_track_quat("Z", "Y"); p.scale = (1, 1, (e - s).length)
+        q = roll_at(a, b, k, i); r.hide_render = p.hide_render = q is None
+        if q: r.location = q[0] + V(0, -.02, 0); u = (q[1] - q[0]).normalized(); r.rotation_quaternion = Matrix((V(1, 0, 0), u.cross(V(1, 0, 0)).normalized(), u)).transposed().to_quaternion() if abs(u.x) < .2 else u.to_track_quat("Z", "Y"); s = q[0] + u * .16; e = q[1]; p.location = s; p.rotation_quaternion = (e - s).to_track_quat("Z", "Y"); p.scale = (1, 1, (e - s).length)
     for i, (o, oa) in X["boat"].items():
         b_ = boat(f, i); o.hide_render = oa.hide_render = not (b_ and b_["show"])
         if o.hide_render: continue
         m = bmat(b_, f); o.matrix_world = m; g, bl = oar(f, b_); F.HB.stick(oa, bl, g); oa.location = g - (g - bl).normalized() * 3.2
-    L = X["lamp"]; L.data.energy = 60.0 if 23.3 < t < 25.66 else 0.0; L.location = F.PPL["rosa"]["mv"].root(f) + V(.5, -.4, 1.5)
+    L = X["lamp"]; L.data.energy = 60.0 if 23.3 < t < 25.66 else 0.0; L.location = F.TOONS["rosa"].hands["R"].location + V(0, -.15, -.2)

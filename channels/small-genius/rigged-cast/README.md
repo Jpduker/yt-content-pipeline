@@ -1,4 +1,6 @@
 # Rigged cast: real walking and hand acting for both pipelines
+**Not used (Vivek, 2026-12-17: "you've completely altered everything the world doesn't feel good to me"). The harbour films keep their own world and cast; their motion is in `library/cartoon-shorts-kit/shorts/pink-house/motion.ts`.**
+
 LOCAL TEST (2026-12-17). Working copy: `Downloads/pink-cell` on Vivek's laptop; this folder is the source only. The script and voice of the test film are not here on purpose (this repository is public), so `film.py` needs `audio/words.json` from the laptop.
 
 | File | Does |

@@ -35,7 +35,7 @@ ARM_REACH = 0.8   # r3e: how far (head units) a side-on hand may reach from the 
 ARM = (0.78, 0.72); LEG = (1.17, 1.12); STRETCH = 1.12   # bone lengths; max stretch (user: moderate)
 FACE_KEYS = ("eo", "ew", "arc", "look", "brow", "brow_lift", "mo_open", "mo_smile", "mo_wide", "mo_asym", "mo_teeth", "red", "sweat", "vein")
 DEF = dict(lean=0.0, squash=1.0, hop=0.0, dx=0.0, turn=0.0, tilt=0.0, hdx=0.0, hdy=0.0, hsq=1.0, hat_lift=0.0, hat_tilt=0.0,
-           gL=0.0, gR=0.0, eL=1.0, eR=1.0, fL=0.0, fR=0.0, pL=0.0, pR=0.0, kL=1.0, kR=1.0, dir=1.0,
+           gL=0.0, gR=0.0, eL=1.0, eR=1.0, fL=0.0, fR=0.0, pL=0.0, pR=0.0, kL=1.0, kR=1.0, dir=1.0, tL=0.0, tR=0.0,
            eo=0.8, ew=0.0, arc=0.0, look=0.0, brow=0.0, brow_lift=0.0, mo_open=0.0, mo_smile=0.1, mo_wide=0.95, mo_asym=0.3, mo_teeth=0.0,
            red=0.0, sweat=0.0, vein=0.0)
 
@@ -392,6 +392,7 @@ class Toon:
         def inv_xf(P):
             r = rot2(P - self.hips - root, V["lean"]); return self.hips + Vector((r.x / sx, r.y / sy))
         def keep_side(P, s_, sg_):
+            if getattr(self, "free_arms", False): return P   # a story with its own whole-body motion: arms swing past the body as they do in a real walk
             if P.y > neck.y + 0.1: return P   # raised above the neck: it is behind the head (see below)
             if getattr(self, "free_grab", False) and V["g" + s_] > 0.5: return P   # s1b v3: opt-in - a hand planted on the ground behind him (sitting, propped on his arms)
             lim = (bx0 if s_ == "L" else bx1) - sg_ * ACROSS * BW; lim_s = home_side - V["dir"] * ACROSS * BW
@@ -455,7 +456,7 @@ class Toon:
             self._limb("leg" + s, P0, P1, P2, q)
             fb = self.feet[s]; d_ = V["dir"] if abs(V["turn"]) > 0.3 else sg
             fb.location = self.from_plane(O, X, Y, Z, ft + Vector((d_ * 0.1, 0.03)), k_end, -0.06)
-            fb.rotation_quaternion = q; fb.scale = (self.u * (1 if d_ > 0 else -1), self.u, self.u)
+            fb.rotation_quaternion = q @ Quaternion((0, 0, 1), -d_ * V["t" + s]); fb.scale = (self.u * (1 if d_ > 0 else -1), self.u, self.u)      # tL / tR: toe down (rad) while a foot leaves the ground
         self._shadows(O, q)
 
     # ------------------------------------------------------------------ r5: real shadows from flat cards

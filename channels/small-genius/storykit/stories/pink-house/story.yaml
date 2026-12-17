@@ -156,6 +156,11 @@ act:
   - {at: 35.208, who: nonna, pose: cheer, mood: happy}
   - {at: 35.208, who: folk1, pose: cheer, mood: grin}
   - {at: 39.0, who: rosa, pose: hips, mood: smug}
+fx:
+  - {at: 4.9, is: birds, where: [-6, 2], for: 4.0}
+  - {at: 11.0, is: birds, where: [4, 8], for: 2.0}
+  - {at: 32.9, is: birds, where: [0, 8], for: 0.55}
+  - {at: 35.2, is: birds, where: [4, 6], for: 6.4}
 sfx:
   - {at: 0, play: water, len: 11.0, db: -27}
   - {at: 0.1, play: people_murmur, len: 3.4, db: -27}

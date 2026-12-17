@@ -1,0 +1,5 @@
+import * as S from "../winklore/shorts/pink-house/story.ts"; import fs from "fs"; import { perform, pole } from "../winklore/shorts/pink-house/motion.ts";
+const FPS = 24, n = Math.round(S.T * FPS), F = [];
+for (let f = 0; f <= n; f++) { const t = f / FPS; const c = S.camera(t); F.push({ t, cam: [c.pos, c.look, c.fov], shot: S.shotAt(t), paint: S.ALL.map((_, i) => S.paint(i, t)), color: S.ALL.map((_, i) => S.color(i, t)), roller: S.HOUSES.map((_, i) => S.roller(i, t)), gone: S.ALL.map((_, i) => S.gone(i, t)), light: S.light(t), fog: S.fog(t), boats: S.boats(t).map((b) => ({ ...b, oar: S.oar(b.row, b.row === 0) })), people: perform(t), pole: S.ALL.map((_, i) => pole(i, t)) }); }
+fs.writeFileSync(new URL("../ours/storykit/stories/pink-house/track24.json", import.meta.url), JSON.stringify({ fps: FPS, nf: n, houses: S.HOUSES, back: S.BACK, tower: S.TOWER, cuts: S.CUTS, jetties: S.JETTIES, poles: S.POLES, lamps: S.LAMPS, crates: S.CRATES, barrels: S.BARRELS, planters: S.PLANTERS, pots: S.POTS, boat: S.BOAT, frames: F }, (k, v) => (typeof v === "number" ? Math.round(v * 1e5) / 1e5 : v)));
+console.log(n, "frames");
