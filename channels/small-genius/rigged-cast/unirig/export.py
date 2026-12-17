@@ -1,0 +1,6 @@
+"""one welded body (tank, T-pose, no textures, no names) -> plain GLB for the auto-rigger"""
+import numpy as np, json, struct, sys, os
+H=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); n=sys.argv[1]; d=np.load(H+"/cast/%s.npz"%n); V=d["V"].astype(np.float32); F=d["F"].astype(np.uint32)
+N=np.zeros_like(V); P=V[F]; fn=np.cross(P[:,1]-P[:,0],P[:,2]-P[:,0]); [np.add.at(N,F[:,i],fn) for i in range(3)]; N/=np.maximum(1e-9,np.linalg.norm(N,axis=1,keepdims=True)); b=[V.tobytes(),N.astype(np.float32).tobytes(),F.tobytes()]; o=np.cumsum([0]+[len(x) for x in b]); B=b"".join(b)
+j=dict(asset=dict(version="2.0"),scene=0,scenes=[dict(nodes=[0])],nodes=[dict(mesh=0,name="body")],meshes=[dict(primitives=[dict(attributes=dict(POSITION=0,NORMAL=1),indices=2)])],buffers=[dict(byteLength=len(B))],bufferViews=[dict(buffer=0,byteOffset=int(o[i]),byteLength=len(b[i])) for i in range(3)],accessors=[dict(bufferView=0,componentType=5126,count=len(V),type="VEC3",min=V.min(0).tolist(),max=V.max(0).tolist()),dict(bufferView=1,componentType=5126,count=len(V),type="VEC3"),dict(bufferView=2,componentType=5125,count=F.size,type="SCALAR")])
+js=json.dumps(j).encode(); js+=b" "*(-len(js)%4); open(H+"/unirig/body.glb","wb").write(struct.pack("<4sII",b"glTF",2,12+8+len(js)+8+len(B))+struct.pack("<II",len(js),0x4E4F534A)+js+struct.pack("<II",len(B),0x004E4942)+B)

@@ -1,0 +1,6 @@
+// node shorts/pink-cell/stills.mjs OUTDIR [scale] [frame,frame,...]: the key frame of every shot
+import { bundle } from "@remotion/bundler"; import { renderStill, selectComposition, openBrowser } from "@remotion/renderer"; import fs from "node:fs"; import path from "node:path";
+const [out, scale = "0.35", list] = process.argv.slice(2), film = JSON.parse(fs.readFileSync("public/pink-cell/film.json", "utf8")), fr = list ? list.split(",").map(Number) : film.shots.map((s) => s.key); fs.mkdirSync(out, { recursive: true });
+const serveUrl = await bundle({ entryPoint: path.resolve("shorts/pink-cell/index.tsx") }), chromiumOptions = { gl: "angle" }, b = await openBrowser("chrome", { chromiumOptions }), o = { serveUrl, puppeteerInstance: b, chromiumOptions, timeoutInMilliseconds: 180000, onBrowserLog: (l) => { if (l.type === "error") console.log("PAGE", l.text.slice(0, 300)); } }, composition = await selectComposition({ ...o, id: "Cell" });
+for (const f of fr) { const t = Date.now(); await renderStill({ ...o, composition, frame: f, scale: Number(scale), output: `${out}/f${String(f).padStart(4, "0")}.png`, overwrite: true }); console.log("still", f, Date.now() - t, "ms"); }
+await b.close({ silent: true }); process.exit(0);
