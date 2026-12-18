@@ -39,3 +39,5 @@ Short, proven rules. A rule gets here from Jp's explicit instruction or a learni
 - One GPU render at a time on Vivek's GTX 1650 (4 GB): render scripts hold a lock and refuse a second window; a month renders from ONE .bat (render-month.bat). Two windows at once = out of GPU memory + one window replacing the engine under the other (2026-11-26).
 - The ending card and pinned comment name the next part's REAL slot (3 a day: a → this afternoon, b → tonight, c → tomorrow): run tools/month_next.py on the month before packaging.
 - An insert (full-frame close-up) is never the last shot: the question + outro hold over a scene. No name cards on inserts.
+- Every script: open loops line by line, start at 70, a 90 spike in 5-10 s, stacked peaks, no mid climax (channels/stickman/what-if/RETENTION.md).
+- BTI hero: the green hoodie never changes; everything below it (legs, shoes, watch, hat) may change per story.

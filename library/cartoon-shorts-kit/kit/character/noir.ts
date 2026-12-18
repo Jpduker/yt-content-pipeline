@@ -16,7 +16,14 @@ export interface Noir {
   tail?: { color: string; band: string };         // high ponytail on the side of the head
   cap?: { color: string; brim: string; flat?: boolean };
   glasses?: boolean; mustache?: string;
+  /** a FACE OF ONE'S OWN (Vivek 2026-12-18): eye shape, pupils, lashes, brows; missing = the hero's tall plain cream ovals */
+  eye?: { shape?: "oval" | "round" | "narrow" | "tall"; pupil?: number; lashes?: boolean; lid?: number };
+  brow?: { w?: number; color?: string; arch?: number; len?: number };
+  beard?: string;      // stubble / short beard on the lower face
+  watch?: string;      // wrist watch on the left wrist (strap colour)
 }
+/** extra face marks that any expression can carry (read from the face object, all optional) */
+export type FaceFx = { blush?: number; sweat?: number; anger?: number; tongue?: boolean; sparkle?: number };
 export const HEAD = "#16121c", FEAT = "#fbf3e2", RIM = "#ffb347", NOIR_INK = "#100c14";
 type Ctx = CanvasRenderingContext2D;
 
@@ -33,9 +40,10 @@ export function drawNoirFace(face: Face, dx: number, dy: number, comp: number, o
   const ey = (face.eyesY ?? 0) + dy - 0.02, sep = 0.31 * comp, ab = 1 - Math.min(1, Math.max(0, face.blink ?? 0));
   for (const side of [-1, 1]) {
     x.save(); x.translate(dx + (side * sep) / 2, ey); x.scale(comp, 1);
-    const wide = face.eyes === "O" || face.eyes === "big" || face.eyes === "ring" || face.eyes === "blank", rx = wide ? 0.051 : 0.044, ry = wide ? 0.096 : 0.082;
-    const b = face.brows ?? { ang: 0, height: wide ? 0.03 : 0 };
-    x.save(); x.translate(0, -0.142 - b.height); x.rotate(side * b.ang); bar(x, [[-0.066, 0.004], [0, -0.009], [0.066, 0.004]], 0.028); x.restore();
+    const E = o.eye ?? {}, sh = E.shape ?? "tall", wide = face.eyes === "O" || face.eyes === "big" || face.eyes === "ring" || face.eyes === "blank";
+    const SZ = sh === "round" ? [0.066, 0.07] : sh === "oval" ? [0.06, 0.08] : sh === "narrow" ? [0.066, 0.05] : [0.044, 0.082], rx = SZ[0] * (wide ? 1.15 : 1), ry = SZ[1] * (wide ? 1.17 : 1);
+    const b = face.brows ?? { ang: 0, height: wide ? 0.03 : 0 }, Bw = o.brow ?? {}, bl = 0.066 * (Bw.len ?? 1), ba = Bw.arch ?? 0.009;
+    x.save(); x.translate(0, -Math.max(0.142, ry + 0.06) - b.height); x.rotate(side * b.ang); if (Bw.color) x.strokeStyle = Bw.color; bar(x, [[-bl, 0.004], [0, -ba], [bl, 0.004]], 0.028 * (Bw.w ?? 1)); x.strokeStyle = FEAT; x.restore();
     const shut = ab < 0.12 || face.eyes === "line";
     if (shut) bar(x, [[-0.05, 0.005], [0, 0.02], [0.05, 0.005]], 0.022);
     else if (face.eyes === "arc") bar(x, [[-0.055, 0.03], [0, -0.07], [0.055, 0.03]], 0.026);
@@ -44,7 +52,14 @@ export function drawNoirFace(face: Face, dx: number, dy: number, comp: number, o
       x.save(); x.beginPath();
       // "moon" (half shut) keeps the tall oval and lowers a flat lid over it
       const lid = face.eyes === "moon" ? Math.min(1, 0.45 + 0.6 * (face.lid ?? 0.75)) : 1, top = -ry + 2 * ry * (1 - lid);
-      x.rect(-0.2, top, 0.4, 0.5); x.clip(); x.beginPath(); x.ellipse(0, 0, rx, ry * ab, 0, 0, 7); x.fill(); x.restore();
+      const lid2 = Math.max(top, E.lid ? -ry + 2 * ry * E.lid : -1);
+      x.rect(-0.2, lid2, 0.4, 0.5); x.clip(); x.beginPath(); x.ellipse(0, 0, rx, ry * ab, 0, 0, 7); x.fill();
+      if (E.pupil && ab > 0.3) {   // a dark pupil with a light catch: looks where the face slides
+        const pr = rx * E.pupil, lk = face.look ?? [0, 0]; x.fillStyle = HEAD; x.beginPath(); x.ellipse(lk[0] * rx * 0.35, ry * 0.12 + lk[1] * ry * 0.3, pr, Math.min(pr * 1.18, ry * ab * 0.9), 0, 0, 7); x.fill();
+        x.fillStyle = FEAT; x.beginPath(); x.arc(lk[0] * rx * 0.35 - pr * 0.35, ry * 0.12 - pr * 0.45, pr * 0.3, 0, 7); x.fill(); }
+      x.restore();
+      if (lid2 > -ry + 0.002 && ab > 0.12) bar(x, [[-rx * 1.1, lid2 + 0.004], [rx * 1.1, lid2 - 0.004 * side]], 0.02);   // the heavy lid line
+      if (E.lashes && ab > 0.12) { x.lineWidth = 0.016; x.lineCap = "round"; for (const q of [0, 1]) { const a = -0.5 - q * 0.45; x.beginPath(); x.moveTo(side * rx * Math.cos(a), ry * Math.sin(a)); x.lineTo(side * (rx * Math.cos(a) + 0.03), ry * Math.sin(a) - 0.03); x.stroke(); } }
     }
     if (o.glasses) { x.lineWidth = 0.013; x.beginPath(); x.ellipse(0, 0, 0.118, 0.12, 0, 0, 7); x.stroke(); }
     x.restore();
@@ -60,9 +75,15 @@ export function drawNoirFace(face: Face, dx: number, dy: number, comp: number, o
   else if (m === "wavy") { x.lineWidth = 0.024; x.lineCap = "round"; x.beginPath(); x.moveTo(-0.08 * s, 0.012); x.bezierCurveTo(-0.04 * s, -0.035, -0.02 * s, -0.02, 0, 0); x.bezierCurveTo(0.02 * s, 0.02, 0.04 * s, 0.035, 0.08 * s, -0.012); x.stroke(); }
   else if (m === "o") { x.beginPath(); x.ellipse(0, 0.01, 0.034 * s, 0.045 * open, 0, 0, 7); x.fill(); }
   else if (m === "teeth") { crescent(0.2 * s, 0.085 * open); x.strokeStyle = HEAD; x.lineWidth = 0.009; for (const q of [-0.3, -0.1, 0.1, 0.3]) { x.beginPath(); x.moveTo(q * 0.2 * s, -0.02); x.lineTo(q * 0.2 * s, 0.1); x.stroke(); } }
-  else if (m === "laugh") crescent(0.19 * s, 0.125 * open);
+  else if (m === "laugh") { crescent(0.19 * s, 0.125 * open); if (open > 0.4) { x.save(); x.clip(); x.fillStyle = "#e8606e"; x.beginPath(); x.ellipse(0, 0.125 * open, 0.05 * s, 0.04 * open, 0, 0, 7); x.fill(); x.restore(); } }
   else if (m === "talk") { const h = face.talk ?? { w: 0.12, h: 0 }; if (h.h < 0.015) bar(x, [[-h.w / 2.2, 0], [h.w / 2.2, 0]], 0.024); else if (h.round) { x.beginPath(); x.ellipse(0, h.h * 0.35, h.w / 2.3, h.h / 2, 0, 0, 7); x.fill(); } else crescent(h.w * 0.9, Math.max(0.03, h.h * 0.9)); }
-  x.restore(); x.restore(); return c;
+  x.restore();
+  const fx = face as Face & FaceFx;
+  if (o.beard) { x.save(); x.fillStyle = o.beard; x.globalAlpha = 0.75; x.beginPath(); x.ellipse(1.3 * dx, 0.12 + dy, 0.34, 0.3, 0, 0.12 * Math.PI, 0.88 * Math.PI); x.ellipse(1.3 * dx, 0.1 + dy, 0.2, 0.13, 0, 0.92 * Math.PI, 0.08 * Math.PI, true); x.closePath(); x.fill(); x.restore(); }
+  if (fx.blush) { x.save(); x.globalAlpha = 0.45 * fx.blush; x.fillStyle = "#ff7a5c"; for (const g of [-1, 1]) { x.beginPath(); x.ellipse(dx + g * sep * 0.78, 0.1 + dy, 0.07, 0.04, 0, 0, 7); x.fill(); } x.restore(); }
+  if (fx.anger) { x.save(); x.globalAlpha = fx.anger; x.strokeStyle = "#ff4a3a"; x.lineWidth = 0.022; x.lineCap = "round"; x.translate(dx + 0.24, -0.3 + dy); for (const r of [0, 1, 2, 3]) { x.save(); x.rotate(r * Math.PI / 2); bar(x, [[0.018, 0.012], [0.05, 0.03], [0.06, 0.06]], 0.022); x.restore(); } x.restore(); }
+  if (fx.sweat) { x.save(); x.globalAlpha = Math.min(1, fx.sweat); x.fillStyle = "#9fd8ff"; x.translate(dx + 0.3, -0.2 + dy + 0.06 * fx.sweat); x.beginPath(); x.moveTo(0, -0.06); x.quadraticCurveTo(0.04, 0.0, 0.0, 0.03); x.quadraticCurveTo(-0.04, 0.0, 0, -0.06); x.fill(); x.restore(); }
+  x.restore(); return c;
 }
 export function noirFaceTex(face: Face, dx: number, dy: number, comp: number, o: Noir): THREE.Texture { const t = new THREE.CanvasTexture(drawNoirFace(face, dx, dy, comp, o)); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; }
 
@@ -98,6 +119,9 @@ export function dress(g: THREE.Group, trash: { dispose: () => void }[], jt: Join
       for (const [e, m, d] of [[0.026, ink, null], [0, cloth(o.shoes, light), fwd]] as [number, THREE.Material, THREE.Vector3 | null][]) { const s = put(ball(), m, d ? c.clone().add(d) : c); s.scale.set(0.085 + e, 0.07 + e, 0.175 + e); s.quaternion.copy(q); }
     }
   }
+  if (o.watch && arms[1]) { const a = arms[1], w = a[a.length - 1].clone().lerp(a[a.length - 2], 0.18);
+    for (const [e, m, d] of [[0.024, ink, null], [0, cloth(o.watch, light), fwd]] as [number, THREE.Material, THREE.Vector3 | null][]) blob(d ? w.clone().add(d) : w, 0.075 + e, m);
+    blob(w.clone().addScaledVector(toCam, 0.14), 0.04, flat("#e8d8a8")); }
   const collar = o.hood ?? o.scarf;
   if (collar) {   // a soft roll around the neck, thicker and lower at the back for the hood
     const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 0, 1), neck.tan), R = 0.3 * width, T = o.hood ? 0.115 : 0.095, c = neck.p.clone().addScaledVector(neck.e1, o.hood ? -0.05 : 0);

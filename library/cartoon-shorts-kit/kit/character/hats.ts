@@ -6,7 +6,8 @@ import type { V3 } from "./skeleton";
 
 export type Hat =
   | { t: "straw"; color: string; band: string }
-  | { t: "tricorn"; color: string; trim: string };
+  | { t: "tricorn"; color: string; trim: string }
+  | { t: "cowboy" | "top" | "bowler" | "beanie"; color: string; band: string };
 /** Hair: a cap that reaches `theta` at the front (rad from the crown) with a spiky fringe and covers down to the nape at the back; `tufts` = spikes with volume; `fall` = long lock that drops over one eye. */
 export interface Hair { color: string; theta: number; amp?: number; spikes?: number; tufts?: number; vol?: number; fall?: { phi: number; width: number; length: number } }
 
@@ -35,6 +36,12 @@ const painted = (color: string, light: V3, shade: [number, number, number] = [0.
 
 const STRAW: P2[] = [[0, 0.4], [0.14, 0.395], [0.27, 0.365], [0.36, 0.3], [0.415, 0.2], [0.43, 0.08], [0.44, 0.045], [0.52, 0.03], [0.66, 0.022], [0.78, 0.034], [0.83, 0.03], [0.8, 0.005], [0.66, -0.008], [0.44, 0.0], [0, 0.0]];
 const TRI: P2[] = [[0, 0.25], [0.2, 0.24], [0.33, 0.19], [0.4, 0.08], [0.42, 0.01], [0.5, 0.0], [0.65, 0.0], [0.8, 0.0], [0.85, -0.012], [0.8, -0.028], [0.6, -0.03], [0.42, -0.03], [0, -0.03]];
+// added for Between the Ifs (mine story): wide-brim cowboy hat, tall top hat, round bowler, knitted beanie with a turn-up
+const COWBOY: P2[] = [[0, 0.33], [0.12, 0.31], [0.2, 0.36], [0.3, 0.34], [0.38, 0.26], [0.41, 0.1], [0.43, 0.04], [0.58, 0.03], [0.74, 0.05], [0.84, 0.1], [0.86, 0.085], [0.76, 0.02], [0.58, -0.005], [0.43, 0.0], [0, 0.0]];
+const TOP: P2[] = [[0, 0.72], [0.36, 0.72], [0.38, 0.7], [0.37, 0.4], [0.395, 0.08], [0.41, 0.04], [0.56, 0.04], [0.64, 0.07], [0.66, 0.05], [0.58, 0.0], [0.41, 0.0], [0, 0.0]];
+const BOWLER: P2[] = [[0, 0.36], [0.16, 0.35], [0.29, 0.3], [0.37, 0.2], [0.41, 0.07], [0.43, 0.03], [0.55, 0.03], [0.62, 0.07], [0.64, 0.05], [0.56, -0.005], [0.43, 0.0], [0, 0.0]];
+const BEANIE: P2[] = [[0, 0.33], [0.18, 0.31], [0.32, 0.24], [0.43, 0.13], [0.47, 0.03], [0.5, 0.02], [0.51, -0.1], [0.48, -0.13], [0.43, -0.12], [0, -0.12]];
+const MORE: Record<string, { p: P2[]; y: number; rx: number; band: [number, number, number] }> = { cowboy: { p: COWBOY, y: 0.24, rx: -0.12, band: [0.1, 0.43, 0.07] }, top: { p: TOP, y: 0.25, rx: -0.08, band: [0.1, 0.39, 0.1] }, bowler: { p: BOWLER, y: 0.24, rx: -0.1, band: [0.075, 0.425, 0.06] }, beanie: { p: BEANIE, y: 0.18, rx: -0.12, band: [-0.06, 0.505, 0.11] } };
 /** Tricorn: the brim turns up on three sides (front and ±120°) and leaves three points. */
 const modTri: Mod = (r, y, phi) => { const b = Math.min(1, Math.max(0, (r - 0.42) / 0.43)), l = 0.5 + 0.5 * Math.cos(3 * phi); return [r <= 0.42 ? r : 0.42 + (r - 0.42) * (1 - 0.42 * l), y + 0.34 * Math.pow(b, 1.3) * l]; };
 
@@ -46,6 +53,11 @@ export function makeHat(o: Hat, light: V3): THREE.Object3D {
     const band = new THREE.Mesh(new THREE.CylinderGeometry(0.428, 0.445, 0.11, 48, 1, true), painted(o.band, light)); band.position.y = 0.13; g.add(band);
     for (const [yy, rr] of [[0.185, 0.426], [0.075, 0.448]]) { const a = new THREE.Mesh(new THREE.TorusGeometry(rr, 0.012, 6, 56).rotateX(Math.PI / 2), ink); a.position.y = yy; g.add(a); }
     g.position.y = 0.235; g.rotation.x = -0.13;
+  } else if (o.t !== "tricorn") {
+    const M = MORE[o.t]; g.add(new THREE.Mesh(lathe(M.p, 64), painted(o.color, light, [0.72, 0.62, 0.7])), new THREE.Mesh(lathe(inflate(M.p, 0.04), 64), inner));
+    const [by, br, bh] = M.band, band = new THREE.Mesh(new THREE.CylinderGeometry(br, br + 0.012, bh, 48, 1, true), painted(o.band, light)); band.position.y = by; g.add(band);
+    for (const yy of [by - bh / 2, by + bh / 2]) { const a = new THREE.Mesh(new THREE.TorusGeometry(br + 0.006, 0.011, 6, 56).rotateX(Math.PI / 2), ink); a.position.y = yy; g.add(a); }
+    g.position.y = M.y; g.rotation.x = M.rx;
   } else {
     g.add(new THREE.Mesh(lathe(TRI, 72, modTri), painted(o.color, light, [0.66, 0.6, 0.78])), new THREE.Mesh(lathe(inflate(TRI, 0.04), 72, modTri), inner));
     const pts: THREE.Vector3[] = [];

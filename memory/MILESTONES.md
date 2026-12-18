@@ -27,3 +27,8 @@ Open notes for the next step: the tale's slow zoom-in/out did not look good (dis
 - Vivek on the harbour story: kit 1 "Perfect is the only word"; ours "everything is perfect, cast dressing is nice"; kit 2 (mromidev) "feels cheap", discarded.
 - Open for both: real walking, body and hand acting, shoes and accessories. Ours: birds. Kit 1: better cast dressing.
 - Frozen state + how to restore: milestones/2026-12-17-two-pipelines/MILESTONE.md (git tag milestone-2026-12-17-two-pipelines).
+
+## 2026-12-18: harbour films with whole-body motion, FINAL (both pipelines)
+- Vivek: "the cast rig (movements, and acting) for all three look good now. Mark this milestone final."
+- milestones/2026-12-18-harbour-motion-final/MILESTONE.md, git tag milestone-2026-12-18-harbour-motion-final.
+- Each pipeline will start its own new channel (ideas from Vivek later).

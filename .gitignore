@@ -75,3 +75,4 @@ channels/small-genius/storykit/textures/
 channels/small-genius/storykit/stories/*/build/
 channels/small-genius/storykit/local.json
 channels/small-genius/storykit/.blender_user/
+library/cartoon-shorts-kit/shorts/*/words.json
