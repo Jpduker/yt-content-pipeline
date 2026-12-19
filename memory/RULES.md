@@ -41,3 +41,6 @@ Short, proven rules. A rule gets here from Jp's explicit instruction or a learni
 - An insert (full-frame close-up) is never the last shot: the question + outro hold over a scene. No name cards on inserts.
 - Every script: open loops line by line, start at 70, a 90 spike in 5-10 s, stacked peaks, no mid climax (channels/stickman/what-if/RETENTION.md).
 - BTI hero: the green hoodie never changes; everything below it (legs, shoes, watch, hat) may change per story.
+- New story in the kit or storykit: copy the harbour milestone (light presets, sky, sea, lens 40-50, rig, captions) and change only place + cast; follow library/cartoon-shorts-kit/MASTER.md.
+- No dark interiors: places under open sky; a camera inside a place looks OUT at sky/sea/town; at most 1 key frame in 5 without sky, sea or town.
+- Key frames go to Vivek only after the qa.ts gates (OCC, ARM, HIT, SINK, EDGE) are clean or each flag is checked by eye.

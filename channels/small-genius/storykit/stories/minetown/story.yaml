@@ -1,0 +1,996 @@
+# How Mine Salting Worked in the harbour world: written by shared/make-mine-yaml.py from the kit story's staging (track24.json). Do not edit by hand.
+title: How Mine Salting Worked
+voice: am_michael
+script:
+- id: l01
+  say: The mine's own voice is added afterwards (mine/finish_harbour.py).
+signs:
+  assay:
+    text: ASSAY
+    bg: '#2a6a8a'
+    color: '#fff3d8'
+    border: '#fff3d8'
+    shape: shop
+world:
+  base: harbor
+  quay:
+  - -48
+  - 54
+  land: 52
+  seed: 7
+  things:
+  - id: c0
+    kind: casa
+    at:
+    - -26.6
+    - 5.0
+    size:
+    - 6.0
+    - 8
+    - 6.0
+    color: '#d8452e'
+    roof: '#a8573c'
+    seed: 5
+  - id: c1
+    kind: casa
+    at:
+    - -20.1
+    - 5.0
+    size:
+    - 6.2
+    - 8
+    - 5.5
+    color: '#1fa396'
+    roof: '#a8573c'
+    seed: 6
+  - id: c2
+    kind: casa
+    at:
+    - -13.5
+    - 5.0
+    size:
+    - 6.2
+    - 8
+    - 6.3
+    color: '#f58b22'
+    roof: '#a8573c'
+    seed: 7
+  - id: c3
+    kind: casa
+    at:
+    - -6.9
+    - 5.0
+    size:
+    - 6.2
+    - 8
+    - 5.6
+    color: '#2f74d6'
+    roof: '#a8573c'
+    seed: 8
+  - id: c4
+    kind: casa
+    at:
+    - 0.0
+    - 5.0
+    size:
+    - 6.6
+    - 8
+    - 5.6
+    color: '#ff3f97'
+    roof: '#a8573c'
+    seed: 9
+    door: '#2f5a86'
+    shutter: '#2f6f5e'
+  - id: c5
+    kind: casa
+    at:
+    - 6.9
+    - 5.0
+    size:
+    - 6.2
+    - 8
+    - 6.1
+    color: '#f9c623'
+    roof: '#a8573c'
+    seed: 10
+  - id: c6
+    kind: casa
+    at:
+    - 13.5
+    - 5.0
+    size:
+    - 6.2
+    - 8
+    - 5.7
+    color: '#37ab4b'
+    roof: '#a8573c'
+    seed: 11
+    sign: assay
+    awning: '#d8452e'
+  - id: c7
+    kind: casa
+    at:
+    - 20.1
+    - 5.0
+    size:
+    - 6.2
+    - 8
+    - 6.4
+    color: '#7c52c6'
+    roof: '#a8573c'
+    seed: 12
+  - id: c8
+    kind: casa
+    at:
+    - 26.6
+    - 5.0
+    size:
+    - 6.0
+    - 8
+    - 5.6
+    color: '#ef6a5a'
+    roof: '#a8573c'
+    seed: 13
+  - id: c9
+    kind: casa
+    at:
+    - -23.0
+    - 19.0
+    size:
+    - 7.0
+    - 8
+    - 9.2
+    color: '#f2a53a'
+    roof: '#9c5038'
+    seed: 14
+    lod: 1
+  - id: c10
+    kind: casa
+    at:
+    - -15.0
+    - 19.0
+    size:
+    - 7.4
+    - 8
+    - 8.4
+    color: '#4fb0d8'
+    roof: '#9c5038'
+    seed: 15
+    lod: 1
+  - id: c11
+    kind: casa
+    at:
+    - -7.0
+    - 19.0
+    size:
+    - 7.2
+    - 8
+    - 9.6
+    color: '#e85c4a'
+    roof: '#9c5038'
+    seed: 16
+    lod: 1
+  - id: c12
+    kind: casa
+    at:
+    - 1.0
+    - 19.0
+    size:
+    - 7.4
+    - 8
+    - 8.8
+    color: '#63bb58'
+    roof: '#9c5038'
+    seed: 17
+    lod: 1
+  - id: c13
+    kind: casa
+    at:
+    - 9.2
+    - 19.0
+    size:
+    - 7.2
+    - 8
+    - 9.8
+    color: '#b565c8'
+    roof: '#9c5038'
+    seed: 18
+    lod: 1
+  - id: c14
+    kind: casa
+    at:
+    - 17.0
+    - 19.0
+    size:
+    - 7.4
+    - 8
+    - 8.6
+    color: '#f4cf48'
+    roof: '#9c5038'
+    seed: 19
+    lod: 1
+  - id: c15
+    kind: casa
+    at:
+    - 25.0
+    - 19.0
+    size:
+    - 7.0
+    - 8
+    - 9.4
+    color: '#3f8fd0'
+    roof: '#9c5038'
+    seed: 20
+    lod: 1
+  - kind: campanile
+    at:
+    - -11
+    - 31
+    w: 4.2
+    h: 23
+  - id: jetty0
+    kind: jetty
+    at:
+    - 3.3
+    - -0.02
+    len: 5.2
+    w: 1.7
+    z: -0.2
+  - id: jetty1
+    kind: jetty
+    at:
+    - -17.6
+    - -0.02
+    len: 5.6
+    w: 1.7
+    z: -0.2
+  - kind: pole
+    at:
+    - 2.25
+    - -5.6
+    h: 2.3
+  - kind: pole
+    at:
+    - 4.4
+    - -5.5
+    h: 1.9
+  - kind: pole
+    at:
+    - -16.5
+    - -5.9
+    h: 2.2
+  - kind: pole
+    at:
+    - -18.8
+    - -6
+    h: 1.8
+  - kind: pole
+    at:
+    - -8
+    - -8.2
+    h: 2.4
+  - kind: pole
+    at:
+    - 10.8
+    - -7.4
+    h: 2.6
+  - kind: pole
+    at:
+    - 19
+    - -6.2
+    h: 2.1
+  - kind: pole
+    at:
+    - -25
+    - -7.6
+    h: 2.4
+  - kind: qlamp
+    at:
+    - -10.2
+    - 0.9
+  - kind: qlamp
+    at:
+    - -3.45
+    - 0.75
+  - kind: qlamp
+    at:
+    - 10.25
+    - 0.8
+  - kind: qlamp
+    at:
+    - 16.9
+    - 0.9
+  - kind: qlamp
+    at:
+    - -23.3
+    - 0.9
+  - kind: qlamp
+    at:
+    - 23.4
+    - 0.9
+  - kind: crate
+    at:
+    - -8.9
+    - 1.1
+    s: 0.7
+    turn: 11
+  - kind: crate
+    at:
+    - -9.5
+    - 1.5
+    s: 0.6
+    turn: -6
+  - kind: crate
+    at:
+    - -9.1
+    - 1.2
+    - 0.7
+    s: 0.5
+    turn: 29
+  - kind: crate
+    at:
+    - 5.6
+    - 1
+    s: 0.65
+    turn: 6
+  - kind: crate
+    at:
+    - 17.8
+    - 4.2
+    s: 0.7
+    turn: 0
+  - kind: crate
+    at:
+    - 18.5
+    - 4.1
+    s: 0.6
+    turn: 17
+  - kind: crate
+    at:
+    - -21.5
+    - 1.4
+    s: 0.7
+    turn: 6
+  - kind: barrel
+    at:
+    - 6.5
+    - 0.95
+  - kind: barrel
+    at:
+    - 7.15
+    - 1.15
+  - kind: barrel
+    at:
+    - -12.2
+    - 4.3
+  - kind: barrel
+    at:
+    - -12.9
+    - 4.35
+  - kind: barrel
+    at:
+    - 21.6
+    - 1.2
+  - kind: barrel
+    at:
+    - -3.9
+    - 4.4
+  - kind: plant
+    at:
+    - -2.75
+    - 4.55
+  - kind: plant
+    at:
+    - -9.4
+    - 4.55
+  - kind: plant
+    at:
+    - 9.3
+    - 4.55
+  - kind: plant
+    at:
+    - 16
+    - 4.55
+  - kind: plant
+    at:
+    - -15.9
+    - 4.55
+  - kind: pots
+    at:
+    - 15.4
+    - 4.3
+  - kind: laundry
+    pts:
+    - - -12.6
+      - 4.5
+    - - -8.0
+      - 4.5
+    z: 3.35
+  - kind: laundry
+    pts:
+    - - 8.0
+      - 4.5
+    - - 10.6
+      - 4.5
+    z: 3.35
+    seed: 2
+  - kind: laundry
+    pts:
+    - - 18.2
+      - 4.5
+    - - 22.6
+      - 4.5
+    z: 3.4
+    seed: 4
+  - id: jetty2
+    kind: jetty
+    at:
+    - 34.0
+    - -0.02
+    len: 5.6
+    w: 1.7
+    z: -0.2
+  - kind: pole
+    at:
+    - 32.6
+    - -6.1
+    h: 2.2
+  - kind: pole
+    at:
+    - 35.6
+    - -5.9
+    h: 2.0
+  - kind: qlamp
+    at:
+    - 31.0
+    - 0.9
+  - kind: qlamp
+    at:
+    - 44.5
+    - 0.9
+light:
+- at: 0
+  is: bright
+- at: 20.45
+  over: 0
+  is: sunset
+- at: 24.25
+  over: 0
+  is: gold
+wind: breeze
+cast:
+  miner:
+    look:
+      hat: cowboy
+      hat_col: '#9a6a3a'
+      band: '#4a2e1a'
+      shirt: '#f3ead8'
+      vest: '#c8642e'
+      hair: '#3a2a22'
+      hair_style: short
+      moustache: handlebar
+      base: '#3a4a6a'
+      bodyw: 0.68
+      bodyh: 2.05
+    height: 1.72
+    at:
+    - 37.65
+    - 10.4
+    mood: smug
+    'on':
+    - - 0
+      - 58.458
+  boone:
+    look:
+      shirt: '#3f7fae'
+      stripes: '#2a5a82'
+      hair: '#c8823a'
+      hair_style: fringe
+      freckles: true
+      base: '#3a3a50'
+      bodyw: 0.74
+      bodyh: 2.0
+    height: 1.66
+    at:
+    - 39.2
+    - 9
+    mood: neutral
+    'on':
+    - - 0
+      - 20.458
+    - - 24.25
+      - 58.458
+  whit:
+    look:
+      hat: top
+      hat_col: '#f4f1ea'
+      band: '#c8323a'
+      coat: '#f4f1ea'
+      coat_kind: frock
+      shirt: '#fff6e6'
+      tie: '#c8323a'
+      moustache: walrus
+      hair: '#b8b0a8'
+      base: '#e8e4dc'
+      bodyw: 0.76
+      bodyh: 2.15
+    height: 1.78
+    at:
+    - 42.323
+    - -28.167
+    mood: smug
+    'on':
+    - - 24.25
+      - 35
+    - - 42.625
+      - 51.208
+    - - 54.583
+      - 56.333
+    - - 58.458
+      - 77.417
+  prof:
+    look:
+      hat: bowler
+      hat_col: '#3a2a2e'
+      coat: '#7a2a32'
+      coat_kind: jacket
+      shirt: '#f4f0e4'
+      glasses: '#2a2430'
+      hair: '#5a4a40'
+      base: '#2a2430'
+      bodyw: 0.62
+      bodyh: 2.0
+    height: 1.64
+    at:
+    - 42.643
+    - -29.707
+    mood: neutral
+    'on':
+    - - 24.25
+      - 51.208
+  otto:
+    look:
+      hat: straw
+      hat_col: '#e2b45a'
+      band: '#2a5a9a'
+      shirt: '#2f8aa8'
+      hair: '#6a4a2a'
+      moustache: walrus
+      base: '#3a3a2a'
+      bodyw: 0.7
+      bodyh: 2.0
+    height: 1.7
+    at:
+    - 42.964
+    - -30.687
+    mood: neutral
+    'on':
+    - - 24.25
+      - 27.583
+  clem:
+    look:
+      shirt: '#f3ead8'
+      apron: '#2f5a8a'
+      hair: '#2a2226'
+      hair_style: short
+      moustache: handlebar
+      base: '#3a3040'
+      bodyw: 0.8
+      bodyh: 2.0
+    height: 1.7
+    at:
+    - 15.45
+    - 4.32
+    mood: smug
+    'on':
+    - - 20.458
+      - 24.25
+  f1:
+    look:
+      shirt: '#e8643a'
+      hair: '#2a2024'
+      hair_style: bun
+      skirt: '#7a3a5a'
+      blush: true
+      bodyw: 0.6
+      bodyh: 2.05
+    height: 1.66
+    at:
+    - 28.4
+    - 3
+    mood: happy
+    'on':
+    - - 0
+      - 77.417
+  f2:
+    look:
+      hat: beanie
+      hat_col: '#e8702a'
+      shirt: '#f2c23a'
+      suspenders: '#3a4a5a'
+      hair: '#3a2a20'
+      stubble: true
+      base: '#3a4a5a'
+      bodyw: 0.7
+      bodyh: 2.0
+    height: 1.68
+    at:
+    - 26.2
+    - 1.7
+    mood: neutral
+    'on':
+    - - 0
+      - 77.417
+  f3:
+    look:
+      hat: scarf
+      hat_col: '#7a2f6a'
+      band: '#f6d8e8'
+      shirt: '#b8456a'
+      skirt: '#2c3a66'
+      hair: '#dcd8dc'
+      hair_style: long
+      glasses: '#2a2430'
+      bodyw: 0.78
+      bodyh: 2.0
+    height: 1.5
+    at:
+    - 24.4
+    - 3.3
+    mood: happy
+    'on':
+    - - 0
+      - 77.417
+  f4:
+    look:
+      shirt: '#f4f0e4'
+      stripes: '#2f9a58'
+      hair: '#d8702a'
+      hair_style: fringe
+      freckles: true
+      base: '#2c4a7a'
+      bodyw: 0.56
+      bodyh: 1.95
+    height: 1.55
+    at:
+    - 29.7
+    - 1.9
+    mood: grin
+    'on':
+    - - 0
+      - 77.417
+  f5:
+    look:
+      shirt: '#f2c84a'
+      plaid: '#f4f0e4'
+      hair: '#8a4a22'
+      hair_style: long
+      base: '#4a2a44'
+      blush: true
+      bodyw: 0.58
+      bodyh: 2.0
+    height: 1.6
+    at:
+    - 22.8
+    - 2
+    mood: neutral
+    'on':
+    - - 0
+      - 77.417
+act:
+- at: 0
+  who: miner
+  pose: idle
+  mood: smug
+- at: 0
+  who: boone
+  pose: idle
+  mood: neutral
+- at: 0
+  who: f1
+  pose: idle
+  mood: happy
+- at: 0
+  who: f2
+  pose: idle
+  mood: neutral
+- at: 0
+  who: f3
+  pose: idle
+  mood: happy
+- at: 0
+  who: f4
+  pose: idle
+  mood: grin
+- at: 0
+  who: f5
+  pose: idle
+  mood: neutral
+- at: 2.167
+  who: miner
+  pose: idle
+  mood: neutral
+- at: 2.292
+  who: miner
+  pose: idle
+  mood: worried
+- at: 2.292
+  who: boone
+  pose: idle
+  mood: shock
+- at: 2.708
+  who: miner
+  pose: idle
+  mood: grin
+- at: 3.333
+  who: boone
+  pose: idle
+  mood: worried
+- at: 4.458
+  who: miner
+  pose: idle
+  mood: smug
+- at: 6.625
+  who: boone
+  pose: idle
+  mood: sad
+- at: 8.083
+  who: boone
+  pose: idle
+  mood: worried
+- at: 10.208
+  who: boone
+  pose: idle
+  mood: shock
+- at: 11.417
+  who: boone
+  pose: idle
+  mood: worried
+- at: 12.917
+  who: miner
+  pose: idle
+  mood: grin
+- at: 13.75
+  who: miner
+  pose: idle
+  mood: neutral
+- at: 13.75
+  who: boone
+  pose: idle
+  mood: sad
+- at: 16.708
+  who: miner
+  pose: idle
+  mood: sad
+- at: 17.667
+  who: miner
+  pose: idle
+  mood: neutral
+- at: 17.667
+  who: boone
+  pose: idle
+  mood: shock
+- at: 17.958
+  who: miner
+  pose: idle
+  mood: shock
+- at: 18.625
+  who: boone
+  pose: idle
+  mood: worried
+- at: 19.417
+  who: miner
+  pose: idle
+  mood: worried
+- at: 20.458
+  who: miner
+  pose: idle
+  mood: neutral
+- at: 20.458
+  who: clem
+  pose: idle
+  mood: smug
+- at: 21
+  who: miner
+  pose: idle
+  mood: sad
+- at: 21.125
+  who: clem
+  pose: idle
+  mood: grin
+- at: 24.25
+  who: miner
+  pose: idle
+  mood: grin
+- at: 24.25
+  who: boone
+  pose: idle
+  mood: happy
+- at: 24.25
+  who: whit
+  pose: idle
+  mood: smug
+- at: 24.25
+  who: prof
+  pose: idle
+  mood: neutral
+- at: 24.25
+  who: otto
+  pose: idle
+  mood: neutral
+- at: 28.458
+  who: boone
+  pose: idle
+  mood: worried
+- at: 28.458
+  who: whit
+  pose: idle
+  mood: worried
+- at: 28.5
+  who: miner
+  pose: idle
+  mood: worried
+- at: 28.5
+  who: prof
+  pose: idle
+  mood: smug
+- at: 29.208
+  who: whit
+  pose: idle
+  mood: angry
+- at: 29.667
+  who: prof
+  pose: idle
+  mood: neutral
+- at: 31
+  who: whit
+  pose: idle
+  mood: neutral
+- at: 31.333
+  who: prof
+  pose: idle
+  mood: smug
+- at: 33.167
+  who: whit
+  pose: idle
+  mood: smug
+- at: 33.167
+  who: prof
+  pose: idle
+  mood: neutral
+- at: 42.625
+  who: whit
+  pose: idle
+  mood: neutral
+- at: 42.708
+  who: prof
+  pose: idle
+  mood: angry
+- at: 45.167
+  who: whit
+  pose: idle
+  mood: laugh
+- at: 47.25
+  who: whit
+  pose: idle
+  mood: happy
+- at: 49.917
+  who: whit
+  pose: idle
+  mood: laugh
+- at: 52.333
+  who: miner
+  pose: idle
+  mood: grin
+- at: 52.708
+  who: boone
+  pose: idle
+  mood: grin
+- at: 54.583
+  who: miner
+  pose: idle
+  mood: worried
+- at: 54.583
+  who: boone
+  pose: idle
+  mood: worried
+- at: 54.583
+  who: whit
+  pose: idle
+  mood: happy
+- at: 55.625
+  who: miner
+  pose: idle
+  mood: grin
+- at: 55.667
+  who: boone
+  pose: idle
+  mood: grin
+- at: 58.458
+  who: whit
+  pose: idle
+  mood: smug
+- at: 60.625
+  who: whit
+  pose: idle
+  mood: grin
+- at: 62.333
+  who: whit
+  pose: idle
+  mood: neutral
+- at: 63.625
+  who: whit
+  pose: idle
+  mood: smug
+- at: 64.333
+  who: whit
+  pose: idle
+  mood: neutral
+- at: 64.917
+  who: whit
+  pose: idle
+  mood: grin
+- at: 68.333
+  who: whit
+  pose: idle
+  mood: shock
+- at: 69.667
+  who: f1
+  pose: idle
+  mood: shock
+- at: 69.667
+  who: f2
+  pose: idle
+  mood: shock
+- at: 69.667
+  who: f3
+  pose: idle
+  mood: shock
+- at: 69.667
+  who: f4
+  pose: idle
+  mood: shock
+- at: 69.667
+  who: f5
+  pose: idle
+  mood: shock
+- at: 70.208
+  who: whit
+  pose: idle
+  mood: worried
+- at: 71
+  who: whit
+  pose: idle
+  mood: shock
+- at: 72.5
+  who: f1
+  pose: idle
+  mood: happy
+- at: 72.5
+  who: f2
+  pose: idle
+  mood: neutral
+- at: 72.5
+  who: f3
+  pose: idle
+  mood: happy
+- at: 72.5
+  who: f4
+  pose: idle
+  mood: grin
+- at: 72.5
+  who: f5
+  pose: idle
+  mood: neutral
+- at: 73.208
+  who: whit
+  pose: idle
+  mood: grin
+camera:
+- at: 0
+  cut: true
+  see:
+  - 0
+  - 4
+  - 1.5
+  shot: medium
