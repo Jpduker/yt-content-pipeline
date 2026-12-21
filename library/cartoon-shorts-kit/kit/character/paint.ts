@@ -151,7 +151,9 @@ export type Layer =
   | { t: "pocket"; color: string }                                               // hoodie belly pocket
   | { t: "zip"; s0: number; s1: number }                                         // closed coat: the front line
   | { t: "shirt"; s0: number; half: number; inner: string; tie?: string }        // suit: V opening with a tie
-  | { t: "ribs"; s0: number; s1: number; n: number; color: string };              // small curved lines on the sides (skinny body)
+  | { t: "ribs"; s0: number; s1: number; n: number; color: string }
+  | { t: "plaid"; a: string; b: string; n?: number }                            // checked shirt (salting story)
+  | { t: "straps"; color: string; ang: number; s0?: number }                     // suspenders: two bands over the shoulders at ±ang              // small curved lines on the sides (skinny body)
 export function clothesTex(layers: Layer[], len: number): THREE.Texture {
   const W = 1024, H = 640, c = canvas2d(W, H), x = c.getContext("2d")!;
   const X = (a: number) => W * (a / (2 * Math.PI) + 0.5), Y = (s: number) => H * (1 - s / len), T = (0.027 * H) / len, PX = W / (2 * Math.PI * 0.35);
@@ -184,6 +186,13 @@ export function clothesTex(layers: Layer[], len: number): THREE.Texture {
     } else if (k.t === "shirt") {
       x.fillStyle = k.inner; x.beginPath(); x.moveTo(X(0), Y(k.s0)); x.lineTo(X(-k.half), Y(len)); x.lineTo(X(k.half), Y(len)); x.closePath(); x.fill(); x.stroke();
       if (k.tie) { x.fillStyle = k.tie; x.beginPath(); x.moveTo(X(0), Y(k.s0 + 0.04)); x.lineTo(X(-0.12), Y(k.s0 + 0.16)); x.lineTo(X(-0.07), Y(len)); x.lineTo(X(0.07), Y(len)); x.lineTo(X(0.12), Y(k.s0 + 0.16)); x.closePath(); x.fill(); x.stroke(); }
+    } else if (k.t === "plaid") {
+      x.fillStyle = k.a; x.fillRect(0, 0, W, H); const n = k.n ?? 14; x.save(); x.fillStyle = k.b; x.globalAlpha = 0.55;
+      for (let i = 0; i < n; i++) { const xx = (i / n) * W; x.fillRect(xx, 0, W / n * 0.28, H); } for (let s = 0; s < len; s += 0.16) x.fillRect(0, Y(s + 0.045), W, Y(s) - Y(s + 0.045));
+      x.globalAlpha = 0.35; for (let i = 0; i < n; i++) x.fillRect((i / n) * W + W / n * 0.55, 0, W / n * 0.06, H); x.restore();
+    } else if (k.t === "straps") {
+      x.fillStyle = k.color; const w = 0.13; for (const sg of [-1, 1]) { x.beginPath(); x.rect(X(sg * k.ang) - w * PX / 2, Y(len + 0.1), w * PX, Y(k.s0 ?? 0) - Y(len + 0.1)); x.fill(); x.stroke(); }
+      for (const sg of [-1, 1]) { x.beginPath(); x.rect(X(Math.PI * 0.98 * sg) - w * PX / 2 - (sg > 0 ? 0 : 0), Y(len + 0.1), w * PX, Y(k.s0 ?? 0) - Y(len + 0.1)); x.fill(); }
     } else if (k.t === "ribs") {
       x.save(); x.strokeStyle = k.color; x.lineWidth = T * 0.7;
       for (let i = 0; i < k.n; i++) { const s = k.s0 + ((k.s1 - k.s0) * i) / Math.max(1, k.n - 1); for (const sg of [-1, 1]) { x.beginPath(); x.moveTo(X(sg * 0.12), Y(s)); x.quadraticCurveTo(X(sg * 0.5), Y(s - 0.05), X(sg * 0.95), Y(s + 0.01)); x.stroke(); } }
@@ -203,7 +212,7 @@ export function blobTex(): THREE.Texture {
 }
 
 /** Face mark: at most one per character (sheet §12). side: +1 = the character's left eye (right of the image). */
-export type Mark = { t: "scar" | "slash" | "patch" | "noEye" | "slashV"; side: 1 | -1 } | { t: "mustache" } | { t: "stitched" };   // slashV: vertical scar over the eye (opens with face.markEye); stitched: horizontal stitched scar under the eyes
+export type Mark = { t: "scar" | "slash" | "patch" | "noEye" | "slashV"; side: 1 | -1 } | { t: "mustache" } | { t: "stitched" } | { t: "glasses" };   // slashV: vertical scar over the eye (opens with face.markEye); stitched: horizontal stitched scar under the eyes
 type Ctx = CanvasRenderingContext2D;
 /** Brush stroke with pressure: thick in the middle and thin at the ends (sheet §3: only the face features taper). */
 function penStroke(x: Ctx, ax: number, ay: number, cx: number, cy: number, bx: number, by: number, w: number) {
@@ -243,7 +252,7 @@ export function drawFace(face: Face, dx: number, dy: number, comp: number, skin:
     const ex = dx + (mark.side * sep) / 2; x.lineWidth = 0.02; x.beginPath(); x.moveTo(ex - mark.side * 0.8, ey - 0.3); x.lineTo(ex + mark.side * 0.4, ey + 0.15); x.stroke();
   }
   for (const side of [-1, 1]) {
-    const ex = dx + (side * sep) / 2, m = mark && mark.t !== "mustache" && mark.t !== "stitched" && mark.side === side ? mark.t : null;
+    const ex = dx + (side * sep) / 2, m = mark && mark.t !== "mustache" && mark.t !== "stitched" && mark.t !== "glasses" && mark.side === side ? mark.t : null;
     if (m === "noEye") continue;
     x.save(); x.translate(ex, ey); x.scale(comp, 1);
     if (m === "patch") { x.beginPath(); x.ellipse(0, 0.005, 0.1, 0.09, 0, 0, Math.PI * 2); x.fill(); x.restore(); continue; }
@@ -253,7 +262,7 @@ export function drawFace(face: Face, dx: number, dy: number, comp: number, skin:
       x.save(); x.translate(0, -0.118 - face.brows.height); x.rotate(side * face.brows.ang);
       penStroke(x, -0.085, 0.004, 0, -0.014, 0.085, 0.004, 0.027); x.restore();
     }
-    const kind = m === "slash" ? "slash" : blink > 0.92 ? "line" : face.eyes;
+    const kind = m === "slash" ? "slash" : blink > 0.92 || (face as { wink?: number }).wink === side ? "line" : face.eyes;
     if (kind === "slash") {
       // closed eye of the slash: lid curved downwards and the long scar, thin and slightly tilted, pushed outwards (a line + a line read as a cross)
       penStroke(x, -0.092, -0.012, 0, 0.034, 0.092, -0.004, 0.03);
@@ -323,6 +332,8 @@ export function drawFace(face: Face, dx: number, dy: number, comp: number, skin:
     x.strokeStyle = "rgba(255,255,255,0.2)"; x.lineWidth = 0.011; x.beginPath(); x.moveTo(-0.075, -0.035); x.quadraticCurveTo(-0.02, -0.062, 0.05, -0.05); x.stroke();
     x.restore();
   }
+  if (mark && mark.t === "glasses") { x.save(); x.lineWidth = 0.02; for (const side of [-1, 1]) { x.beginPath(); x.ellipse(dx + (side * sep) / 2, ey + 0.005, 0.105 * comp, 0.1, 0, 0, Math.PI * 2); x.stroke(); }
+    x.beginPath(); x.moveTo(dx - sep / 2 + 0.105 * comp, ey - 0.01); x.quadraticCurveTo(dx, ey - 0.04, dx + sep / 2 - 0.105 * comp, ey - 0.01); x.stroke(); x.restore(); }
   // mouth: slides 1.43 times as far as the eyes
   const w0: Record<string, number> = { smirk: 0.07, line: 0.1, wavy: 0.2, teeth: 0.25, o: 0.07, laugh: 0.24, smile: 0.2, talk: 1 };
   const w = w0[face.mouth] * (face.mouthScale ?? 1), open = face.mouthOpen ?? 1;

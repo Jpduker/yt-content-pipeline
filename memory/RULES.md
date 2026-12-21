@@ -41,6 +41,7 @@ Short, proven rules. A rule gets here from Jp's explicit instruction or a learni
 - An insert (full-frame close-up) is never the last shot: the question + outro hold over a scene. No name cards on inserts.
 - Every script: open loops line by line, start at 70, a 90 spike in 5-10 s, stacked peaks, no mid climax (channels/stickman/what-if/RETENTION.md).
 - BTI hero: the green hoodie never changes; everything below it (legs, shoes, watch, hat) may change per story.
-- New story in the kit or storykit: copy the harbour milestone (light presets, sky, sea, lens 40-50, rig, captions) and change only place + cast; follow library/cartoon-shorts-kit/MASTER.md.
-- No dark interiors: places under open sky; a camera inside a place looks OUT at sky/sea/town; at most 1 key frame in 5 without sky, sea or town.
+- Recreating a reference video: study it with rea-video (github.com/JuneYaooo/rea-video) first, then copy it shot by shot (sets, framing, cut times, captions, cast dressing) on our pipelines. The harbour milestone is a marked reference, NOT the look for every video (Vivek 2026-12-20).
+- Interiors are fine when the reference has them, but lit warm and bright with white faces, never a dark cave.
+- Rails, roads and paths must lead somewhere that makes sense (a tipple, a heap, a town), never end at a world edge.
 - Key frames go to Vivek only after the qa.ts gates (OCC, ARM, HIT, SINK, EDGE) are clean or each flag is checked by eye.

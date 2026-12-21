@@ -7,7 +7,8 @@ import type { V3 } from "./skeleton";
 export type Hat =
   | { t: "straw"; color: string; band: string }
   | { t: "tricorn"; color: string; trim: string }
-  | { t: "cowboy" | "top" | "bowler" | "beanie"; color: string; band: string };
+  | { t: "cowboy" | "top" | "bowler" | "beanie"; color: string; band: string; badge?: string }
+  | { t: "visor"; color: string };   // added for the salting story: green eyeshade (a band round the forehead and a brim at the front)
 /** Hair: a cap that reaches `theta` at the front (rad from the crown) with a spiky fringe and covers down to the nape at the back; `tufts` = spikes with volume; `fall` = long lock that drops over one eye. */
 export interface Hair { color: string; theta: number; amp?: number; spikes?: number; tufts?: number; vol?: number; fall?: { phi: number; width: number; length: number } }
 
@@ -53,10 +54,18 @@ export function makeHat(o: Hat, light: V3): THREE.Object3D {
     const band = new THREE.Mesh(new THREE.CylinderGeometry(0.428, 0.445, 0.11, 48, 1, true), painted(o.band, light)); band.position.y = 0.13; g.add(band);
     for (const [yy, rr] of [[0.185, 0.426], [0.075, 0.448]]) { const a = new THREE.Mesh(new THREE.TorusGeometry(rr, 0.012, 6, 56).rotateX(Math.PI / 2), ink); a.position.y = yy; g.add(a); }
     g.position.y = 0.235; g.rotation.x = -0.13;
+  } else if (o.t === "visor") {
+    const band = new THREE.Mesh(new THREE.CylinderGeometry(0.508, 0.512, 0.1, 48, 1, true), painted(o.color, light)); band.position.y = 0.16; g.add(band);
+    for (const yy of [0.11, 0.21]) { const a = new THREE.Mesh(new THREE.TorusGeometry(0.512, 0.011, 6, 56).rotateX(Math.PI / 2), ink); a.position.y = yy; g.add(a); }
+    const bm = new THREE.Mesh(new THREE.CircleGeometry(0.44, 32, Math.PI, Math.PI).rotateX(-Math.PI / 2), painted(o.color, light, [0.6, 0.55, 0.7])); bm.scale.set(1, 1, 0.75); bm.position.set(0, 0.11, 0.18); bm.rotation.x = 0.28;
+    const bi = new THREE.Mesh(new THREE.CircleGeometry(0.465, 32, Math.PI, Math.PI).rotateX(-Math.PI / 2), inkMat(INK, THREE.DoubleSide)); bi.scale.set(1, 1, 0.78); bi.position.set(0, 0.1, 0.18); bi.rotation.x = 0.28;
+    g.add(bi, bm); g.position.y = 0; g.rotation.x = 0;
   } else if (o.t !== "tricorn") {
     const M = MORE[o.t]; g.add(new THREE.Mesh(lathe(M.p, 64), painted(o.color, light, [0.72, 0.62, 0.7])), new THREE.Mesh(lathe(inflate(M.p, 0.04), 64), inner));
     const [by, br, bh] = M.band, band = new THREE.Mesh(new THREE.CylinderGeometry(br, br + 0.012, bh, 48, 1, true), painted(o.band, light)); band.position.y = by; g.add(band);
     for (const yy of [by - bh / 2, by + bh / 2]) { const a = new THREE.Mesh(new THREE.TorusGeometry(br + 0.006, 0.011, 6, 56).rotateX(Math.PI / 2), ink); a.position.y = yy; g.add(a); }
+    if (o.badge) { const bd = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.075, 0.02, 24).rotateX(Math.PI / 2), painted(o.badge, light, [0.85, 0.7, 0.6])); bd.position.set(0, by + 0.01, br + 0.02); g.add(bd);
+      const bi = new THREE.Mesh(new THREE.TorusGeometry(0.075, 0.011, 6, 28), ink); bi.position.set(0, by + 0.01, br + 0.031); g.add(bi); const dot = new THREE.Mesh(new THREE.CircleGeometry(0.03, 16), inkMat("#6a4a20")); dot.position.set(0, by + 0.01, br + 0.032); g.add(dot); }
     g.position.y = M.y; g.rotation.x = M.rx;
   } else {
     g.add(new THREE.Mesh(lathe(TRI, 72, modTri), painted(o.color, light, [0.66, 0.6, 0.78])), new THREE.Mesh(lathe(inflate(TRI, 0.04), 72, modTri), inner));

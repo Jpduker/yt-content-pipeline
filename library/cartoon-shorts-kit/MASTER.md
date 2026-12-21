@@ -1,4 +1,6 @@
-# MASTER PROMPT: every new story looks like the harbour films
+# MASTER PROMPT: the harbour films look (use ONLY when a story should look like the harbour films)
+
+> 2026-12-20, Vivek: the harbour ambience was meant as a marked reference, not the look for every video. When a reference video is given, study it with rea-video and recreate IT shot by shot instead (see shorts/salting).
 
 Paste this whole file, then your story, when you start a new Short in our cartoon pipelines
 (cartoon-shorts-kit, its BTI cast, and our Blender storykit).
