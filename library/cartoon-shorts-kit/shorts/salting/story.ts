@@ -41,7 +41,7 @@ export type Shot = { a: number; ref: number; mood: Mood; keys: Key[]; shake?: [n
 const MX = MP[0], MZ = MP[1], BX = BP[0], BZ = BP[1];
 export const SHOTS: Shot[] = [
   { a: 0, ref: 1, mood: "lamp", keys: [K(0, [MX, 1.1, MZ + 4.6], [MX, 1.0, MZ], 36), K(0.97, [MX, 1.2, MZ + 3.0], [MX, 1.12, MZ], 32)] },                        // he loads the shotgun in the spotlight
-  { a: 0.97, ref: 2, mood: "lamp", insert: true, keys: [K(0.97, [MX + 0.5, 1.55, MZ + 1.05], [MX + 0.12, 1.15, MZ + 0.3], 32), K(1.44, [MX + 0.46, 1.52, MZ + 0.98], [MX + 0.12, 1.12, MZ + 0.3], 29)] },  // gold down the barrel
+  { a: 0.97, ref: 2, mood: "lamp", insert: true, keys: [K(0.97, [MX - 0.75, 1.4, MZ + 0.6], [MX + 0.05, 1.1, MZ + 0.25], 34), K(1.44, [MX - 0.7, 1.38, MZ + 0.56], [MX + 0.05, 1.08, MZ + 0.25], 31)] },  // gold down the barrel
   { a: 1.44, ref: 3, mood: "lamp", keys: [K(1.44, [MX + 0.25, 1.38, MZ - 1.25], [MX, 1.36, MZ], 30), K(2.2, [MX + 0.22, 1.38, MZ - 1.15], [MX, 1.36, MZ], 28)] },         // the wink, the gun at the camera
   { a: 2.2, ref: 4, mood: "lamp", keys: [K(2.2, [MX + 0.75, 0.95, MZ + 1.3], [TARGET[0], 1.15, -21.6], 46), K(2.6, [0.75, 1.1, -20.1], [TARGET[0], 1.2, -22], 40), K(4.42, [0.65, 1.2, -20.35], [TARGET[0], 1.2, -22], 34)], shake: [SHOT_AT, 0.5], ease: true },  // fired into the wall
   { a: 4.42, ref: 5, mood: "lamp", keys: [K(4.42, [BX + 0.3, 1.05, BZ + 2.5], [BX, 0.95, BZ], 40), K(10.12, [BX + 0.25, 1.05, BZ + 1.75], [BX, 0.98, BZ], 36)] },      // his buddy watches, eating
