@@ -45,3 +45,4 @@ Short, proven rules. A rule gets here from Jp's explicit instruction or a learni
 - Interiors are fine when the reference has them, but lit warm and bright with white faces, never a dark cave.
 - Rails, roads and paths must lead somewhere that makes sense (a tipple, a heap, a town), never end at a world edge.
 - Key frames go to Vivek only after the qa.ts gates (OCC, ARM, HIT, SINK, EDGE) are clean or each flag is checked by eye.
+- Two-hand props: the right hand stays on the character's right side (facing +z that is -x); never let a hand target cross the body centre line. A sitter's hips rest on the seat top, feet on the floor in front of it.

@@ -40,7 +40,7 @@ type Ctx = { t: number; k: number; sw: number; sp: number; seed: number; W: Reco
 const base = (o: Partial<St>): St => ({ R: ["a", 0.2, -0.93, 0.08], L: ["a", 0.2, -0.93, 0.08], lean: 0, side: 0, up: 0, hop: 0, hy: 0, hn: 0, ht: 0, w: 0.15, s: 0.03, tap: 0, fwd: 0, ...o });
 const HIP: Hand = ["c", 1.2, 0.35, 0.4];
 const W = (c: Ctx, k: string, d: V3 = [0, 0, 0]): Hand => { const p = c.W[k] ?? [0, 1, 0]; return ["w", p[0] + d[0], p[1] + d[1], p[2] + d[2]]; };
-const SIT = { up: -0.5, fwd: -0.12 };
+const SIT = { up: -0.26, fwd: -0.1 };   // hips on a 0.42 m crate top, the feet on the floor in front of it
 
 const POSE: Record<string, (c: Ctx) => St> = {
   hang: (c) => base({ R: ["a", 0.2 + 0.08 * c.sp, -0.93 + 0.2 * abs(c.sw), 0.06 + c.sw], L: ["a", 0.2 + 0.08 * c.sp, -0.93 + 0.2 * abs(c.sw), 0.06 - c.sw], side: 0.02 * sin(c.t * 1.4 + c.seed) }),
@@ -106,7 +106,7 @@ const POSE: Record<string, (c: Ctx) => St> = {
 type Beat = [number, string, number?];
 type Look = [number, "cam" | "front" | V3];
 export type Prop = "gunStand" | "gunAim" | "gunShoulder" | "pouch" | "sandwich" | "pick" | "paper" | "bill" | "pan" | "pan1" | "lens" | "flake" | "case" | "cash" | "dyn" | "match" | "none";
-export type Part = { a: number; b: number; at?: [number, number]; path?: [number, number, number][]; yaw?: number | [number, number][]; beats: Beat[]; look?: Look[]; face: [number, Face][]; talk?: [number, number]; holdR?: [number, Prop][]; holdL?: [number, Prop][]; seat?: [number, number]; hat?: [number, number, number][]; coat?: [number, number][] };
+export type Part = { a: number; b: number; at?: [number, number]; path?: [number, number, number][]; yaw?: number | [number, number][]; beats: Beat[]; look?: Look[]; face: [number, Face][]; talk?: [number, number]; holdR?: [number, Prop][]; holdL?: [number, Prop][]; seat?: [number, number]; bench?: boolean; hat?: [number, number, number][]; coat?: [number, number][] };
 const toward = (from: [number, number], to: [number, number]) => Math.atan2(to[0] - from[0], to[1] - from[1]);
 const CAM = (i: number): [number, number] => { const p = S.SHOTS[i].keys[0].pos; return [p[0], p[2]]; };
 const sh = (i: number) => S.SHOTS[i].a, eh = (i: number) => (i + 1 < S.SHOTS.length ? S.SHOTS[i + 1].a : S.T);
@@ -129,7 +129,7 @@ export const PARTS: Record<string, Part[]> = {
     { a: sh(23), b: eh(23), path: [[57.4, 0.25, -1.4], [58.5, 1.9, 3.4]], yaw: [[57.4, 0.4]], beats: [[0, "runcash"]], look: [[0, "front"]], face: [[0, "grin"]], holdR: [[0, "cash"]] },
   ],
   boone: [
-    { a: sh(4), b: eh(5), at: BP, yaw: 0.18, beats: [[0, "eat"], [8.0, "sittalk", 0.35], [10.0, "sitshrug", 0.25], [11.3, "sit", 0.4]], look: [[0, [MP[0], 1.3, MP[1]]], [5.6, [TG[0], TG[1], TG[2]]], [8.0, [MP[0], 1.4, MP[1]]]], face: [[0, "neutral"], [6.0, "worried"], [8.0, "shock"], [10.5, "nervous"]], talk: [8.05, 10.95], holdR: [[0, "sandwich"], [7.9, "none"]] },
+    { a: sh(4), b: eh(5), at: BP, bench: true, yaw: 0.18, beats: [[0, "eat"], [8.0, "sittalk", 0.35], [10.0, "sitshrug", 0.25], [11.3, "sit", 0.4]], look: [[0, [MP[0], 1.3, MP[1]]], [5.6, [TG[0], TG[1], TG[2]]], [8.0, [MP[0], 1.4, MP[1]]]], face: [[0, "neutral"], [6.0, "worried"], [8.0, "shock"], [10.5, "nervous"]], talk: [8.05, 10.95], holdR: [[0, "sandwich"], [7.9, "none"]] },
     { a: sh(8), b: eh(8), path: [[17.7, -2.3, 6.1], [18.45, -3.75, 5.4]], yaw: [[17.7, toward([-2.3, 6.1], [-3.75, 5.4])], [18.4, toward([-3.75, 5.4], CAM(8)) - 0.15]], beats: [[0, "hang"], [18.5, "hips", 0.4]], look: [[0, [-4.6, 1.3, 5.4]], [19.2, "cam"]], face: [[0, "neutral"], [18.6, "shock"], [19.6, "grin"]] },
     { a: sh(12), b: eh(12), at: [0.95, 1.45], yaw: toward([0.95, 1.45], [0.2, 5.0]) - 0.1, beats: [[0, "hang"], [28.5, "cover", 0.2], [29.2, "hang", 0.4]], look: [[0, [0.0, 1.6, 0.6]], [29.4, "cam"]], face: [[0, "happy"], [28.45, "wince"], [29.5, "happy"]] },
     { a: sh(21), b: eh(21), at: [1.1, -6.75], yaw: -PI / 2 + 0.2, beats: [[0, "nod"], [52.75, "talk", 0.3], [54.0, "nod", 0.3]], look: [[0, "cam"]], face: [[0, "nervous"], [52.75, "grin"]], talk: [52.78, 53.9] },
@@ -166,7 +166,8 @@ export const ROLE: Record<string, string> = { miner: "miner", boone: "boone", wh
 export const PT = {
   gunGrip: [MP[0] + 0.12, 0.92, MP[1] + 0.3] as V3, pour: [MP[0] + 0.12, 1.36, MP[1] + 0.3] as V3,
   billHand: [X + 0.12, 1.04, 0.05] as V3, counterL: [X + 0.18, 1.03, -0.45] as V3,
-  panR: [0.64, 0.9, -5.85] as V3, panL: [0.26, 0.9, -5.85] as V3, lens: [0.5, 1.05, -5.95] as V3, panOne: [0.22, 0.88, -5.95] as V3,
+  // facing +z his right hand is on the -x side: right hand left of centre, left hand right of it, so the arms never cross
+  panR: [0.27, 0.9, -5.85] as V3, panL: [0.63, 0.9, -5.85] as V3, lens: [0.46, 1.05, -5.97] as V3, panOne: [0.7, 0.88, -5.95] as V3,
   dynHand: [1.08, 1.3, -6.55] as V3, post: [1.36, 1.3, -6.55] as V3,
   cartGrip: [0, 0.98, 4.1] as V3,
 };
@@ -225,7 +226,7 @@ const hash = (s: string) => { let h = 7; for (const c of s) h = (h * 31 + c.char
 export type Perf = { id: string; p: V3; yaw: number; face: Face; talk?: [number, number]; R: Mix; L: Mix; lean: number; side: number; hip: V3; head: V3; fR: Foot; fL: Foot; holdR: Prop; holdL: Prop; hat: [number, number]; seated: boolean; coat: number };
 export const perform = (t: number, camPos: V3, W0: Record<string, V3>): Perf[] => Object.keys(PARTS).flatMap((id) => {
   const pt = part(id, t); if (!pt) return [];
-  const seed = hash(id) % 7, F = footAt(simulate(id, pt), t), pl = placeAt(pt, t), yaw = pl.yaw, [x, , z] = pl.p, seated = !!pt.seat;
+  const seed = hash(id) % 7, F = footAt(simulate(id, pt), t), pl = placeAt(pt, t), yaw = pl.yaw, [x, , z] = pl.p, seated = !!pt.seat || !!pt.bench;
   const pos = (u: number) => { const q = placeAt(pt, clamp(u, pt.a, pt.b - 1e-3)); return [q.p[0], q.p[2]]; };
   const p0 = pos(t - 0.05), p1 = pos(t + 0.05), vx = seated ? 0 : (p1[0] - p0[0]) / 0.1, vz = seated ? 0 : (p1[1] - p0[1]) / 0.1, sp = Math.hypot(vx, vz), vf = vx * sin(yaw) + vz * cos(yaw);
   const ahead = (f: Foot) => (f.p[0] - x) * sin(yaw) + (f.p[2] - z) * cos(yaw), sw = clamp((ahead(F.L) - ahead(F.R)) * 1.2, -0.6, 0.6) * c01(sp * 1.5);

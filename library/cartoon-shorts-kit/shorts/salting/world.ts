@@ -311,7 +311,7 @@ export const mountWorld = (scene: THREE.Scene, gl: THREE.WebGLRenderer) => {
           else if (kind === "bill") { at(bill, H.clone().add(new THREE.Vector3(0, -0.02, 0))); bill.rotation.set(0, w.yaw, 0); }
           else if (kind === "sandwich") { at(sandwich, H.clone().add(new THREE.Vector3(0, 0.01, 0))); sandwich.rotation.set(0.3, w.yaw + 0.4, 0.2); }
           else if (kind === "cash") { at(cashStack, H.clone().add(new THREE.Vector3(0, 0.02, 0))); cashStack.rotation.set(0, w.yaw + 0.3, 0.15); }
-          else if (kind === "pan1") { const m = H.clone().addScaledVector(right, -0.14).add(new THREE.Vector3(0, -0.02, 0)); at(pan, m); pan.rotation.set(0, 0, 0);
+          else if (kind === "pan1") { const m = H.clone().addScaledVector(right, 0.14).add(new THREE.Vector3(0, -0.02, 0)); at(pan, m); pan.rotation.set(0, 0, 0);
             if (t >= 39.3 && t < 42.65) bigFlakes.forEach((f) => { const i = f.userData.i; f.visible = true; f.scale.setScalar(1.6); f.position.set(m.x - 0.05 + 0.025 * i, m.y + 0.035, m.z + 0.02 * (i % 3) - 0.02); f.rotation.set(0, i, 0); }); }
           else if (kind === "pan") { const m = R.clone().lerp(Lh, 0.5).add(new THREE.Vector3(0, -0.015, 0)); at(pan, m); pan.rotation.set(0.03 * Math.sin(t * 6), 0, 0.03 * Math.cos(t * 6));
             if (t >= 35.0 && t < 39.0) panFlakes.forEach((f, i) => { const a = i * 2.4 + t * (3.2 + i * 0.07), r0 = 0.04 + 0.13 * ((i * 0.37) % 1), r = r0 * (1 - 0.75 * S.sm(36.5, 38.6, t)), y = 0.032 - 0.008 * S.sm(36.5, 38.6, t); f.visible = true; f.position.set(m.x + r * Math.cos(a), m.y + y, m.z + r * Math.sin(a)); f.scale.setScalar(1 + (i % 3) * 0.4); }); }
