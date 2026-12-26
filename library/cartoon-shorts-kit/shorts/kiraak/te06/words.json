@@ -1,0 +1,618 @@
+[
+{
+"w": "టికెట్లు",
+"s": 0.3,
+"e": 0.91,
+"who": "conductor",
+"line": "1",
+"lat": "tiketlu"
+},
+{
+"w": "పదకొండు.",
+"s": 0.97,
+"e": 2.03,
+"who": "conductor",
+"line": "1",
+"lat": "padakomdu"
+},
+{
+"w": "మనుషులు",
+"s": 2.33,
+"e": 2.92,
+"who": "conductor",
+"line": "1",
+"lat": "manusulu"
+},
+{
+"w": "పన్నెండు!",
+"s": 2.98,
+"e": 3.46,
+"who": "conductor",
+"line": "1",
+"lat": "pannemdu"
+},
+{
+"w": "ఎందుకంటే",
+"s": 3.81,
+"e": 4.354,
+"who": "conductor",
+"line": "2",
+"lat": "emdukamte"
+},
+{
+"w": "ఈ",
+"s": 4.373,
+"e": 4.499,
+"who": "conductor",
+"line": "2",
+"lat": "i"
+},
+{
+"w": "ఊరి",
+"s": 4.631,
+"e": 4.812,
+"who": "conductor",
+"line": "2",
+"lat": "uri"
+},
+{
+"w": "చివరి",
+"s": 4.831,
+"e": 5.278,
+"who": "conductor",
+"line": "2",
+"lat": "chivari"
+},
+{
+"w": "బస్సుల,",
+"s": 5.297,
+"e": 5.763,
+"who": "conductor",
+"line": "2",
+"lat": "bassula"
+},
+{
+"w": "రోజూ",
+"s": 6.008,
+"e": 6.223,
+"who": "conductor",
+"line": "2",
+"lat": "roju"
+},
+{
+"w": "ఒకరు",
+"s": 6.242,
+"e": 6.516,
+"who": "conductor",
+"line": "2",
+"lat": "okaru"
+},
+{
+"w": "ఎక్కువుంటరు.",
+"s": 6.535,
+"e": 7.178,
+"who": "conductor",
+"line": "2",
+"lat": "ekkuvumtaru"
+},
+{
+"w": "అమ్మా,",
+"s": 7.678,
+"e": 7.928,
+"who": "conductor",
+"line": "3a",
+"lat": "amma"
+},
+{
+"w": "నువ్వు",
+"s": 8.128,
+"e": 8.578,
+"who": "conductor",
+"line": "3a",
+"lat": "nuvvu"
+},
+{
+"w": "మనిషివేనా?",
+"s": 8.688,
+"e": 9.378,
+"who": "conductor",
+"line": "3a",
+"lat": "manisivena"
+},
+{
+"w": "దున్నపోతా!",
+"s": 9.628,
+"e": 10.278,
+"who": "aunty",
+"line": "3b",
+"lat": "dunnapota"
+},
+{
+"w": "సగం",
+"s": 10.518,
+"e": 10.838,
+"who": "aunty",
+"line": "3b",
+"lat": "sagam"
+},
+{
+"w": "టికెట్",
+"s": 10.858,
+"e": 11.178,
+"who": "aunty",
+"line": "3b",
+"lat": "tiket"
+},
+{
+"w": "కొట్టి,",
+"s": 11.198,
+"e": 11.538,
+"who": "aunty",
+"line": "3b",
+"lat": "kotti"
+},
+{
+"w": "దెయ్యమంటవా?",
+"s": 11.728,
+"e": 12.488,
+"who": "aunty",
+"line": "3b",
+"lat": "deyyamamtava"
+},
+{
+"w": "వెనక",
+"s": 13.238,
+"e": 13.581,
+"who": "conductor",
+"line": "4",
+"lat": "venaka"
+},
+{
+"w": "సీట్ల",
+"s": 13.601,
+"e": 13.883,
+"who": "conductor",
+"line": "4",
+"lat": "sitla"
+},
+{
+"w": "ఒక",
+"s": 13.903,
+"e": 14.064,
+"who": "conductor",
+"line": "4",
+"lat": "oka"
+},
+{
+"w": "ముసలాయన.",
+"s": 14.084,
+"e": 14.688,
+"who": "conductor",
+"line": "4",
+"lat": "musalayana"
+},
+{
+"w": "టికెట్",
+"s": 14.988,
+"e": 15.228,
+"who": "conductor",
+"line": "4",
+"lat": "tiket"
+},
+{
+"w": "లేదు.",
+"s": 15.288,
+"e": 15.598,
+"who": "conductor",
+"line": "4",
+"lat": "ledu"
+},
+{
+"w": "మాట",
+"s": 15.898,
+"e": 16.158,
+"who": "conductor",
+"line": "4",
+"lat": "mata"
+},
+{
+"w": "లేదు.",
+"s": 16.178,
+"e": 16.458,
+"who": "conductor",
+"line": "4",
+"lat": "ledu"
+},
+{
+"w": "దిగు!",
+"s": 16.908,
+"e": 17.268,
+"who": "conductor",
+"line": "5",
+"lat": "digu"
+},
+{
+"w": "ఇప్పుడే",
+"s": 17.508,
+"e": 17.872,
+"who": "conductor",
+"line": "5",
+"lat": "ippude"
+},
+{
+"w": "దిగు!",
+"s": 17.892,
+"e": 18.148,
+"who": "conductor",
+"line": "5",
+"lat": "digu"
+},
+{
+"w": "ఆ",
+"s": 18.748,
+"e": 18.868,
+"who": "nanna",
+"line": "6",
+"lat": "a"
+},
+{
+"w": "మలుపు",
+"s": 18.888,
+"e": 19.288,
+"who": "nanna",
+"line": "6",
+"lat": "malupu"
+},
+{
+"w": "దాటినంక",
+"s": 19.308,
+"e": 19.918,
+"who": "nanna",
+"line": "6",
+"lat": "datinamka"
+},
+{
+"w": "దిగుత.",
+"s": 19.938,
+"e": 20.358,
+"who": "nanna",
+"line": "6",
+"lat": "diguta"
+},
+{
+"w": "గంట",
+"s": 22.258,
+"e": 22.599,
+"who": "conductor",
+"line": "7",
+"lat": "gamta"
+},
+{
+"w": "దానంతటదే",
+"s": 22.619,
+"e": 23.393,
+"who": "conductor",
+"line": "7",
+"lat": "danamtatade"
+},
+{
+"w": "మోగింది!",
+"s": 23.413,
+"e": 23.918,
+"who": "conductor",
+"line": "7",
+"lat": "mogimdi"
+},
+{
+"w": "బస్సు",
+"s": 24.218,
+"e": 24.525,
+"who": "conductor",
+"line": "7",
+"lat": "bassu"
+},
+{
+"w": "ఆగింది.",
+"s": 24.545,
+"e": 24.938,
+"who": "conductor",
+"line": "7",
+"lat": "agimdi"
+},
+{
+"w": "ముందు,",
+"s": 25.238,
+"e": 25.568,
+"who": "conductor",
+"line": "7",
+"lat": "mumdu"
+},
+{
+"w": "బ్రిడ్జి",
+"s": 25.828,
+"e": 26.246,
+"who": "conductor",
+"line": "7",
+"lat": "bridji"
+},
+{
+"w": "లేదు!",
+"s": 26.266,
+"e": 26.558,
+"who": "conductor",
+"line": "7",
+"lat": "ledu"
+},
+{
+"w": "పదేండ్ల",
+"s": 27.858,
+"e": 28.413,
+"who": "conductor",
+"line": "8",
+"lat": "pademdla"
+},
+{
+"w": "కింద,",
+"s": 28.432,
+"e": 28.791,
+"who": "conductor",
+"line": "8",
+"lat": "kimda"
+},
+{
+"w": "ఇదే",
+"s": 29.098,
+"e": 29.318,
+"who": "conductor",
+"line": "8",
+"lat": "ide"
+},
+{
+"w": "మలుపుల,",
+"s": 29.337,
+"e": 29.973,
+"who": "conductor",
+"line": "8",
+"lat": "malupula"
+},
+{
+"w": "పదకొండు",
+"s": 30.166,
+"e": 30.669,
+"who": "conductor",
+"line": "8",
+"lat": "padakomdu"
+},
+{
+"w": "మందిని",
+"s": 30.689,
+"e": 31.076,
+"who": "conductor",
+"line": "8",
+"lat": "mamdini"
+},
+{
+"w": "కాపాడి,",
+"s": 31.095,
+"e": 31.444,
+"who": "conductor",
+"line": "8",
+"lat": "kapadi"
+},
+{
+"w": "ఒక",
+"s": 31.752,
+"e": 31.906,
+"who": "conductor",
+"line": "8",
+"lat": "oka"
+},
+{
+"w": "డ్రైవర్",
+"s": 31.925,
+"e": 32.329,
+"who": "conductor",
+"line": "8",
+"lat": "draivar"
+},
+{
+"w": "పోయిండు.",
+"s": 32.396,
+"e": 32.704,
+"who": "conductor",
+"line": "8",
+"lat": "poyimdu"
+},
+{
+"w": "ఇప్పుడు",
+"s": 33.254,
+"e": 33.614,
+"who": "conductor",
+"line": "9",
+"lat": "ippudu"
+},
+{
+"w": "ఈ",
+"s": 33.634,
+"e": 33.741,
+"who": "conductor",
+"line": "9",
+"lat": "i"
+},
+{
+"w": "బస్సు",
+"s": 33.761,
+"e": 34.057,
+"who": "conductor",
+"line": "9",
+"lat": "bassu"
+},
+{
+"w": "నడిపేది,",
+"s": 34.077,
+"e": 34.584,
+"who": "conductor",
+"line": "9",
+"lat": "nadipedi"
+},
+{
+"w": "ఆయన",
+"s": 34.884,
+"e": 35.154,
+"who": "conductor",
+"line": "9",
+"lat": "ayana"
+},
+{
+"w": "కొడుకు.",
+"s": 35.234,
+"e": 35.544,
+"who": "conductor",
+"line": "9",
+"lat": "koduku"
+},
+{
+"w": "వాడికి",
+"s": 36.344,
+"e": 36.811,
+"who": "nanna",
+"line": "10",
+"lat": "vadiki"
+},
+{
+"w": "ఈ",
+"s": 36.832,
+"e": 36.994,
+"who": "nanna",
+"line": "10",
+"lat": "i"
+},
+{
+"w": "మలుపంటే",
+"s": 37.094,
+"e": 37.762,
+"who": "nanna",
+"line": "10",
+"lat": "malupamte"
+},
+{
+"w": "భయం.",
+"s": 37.782,
+"e": 38.164,
+"who": "nanna",
+"line": "10",
+"lat": "bayam"
+},
+{
+"w": "అందుకే,",
+"s": 38.564,
+"e": 38.954,
+"who": "nanna",
+"line": "10",
+"lat": "amduke"
+},
+{
+"w": "రోజూ",
+"s": 39.354,
+"e": 39.707,
+"who": "nanna",
+"line": "10",
+"lat": "roju"
+},
+{
+"w": "వస్త.",
+"s": 39.727,
+"e": 40.194,
+"who": "nanna",
+"line": "10",
+"lat": "vasta"
+},
+{
+"w": "ఆ",
+"s": 41.194,
+"e": 41.333,
+"who": "conductor",
+"line": "11",
+"lat": "a"
+},
+{
+"w": "రోజు",
+"s": 41.353,
+"e": 41.65,
+"who": "conductor",
+"line": "11",
+"lat": "roju"
+},
+{
+"w": "నుంచి,",
+"s": 41.67,
+"e": 42.145,
+"who": "conductor",
+"line": "11",
+"lat": "numchi"
+},
+{
+"w": "నేను",
+"s": 42.351,
+"e": 42.665,
+"who": "conductor",
+"line": "11",
+"lat": "nenu"
+},
+{
+"w": "పన్నెండు",
+"s": 42.782,
+"e": 43.188,
+"who": "conductor",
+"line": "11",
+"lat": "pannemdu"
+},
+{
+"w": "టికెట్లు",
+"s": 43.208,
+"e": 43.561,
+"who": "conductor",
+"line": "11",
+"lat": "tiketlu"
+},
+{
+"w": "కొడుత.",
+"s": 43.58,
+"e": 43.9,
+"who": "conductor",
+"line": "11",
+"lat": "koduta"
+},
+{
+"w": "మిమ్మల్ని",
+"s": 44.233,
+"e": 44.625,
+"who": "conductor",
+"line": "11",
+"lat": "mimmalni"
+},
+{
+"w": "కనపడకుండ",
+"s": 44.694,
+"e": 45.331,
+"who": "conductor",
+"line": "11",
+"lat": "kanapadakumda"
+},
+{
+"w": "కాపాడేది",
+"s": 45.41,
+"e": 45.891,
+"who": "conductor",
+"line": "11",
+"lat": "kapadedi"
+},
+{
+"w": "ఎవరు?",
+"s": 45.911,
+"e": 46.223,
+"who": "conductor",
+"line": "11",
+"lat": "evaru"
+}
+]

@@ -59,7 +59,7 @@ const mixN = (a: number, b: number, k: number) => a + (b - a) * k;
 export type Lights = { light: Light; sky: SkyBlend | null; /** sun halo (follows scene.userData.camera) */ halo: THREE.Sprite; load: (url: (h: Hour) => string) => Promise<void>;
   blend: (a: Hour, b: Hour, k: number) => { sea: SeaColors; sun: THREE.Vector3; sunCol: THREE.Color; character: CharacterLight; expo: number } };
 
-export const mountLights = (scene: THREE.Scene, gl: THREE.WebGLRenderer): Lights => {
+export const mountLights = (scene: THREE.Scene, gl: THREE.WebGLRenderer, o: { clouds?: boolean } = {}): Lights => {
   const P = palette("#efe2c4", "#1fb3bd", "#ffb050"), A0 = PRESETS.gray;
   const light = mountLight(scene, gl, P, { ...A0.light, map: 4096, skyCol: A0.skyCol, groundCol: A0.groundCol });
   scene.fog = new THREE.Fog(new THREE.Color(A0.fogColor), A0.fog[0], A0.fog[1]);
@@ -75,7 +75,7 @@ export const mountLights = (scene: THREE.Scene, gl: THREE.WebGLRenderer): Lights
     // at night: thin dark blue clouds (no pink-gold)
     .replace("c = mix(c, cloud, m * 0.9);", "c = mix(c, mix(cloud, uA * 2.2 + 0.02, uNight), m * 0.9 * (1.0 - 0.45 * uNight));")
     // a tighter, more orange sun halo (the wide one whitened half the sky against the light)
-    .replace("vec3(1.0, 0.85, 0.6) * (0.45 * pow(s, 6.0) + 0.9 * pow(s, 48.0))", "vec3(1.0, 0.72, 0.42) * (0.2 * pow(s, 12.0) + 0.55 * pow(s, 120.0))"); pm.uniforms.uPaint = { value: 1 }; pm.uniforms.uNight = { value: 0 }; pm.needsUpdate = true;
+    .replace("vec3(1.0, 0.85, 0.6) * (0.45 * pow(s, 6.0) + 0.9 * pow(s, 48.0))", "vec3(1.0, 0.72, 0.42) * (0.2 * pow(s, 12.0) + 0.55 * pow(s, 120.0))"); if (o.clouds === false) pm.fragmentShader = pm.fragmentShader.replace("float n = fbm(uv * 0.9 + vec2(3.1, 1.7)), m = ", "float n = 0.0, m = 0.0 * "); pm.uniforms.uPaint = { value: 1 }; pm.uniforms.uNight = { value: 0 }; pm.needsUpdate = true;
   const envs: Partial<Record<Hour, { env: THREE.Texture; az: number }>> = {};
   // sun halo: an additive sprite with no tone mapping or fog
   const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTex(), color: "#ffb060", blending: THREE.AdditiveBlending, depthWrite: false, fog: false, toneMapped: false, transparent: true }));

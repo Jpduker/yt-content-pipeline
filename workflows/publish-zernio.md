@@ -1,4 +1,5 @@
 # Publish a week to YouTube with Zernio (Between the Ifs)
+> Telugu channel (Kiraak Bommalu): use channels/telugu-ee-oorilo/PIPELINE.md, part "Posting", instead of this page.
 
 Goal: every rendered video goes out on time, public, with the right title, description, tags and ITS OWN thumbnail.
 Proven end to end on 24 Nov 2026 (35 videos, 24–30 Nov). Helper: `pipeline/zernio_week.py`. Slash command: `/publish-week`.

@@ -1,0 +1,9 @@
+// npx tsx shorts/kiraak/fit.mts te02: is anybody cut in half by the edge of the picture? Prints, per shot, who is cut and how far the camera would have to step back (m) to have them whole.
+import * as THREE from "three";
+import { CAST } from "../tittu/cast"; import { FILMS, type FilmId } from "./films";
+const S = FILMS[process.argv[2] as FilmId], cam = new THREE.PerspectiveCamera(), v = new THREE.Vector3();
+for (const [i, q] of S.SHOTS.entries()) { const end = S.SHOTS[i + 1]?.a ?? S.T, a = q.a + (q.flow?.q ?? 0), b = end - (S.SHOTS[i + 1]?.flow?.p ?? 0) - 0.04, who = new Map<string, [number, number]>(); let out = "";
+  for (let k = 0; k <= 12; k++) { const t = a + ((b - a) * k) / 12, c = S.camera(t); for (const w of S.perform(t, c.pos)) { const sz = CAST[w.as ?? w.id].sty.size ?? 1, sit = w.id && S.parts.find((p) => p.id === w.id && p.sit && p.sh.includes(q.n)) ? -0.12 : 0;
+    const at = (back: number) => { cam.position.set(...c.pos); cam.lookAt(...c.look); const d = cam.getWorldDirection(new THREE.Vector3()); cam.position.addScaledVector(d, -back); cam.fov = c.fov; cam.aspect = 9 / 16; cam.near = 0.1; cam.updateProjectionMatrix(); cam.updateMatrixWorld(); v.set(w.at[0], (w.y ?? 0) + 1.42 * sz + sit, w.at[1]); const dist = v.distanceTo(cam.position), n = v.project(cam), r = (0.3 * sz) / dist / Math.tan((c.fov * Math.PI) / 360); return { x: n.x, y: n.y, z: n.z, rx: r * 16 / 9, ry: r, d: dist }; };
+    const p = at(0); if (p.z > 1 || Math.abs(p.x) - p.rx > 1) continue; let need = 0; while (need < 3) { const z = at(need); if (Math.abs(z.x) + z.rx <= 0.97 && z.y + z.ry * 1.25 < 0.98) break; need += 0.05; } const old = who.get(w.id); if (!old || need > old[0]) who.set(w.id, [need, p.d]); } }
+  for (const [id, [n, d]] of who) if (n > 0.04) out += ` ${id} ${n.toFixed(2)}`; const c = S.camera(b); console.log(q.n.padEnd(22), "z", c.pos[2].toFixed(1), out || " ok"); }

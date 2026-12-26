@@ -72,6 +72,7 @@ export const mountLight = (scene: THREE.Scene, gl: THREE.WebGLRenderer, P: Palet
     const hx = Math.ceil(((x1 - x0) / 2 + 1.5) * 2) / 2, hy = Math.ceil(((y1 - y0) / 2 + 1.5) * 2) / 2, tx = (2 * hx) / N, ty = (2 * hy) / N;
     const cx = Math.round((x0 + x1) / 2 / tx) * tx, cy = Math.round((y0 + y1) / 2 / ty) * ty;
     const focus = new THREE.Vector3().addScaledVector(ex, cx).addScaledVector(ey, cy);
+    focus.addScaledVector(ez, Math.round(cam.position.dot(ez)));   // also along the ray: a place far from the origin (x = 300) lay outside the shadow box and nobody there had a shadow
     sun.target.position.copy(focus); sun.position.copy(focus).addScaledVector(sunDir, 200);
     const c = sun.shadow.camera;
     c.left = -hx; c.right = hx; c.top = hy; c.bottom = -hy; c.near = 80; c.far = 330; c.updateProjectionMatrix();
@@ -106,6 +107,8 @@ export const paintedSky = (scene: THREE.Scene, P: Palette, sunDir: THREE.Vector3
   });
   const s = new THREE.Mesh(new THREE.SphereGeometry(900, 32, 16), m);
   s.frustumCulled = false; s.renderOrder = -10;
+  // the sky travels with the camera: a place 900 m from the origin would otherwise stand at the edge of the dome and see black
+  s.onBeforeRender = (_r, _s, cam) => { s.matrixWorld.setPosition(cam.matrixWorld.elements[12], cam.matrixWorld.elements[13], cam.matrixWorld.elements[14]); };
   scene.add(s);
   return s;
 };

@@ -1,0 +1,14 @@
+@echo off
+title Kiraak Bommalu TE07 version 2
+cd /d "%~dp0"
+set "PY=%LOCALAPPDATA%\Programs\Python\Python311\python.exe"
+if not exist "%PY%" set "PY=python"
+echo.
+echo   Renders "The retired hero" version 2 (TE07, 53 seconds, 1080 x 1920) on the graphics card.
+echo   The finished film goes to the "final" folder next to this file and opens by itself.
+echo   Keep the charger plugged in and the lid open. Close games, browsers and Blender if you can.
+echo   You can close this window at any time and double-click again later: it carries on.
+echo.
+"%PY%" -X utf8 "%~dp0..\..\..\..\library\cartoon-shorts-kit\shorts\kiraak\render_kiraak.py" te07 "%~dp0final" %*
+echo.
+if /i not "%~1"=="--test" pause

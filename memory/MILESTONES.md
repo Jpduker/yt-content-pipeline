@@ -32,3 +32,6 @@ Open notes for the next step: the tale's slow zoom-in/out did not look good (dis
 - Vivek: "the cast rig (movements, and acting) for all three look good now. Mark this milestone final."
 - milestones/2026-12-18-harbour-motion-final/MILESTONE.md, git tag milestone-2026-12-18-harbour-motion-final.
 - Each pipeline will start its own new channel (ideas from Vivek later).
+## 2026-12-25: Telugu pipeline locked (version 3 New Year films)
+- Vivek: "I really like these versions... wrap it as reusable pipeline for telugu channel".
+- milestones/2026-12-25-telugu-v3/MILESTONE.md; steps in channels/telugu-ee-oorilo/PIPELINE.md.

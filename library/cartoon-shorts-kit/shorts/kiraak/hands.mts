@@ -1,0 +1,11 @@
+// npx tsx shorts/kiraak/hands.mts te05: a held thing never changes its owner or its hand behind a cut, and never jumps when it goes from one hand to another. (Vivek, 2026-12-26: "umbrella is switching hands between son and father, and those were hardcuts, it should have been a continues scene".) 0 notes = clean.
+import * as THREE from "three"; import { poseOf, D_SCALE } from "../tittu/pose"; import { CAST } from "../tittu/cast"; import { FILMS, type FilmId } from "./films"; import { solvePose } from "../../kit/character/skeleton";
+const S = FILMS[process.argv[2] as FilmId]; let n = 0; type Own = { who: string; p: THREE.Vector3 }; let old = new Map<string, Own[]>(), lastShot = -1;
+const say = (t: number, l: string) => { n++; console.log(`t${t.toFixed(2)} ${S.SHOTS[S.shotAt(t)].n} | ${l}`); };
+for (let F = 0; F < S.FRAMES; F++) { const t = F / S.FPS, i = S.shotAt(t), cam = S.camera(t).pos, now = new Map<string, Own[]>(), add = (h: string, o: Own) => { const k = h.split(":")[0]; now.set(k, [...(now.get(k) ?? []), o]); };
+  for (const w of S.perform(t, cam)) { if (!w.holdR && !w.holdL) continue; const P = CAST[w.as ?? w.id], J = solvePose(poseOf(w, cam, P.sty.width ?? 1, P.sty.size ?? 1), new THREE.Vector3(0, 0, 1)); if (w.holdR) add(w.holdR, { who: `${w.id} right`, p: J.handR.clone().multiplyScalar(D_SCALE) }); if (w.holdL) add(w.holdL, { who: `${w.id} left`, p: J.handL.clone().multiplyScalar(D_SCALE) }); }
+  for (const [k, p] of S.loose(t)) add(k, { who: "nobody", p: new THREE.Vector3(...p) });
+  if (F) { const a = S.SHOTS[lastShot], b = S.SHOTS[i], cutHere = S.takeAt(t) !== S.takeAt((F - 1) / S.FPS), sameScene = a.site === b.site && a.hour === b.hour;
+    for (const [k, o] of now) { const q = old.get(k); if (!q || o.length !== 1 || q.length !== 1 || o[0].who === q[0].who) continue; if (cutHere && sameScene) say(t, `${k}: ${q[0].who} -> ${o[0].who} behind a cut; show it in one unbroken take`); else if (!cutHere && o[0].p.distanceTo(q[0].p) > (o[0].who === "nobody" || q[0].who === "nobody" ? 0.4 : 0.12)) say(t, `${k}: ${q[0].who} -> ${o[0].who} jumps ${(o[0].p.distanceTo(q[0].p) * 100).toFixed(0)} cm`); } }
+  old = now; lastShot = i; }
+console.log("hands done:", n, "notes");

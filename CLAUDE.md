@@ -32,6 +32,7 @@ Jp's faceless YouTube studio. Videos are code-rendered animation (lemo-opuscar, 
 | Make a video | workflows/make-video.md | /new-video |
 | Study a reference clip | workflows/study-reference.md | /study-reference |
 | Alternate Avengers Short from a script | workflows/alternate-avengers-short.md | /aa-short |
+| Telugu Short (Kiraak Bommalu) | channels/telugu-ee-oorilo/PIPELINE.md | /telugu-short |
 | Island: next week's Shorts + chapter kit | channels/island/ISLAND-WORKFLOW.md (canon: channels/island/WORLD.md) | /island-week |
 | Publish a rendered week to YouTube (Zernio, thumbnails, guard tasks) | workflows/publish-zernio.md | /publish-week |
 | After EVERY video or Jp feedback (mandatory) | workflows/retro.md | /retro |
